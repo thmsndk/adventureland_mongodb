@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "周年之吻",
 	"condition.anniversary_visit.explanation": "找到本次登场的玩家，对其使用亲你一下，即可获得一块蛋糕和一个Anniversary Gift。拜访一次后消耗。",
 	"condition.anniversary_visit.name": "周年来访",
-	"condition.authfail.explanation": "请通过Steam或Mac App Store重启Adventure Land，然后重新登录。如果使用Steam，请先重启Steam。若问题仍然存在，请联系hello@adventure.land。",
+	"condition.authfail.explanation": "请通过Steam或Mac App Store重启Adventure Land，然后重新登录。如果使用Steam，请先重启Steam。若问题仍然存在，请联系{support_email}。",
 	"condition.authfail.name": "授权失败",
 	"condition.beacon_of_resolve.explanation": "提高坚韧和所有类型的勇气。",
 	"condition.beacon_of_resolve.name": "决心信标",

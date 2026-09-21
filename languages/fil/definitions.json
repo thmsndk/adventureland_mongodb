@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Halik sa Anibersaryo",
 	"condition.anniversary_visit.explanation": "Hanapin ang tampok na manlalaro at magpadala ng Hahalikan Kita para sa isang hiwa ng cake at Anniversary Gift. Nauubos matapos ang isang pagbisita.",
 	"condition.anniversary_visit.name": "Pagbisita sa Anibersaryo",
-	"condition.authfail.explanation": "I-restart ang Adventure Land sa Steam o Mac App Store, saka mag-sign in muli. Kung Steam ang gamit mo, i-restart muna ang Steam. Kung magpatuloy ang problema, mag-email sa hello@adventure.land.",
+	"condition.authfail.explanation": "I-restart ang Adventure Land sa Steam o Mac App Store, saka mag-sign in muli. Kung Steam ang gamit mo, i-restart muna ang Steam. Kung magpatuloy ang problema, mag-email sa {support_email}.",
 	"condition.authfail.name": "Bigo ang Awtorisasyon",
 	"condition.beacon_of_resolve.explanation": "Pinapataas ang Katatagan at lahat ng uri ng Tapang.",
 	"condition.beacon_of_resolve.name": "Tanglaw ng Paninindigan",

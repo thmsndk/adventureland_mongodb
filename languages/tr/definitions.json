@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Yıl Dönümü Öpücüğü",
 	"condition.anniversary_visit.explanation": "Öne çıkan oyuncuyu bulup Seni Öpüyorum göndererek bir dilim pasta ve Anniversary Gift al. Bir ziyaretten sonra tükenir.",
 	"condition.anniversary_visit.name": "Yıl Dönümü Ziyareti",
-	"condition.authfail.explanation": "Adventure Land'i Steam veya Mac App Store üzerinden yeniden başlatıp tekrar giriş yap. Steam kullanıyorsan önce Steam'i yeniden başlat. Sorun sürerse hello@adventure.land adresine yaz.",
+	"condition.authfail.explanation": "Adventure Land'i Steam veya Mac App Store üzerinden yeniden başlatıp tekrar giriş yap. Steam kullanıyorsan önce Steam'i yeniden başlat. Sorun sürerse {support_email} adresine yaz.",
 	"condition.authfail.name": "Yetkilendirme Başarısız",
 	"condition.beacon_of_resolve.explanation": "Metaneti ve tüm Cesaret türlerini artırır.",
 	"condition.beacon_of_resolve.name": "Azim Işığı",

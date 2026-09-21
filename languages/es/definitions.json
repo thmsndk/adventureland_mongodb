@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Beso de aniversario",
 	"condition.anniversary_visit.explanation": "Encuentra al jugador destacado y envía Te doy un beso para recibir una porción de tarta y un Anniversary Gift. Se consume tras una visita.",
 	"condition.anniversary_visit.name": "Visita de aniversario",
-	"condition.authfail.explanation": "Reinicia Adventure Land desde Steam o la Mac App Store y vuelve a iniciar sesión. Si usas Steam, reinicia Steam primero. Si el problema continúa, escribe a hello@adventure.land.",
+	"condition.authfail.explanation": "Reinicia Adventure Land desde Steam o la Mac App Store y vuelve a iniciar sesión. Si usas Steam, reinicia Steam primero. Si el problema continúa, escribe a {support_email}.",
 	"condition.authfail.name": "Fallo de autorización",
 	"condition.beacon_of_resolve.explanation": "Aumenta la fortaleza y todos los tipos de valor.",
 	"condition.beacon_of_resolve.name": "Faro de determinación",

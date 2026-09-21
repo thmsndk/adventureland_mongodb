@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Rocznicowy pocałunek",
 	"condition.anniversary_visit.explanation": "Znajdź wyróżnionego gracza i użyj Całuję cię, by otrzymać kawałek ciasta oraz Anniversary Gift. Zużywa się po jednej wizycie.",
 	"condition.anniversary_visit.name": "Rocznicowa wizyta",
-	"condition.authfail.explanation": "Uruchom ponownie Adventure Land przez Steam lub Mac App Store, a następnie zaloguj się ponownie. Jeśli używasz Steam, najpierw uruchom ponownie Steam. Jeśli problem nie ustąpi, napisz na hello@adventure.land.",
+	"condition.authfail.explanation": "Uruchom ponownie Adventure Land przez Steam lub Mac App Store, a następnie zaloguj się ponownie. Jeśli używasz Steam, najpierw uruchom ponownie Steam. Jeśli problem nie ustąpi, napisz na {support_email}.",
 	"condition.authfail.name": "Błąd autoryzacji",
 	"condition.beacon_of_resolve.explanation": "Zwiększa hart i wszystkie rodzaje odwagi.",
 	"condition.beacon_of_resolve.name": "Światło niezłomności",

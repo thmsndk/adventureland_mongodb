@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "จูบฉลองครบรอบ",
 	"condition.anniversary_visit.explanation": "ค้นหาผู้เล่นประจำช่วงนี้แล้วใช้อีโมตจูบให้เธอ เพื่อรับเค้กหนึ่งชิ้นและ Anniversary Gift ใช้หมดหลังเยี่ยมเยือนหนึ่งครั้ง",
 	"condition.anniversary_visit.name": "เยี่ยมเยือนวันครบรอบ",
-	"condition.authfail.explanation": "เริ่ม Adventure Land ใหม่ผ่าน Steam หรือ Mac App Store แล้วเข้าสู่ระบบอีกครั้ง หากใช้ Steam ให้เริ่ม Steam ใหม่ก่อน หากปัญหายังคงอยู่ ติดต่อ hello@adventure.land",
+	"condition.authfail.explanation": "เริ่ม Adventure Land ใหม่ผ่าน Steam หรือ Mac App Store แล้วเข้าสู่ระบบอีกครั้ง หากใช้ Steam ให้เริ่ม Steam ใหม่ก่อน หากปัญหายังคงอยู่ ติดต่อ {support_email}",
 	"condition.authfail.name": "การอนุญาตล้มเหลว",
 	"condition.beacon_of_resolve.explanation": "เพิ่มความทรหดและความกล้าทุกประเภท",
 	"condition.beacon_of_resolve.name": "แสงแห่งปณิธาน",
