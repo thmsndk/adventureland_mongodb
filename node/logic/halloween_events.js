@@ -155,6 +155,11 @@ function graveyard_tick() {
 		for (var type in wave) for (var i = 0; i < wave[type]; i++) graveyard_spawn(type);
 		graveyard.wave++;
 		graveyard_tell("server.graveyard.wave", { wave: graveyard.wave, waves: rules.waves.length });
+		// The graves stir for everyone who can see the graveyard
+		xy_emit({ in: "spookytown", x: rules.gargoyle[0], y: rules.gargoyle[1] }, "ui", {
+			type: "graveyard",
+			stage: "wave",
+		});
 		change = true;
 	}
 	var gargoyle = graveyard.gargoyle;
@@ -173,6 +178,10 @@ function graveyard_tick() {
 		gargoyle.points = Object.assign({}, graveyard.points);
 		graveyard.gargoyle_end = now + rules.duration * 1000;
 		broadcast("server_message", localization.message("server.graveyard.gargoyle", {}, { color: "#9FA3A8" }));
+		xy_emit({ in: "spookytown", x: rules.gargoyle[0], y: rules.gargoyle[1] }, "ui", {
+			type: "graveyard",
+			stage: "gargoyle",
+		});
 		change = true;
 	} else if (gargoyle) {
 		if (graveyard.defeated) return graveyard_finish("defeated");
@@ -345,42 +354,61 @@ async function trick_or_treat_settle(player, rules, record, door, now, today) {
 	}
 	var helmet = player.slots.helmet && player.slots.helmet.name,
 		treat_chance = rules.costumes.includes(helmet) ? rules.costume_treat : rules.treat,
-		result = { success: true, door: door, stamps: stamps };
+		result = { success: true, door: door, stamps: stamps },
+		logs = [];
 	if (Math.random() * 100 < treat_chance) {
 		var row = trick_or_treat_pick(rules.treats);
 		var treat = create_new_item(row[1], row[2]);
 		add_item(player, treat, { announce: false });
-		player.socket.emit("game_log", item_message("server.item.received", treat, {}, { color: "#F5A05B" }));
-		disappearing_text(player.socket, player, localization.message("server.floating.treat", {}), {
-			color: "#F5A05B",
-			size: "large",
-		});
+		logs.push(item_message("server.item.received", treat, {}, { color: "#F5A05B" }));
 		result.treat = { name: treat.name, q: treat.q || 1 };
-	} else {
-		if (trick_or_treat_pick(rules.tricks)[1] === "ghost" && trick_or_treat_ghost(door)) result.trick = "ghost";
-		else {
-			add_condition(player, "spooked");
-			result.trick = "spooked";
-		}
-		disappearing_text(player.socket, player, localization.message("server.floating.boo", {}), {
-			color: "#AD91DC",
-			size: "large",
-		});
-	}
+	} else
+		result.trick =
+			trick_or_treat_pick(rules.tricks)[1] === "ghost" && instances[rules.doors[door][0]] ? "ghost" : "spooked";
 	if (stamps % rules.stamps.parcel === 0) {
 		var parcel = create_new_item("witchparcel", 1);
 		add_item(player, parcel, { announce: false });
-		player.socket.emit("game_log", item_message("server.item.received", parcel, {}, { color: "#AF6AE2" }));
+		logs.push(item_message("server.item.received", parcel, {}, { color: "#AF6AE2" }));
 		result.parcel = true;
 	}
 	if (stamps === rules.stamps.laugh) {
 		var jar = create_new_item("cxjar");
 		jar.data = "sinisterlaugh";
 		add_item(player, jar, { announce: false });
-		player.socket.emit("game_log", localization.message("server.trickortreat.laugh", {}, { color: "#AF6AE2" }));
+		logs.push(localization.message("server.trickortreat.laugh", {}, { color: "#AF6AE2" }));
 		result.laugh = true;
 	}
 	player.trickortreat = trick_or_treat_status(player);
-	resend(player, "reopen+inv+u+cid"); // without nc, so Spooked! speed applies at once
+	resend(player, "reopen+inv+u+cid");
+	trick_or_treat_answer(player, door, result, logs);
 	return result;
+}
+
+// Everyone near the door hears the knock, and the door answers G.events.trickortreat.reveal seconds
+// later: the treat flies out, or the trick lands. The rewards are already saved; at the reveal the
+// knocker reads what they got, Spooked! takes hold or a Ghost floats out of the door.
+function trick_or_treat_answer(player, door, result, logs) {
+	var spot = G.events.trickortreat.doors[door];
+	xy_emit({ in: player.in, x: spot[1], y: spot[2] }, "ui", {
+		type: "trickortreat",
+		name: player.name,
+		door: door,
+		treat: result.treat && result.treat.name,
+		trick: result.trick,
+		parcel: result.parcel,
+		laugh: result.laugh,
+	});
+	setTimeout(function () {
+		var online = player.socket && players[player.socket.id] === player;
+		// A Ghost that cannot appear (its map is gone) spooks the knocker instead
+		var spooked = result.trick == "spooked" || (result.trick == "ghost" && !trick_or_treat_ghost(door));
+		if (spooked && online) {
+			add_condition(player, "spooked");
+			resend(player, "u+cid"); // without nc, so Spooked! speed applies at once
+		}
+		if (online)
+			logs.forEach(function (message) {
+				player.socket.emit("game_log", message);
+			});
+	}, G.events.trickortreat.reveal * 1000);
 }

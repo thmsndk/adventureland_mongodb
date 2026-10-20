@@ -7123,7 +7123,7 @@ function pcs(type) {
 
 var audio_sound_names = {
 	music: ["christmas", "horror01", "horror02", "casual05", "casual02", "rpg07", "rpg08", "rpg10", "rpg14", "rpg16", "cave_exploration", "cave_choices", "poker"],
-	sfx: ["click", "fx_explosion", "coin_collect", "drop_egg", "hit_8bit", "magic_8bit", "use_8bit", "chat", "walk", "drop", "open", "whoosh", "reflect", "crackle01", "crackle0", "level_up", "equip", "unequip"],
+	sfx: ["click", "fx_explosion", "coin_collect", "drop_egg", "hit_8bit", "magic_8bit", "use_8bit", "chat", "walk", "drop", "open", "whoosh", "reflect", "crackle01", "crackle0", "level_up", "equip", "unequip", "halloween_knock", "halloween_treat", "halloween_boo", "halloween_brew", "halloween_cracked", "halloween_rise", "halloween_stone", "halloween_spooky"],
 };
 
 function normalize_audio_volume(value) {
@@ -7265,6 +7265,22 @@ function init_fx() {
 	sounds.level_up = new Howl({
 		src: [url_factory("/sounds/fx/MUSIC_EFFECT_Bell_Voice_Positive_09_stereo.wav")],
 		volume: 0.2,
+	});
+	// Halloween: Trick or Treat doors, the Witch's cauldron, Graveyard Rising and the season's event starts
+	[
+		["knock", 0.5],
+		["treat", 0.35],
+		["boo", 0.45],
+		["brew", 0.4],
+		["cracked", 0.4],
+		["rise", 0.5],
+		["stone", 0.55],
+		["spooky", 0.3],
+	].forEach(function (entry) {
+		sounds["halloween_" + entry[0]] = new Howl({
+			src: [url_factory("/sounds/fx/halloween_" + entry[0] + ".ogg?v=1"), url_factory("/sounds/fx/halloween_" + entry[0] + ".wav?v=1")],
+			volume: entry[1],
+		});
 	});
 	apply_audio_volume("sfx");
 }

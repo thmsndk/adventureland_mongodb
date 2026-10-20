@@ -1,6 +1,7 @@
 <div class="title">{{ phrase("event.witchcipher.name") }}</div>
 <div class="guide-spawn witch-hero"></div>
 <p>{{ phrase("docs.guide.event-witchcipher.intro") }}</p>
+<span class="tutorial-travel" data-type="npc" data-target="witch"></span>
 <div class="divider"></div>
 <div class="title">{{ phrase("docs.guide.event-witchcipher.ingredients") }}</div>
 <div class="witch-ingredients"></div>
@@ -26,20 +27,19 @@
 <!-- prettier-ignore -->
 <div class="code" id="witchcipher-code">var NAMES = ["verdantspore", "frostscale", "embercoal", "gloomfeather"];
 
-// How many ingredients of a mix sit in the same place as in a recipe: the Witch's clue.
-function right(recipe, mix) {
-    var count = 0;
-    for (var i = 0; i &lt; mix.length; i++) if (recipe[i] == mix[i]) count++;
-    return count;
+// Whether recipe number n still matches every clue on the realm's board.
+// server.status.witchcipher.fit stores this for all 1,024 recipes, four to a hex digit.
+function fits(cipher, n) {
+    return (parseInt(cipher.fit[n &gt;&gt; 2], 16) &gt;&gt; (n &amp; 3)) &amp; 1;
 }
 
-// The first recipe your ingredients can make that is not on the board yet and fits every clue.
-// After a crack the board starts over.
+// The first recipe your ingredients can make that still matches every clue.
+// A mix that was already tried never matches. After a crack the board starts over.
 function next_mix(cipher) {
     for (var n = 0; n &lt; 1024; n++) {
         var mix = [0, 1, 2, 3, 4].map(function (i) { return NAMES[Math.floor(n / Math.pow(4, i)) % 4]; });
         var have = NAMES.every(function (name) { return quantity(name) &gt;= mix.filter(function (m) { return m == name; }).length; });
-        if (have &amp;&amp; cipher.board.every(function (c) { return c.mix.join() != mix.join() &amp;&amp; right(mix, c.mix) == c.right; })) return mix;
+        if (have &amp;&amp; fits(cipher, n)) return mix;
     }
 }
 
@@ -60,6 +60,10 @@ witch_cipher_step().catch(show_json);</div>
 	.witch-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; }
 	.witch-row .witch-text { font-size: 24px; line-height: 26px; margin-left: 6px; }
 	.witch-row .witch-right { color: #3B8F4E; }
+	.witch-sources { display: flex; flex-wrap: wrap; gap: 12px 14px; margin-top: 10px; }
+	.witch-source { width: 180px; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+	.witch-source-tile { width: 136px; height: 116px; display: flex; align-items: flex-end; justify-content: center; background-color: #575983; border: 2px solid #9F9FB0; line-height: 0; }
+	.witch-source-name { font-size: 20px; line-height: 20px; letter-spacing: 1px; color: #62727E; }
 </style>
 <script>
 	(function () {
@@ -71,10 +75,11 @@ witch_cipher_step().catch(show_json);</div>
 			return count;
 		};
 		$(".witch-hero").html("<div class='guide-view'>" + sprite("brewingwitch", { full: true, scale: 3 }) + "</div>" + ["verdantspore", "frostscale", "embercoal", "gloomfeather"].map(function (name) { return icon(name); }).join("") + "<span class='guide-arrow'></span>" + icon("witchparcel"));
-		// Each monster's chance per kill at Luck 1, as its own loot shows it while gathering lasts
+		// One row per ingredient: its four monsters on equal tiles at 2x, each with its chance per kill at
+		// Luck 1, as its own loot shows it while gathering lasts
 		$(".witch-ingredients").html(rules.ingredients.map(function (entry) {
-			return "<div class='guide-drops'>" + entry[1].map(function (monster) {
-				return "<div class='guide-drop-group'>" + guide_monster_tile(monster, 0) + "<div>" + render_drop([(rules.loot * G.monsters[monster].hp) / 1000, entry[0]], 1, "#858B8E") + "</div></div>";
+			return "<div class='witch-sources'>" + entry[1].map(function (monster) {
+				return "<div class='witch-source'><div class='witch-source-tile clickable' onclick='pcs(event); render_monster_info(\"" + monster + "\")'>" + sprite(monster, { full: true, scale: 2 }) + "</div><div class='witch-source-name'>" + html_escape(G.monsters[monster].name) + "</div>" + render_drop([(rules.loot * G.monsters[monster].hp) / 1000, entry[0]], 1, "#858B8E") + "</div>";
 			}).join("") + "</div>";
 		}).join(""));
 		// A sample round: the secret is fixed here, the clues are computed the way the server scores them.
@@ -101,5 +106,6 @@ witch_cipher_step().catch(show_json);</div>
 			var recipe = G.craft[name];
 			return "<div class='witch-row'>" + icon(name) + "<span class='guide-arrow' style='transform: scaleX(-1)'></span>" + recipe.items.map(function (part) { return icon(part[1], part[0]); }).join("") + "<span class='witch-text'>+ " + to_pretty_num(recipe.cost) + "</span></div>";
 		}).join(""));
+		render_tutorial_travel();
 	})();
 </script>

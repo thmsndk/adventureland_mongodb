@@ -99,6 +99,19 @@ function events_joinable(event) {
 	return !!(S && S[event] && G.events[event] && G.events[event].join && (S[event].live !== false));
 }
 
+// A live event's end and the time left, e.g. "Live until 01:49 · in 27m"
+function events_live_left(end) {
+	return phrase.html("interface.events.live_until", { time: schedule_time_text(end) }) + " · " + html_escape(schedule_countdown(end - schedule_now()));
+}
+
+// Events nobody joins: a MOVE button to where they happen
+var events_move_targets = { witchcipher: ["npc", "witch"], trickortreat: ["map", "spookytown"] };
+function events_move_button(event) {
+	var target = events_move_targets[event];
+	if (!target || !character) return "";
+	return events_button(phrase.html("docs.guide.basics.move"), "pcs(event); smart_smart_move(\"" + target[0] + "\",\"" + target[1] + "\")");
+}
+
 function events_guide_action(event) {
 	return "pcs(event); open_guide(\"event-" + event + "\",\"/docs/guide/event-" + event + "\")";
 }
@@ -224,7 +237,7 @@ function events_today_html() {
 		var left = day.mixes_left === undefined ? G.events.witchcipher.mixes : day.mixes_left;
 		if (!left) meta = phrase.html("interface.events.cipher_done", { count: day.parcels || 0 });
 		else meta = phrase.html("interface.events.cipher_ready", { count: left });
-		if (live) tag = phrase.html("interface.events.live");
+		if (live) ((tag = phrase.html("interface.events.live")), (meta += " · " + events_live_left(S.witchcipher.end)));
 		html += events_row({
 			time: live ? schedule_time_text(S.witchcipher.start) : next ? schedule_time_text(next.at) : "",
 			tag: tag,
@@ -232,7 +245,7 @@ function events_today_html() {
 			name: html_escape(schedule_event_name("witchcipher")),
 			meta: meta,
 			meta_color: !left ? "#9B9B9B" : "#AF6AE2",
-			buttons: buttons + events_button(phrase.html("interface.item.info"), events_guide_action("witchcipher")),
+			buttons: buttons + events_move_button("witchcipher") + events_button(phrase.html("interface.item.info"), events_guide_action("witchcipher")),
 		});
 	}
 	if (G.events.dreams && !G.events.dreams.disabled) {
@@ -257,7 +270,7 @@ function events_today_html() {
 			name: html_escape(schedule_event_name("trickortreat")),
 			meta: phrase.html("interface.events.doors_left", { count: doors.doors_left, total: G.events.trickortreat.doors.length, stamps: doors.stamps }),
 			meta_color: doors.doors_left ? "#F5A05B" : "#9B9B9B",
-			buttons: events_button(phrase.html("interface.item.info"), events_guide_action("trickortreat")),
+			buttons: events_move_button("trickortreat") + events_button(phrase.html("interface.item.info"), events_guide_action("trickortreat")),
 		});
 	}
 	return html;
@@ -275,8 +288,9 @@ function events_occurrence_html(occurrence) {
 		tag = phrase.html("interface.events.live");
 		meta_color = "#85C76B";
 		var end = (state && state.end && new Date(state.end).getTime()) || (occurrence.event == "witchcipher" && S.witchcipher && S.witchcipher.end);
-		meta = end ? phrase.html("interface.events.live_until", { time: schedule_time_text(end) }) : phrase.html("interface.events.live_now");
+		meta = end ? events_live_left(end) : phrase.html("interface.events.live_now");
 		if (events_joinable(occurrence.event)) buttons += events_button(phrase.html("interface.events.join"), events_join_action(occurrence.event));
+		else buttons += events_move_button(occurrence.event);
 	} else if (occurrence.status == "done") ((meta = phrase.html("interface.events.finished")), (meta_color = "#9B9B9B"));
 	else if (occurrence.status == "missed") ((meta = phrase.html("interface.events.missed")), (meta_color = "#9B9B9B"));
 	else if (occurrence.at - now < 3600000) ((meta = schedule_countdown(occurrence.at - now)), (meta_color = "#E8C878"));
@@ -362,7 +376,18 @@ function render_events_window() {
 	var html = events_window_html();
 	if ($("#events-window").length) events_window_replace(html);
 	else show_modal(html, { wrap: false, url: "/docs/guide/events-and-home" });
+	// Countdowns tick while the window stays open
+	if (!events_window_timer)
+		events_window_timer = setInterval(function () {
+			if (!$("#events-window").length) {
+				clearInterval(events_window_timer);
+				events_window_timer = null;
+				return;
+			}
+			events_window_refresh();
+		}, 20000);
 }
+var events_window_timer = null;
 
 function events_window_refresh() {
 	if (!no_html && $("#events-window").length) events_window_replace(events_window_html());

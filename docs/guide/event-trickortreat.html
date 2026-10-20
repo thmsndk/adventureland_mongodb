@@ -2,6 +2,7 @@
 <div style="overflow-x:auto"><div style="position:relative;width:390px;height:135px;margin:10px auto 0"><img src="/images/guide/trickortreat-forest.webp?v=4793ce78" width="390" height="135" alt="Spooky Forest" style="image-rendering:pixelated;display:block"><svg width="390" height="135" style="position:absolute;left:0;top:0"><circle cx="335.5" cy="75.0" r="9" fill="none" stroke="#FFC850" stroke-width="2"/><circle cx="56.0" cy="91.0" r="9" fill="none" stroke="#FFC850" stroke-width="2"/></svg></div></div>
 <div style="overflow-x:auto"><div style="position:relative;width:560px;height:450px;margin:10px auto 0"><img src="/images/guide/trickortreat-town.webp?v=65d38376" width="560" height="450" alt="Spooky Town" style="image-rendering:pixelated;display:block"><svg width="560" height="450" style="position:absolute;left:0;top:0"><circle cx="130.0" cy="140.0" r="9" fill="none" stroke="#FFC850" stroke-width="2"/><circle cx="330.0" cy="97.0" r="9" fill="none" stroke="#FFC850" stroke-width="2"/><circle cx="477.0" cy="173.0" r="9" fill="none" stroke="#FFC850" stroke-width="2"/><circle cx="90.0" cy="380.0" r="9" fill="none" stroke="#FFC850" stroke-width="2"/><circle cx="377.0" cy="333.0" r="9" fill="none" stroke="#FFC850" stroke-width="2"/></svg></div></div>
 <p>{{ phrase("docs.guide.event-trickortreat.intro") }}</p>
+<span class="tutorial-travel" data-type="map" data-target="spookytown"></span>
 <div class="divider"></div>
 <div class="guide-spawn trick-treats"></div>
 <div class="guide-spawn trick-tricks"></div>
@@ -39,5 +40,6 @@ trick_or_treat().catch(show_json);</div>
 		$(".trick-tricks").html("<span class='guide-label'>" + (100 - rules.treat) + "%</span>" + item_container({ skin: G.conditions.spooked.skin, draggable: false }) + "<span class='guide-label'>" + html_escape(phrase.definition("condition", "spooked", "name", G.conditions.spooked.name)) + "</span>" + guide_monster_tile("ghost", 0) + "<span class='guide-label'>" + html_escape(phrase.definition("monster", "ghost", "name", G.monsters.ghost.name)) + "</span>");
 		$(".trick-costumes").html(rules.costumes.map(function (name) { return icon(name); }).join("") + "<span class='guide-arrow'></span><span class='guide-label'>" + rules.costume_treat + "%</span>");
 		$(".trick-stamps").html("<span class='guide-label'>×" + rules.stamps.parcel + "</span>" + icon("witchparcel") + "<span class='guide-label'>×" + rules.stamps.laugh + "</span>" + item_container({ skin: G.skills.sinisterlaugh.skin, draggable: false }));
+		render_tutorial_travel();
 	})();
 </script>

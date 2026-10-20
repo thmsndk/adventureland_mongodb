@@ -216,3 +216,182 @@ test("shield hit reactions are harmless with fake PIXI and expire without removi
 	context.paladin_shield_reaction(sprite, "aether_shield");
 	assert.equal(sprite.filter_shield_hit.color, 0xab91db);
 });
+
+const HALLOWEEN_EFFECTS = [
+	"halloween_witch_npc",
+	"halloween_cloud",
+	"trick_or_treat_effect",
+	"witch_cipher_effect",
+	"witch_parcel_effect",
+	"graveyard_effect",
+	"halloween_event_effect",
+];
+
+// The Witching Season's socket-driven effects with recording stubs: what each one plays and draws.
+function halloween_effects_context(extra) {
+	const { read, extract } = require("./helpers/server_vm");
+	const design = require("./helpers/design");
+	const calls = [],
+		timers = [];
+	const record = (name) =>
+		function () {
+			calls.push([name, ...arguments]);
+		};
+	const c = vm.createContext(
+		Object.assign(
+			{
+				no_graphics: false,
+				no_html: false,
+				current_map: "halloween",
+				G: { events: design.events, items: design.items },
+				get_npc: (id) => (id == "witch" ? { npc: "witch", real_x: 858, real_y: -160 } : null),
+				character: { real_x: 0, real_y: 0 },
+				get_player: (name) => ({ name, me: name == "Witchling" }),
+				get_x: (e) => e.real_x,
+				get_y: (e) => e.real_y,
+				point_distance: (x1, y1, x2, y2) => Math.hypot(x1 - x2, y1 - y2),
+				phrase: (id) => id,
+				draw_timeout: (f, ms) => timers.push([ms, f]),
+				// Timers set by timers (a cloud's puffs) run too
+				run_timers() {
+					while (timers.length)
+						timers
+							.splice(0)
+							.sort((a, b) => a[0] - b[0])
+							.forEach(([, f]) => f());
+				},
+				calls,
+			},
+			Object.fromEntries(
+				[
+					"sfx",
+					"assassin_smoke",
+					"map_animation",
+					"start_animation",
+					"d_text",
+					"confetti_shower",
+					"v_shake",
+					"v_shake_i",
+				].map((name) => [name, record(name)]),
+			),
+			extra,
+		),
+	);
+	vm.runInContext(HALLOWEEN_EFFECTS.map((name) => extract(read("js/witch_cipher.js"), name)).join("\n"), c);
+	return c;
+}
+
+test("headless Halloween effects return before any sound or graphics", () => {
+	const c = halloween_effects_context({ no_graphics: true });
+	for (const key of ["PIXI", "textures"])
+		Object.defineProperty(c, key, {
+			get() {
+				throw Error("headless graphics access");
+			},
+		});
+	c.trick_or_treat_effect({ door: 0, name: "Witchling", treat: "candy1" });
+	c.trick_or_treat_effect({ door: 0, name: "Witchling", trick: "ghost", parcel: true });
+	c.witch_cipher_effect({ name: "Witchling", right: 5, cracked: true });
+	c.witch_parcel_effect();
+	c.current_map = "spookytown";
+	c.graveyard_effect({ stage: "gargoyle" });
+	c.halloween_event_effect({ name: "horseman", map: "spookytown", x: 0, y: 0 });
+	c.run_timers();
+	assert.deepEqual(c.calls, []);
+});
+
+test("a knock, the Witch's cauldron and Graveyard Rising play their sounds and effects", () => {
+	const c = halloween_effects_context();
+	const door = c.G.events.trickortreat.doors[0];
+	const names = () =>
+		c.calls
+			.splice(0)
+			.map((call) =>
+				call[0] == "sfx" ? "sfx " + call[1] : call[0] == "assassin_smoke" ? "smoke " + call[3] : call[0],
+			);
+	// A treat: the knock first, then the door answers and the treat flies to the knocker
+	c.trick_or_treat_effect({ door: 0, name: "Witchling", treat: "candy1" });
+	assert.deepEqual(c.calls[0], ["sfx", "halloween_knock", door[1], door[2]]);
+	c.run_timers();
+	assert.deepEqual(names(), [
+		"sfx halloween_knock",
+		"smoke crackle",
+		"smoke crackle",
+		"sfx halloween_treat",
+		"map_animation",
+		"d_text",
+		"smoke confetti",
+		"smoke confetti",
+		"smoke confetti",
+		"smoke confetti",
+	]);
+	c.trick_or_treat_effect({ door: 0, name: "Witchling", treat: "candy1" });
+	c.run_timers();
+	const flight = c.calls.find((call) => call[0] == "map_animation");
+	assert.equal(flight[1], c.G.items.candy1.skin);
+	assert.equal(flight[2].item, true);
+	assert.equal(flight[2].target.name, "Witchling");
+	c.calls.splice(0);
+	// A trick: a Ghost floats out in blue, Boo! shakes the knocker; a stamp's Parcel brings confetti
+	c.trick_or_treat_effect({ door: 0, name: "Witchling", trick: "ghost", parcel: true });
+	c.run_timers();
+	assert.deepEqual(names(), [
+		"sfx halloween_knock",
+		"smoke crackle",
+		"smoke crackle",
+		"sfx halloween_boo",
+		"d_text",
+		"v_shake_i",
+		"v_shake",
+		"confetti_shower",
+		"smoke explode_c",
+		"smoke explode_c",
+		"smoke explode_c",
+		"smoke explode_c",
+	]);
+	// A door on another map stays quiet
+	c.trick_or_treat_effect({ door: 2, name: "Witchling", treat: "candy1" });
+	c.run_timers();
+	assert.deepEqual(c.calls, []);
+	// The cauldron: bubbles for a mix, a fanfare and confetti for a crack
+	c.witch_cipher_effect({ name: "Witchling", right: 2, cracked: false });
+	c.run_timers();
+	assert.deepEqual(names(), [
+		"sfx halloween_brew",
+		"start_animation",
+		"d_text",
+		"smoke explode_b",
+		"smoke explode_b",
+		"smoke explode_b",
+	]);
+	c.witch_cipher_effect({ name: "Witchling", right: 5, cracked: true });
+	c.run_timers();
+	assert.deepEqual(names(), [
+		"sfx halloween_brew",
+		"start_animation",
+		"d_text",
+		"confetti_shower",
+		"smoke explode_b",
+		"smoke explode_b",
+		"smoke explode_b",
+		"sfx halloween_cracked",
+	]);
+	c.witch_parcel_effect();
+	assert.deepEqual(names(), ["sfx open", "start_animation"]);
+	// Graveyard Rising, heard and seen in Spooky Town only
+	c.graveyard_effect({ stage: "wave" });
+	assert.deepEqual(c.calls, []);
+	c.current_map = "spookytown";
+	c.graveyard_effect({ stage: "wave" });
+	assert.deepEqual(names(), ["sfx halloween_rise"]);
+	c.character = { real_x: c.G.events.graveyard.gargoyle[0], real_y: c.G.events.graveyard.gargoyle[1] + 100 };
+	c.graveyard_effect({ stage: "gargoyle" });
+	c.run_timers();
+	assert.deepEqual(names(), ["sfx halloween_stone", "v_shake"].concat(Array(10).fill("smoke explode_up")));
+	// Event starts: a short motif for everyone, and smoke where the Horseman rides out
+	c.halloween_event_effect({ name: "horseman", map: "spookytown", x: 10, y: 20 });
+	c.run_timers();
+	assert.deepEqual(names(), ["sfx halloween_spooky"].concat(Array(6).fill("smoke explode_b")));
+	c.halloween_event_effect({ name: "graveyard", map: "spookytown", x: 0, y: 0 });
+	assert.deepEqual(names(), ["sfx halloween_spooky"]);
+});

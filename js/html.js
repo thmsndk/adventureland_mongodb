@@ -5078,7 +5078,7 @@ function render_item(selector, args) {
 		for (var mname in G.maps) if (item[mname]) add_bonus(phrase.html("interface.item.only", { map: G.maps[mname].name }), item[mname], { map: mname });
 		for (var cname in G.classes) if (item[cname]) add_bonus(phrase.html("interface.item.only_2", { value: phrase.definition("class", cname, "name", cname.toTitleCase()) }), item[cname], { class: cname });
 		bonuses.forEach(function (group) {
-			html += "<div style='border-left: 2px solid #7738E8; padding-left: 6px; margin: 2px 0'>" + group.labels.join("") + render_prop_lines(group.prop, {}, {}) + "</div>";
+			html += "<div style='border: 2px solid #7738E8; background-color: #120A20; padding: 4px 8px; margin: 6px 0'>" + group.labels.join("") + render_prop_lines(group.prop, {}, {}) + "</div>";
 		});
 		if (args.count) html += bold_prop_line(phrase.html("interface.item.kills"), to_pretty_num(args.count), "#7D0C15");
 		if (args.score) html += bold_prop_line(phrase.html("interface.item.score"), to_pretty_num(args.score), "#C38737");

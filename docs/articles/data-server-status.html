@@ -86,9 +86,9 @@ server.status.abtesting.<span data-status-field="B">B</span></div>
 <p>{{ phrase_html("docs.articles.data-server-status.witchcipher") }}</p>
 <div class="code">show_json(server.status.witchcipher);
 // live, phase: "gathering" or "brewing"; start, gather_end, end (Unix milliseconds)
-// board: the last 12 mixes, each { mix, right, moved }
-// possible: how many recipes still fit every clue
-// cracked: { by, recipe } once someone finds it</div>
+// board: the newest 30 mixes for this recipe, each { mix, right }; mixes: all mixes so far
+// possible: how many recipes still match every clue; fit: which ones (the guide's CODE reads it)
+// cracks: recipes cracked this round; cracked: { by, recipe } for the last one</div>
 
 <p>{{ phrase_html("docs.articles.data-server-status.graveyard") }}</p>
 <div class="code">show_json(server.status.graveyard);

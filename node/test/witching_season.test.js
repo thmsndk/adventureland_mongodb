@@ -77,7 +77,7 @@ function player(name, extra = {}) {
 			p: {},
 			s: {},
 			slots: {},
-			socket: { emit() {} },
+			socket: { id: "socket_" + name, emit() {} },
 		},
 		extra,
 	);
@@ -107,6 +107,7 @@ function context(extra = {}) {
 		db: memory_db(),
 		sent,
 		broadcast: (name, data) => sent.push([name, data]),
+		xy_emit: (entity, name, data) => sent.push([name, data, { in: entity.in, x: entity.x, y: entity.y }]),
 		broadcast_e() {},
 		resent,
 		resend: (p, flags) => resent.push([p.name, flags]),
@@ -444,8 +445,18 @@ test("doors open once a day per character, 14 times per account, and stamps pay 
 	// A trick: Spooked! gives speed.
 	roll = 0.99;
 	Object.assign(p, { map: doors[1][0], x: doors[1][1], y: doors[1][2] + 20 });
+	c.players[p.socket.id] = p;
 	const trick = await c.trick_or_treat_knock(p, {});
 	assert.equal(trick.trick, "spooked");
+	// Everyone near the door hears the knock at once; the trick lands when the door answers
+	const knock = c.sent.filter(([name, data]) => name == "ui" && data.type == "trickortreat").pop();
+	assert.deepEqual(plain(knock), [
+		"ui",
+		{ type: "trickortreat", name: "Witchling", door: 1, trick: "spooked" },
+		{ in: "halloween", x: doors[1][1], y: doors[1][2] },
+	]);
+	assert.equal(p.s.spooked, undefined);
+	c.run_later();
 	assert(p.s.spooked);
 	// Other characters of the account knock until the account's daily 14.
 	roll = 0;
@@ -578,8 +589,11 @@ test("a trick can let a Ghost out of the door; it floats away after two minutes 
 	});
 	const door = design.events.trickortreat.doors[0];
 	const p = player("Witchling", { map: door[0], x: door[1], y: door[2] + 20 });
+	c.players[p.socket.id] = p;
 	const result = await c.trick_or_treat_knock(p, {});
 	assert.equal(result.trick, "ghost");
+	assert.deepEqual(spawned, [], "the Ghost waits for the door to answer");
+	c.run_later();
 	assert.equal(p.s.spooked, undefined);
 	assert.deepEqual(
 		spawned.map(([map, def]) => [map, def.type, def.special]),
@@ -597,9 +611,43 @@ test("a trick can let a Ghost out of the door; it floats away after two minutes 
 	rolls.push(0.9, 0.9);
 	const alt = player("Alt", { real_id: "CH_Alt", map: door[0], x: door[1], y: door[2] + 20 });
 	assert.equal((await c.trick_or_treat_knock(alt, {})).trick, "ghost");
+	c.run_later();
+	assert.equal(Object.keys(halloween.monsters).length, 1);
 	c.events.halloween = false;
 	c.trick_or_treat_tick();
 	assert.deepEqual(Object.keys(halloween.monsters), []);
+});
+
+test("the fit bits mark exactly the recipes that still fit, so the cauldron's hint holds past the 30 shown mixes", () => {
+	const c = context();
+	// The cauldron's own checks, run as the client runs them
+	vm.runInContext(
+		["witch_ingredients", "witch_fit_has", "witch_mix_fits"]
+			.map((name) => extract(read("js/witch_cipher.js"), name))
+			.join("\n"),
+		c,
+	);
+	const secret = ["gloomfeather", "embercoal", "verdantspore", "frostscale", "frostscale"];
+	const recipe = (n) => [0, 1, 2, 3, 4].map((i) => NAMES[Math.floor(n / Math.pow(4, i)) % 4]);
+	const history = [];
+	// Forty different mixes that miss the secret, more than the board shows
+	for (let n = 0; history.length < 40; n += 7) {
+		const mix = recipe(n);
+		const right = c.witch_cipher_score(secret, mix).right;
+		if (right < 5) history.push({ mix, right });
+	}
+	c.witch_cipher = { id: "r", start: 0, gather_end: 0, end: Date.now() + 60000, secret, history, cracks: [] };
+	const status = c.witch_cipher_public();
+	assert.deepEqual([status.board.length, status.mixes], [30, 40]);
+	const fitting = new Set(c.witch_cipher_candidates(history).map((r) => r.join(",")));
+	assert.equal(status.possible, fitting.size);
+	assert(fitting.has(secret.join(",")));
+	for (let n = 0; n < 1024; n++)
+		assert.equal(c.witch_fit_has(status.fit, recipe(n)), fitting.has(recipe(n).join(",")), "recipe " + n);
+	c.S.witchcipher = status;
+	assert.equal(c.witch_mix_fits(secret), true);
+	assert.equal(c.witch_mix_fits(history[0].mix), false, "a mix older than the shown board never fits again");
+	assert.equal(c.witch_mix_fits(history[39].mix), "tried", "a shown mix says it was tried");
 });
 
 test("treats include the Witch's ingredients and her Parcels", () => {

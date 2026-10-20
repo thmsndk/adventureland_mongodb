@@ -247,6 +247,8 @@ var events={
 		// A trick: Spooked!, or a Ghost floats out of the door and stays for two minutes
 		"tricks":[[1,"spooked"],[1,"ghost"]],
 		"ghost_time":120,
+		// Seconds between the knock and the door's answer: the knock plays, then the treat or trick
+		"reveal":0.75,
 		// Account-wide stamps: every 10th knock pays a Witch's Parcel, the 40th a Sinister Laugh jar.
 		"stamps":{"parcel":10,"laugh":40},
 		"type":"seasonal",

@@ -54,10 +54,29 @@ function witch_cipher_candidates(history) {
 	return list;
 }
 
+// The recipes that still fit as hex, four recipes a digit: recipe n is bit n & 3 of digit n >> 2, and puts
+// ingredient (n / 4^i) % 4 in slot i, the order witch_cipher_candidates counts them in. A tried mix never
+// fits its own clue, so these alone tell whether a mix fits, however many mixes the board stops showing.
+function witch_cipher_fit(candidates) {
+	var names = witch_cipher_ingredients(),
+		digits = new Array(Math.ceil(Math.pow(names.length, witch_cipher_rules().slots) / 4)).fill(0);
+	candidates.forEach(function (recipe) {
+		var n = 0;
+		for (var i = recipe.length - 1; i >= 0; i--) n = n * names.length + names.indexOf(recipe[i]);
+		digits[n >> 2] |= 1 << (n & 3);
+	});
+	return digits
+		.map(function (digit) {
+			return digit.toString(16);
+		})
+		.join("");
+}
+
 function witch_cipher_public() {
 	if (!witch_cipher) return { live: false };
 	var round = witch_cipher,
 		rules = witch_cipher_rules(),
+		candidates = witch_cipher_candidates(round.history),
 		now = Date.now();
 	var data = {
 		live: now < round.end,
@@ -69,7 +88,8 @@ function witch_cipher_public() {
 		board: round.history.slice(-rules.board).map(function (entry) {
 			return { mix: entry.mix.slice(), right: entry.right };
 		}),
-		possible: witch_cipher_candidates(round.history).length,
+		possible: candidates.length,
+		fit: witch_cipher_fit(candidates),
 		mixes: round.history.length,
 		cracks: round.cracks.length,
 	};
@@ -428,6 +448,14 @@ async function witch_cipher_brew(player, names) {
 		if (players[id] !== player && players[id].owner === player.owner) witch_cipher_show(players[id]);
 	witch_cipher_save_claim(player.owner, claim, 0);
 	witch_cipher_publish();
+	// The cauldron bubbles for everyone around the Witch; a crack gets a fanfare
+	xy_emit({ in: player.in, x: G.quests.witch.x, y: G.quests.witch.y }, "ui", {
+		type: "witchcipher",
+		name: player.name,
+		right: score.right,
+		cracked: cracked_now,
+		parcels: parcels,
+	});
 	return {
 		success: true,
 		mix: names.slice(),

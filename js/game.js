@@ -2032,6 +2032,7 @@ function init_socket(args) {
 		if (data.name == "goldenbat") {
 			add_chat("", phrase("game.spawn.golden_bat", { map: G.maps[data.map].name }), "gold");
 		}
+		if (in_arr(data.name, ["witchcipher", "graveyard", "horseman"])) halloween_event_effect(data);
 		if (data.name == "ab_score") {
 			if (!events.abtesting) return;
 			// add_log(data.color+" A: "+data.A+" B: "+data.B);
@@ -2687,6 +2688,8 @@ function init_socket(args) {
 					);
 			} else if (response == "monsterhunt_merchant") {
 				$("#merchant-item").html(render_interaction({ auto: true, skin: "daisy", message: phrase.html("response.monsterhunt_merchant") }, "return_html"));
+			} else if (response == "witch_success") {
+				witch_parcel_effect();
 			} else {
 				console.log("Missed game_response: " + response);
 			}
@@ -2937,6 +2940,12 @@ function init_socket(args) {
 				if (sender.me) add_log(phrase.html("game.failed_to_fish"), "gray");
 			} else if (data.type == "fishing_none") {
 				add_log(phrase.html("game.didn_t_catch_anything"), "gray");
+			} else if (data.type == "trickortreat") {
+				trick_or_treat_effect(data);
+			} else if (data.type == "witchcipher") {
+				witch_cipher_effect(data);
+			} else if (data.type == "graveyard") {
+				graveyard_effect(data);
 			} else if (data.type == "fishing_start") {
 				var sender = get_player(data.name);
 				if (sender) {

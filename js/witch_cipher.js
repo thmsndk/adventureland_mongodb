@@ -155,6 +155,8 @@ function witch_board_html() {
 	}
 	if (cipher.board && cipher.board.length) html += "<div style='color:#9B9B9B'>" + phrase.html("interface.witch.possible", { count: cipher.possible }) + "</div>";
 	if (!cipher.board || !cipher.board.length) html += "<div style='color:#9B9B9B'>" + phrase.html("interface.witch.board_empty") + "</div>";
+	// Newest first; a busy realm's board scrolls inside the panel instead of running off the screen
+	html += "<div style='max-height: min(52vh, 420px); overflow-y: auto'>";
 	(cipher.board || []).slice().reverse().forEach(function (entry) {
 		html += "<div style='white-space:nowrap'>";
 		entry.mix.forEach(function (name) {
@@ -162,17 +164,27 @@ function witch_board_html() {
 		});
 		html += " <span style='vertical-align: top; line-height: 26px; color:#85C76B'>" + phrase.html("interface.witch.right", { count: entry.right }) + "</span></div>";
 	});
-	return html + "</div>";
+	return html + "</div></div>";
 }
 
-// Whether a full mix fits every clue on the board, scored the way the server scores it. Unknown when
-// the board no longer shows every mix of the current recipe.
+// Whether server.status.witchcipher.fit marks this recipe as still fitting every clue: recipe n is bit
+// n & 3 of hex digit n >> 2, and puts ingredient (n / 4^i) % 4 in slot i, as the server counts them.
+function witch_fit_has(fit, mix) {
+	var names = witch_ingredients(),
+		n = 0;
+	for (var i = mix.length - 1; i >= 0; i--) n = n * names.length + names.indexOf(mix[i]);
+	return !!((parseInt(fit[n >> 2], 16) >> (n & 3)) & 1);
+}
+
+// Whether a full mix fits every clue, as the server scores it. The fit bits cover every mix of the
+// current recipe, including the ones the board no longer shows.
 function witch_mix_fits(mix) {
 	var cipher = S.witchcipher || {},
 		board = cipher.board || [];
-	if (cipher.mixes > board.length) return null;
 	var key = mix.join(",");
 	if (board.some(function (entry) { return entry.mix.join(",") == key; })) return "tried";
+	if (cipher.fit) return witch_fit_has(cipher.fit, mix);
+	if (cipher.mixes > board.length) return null;
 	return board.every(function (entry) {
 		var right = 0;
 		for (var i = 0; i < mix.length; i++) if (mix[i] == entry.mix[i]) right++;
@@ -311,4 +323,108 @@ function knock_click(door) {
 		var known = ["trickortreat_season", "trickortreat_door", "trickortreat_knocked", "trickortreat_limit", "cant_in_bank"];
 		if (known.includes(data.reason)) add_log(phrase.html("interface.trickortreat.fail." + data.reason), "gray");
 	});
+}
+
+// ---------- Halloween sounds and effects ----------
+// These run on socket events that can reach headless CODE characters at any time, so each returns
+// before touching graphics when there are none.
+
+// NPCs are live entities, sent like players while they are in view
+function halloween_witch_npc() {
+	return get_npc("witch");
+}
+
+// A small cloud of the game's smoke puffs around a spot, so an effect reads at a glance
+function halloween_cloud(x, y, type, count, spread) {
+	var a_map = current_map;
+	for (var i = 0; i < count; i++)
+		draw_timeout(function () {
+			if (a_map == current_map) assassin_smoke(x + (Math.random() * 2 - 1) * spread, y + (Math.random() * 2 - 1) * spread * 0.5, type);
+		}, i * 45);
+}
+
+// Trick or Treat: everyone near the door hears the knock, and the door answers a moment later
+// (G.events.trickortreat.reveal) with a treat that flies to the knocker, or a trick.
+function trick_or_treat_effect(data) {
+	if (no_graphics || no_html) return;
+	var door = G.events.trickortreat.doors[data.door];
+	if (!door || door[0] != current_map) return;
+	var x = door[1],
+		y = door[2],
+		a_map = current_map;
+	sfx("halloween_knock", x, y);
+	// One glint on the door for each knock
+	[0, 170].forEach(function (ms, i) {
+		draw_timeout(function () {
+			if (a_map == current_map) assassin_smoke(x + (i ? 3 : -3), y - 12, "crackle");
+		}, ms);
+	});
+	draw_timeout(function () {
+		if (no_graphics || a_map != current_map) return;
+		var knocker = get_player(data.name);
+		if (data.treat) {
+			sfx("halloween_treat", x, y);
+			halloween_cloud(x, y - 14, "confetti", 4, 10);
+			// The treat drops from the top of the door into the knocker's hands
+			if (knocker && G.items[data.treat]) map_animation(G.items[data.treat].skin, { item: true, x: x, y: y - 34, target: knocker, speed: 90 });
+			if (knocker) d_text(phrase("server.floating.treat"), knocker, { color: "#F5A05B", size: "large" });
+		} else {
+			sfx("halloween_boo", x, y);
+			// A Ghost floats out in a cold blue cloud; Spooked! comes as a purple one
+			halloween_cloud(x, y - 6, data.trick == "ghost" ? "explode_c" : "explode_b", 4, 10);
+			if (knocker) {
+				d_text(phrase("server.floating.boo"), knocker, { color: "#AD91DC", size: "large" });
+				v_shake_i(knocker);
+				if (knocker.me) v_shake();
+			}
+		}
+		if (knocker && (data.parcel || data.laugh)) confetti_shower(knocker, 1);
+	}, G.events.trickortreat.reveal * 1000);
+}
+
+// The Witch's cauldron bubbles for every mix brewed near her; a cracked recipe gets a fanfare.
+function witch_cipher_effect(data) {
+	if (no_graphics || no_html) return;
+	var witch = halloween_witch_npc(),
+		brewer = get_player(data.name);
+	if (!witch) return;
+	var x = get_x(witch),
+		y = get_y(witch);
+	sfx("halloween_brew", x, y);
+	halloween_cloud(x, y - 12, "explode_b", 3, 8);
+	start_animation(witch, data.cracked ? "success" : "exchange");
+	if (brewer) d_text(phrase("interface.witch.right", { count: data.right }), brewer, { color: data.cracked ? "#F59A3C" : "#85C76B" });
+	if (data.cracked) {
+		draw_timeout(function () {
+			sfx("halloween_cracked", x, y);
+		}, 250);
+		if (brewer) confetti_shower(brewer, 2);
+	}
+}
+
+// Opening a Witch's Parcel at her: she hands it over like Xyn does.
+function witch_parcel_effect() {
+	if (no_graphics || no_html) return;
+	var witch = halloween_witch_npc();
+	sfx("open");
+	if (witch) start_animation(witch, "exchange");
+}
+
+// Graveyard Rising: the graves stir with each wave (the monsters climb out on their own), and the
+// Gargoyle wakes in a cloud of stone dust that shakes the screen nearby.
+function graveyard_effect(data) {
+	if (no_graphics || no_html || current_map != "spookytown") return;
+	var spot = G.events.graveyard.gargoyle;
+	if (data.stage == "wave") return sfx("halloween_rise", spot[0], spot[1]);
+	if (data.stage != "gargoyle") return;
+	sfx("halloween_stone", spot[0], spot[1]);
+	halloween_cloud(spot[0], spot[1] - 10, "explode_up", 10, 24);
+	if (character && point_distance(character.real_x, character.real_y, spot[0], spot[1]) < 500) v_shake();
+}
+
+// The season's events announce themselves with a short creepy motif; the Horseman rides out in smoke.
+function halloween_event_effect(data) {
+	if (no_graphics || no_html) return;
+	sfx("halloween_spooky");
+	if (data.name == "horseman" && data.map == current_map) halloween_cloud(data.x, data.y, "explode_b", 6, 16);
 }
