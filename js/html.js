@@ -2238,7 +2238,7 @@ function render_exchange_shrine(type) {
 	if (type == "ornament") ((shade = "ornament"), (button = phrase.html("interface.exchange_shrine.give")));
 	if (type == "seashell") ((shade = "seashell"), (button = phrase.html("interface.exchange_shrine.give")));
 	if (type == "gemfragment") ((shade = "gemfragment"), (button = phrase.html("interface.exchange_shrine.provide")));
-	if (type == "witchparcel") ((shade = "witchparcel"), (button = phrase.html("interface.exchange_shrine.open")));
+	if (type == "witch") ((shade = "witchparcel"), (button = phrase.html("interface.exchange_shrine.open")));
 	if (type == "cx") ((shade = "cosmo0"), (button = phrase.html("interface.exchange_shrine.shazam")));
 	e_item = null;
 	var html = "<div style='background-color: black; border: 5px solid gray; padding: 20px; font-size: 24px; display: inline-block; vertical-align: top; text-align: center'>";

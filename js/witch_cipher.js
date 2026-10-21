@@ -90,7 +90,7 @@ function render_witch(service) {
 		$("#recipe-item").html(render_interaction({ auto: true, skin: "brewingwitch", message: phrase.html("npc.witch.greeting") }, "return_html"));
 		return;
 	}
-	if (service == "parcels") return render_exchange_shrine("witchparcel");
+	if (service == "parcels") return render_exchange_shrine("witch");
 	if (service == "brew") return render_witch_cauldron();
 	var live = witch_cipher_live(),
 		message,
