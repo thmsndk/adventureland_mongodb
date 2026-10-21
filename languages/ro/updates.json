@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Purificare nu mai poate ținti jucători nealiați în PvE, nici măcar cu Cupid.",
 	"update.08_10_26.halloween.support_57": "Purificare păstrează acumulările pungașului și arsura de pe monștri. Acumulările adaugă până la 800 de daune.",
 	"update.08_10_26.halloween.support_56": "Dacă scrisoarea este refuzată, expeditorul păstrează obiectul și taxa poștală.",
-	"update.08_10_26.halloween.support_55": "Atașamentele poștale neridicate sunt limitate la 20 de la același cont expeditor și 200 pentru fiecare personaj destinatar. Scrisorile și atașamentele existente se păstrează. Scrisorile automate cu recompense nu se numără în aceste limite."
+	"update.08_10_26.halloween.support_55": "Atașamentele poștale neridicate sunt limitate la 20 de la același cont expeditor și 200 pentru fiecare personaj destinatar. Scrisorile și atașamentele existente se păstrează. Scrisorile automate cu recompense nu se numără în aceste limite.",
+	"update.08_10_26.halloween.reload_login": "S-a remediat blocarea personajelor la reconectare după reîncărcarea paginii."
 }

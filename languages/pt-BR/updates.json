@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Purificar não pode mais atingir jogadores não aliados em PvE, mesmo com Cupid.",
 	"update.08_10_26.halloween.support_57": "Purificar mantém as acumulações de Ladino e a queimadura em monstros. As acumulações adicionam até 800 de dano.",
 	"update.08_10_26.halloween.support_56": "Envios de correio rejeitados preservam o item e a taxa de envio.",
-	"update.08_10_26.halloween.support_55": "Anexos de correio não retirados são limitados a 20 da mesma conta remetente e 200 por personagem destinatário. Mensagens e anexos existentes são mantidos. As mensagens automáticas de recompensa não contam para esses limites."
+	"update.08_10_26.halloween.support_55": "Anexos de correio não retirados são limitados a 20 da mesma conta remetente e 200 por personagem destinatário. Mensagens e anexos existentes são mantidos. As mensagens automáticas de recompensa não contam para esses limites.",
+	"update.08_10_26.halloween.reload_login": "Corrigido um erro que travava os personagens durante a reconexão após recarregar a página."
 }

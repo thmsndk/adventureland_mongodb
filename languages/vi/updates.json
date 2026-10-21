@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Thanh tẩy không còn có thể nhắm vào người chơi không cùng phe trong PvE, kể cả khi dùng Cupid.",
 	"update.08_10_26.halloween.support_57": "Thanh tẩy giữ lại cộng dồn của đạo tặc và thiêu đốt trên quái vật. Cộng dồn thêm tối đa 800 sát thương.",
 	"update.08_10_26.halloween.support_56": "Nếu thư bị từ chối, người gửi giữ lại vật phẩm và phí gửi.",
-	"update.08_10_26.halloween.support_55": "Thư được giới hạn ở 20 tệp đính kèm chưa nhận từ cùng một tài khoản gửi và tổng cộng 200 tệp cho mỗi nhân vật nhận. Thư và vật phẩm đính kèm hiện có vẫn được giữ nguyên. Thư phần thưởng tự động không được tính vào các giới hạn này."
+	"update.08_10_26.halloween.support_55": "Thư được giới hạn ở 20 tệp đính kèm chưa nhận từ cùng một tài khoản gửi và tổng cộng 200 tệp cho mỗi nhân vật nhận. Thư và vật phẩm đính kèm hiện có vẫn được giữ nguyên. Thư phần thưởng tự động không được tính vào các giới hạn này.",
+	"update.08_10_26.halloween.reload_login": "Đã sửa lỗi nhân vật bị kẹt khi kết nối lại sau khi tải lại trang."
 }

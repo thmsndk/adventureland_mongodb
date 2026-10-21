@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Očista už nemůže v PvE cílit na hráče, kteří nejsou spojenci, ani s Cupid.",
 	"update.08_10_26.halloween.support_57": "Očista zachovává nahromadění zloděje a hoření na příšerách. Nahromadění přidají až 800 poškození.",
 	"update.08_10_26.halloween.support_56": "Při odmítnutém odeslání zůstane předmět i poštovné odesílateli.",
-	"update.08_10_26.halloween.support_55": "Limit nevyzvednutých poštovních příloh je 20 od jednoho účtu odesílatele a celkem 200 na postavu příjemce. Stávající zprávy i přílohy zůstávají. Automatické zprávy s odměnami se do těchto limitů nepočítají."
+	"update.08_10_26.halloween.support_55": "Limit nevyzvednutých poštovních příloh je 20 od jednoho účtu odesílatele a celkem 200 na postavu příjemce. Stávající zprávy i přílohy zůstávají. Automatické zprávy s odměnami se do těchto limitů nepočítají.",
+	"update.08_10_26.halloween.reload_login": "Opraveno zaseknutí postav při opětovném připojování po obnovení stránky."
 }

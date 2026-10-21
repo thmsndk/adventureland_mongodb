@@ -1,6 +1,35 @@
 // Shared game-server scope. A database claim belongs to one login, not merely a realm.
 var pending_logins = new Map();
 var character_login_timeout = 60000;
+var character_login_waiters = new WeakMap();
+
+function wait_for_character_session(socket, previous, resume) {
+	var waiting = { socket: socket, previous: previous, resume: resume };
+	socket.login_waiting = waiting;
+	if (!character_login_waiters.has(previous)) character_login_waiters.set(previous, new Set());
+	character_login_waiters.get(previous).add(waiting);
+}
+
+function cancel_waiting_character_login(socket) {
+	var waiting = socket.login_waiting;
+	if (!waiting) return;
+	delete socket.login_waiting;
+	var waiters = character_login_waiters.get(waiting.previous);
+	if (!waiters) return;
+	waiters.delete(waiting);
+	if (!waiters.size) character_login_waiters.delete(waiting.previous);
+}
+
+function resume_waiting_character_logins(previous) {
+	var waiting = character_login_waiters.get(previous);
+	if (!waiting) return;
+	character_login_waiters.delete(previous);
+	for (var entry of waiting) {
+		if (entry.socket.login_waiting !== entry) continue;
+		delete entry.socket.login_waiting;
+		if (server.live && entry.socket.connected && observers[entry.socket.id]) entry.resume();
+	}
+}
 
 function owns_character_session(entity, player) {
 	return !!(
@@ -32,6 +61,7 @@ function finish_character_login(attempt) {
 	clearTimeout(attempt.timer);
 	if (pending_logins.get(attempt.id) === attempt) pending_logins.delete(attempt.id);
 	if (attempt.socket.login_attempt === attempt) delete attempt.socket.login_attempt;
+	resume_waiting_character_logins(attempt);
 }
 
 async function release_character_login(attempt) {

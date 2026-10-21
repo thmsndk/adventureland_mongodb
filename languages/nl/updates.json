@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Zuiveren kan in PvE geen niet-bevriende spelers meer als doelwit nemen, ook niet met Cupid.",
 	"update.08_10_26.halloween.support_57": "Zuiveren behoudt de stapels van de sluiper en brand op monsters. De stapels voegen maximaal 800 schade toe.",
 	"update.08_10_26.halloween.support_56": "Bij geweigerde post behoudt de afzender het voorwerp en de verzendkosten.",
-	"update.08_10_26.halloween.support_55": "Niet-opgehaalde postbijlagen zijn beperkt tot 20 van hetzelfde verzendende account en 200 per ontvangend personage. Bestaande berichten en bijlagen blijven bewaard. Automatische beloningspost telt niet mee voor deze limieten."
+	"update.08_10_26.halloween.support_55": "Niet-opgehaalde postbijlagen zijn beperkt tot 20 van hetzelfde verzendende account en 200 per ontvangend personage. Bestaande berichten en bijlagen blijven bewaard. Automatische beloningspost telt niet mee voor deze limieten.",
+	"update.08_10_26.halloween.reload_login": "Een fout verholpen waardoor personages bleven hangen bij het opnieuw verbinden na het herladen van de pagina."
 }

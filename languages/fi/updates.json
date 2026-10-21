@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Puhdistus ei voi enää kohdistua ei-liittolaisiin PvE:ssä, ei edes Cupidilla.",
 	"update.08_10_26.halloween.support_57": "Puhdistus säilyttää konnan pinot ja hirviöiden palamisen. Konnan pinot lisäävät enintään 800 vahinkoa.",
 	"update.08_10_26.halloween.support_56": "Jos kirje hylätään, lähettäjä säilyttää esineen ja postimaksun.",
-	"update.08_10_26.halloween.support_55": "Noutamattomia postiliitteitä voi olla enintään 20 samalta lähettäjätililtä ja yhteensä 200 vastaanottavaa hahmoa kohti. Nykyiset kirjeet ja liitteet säilyvät. Automaattisia palkintokirjeitä ei lasketa näihin rajoihin."
+	"update.08_10_26.halloween.support_55": "Noutamattomia postiliitteitä voi olla enintään 20 samalta lähettäjätililtä ja yhteensä 200 vastaanottavaa hahmoa kohti. Nykyiset kirjeet ja liitteet säilyvät. Automaattisia palkintokirjeitä ei lasketa näihin rajoihin.",
+	"update.08_10_26.halloween.reload_login": "Korjattu hahmojen jumiutuminen yhteyttä muodostettaessa sivun uudelleenlatauksen jälkeen."
 }

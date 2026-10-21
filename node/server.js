@@ -11594,7 +11594,7 @@ function init_socket_io(socket_server, server_index) {
 				return fail_response("error");
 			}
 		});
-		socket.on("auth", async function (data) {
+		socket.on("auth", async function authenticate(data) {
 			if (
 				!data ||
 				typeof data !== "object" ||
@@ -11608,14 +11608,23 @@ function init_socket_io(socket_server, server_index) {
 			if (gameplay == "test" && data.passphrase != "potato salad") {
 				return socket.emit("game_log", localization.message("server.game_log.wrong_passphrase", {}));
 			}
-			if (socket.login_attempt || pending_logins.has(data.character)) {
+			if (socket.login_waiting) return;
+			if (socket.login_attempt) {
 				return socket.emit("game_log", localization.message("server.game_log.authorization_in_progress", {}));
 			}
-			if (dc_players[data.character] || Object.values(players).some((p) => p.real_id === data.character)) {
-				return socket.emit("game_log", localization.message("server.game_log.authorization_in_progress", {}));
-			}
-			if (!server.live || !observers[socket.id] || players[socket.id]) {
+			if (!server.live || !socket.connected || !observers[socket.id] || players[socket.id]) {
 				return;
+			}
+			var previous = pending_logins.get(data.character);
+			if (previous || dc_players[data.character]) {
+				// Finish the old attempt or final save before checking this login again.
+				return wait_for_character_session(socket, previous || dc_players[data.character], () => authenticate(data));
+			}
+			if (Object.values(players).some((p) => p.real_id === data.character)) {
+				return socket.emit(
+					"game_error",
+					localization.message("server.game_error.authentication_failed", { reason: "ingame" }, { reason: "ingame" }),
+				);
 			}
 			if (Object.keys(players).length >= max_players) {
 				socket.emit("game_error", localization.message("server.game_error.capacity", { count: max_players }));
@@ -13099,6 +13108,7 @@ function init_socket_io(socket_server, server_index) {
 			server_log("requested_ack" + JSON.stringify(data), 1);
 		});
 		socket.on("disconnect", function () {
+			cancel_waiting_character_login(socket);
 			if (socket.login_attempt) cancel_character_login(socket.login_attempt);
 			//#IMPORTANT: disconnect exceptions are fatal [07/08/16]
 			// console.log("disconnect!");
@@ -16844,6 +16854,7 @@ function sync_loop() {
 		if (R.success || R.reason == "not_in_game") {
 			if (R.reason == "not_in_game") server_log("#X SEVERE not_in_game stop_call ", player.real_id);
 			if (dc_players[player.real_id] === player) delete dc_players[player.real_id];
+			resume_waiting_character_logins(player);
 			add_event({ _id: player._id, info: { name: player.name }, level: player.level }, "stop", ["activity"], {
 				info: { message: player.name + " [LV." + player.level + "] logged out", server: server_id },
 			});

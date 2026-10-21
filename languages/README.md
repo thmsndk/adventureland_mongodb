@@ -118,6 +118,8 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+October 21 reconnect fix: the reload login note is translated and proofread in all 32 languages. Existing authorization messages are reused unchanged.
+
 October 21: mail attachment limits, atomic delivery, attachment ownership, bounded Purify stack damage, exchange completion, numeric-only name restrictions and co-op boss drop notes are translated in all 32 languages. Obsolete monster-ID and exchange-timeout wording was removed.
 
 October 20 support sweep: 13 new or revised phrases covering numeric monster IDs, simultaneous logins, town arrival, Strength, safe destruction, bank privacy, drop fractions and unavailable trade slots are translated and proofread in all 32 languages. CODE identifiers, probabilities and existing markup are preserved.

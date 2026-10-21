@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Rens kan ikke længere ramme ikke-allierede spillere i PvE, heller ikke med Cupid.",
 	"update.08_10_26.halloween.support_57": "Rens bevarer slynglens stakke og ild på monstre. Slynglens stakke giver op til 800 ekstra skade.",
 	"update.08_10_26.halloween.support_56": "Ved afvist post beholder afsenderen genstanden og portoen.",
-	"update.08_10_26.halloween.support_55": "Uafhentede postbilag er begrænset til 20 fra samme afsenderkonto og 200 pr. modtagerfigur. Eksisterende breve og bilag bevares. Automatisk belønningspost tæller ikke med i disse grænser."
+	"update.08_10_26.halloween.support_55": "Uafhentede postbilag er begrænset til 20 fra samme afsenderkonto og 200 pr. modtagerfigur. Eksisterende breve og bilag bevares. Automatisk belønningspost tæller ikke med i disse grænser.",
+	"update.08_10_26.halloween.reload_login": "Rettet en fejl, hvor figurer sad fast under genoprettelse af forbindelsen efter genindlæsning af siden."
 }

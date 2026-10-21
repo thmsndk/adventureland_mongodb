@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Murnikan tidak lagi dapat menargetkan pemain yang bukan sekutu dalam PvE, bahkan dengan Cupid.",
 	"update.08_10_26.halloween.support_57": "Murnikan mempertahankan tumpukan Penyelinap dan efek terbakar pada monster. Tumpukan menambah hingga 800 kerusakan.",
 	"update.08_10_26.halloween.support_56": "Jika surat ditolak, item dan ongkos kirim tetap dimiliki pengirim.",
-	"update.08_10_26.halloween.support_55": "Lampiran surat yang belum diambil dibatasi hingga 20 dari akun pengirim yang sama dan total 200 per karakter penerima. Surat dan lampiran yang sudah ada tetap tersimpan. Surat hadiah otomatis tidak dihitung dalam batas ini."
+	"update.08_10_26.halloween.support_55": "Lampiran surat yang belum diambil dibatasi hingga 20 dari akun pengirim yang sama dan total 200 per karakter penerima. Surat dan lampiran yang sudah ada tetap tersimpan. Surat hadiah otomatis tidak dihitung dalam batas ini.",
+	"update.08_10_26.halloween.reload_login": "Memperbaiki karakter yang macet saat menyambung kembali setelah halaman dimuat ulang."
 }

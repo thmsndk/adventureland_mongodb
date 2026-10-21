@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Läutern kann im PvE keine nicht verbündeten Spieler mehr anvisieren, auch nicht mit Cupid.",
 	"update.08_10_26.halloween.support_57": "Läutern erhält Schurkenstapel und Brennen auf Monstern. Schurkenstapel fügen bis zu 800 Schaden hinzu.",
 	"update.08_10_26.halloween.support_56": "Bei abgelehnter Post behältst du den Gegenstand und das Porto.",
-	"update.08_10_26.halloween.support_55": "Nicht abgeholte Postanhänge sind auf 20 vom selben Absenderkonto und insgesamt 200 pro Empfängercharakter begrenzt. Vorhandene Nachrichten und Anhänge bleiben erhalten. Automatische Belohnungspost zählt nicht zu diesen Grenzen."
+	"update.08_10_26.halloween.support_55": "Nicht abgeholte Postanhänge sind auf 20 vom selben Absenderkonto und insgesamt 200 pro Empfängercharakter begrenzt. Vorhandene Nachrichten und Anhänge bleiben erhalten. Automatische Belohnungspost zählt nicht zu diesen Grenzen.",
+	"update.08_10_26.halloween.reload_login": "Ein Fehler wurde behoben, durch den Charaktere nach dem Neuladen der Seite beim Verbinden hängen blieben."
 }

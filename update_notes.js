@@ -29,6 +29,7 @@ module.exports = [
 			},
 		],
 		changes: [
+			{ fixed: "reload_login", note: "Fixed characters getting stuck while reconnecting after a reload." },
 			{ fixed: "support_87", note: "Closed merchant slots can no longer be traded through cached listings." },
 			{ fixed: "support_86", note: "Exact drop odds now use simpler fractions, such as 1/1M." },
 			{ fixed: "support_85", note: "The Hub bank view no longer exposes hidden item data." },

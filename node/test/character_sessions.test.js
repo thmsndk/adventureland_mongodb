@@ -685,6 +685,141 @@ test("disconnect waits for a slow sync and then saves later item and gold transf
 	assert.equal(f.c.dc_players[p.real_id], undefined);
 });
 
+test("a reload during the previous logout resumes after its final save", async () => {
+	const gate = deferred(),
+		entered = deferred();
+	let first = true;
+	const f = fixture(async () => {
+		if (first) {
+			first = false;
+			entered.resolve();
+			await gate.promise;
+		}
+	});
+	const player = publish(f);
+	player.gold = 70;
+	player.items = [];
+	f.socket.disconnect();
+	await entered.promise;
+	const next = f.connection(),
+		login = next.auth(next.data);
+	await flush();
+	assert.equal(f.c.players[next.socket.id], undefined, "must wait for the final inventory save");
+	gate.resolve();
+	await login;
+	await flush();
+	assert.ok(f.c.players[next.socket.id], "the original login request must resume without another reload");
+	assert.equal(f.c.players[next.socket.id].gold, 70);
+	assert.deepEqual(f.c.players[next.socket.id].items, []);
+	assert.equal(f.events.filter((event) => event.socket === next.socket.id && event.event === "start").length, 1);
+	next.socket.disconnect();
+	await flush();
+});
+
+test("a reload waits for a cancelled login claim to finish releasing", async () => {
+	const gate = deferred(),
+		entered = deferred();
+	let first = true;
+	const f = fixture(async () => {
+		if (first) {
+			first = false;
+			entered.resolve();
+			await gate.promise;
+		}
+	});
+	const oldLogin = f.auth(f.data);
+	await entered.promise;
+	f.socket.disconnect();
+	const next = f.connection();
+	await next.auth(next.data);
+	assert.ok(next.socket.login_waiting);
+	gate.resolve();
+	await oldLogin;
+	await flush();
+	assert.ok(f.c.players[next.socket.id]);
+	assert.equal(f.socket.login_attempt, undefined);
+	assert.equal(next.socket.login_waiting, undefined);
+	assert.equal(f.c.pending_logins.size, 0);
+	assert.equal(f.events.filter((event) => event.event === "start").length, 1);
+	next.socket.disconnect();
+	await flush();
+});
+
+test("failed logout holds a waiting login until the real save succeeds", async () => {
+	const f = fixture(),
+		player = publish(f),
+		tx = f.c.tx;
+	player.gold = 43;
+	player.items = [];
+	f.c.tx = async () => ({ failed: true, reason: "exception" });
+	f.socket.disconnect();
+	await flush();
+	const next = f.connection();
+	await next.auth(next.data);
+	await f.c.stop_call(player);
+	assert.equal(f.c.players[next.socket.id], undefined);
+	assert.ok(next.socket.login_waiting);
+	f.c.tx = tx;
+	await f.c.stop_call(player);
+	await flush();
+	assert.equal(f.c.players[next.socket.id].gold, 43);
+	assert.deepEqual(f.c.players[next.socket.id].items, []);
+	next.socket.disconnect();
+	await flush();
+});
+
+test("waiting logins are one per socket and disappear when that socket closes", async () => {
+	const f = fixture(),
+		player = publish(f);
+	player.sync_call = true;
+	f.socket.disconnect();
+	const next = f.connection();
+	await next.auth(next.data);
+	const waiting = next.socket.login_waiting;
+	await next.auth(next.data);
+	await next.auth({ ...next.data, character: "CH_other" });
+	assert.equal(next.socket.login_waiting, waiting);
+	assert.equal(f.c.character_login_waiters.get(player).size, 1);
+	next.socket.disconnect();
+	assert.equal(f.c.character_login_waiters.has(player), false);
+	assert.equal(next.socket.login_waiting, undefined);
+	delete player.sync_call;
+	await f.c.stop_call(player);
+	await flush();
+	assert.equal(
+		f.events.some((event) => event.event === "start"),
+		false,
+	);
+	assert.equal(!!f.character().server, false);
+});
+
+test("waiting for logout never skips credentials or permits two replacement sessions", async () => {
+	const f = fixture(),
+		player = publish(f);
+	player.sync_call = true;
+	f.socket.disconnect();
+	const invalid = f.connection();
+	await invalid.auth({ ...invalid.data, auth: "invalid" });
+	const valid = f.connection(),
+		other = f.connection();
+	await valid.auth(valid.data);
+	await other.auth(other.data);
+	delete player.sync_call;
+	await f.c.stop_call(player);
+	await flush();
+	assert.equal(f.c.players[invalid.socket.id], undefined);
+	assert.ok(f.events.some((event) => event.socket === invalid.socket.id && event.data.reason === "password_issue"));
+	assert.ok(f.c.players[valid.socket.id], "an earlier invalid waiter cannot reject the valid login");
+	assert.equal(f.c.players[other.socket.id], undefined);
+	assert.ok(f.events.some((event) => event.socket === other.socket.id && event.data.reason === "ingame"));
+	assert.equal(Object.keys(f.c.players).length, 1);
+	assert.equal(f.events.filter((event) => event.event === "start").length, 1);
+	invalid.socket.disconnect();
+	valid.socket.disconnect();
+	other.socket.disconnect();
+	await flush();
+});
+
 test("logout rejection releases its busy flag but retains the exact unsaved snapshot for retry", async () => {
 	const f = fixture(),
 		p = publish(f),

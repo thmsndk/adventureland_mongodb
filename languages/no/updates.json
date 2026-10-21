@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Rens kan ikke lenger brukes mot spillere som ikke er allierte i PvE, selv med Cupid.",
 	"update.08_10_26.halloween.support_57": "Rens beholder snikmorderens stabler og brann på monstre. Stablene gir opptil 800 ekstra skade.",
 	"update.08_10_26.halloween.support_56": "Ved avvist post beholder avsenderen gjenstanden og portoen.",
-	"update.08_10_26.halloween.support_55": "Uavhentede postvedlegg er begrenset til 20 fra samme avsenderkonto og 200 per mottakerfigur. Eksisterende brev og vedlegg beholdes. Automatisk belønningspost teller ikke med i disse grensene."
+	"update.08_10_26.halloween.support_55": "Uavhentede postvedlegg er begrenset til 20 fra samme avsenderkonto og 200 per mottakerfigur. Eksisterende brev og vedlegg beholdes. Automatisk belønningspost teller ikke med i disse grensene.",
+	"update.08_10_26.halloween.reload_login": "Rettet en feil der figurer ble sittende fast under ny tilkobling etter at siden ble lastet inn på nytt."
 }

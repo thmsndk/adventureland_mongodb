@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Oczyszczenie nie może już celować w niesprzymierzonych graczy w PvE, nawet z Cupid.",
 	"update.08_10_26.halloween.support_57": "Oczyszczenie zachowuje kumulacje łotra i podpalenie potworów. Kumulacje dodają do 800 obrażeń.",
 	"update.08_10_26.halloween.support_56": "Odrzucone wysłanie poczty zachowuje przedmiot i opłatę pocztową.",
-	"update.08_10_26.halloween.support_55": "Limit nieodebranych załączników pocztowych wynosi 20 z jednego konta nadawcy i 200 łącznie na postać odbiorcy. Dotychczasowe wiadomości i załączniki pozostają. Automatyczne listy z nagrodami nie wliczają się do tych limitów."
+	"update.08_10_26.halloween.support_55": "Limit nieodebranych załączników pocztowych wynosi 20 z jednego konta nadawcy i 200 łącznie na postać odbiorcy. Dotychczasowe wiadomości i załączniki pozostają. Automatyczne listy z nagrodami nie wliczają się do tych limitów.",
+	"update.08_10_26.halloween.reload_login": "Naprawiono zawieszanie się postaci podczas ponownego łączenia po odświeżeniu strony."
 }

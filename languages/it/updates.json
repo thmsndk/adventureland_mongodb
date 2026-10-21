@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Purifica non può più bersagliare giocatori non alleati in PvE, nemmeno con Cupid.",
 	"update.08_10_26.halloween.support_57": "Purifica mantiene le accumulazioni del ladro e la bruciatura sui mostri. Le accumulazioni aggiungono fino a 800 danni.",
 	"update.08_10_26.halloween.support_56": "Se l'invio viene rifiutato, conservi l'oggetto e le spese postali.",
-	"update.08_10_26.halloween.support_55": "Gli allegati non ritirati sono limitati a 20 dallo stesso account mittente e a 200 per personaggio destinatario. Lettere e allegati esistenti restano. La posta automatica con ricompense non conta per questi limiti."
+	"update.08_10_26.halloween.support_55": "Gli allegati non ritirati sono limitati a 20 dallo stesso account mittente e a 200 per personaggio destinatario. Lettere e allegati esistenti restano. La posta automatica con ricompense non conta per questi limiti.",
+	"update.08_10_26.halloween.reload_login": "Risolto un problema che bloccava i personaggi durante la riconnessione dopo aver ricaricato la pagina."
 }

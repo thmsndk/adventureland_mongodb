@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Hindi na maaaring puntiryahin ng Linisin ang mga manlalarong hindi kakampi sa PvE, kahit may Cupid.",
 	"update.08_10_26.halloween.support_57": "Pinapanatili ng Linisin ang mga stack ng Tampalasan at pagkasunog ng mga halimaw. Nagdaragdag ang mga stack ng hanggang 800 pinsala.",
 	"update.08_10_26.halloween.support_56": "Kapag tinanggihan ang mail, mananatili sa nagpadala ang item at bayad sa pagpapadala.",
-	"update.08_10_26.halloween.support_55": "Ang mga hindi pa nakukuhang kalakip sa mail ay limitado na sa 20 mula sa iisang account na nagpadala at 200 sa kabuuan bawat karakter na tumatanggap. Mananatili ang kasalukuyang mail at mga kalakip. Hindi kasama sa mga limitasyong ito ang awtomatikong mail ng gantimpala."
+	"update.08_10_26.halloween.support_55": "Ang mga hindi pa nakukuhang kalakip sa mail ay limitado na sa 20 mula sa iisang account na nagpadala at 200 sa kabuuan bawat karakter na tumatanggap. Mananatili ang kasalukuyang mail at mga kalakip. Hindi kasama sa mga limitasyong ito ang awtomatikong mail ng gantimpala.",
+	"update.08_10_26.halloween.reload_login": "Naayos ang pagkatigil ng mga karakter habang muling kumokonekta pagkatapos i-reload ang pahina."
 }

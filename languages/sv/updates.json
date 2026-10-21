@@ -921,5 +921,6 @@
 	"update.08_10_26.halloween.support_58": "Rena kan inte längre riktas mot icke allierade spelare i PvE, inte ens med Cupid.",
 	"update.08_10_26.halloween.support_57": "Rena behåller skurkens staplar och brännskada på monster. Staplarna ger upp till 800 extra skada.",
 	"update.08_10_26.halloween.support_56": "Om ett brev nekas behåller avsändaren föremålet och portot.",
-	"update.08_10_26.halloween.support_55": "Ohämtade postbilagor begränsas till 20 från samma avsändarkonto och 200 per mottagarkaraktär. Befintliga brev och bilagor behålls. Automatisk belöningspost räknas inte in i dessa gränser."
+	"update.08_10_26.halloween.support_55": "Ohämtade postbilagor begränsas till 20 från samma avsändarkonto och 200 per mottagarkaraktär. Befintliga brev och bilagor behålls. Automatisk belöningspost räknas inte in i dessa gränser.",
+	"update.08_10_26.halloween.reload_login": "Åtgärdat ett fel där karaktärer fastnade vid återanslutning efter att sidan laddats om."
 }
