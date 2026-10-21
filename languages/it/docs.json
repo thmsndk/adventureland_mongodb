@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Ogni combinazione fornisce un indizio: quanti ingredienti sono nella posizione corretta. Gli ingredienti possono ripetersi, per un totale di 1.024 ricette possibili. La bacheca mostra le combinazioni del reame per la ricetta attuale e quante ricette sono ancora compatibili con tutti gli indizi. Quando qualcuno decifra la ricetta, la Witch la dimentica e ne inizia una nuova con una bacheca vuota. La ricetta decifrata e il nome di chi l'ha decifrata restano visibili sopra la bacheca.",
 	"docs.guide.event-witchcipher.payout": "Ricompense in Witch's Parcels",
 	"docs.guide.event-witchcipher.pay_other": "Una combinazione esclusa dagli indizi o già presente sulla bacheca",
-	"docs.guide.event-witchcipher.pay_crack": "La prima ricetta decifrata dal tuo account nel giorno UTC (1 Parcel + 4 bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "La prima ricetta decifrata dal tuo account nel giorno UTC",
 	"docs.guide.event-witchcipher.pay_limit": "5 combinazioni per account per giorno UTC, condivise da tutti i personaggi, nel reame della prima combinazione. Nessun limite giornaliero ai Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Apri i Witch's Parcels dalla Witch (PACCHI) oppure conservali per le sue ricette. Le sue ricette sono disponibili tutto l'anno.",
 	"docs.guide.event-witchcipher.recipes": "Le ricette della Witch",

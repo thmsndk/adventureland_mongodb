@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Každá kombinace dá jedno vodítko: kolik jejích přísad je na správných pozicích. Přísady se mohou opakovat, takže existuje 1 024 možných receptů. Tabule ukazuje kombinace ve světě pro aktuální recept a počet receptů, které stále odpovídají všem vodítkům. Když někdo recept rozluští, Witch ho zapomene a začne nový s prázdnou tabulí. Rozluštěný recept a jméno toho, kdo ho rozluštil, zůstávají nad tabulí.",
 	"docs.guide.event-witchcipher.payout": "Odměny Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "Kombinace vyloučená vodítky nebo již uvedená na tabuli",
-	"docs.guide.event-witchcipher.pay_crack": "První rozluštění receptu vaším účtem za den UTC (1 balíček + 4 bonusové)",
+	"docs.guide.event-witchcipher.pay_crack": "První rozluštění receptu vaším účtem za den UTC",
 	"docs.guide.event-witchcipher.pay_limit": "5 kombinací na účet za den UTC, společně pro všechny postavy, ve světě vaší první kombinace. Bez denního limitu Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Otevírejte Witch's Parcels u Witch (BALÍČKY), nebo si je schovejte na její recepty. Její recepty jsou dostupné po celý rok.",
 	"docs.guide.event-witchcipher.recipes": "Recepty Witch",

@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Varje blandning ger en ledtråd: hur många av ingredienserna som är på rätt plats. Ingredienser kan upprepas, vilket ger 1 024 möjliga recept. Tavlan visar världens blandningar för det aktuella receptet och hur många recept som fortfarande stämmer med alla ledtrådar. När någon knäcker receptet glömmer Witch det och börjar med ett nytt och en tom tavla. Det knäckta receptet och vem som knäckte det visas fortfarande ovanför tavlan.",
 	"docs.guide.event-witchcipher.payout": "Belöningar i Witch's Parcels",
 	"docs.guide.event-witchcipher.pay_other": "En blandning som utesluts av ledtrådarna eller redan finns på tavlan",
-	"docs.guide.event-witchcipher.pay_crack": "Knäcka receptet för första gången med ditt konto den UTC-dagen (1 Parcel + 4 bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "Knäcka receptet för första gången med ditt konto den UTC-dagen",
 	"docs.guide.event-witchcipher.pay_limit": "5 blandningar per konto och UTC-dag, gemensamt för alla karaktärer, i den värld där du gjorde din första blandning. Ingen daglig gräns för Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Öppna Witch's Parcels hos Witch (PAKET) eller spara dem till hennes recept. Hennes recept finns tillgängliga året runt.",
 	"docs.guide.event-witchcipher.recipes": "Witchs recept",

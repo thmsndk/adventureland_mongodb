@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Cada mistura dá uma pista: quantos dos seus ingredientes estão na posição correta. Os ingredientes podem repetir-se, num total de 1.024 receitas possíveis. O quadro mostra as misturas do Mundo para a receita atual e quantas receitas ainda correspondem a todas as pistas. Quando alguém decifra a receita, a Witch esquece-se dela e começa uma nova, com o quadro limpo. A receita decifrada e quem a decifrou continuam visíveis acima do quadro.",
 	"docs.guide.event-witchcipher.payout": "Recompensas em Witch's Parcels",
 	"docs.guide.event-witchcipher.pay_other": "Uma mistura excluída pelas pistas ou que já esteja no quadro",
-	"docs.guide.event-witchcipher.pay_crack": "Decifrar a receita pela primeira vez nesse dia UTC com a tua conta (1 Witch's Parcel + 4 de bónus)",
+	"docs.guide.event-witchcipher.pay_crack": "Decifrar a receita pela primeira vez nesse dia UTC com a tua conta",
 	"docs.guide.event-witchcipher.pay_limit": "5 misturas por conta por dia UTC, partilhadas por todas as personagens, no Mundo da primeira mistura. Sem limite diário de Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Abre Witch's Parcels junto da Witch (ENCOMENDAS) ou guarda-os para as suas receitas. As receitas estão disponíveis todo o ano.",
 	"docs.guide.event-witchcipher.recipes": "As receitas da Witch",

@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "每次調製會提供一個提示：有多少份材料位於正確的位置。材料可以重複，因此共有1,024種可能的配方。提示板會顯示整個世界針對目前配方的調製結果，以及還有多少種配方符合所有提示。有人破解配方後，Witch 就會忘記它，並以空白提示板開始新配方。已破解的配方和破解者會繼續顯示在提示板上方。",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcel 獎勵",
 	"docs.guide.event-witchcipher.pay_other": "已被提示排除或已在提示板上的組合",
-	"docs.guide.event-witchcipher.pay_crack": "帳號在該UTC日首次破解配方（1個包裹 + 額外4個）",
+	"docs.guide.event-witchcipher.pay_crack": "帳號在該UTC日首次破解配方",
 	"docs.guide.event-witchcipher.pay_limit": "每個帳號每個UTC日可調製5次，所有角色共用次數，且只能在首次調製的世界進行。每天獲得 Witch's Parcels 的數量沒有上限。",
 	"docs.guide.event-witchcipher.parcels": "在 Witch 處使用「包裹」開啟 Witch's Parcels，或留著製作她的配方物品。她的配方全年開放。",
 	"docs.guide.event-witchcipher.recipes": "Witch 的配方",

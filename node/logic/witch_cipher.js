@@ -420,8 +420,8 @@ async function witch_cipher_brew(player, names) {
 		fits = !tried && witch_cipher_candidates(round.history).some((recipe) => recipe.join(",") === key),
 		cracked_now = score.right === rules.slots,
 		parcels = fits ? rules.payout.fits : 0;
-	// The crack bonus comes once per account a day; later cracks pay like any fitting mix
-	if (cracked_now && !claim.cracks) parcels += rules.payout.crack;
+	// The account's first crack of the day pays the crack prize in all; later cracks pay like any fitting mix
+	if (cracked_now && !claim.cracks) parcels = rules.payout.crack;
 	if (cracked_now) {
 		claim.cracks = (claim.cracks || 0) + 1;
 		// She forgets it at once: the next recipe starts on a clean board

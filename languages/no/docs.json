@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Hver blanding gir én ledetråd: hvor mange av ingrediensene som er på riktig plass. Ingredienser kan gjentas, noe som gir 1 024 mulige oppskrifter. Tavlen viser blandingene i verdenen for den gjeldende oppskriften og hvor mange oppskrifter som fortsatt passer med alle ledetrådene. Når noen løser oppskriften, glemmer Witch den og starter en ny med en tom tavle. Den løste oppskriften og hvem som løste den, vises fortsatt over tavlen.",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcel-belønninger",
 	"docs.guide.event-witchcipher.pay_other": "En blanding som er utelukket av ledetrådene eller allerede finnes på tavlen",
-	"docs.guide.event-witchcipher.pay_crack": "Kontoens første løsning av oppskriften den UTC-dagen (1 Parcel + 4 i bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "Kontoens første løsning av oppskriften den UTC-dagen",
 	"docs.guide.event-witchcipher.pay_limit": "5 blandinger per konto per UTC-dag, delt mellom alle figurer, i verdenen der du brygger din første blanding. Ingen daglig grense for Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Åpne Witch's Parcels hos Witch (PAKKER), eller spar dem til oppskriftene hennes. Oppskriftene hennes er tilgjengelige hele året.",
 	"docs.guide.event-witchcipher.recipes": "Oppskriftene til Witch",

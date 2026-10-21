@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "調合ごとに1つの手がかりが得られます。素材と位置の両方が正しい数です。素材は重複できるため、レシピは全部で1,024通りあります。手がかりには現在のレシピについてワールドで行われた調合と、すべての手がかりに一致するレシピの残りの数が表示されます。誰かがレシピを解明すると、Witchはそれを忘れ、手がかりがリセットされた新しいレシピが始まります。解明されたレシピと解明したプレイヤーは、引き続き手がかりの上に表示されます。",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcelの報酬",
 	"docs.guide.event-witchcipher.pay_other": "手がかりと矛盾する調合、またはすでに手がかりに記録されている調合",
-	"docs.guide.event-witchcipher.pay_crack": "アカウントでUTC基準のその日最初のレシピ解明（Parcels 1個＋ボーナス4個）",
+	"docs.guide.event-witchcipher.pay_crack": "アカウントでUTC基準のその日最初のレシピ解明",
 	"docs.guide.event-witchcipher.pay_limit": "アカウントごとにUTC日付で1日5回、すべてのキャラクターで共有し、最初に調合したワールドでのみ調合可能。Witch's Parcelの1日の獲得上限はありません。",
 	"docs.guide.event-witchcipher.parcels": "WitchのところでWitch's Parcelsを開ける（「小包」）か、レシピ用に取っておきましょう。Witchのレシピは一年中利用できます。",
 	"docs.guide.event-witchcipher.recipes": "Witchのレシピ",

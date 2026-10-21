@@ -96,7 +96,7 @@ witch_cipher_step().catch(show_json);</div>
 		var pay = rules.payout;
 		$(".witch-payout").html([
 			[pay.fits, "{{ phrase('docs.guide.event-witchcipher.pay_fits') }}"],
-			[pay.fits + pay.crack, "{{ phrase('docs.guide.event-witchcipher.pay_crack') }}"],
+			[pay.crack, "{{ phrase('docs.guide.event-witchcipher.pay_crack') }}"],
 			[0, "{{ phrase('docs.guide.event-witchcipher.pay_other') }}"],
 		].map(function (row) { return "<div class='witch-row'>" + (row[0] ? icon("witchparcel", row[0]) : item_container({ shade: "witchparcel", s_op: 0.36, draggable: false })) + "<span class='witch-text'>" + row[1] + "</span></div>"; }).join(""));
 		$(".witch-parcel-title").text(G.items.witchparcel.name);

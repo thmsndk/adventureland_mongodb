@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Mỗi lượt pha chế cho một manh mối: có bao nhiêu nguyên liệu ở đúng vị trí. Nguyên liệu có thể lặp lại, tạo thành 1.024 công thức có thể có. Bảng hiển thị các lượt pha chế của Thế giới cho công thức hiện tại và số công thức vẫn phù hợp với tất cả manh mối. Khi có người giải mã được công thức, Witch quên công thức đó và bắt đầu công thức mới với bảng trống. Công thức đã giải mã và tên người giải mã vẫn hiển thị phía trên bảng.",
 	"docs.guide.event-witchcipher.payout": "Phần thưởng Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "Lượt pha chế bị loại theo manh mối hoặc đã có trên bảng",
-	"docs.guide.event-witchcipher.pay_crack": "Lần đầu tài khoản của bạn giải mã công thức trong ngày UTC (1 Parcel + 4 thưởng thêm)",
+	"docs.guide.event-witchcipher.pay_crack": "Lần đầu tài khoản của bạn giải mã công thức trong ngày UTC",
 	"docs.guide.event-witchcipher.pay_limit": "5 lượt pha chế mỗi tài khoản mỗi ngày UTC, dùng chung cho tất cả nhân vật, trên Thế giới của lượt pha chế đầu tiên. Không giới hạn Witch's Parcels mỗi ngày.",
 	"docs.guide.event-witchcipher.parcels": "Mở Witch's Parcels tại Witch (KIỆN HÀNG), hoặc giữ lại để dùng cho công thức của bà. Các công thức của bà có sẵn quanh năm.",
 	"docs.guide.event-witchcipher.recipes": "Công thức của Witch",

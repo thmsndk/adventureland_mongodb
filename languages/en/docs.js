@@ -6469,8 +6469,8 @@ module.exports["docs.guide.event-witchcipher.pay_fits"] = "A new mix that fits e
 // Payout row (no Parcel): a mix the clues already rule out, or one already on the board.
 module.exports["docs.guide.event-witchcipher.pay_other"] = "A mix ruled out by the clues or already on the board";
 
-// Payout row (5 Parcels): the account's first crack of the UTC day, 1 Parcel plus a bonus of 4. Everyone in the realm gets a message and a new recipe starts.
-module.exports["docs.guide.event-witchcipher.pay_crack"] = "Your account's first crack of the UTC day (1 Parcel + 4 bonus)";
+// Payout row (the 50 Parcels show as an icon beside it): the account's first crack of the UTC day. Everyone in the realm gets a message and a new recipe starts.
+module.exports["docs.guide.event-witchcipher.pay_crack"] = "Your account's first crack of the UTC day";
 
 
 // Witch's Cipher guide: the daily limit. 5 mixes per account per UTC day, shared by its characters, on the realm of its first mix; no Parcel limit.

@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "يعطي كل مزيج دليلًا واحدًا: عدد مكوناته الموجودة في مواضعها الصحيحة. يمكن تكرار المكونات، لذا توجد 1,024 وصفة محتملة. تعرض اللوحة مزائج العالم للوصفة الحالية وعدد الوصفات التي ما زالت تطابق جميع الأدلة. عندما يكشف أحد اللاعبين الوصفة، تنساها Witch وتبدأ وصفة جديدة بلوحة أدلة فارغة. تظل الوصفة المكتشفة واسم من كشفها ظاهرين فوق اللوحة.",
 	"docs.guide.event-witchcipher.payout": "مكافآت Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "مزيج تستبعده الأدلة أو موجود بالفعل على اللوحة",
-	"docs.guide.event-witchcipher.pay_crack": "أول كشف للوصفة بواسطة حسابك في يوم UTC (1 Witch's Parcel + 4 إضافية)",
+	"docs.guide.event-witchcipher.pay_crack": "أول كشف للوصفة بواسطة حسابك في يوم UTC",
 	"docs.guide.event-witchcipher.pay_limit": "5 مزائج لكل حساب يوميًا حسب UTC، تتشاركها جميع الشخصيات، في العالم الذي حضّرت فيه أول مزيج. لا يوجد حد يومي لعدد Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "افتح Witch's Parcels عند Witch (الطرود)، أو احتفظ بها لوصفاتها. وصفاتها متاحة طوال العام.",
 	"docs.guide.event-witchcipher.recipes": "وصفات Witch",

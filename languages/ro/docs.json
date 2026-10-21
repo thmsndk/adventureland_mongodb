@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Fiecare amestec oferă un indiciu: câte ingrediente se află pe poziția corectă. Ingredientele se pot repeta, deci există 1.024 de rețete posibile. Panoul arată amestecurile de pe tărâm pentru rețeta curentă și câte rețete mai corespund tuturor indiciilor. Când cineva descifrează rețeta, Witch o uită și începe una nouă, cu panoul gol. Rețeta descifrată și numele celui care a descifrat-o rămân afișate deasupra panoului.",
 	"docs.guide.event-witchcipher.payout": "Recompense Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "Un amestec exclus de indicii sau deja prezent pe panou",
-	"docs.guide.event-witchcipher.pay_crack": "Prima descifrare a rețetei de către contul tău în ziua UTC (1 Witch's Parcel + 4 bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "Prima descifrare a rețetei de către contul tău în ziua UTC",
 	"docs.guide.event-witchcipher.pay_limit": "5 amestecuri pe cont pe zi UTC, împărțite între toate personajele, pe tărâmul primului tău amestec. Nu există o limită zilnică de Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Deschide Witch's Parcels la Witch (PARCELE) sau păstrează-le pentru rețetele ei. Rețetele ei sunt disponibile tot anul.",
 	"docs.guide.event-witchcipher.recipes": "Rețetele lui Witch",

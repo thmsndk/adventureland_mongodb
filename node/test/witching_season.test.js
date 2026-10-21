@@ -235,7 +235,7 @@ test("anyone brews without joining; an account's characters share its mixes on o
 	assert.deepEqual([info.server, info.mixes_left], ["USII", 3]);
 });
 
-test("a new mix that fits every clue pays a Parcel; the crack pays a bonus once a day and starts a new recipe", async () => {
+test("a new mix that fits every clue pays a Parcel; the day's first crack pays 50 and starts a new recipe", async () => {
 	const c = context();
 	c.witch_cipher_start({ id: "occurrence" });
 	c.witch_cipher.secret = FIVE.slice();
@@ -246,7 +246,7 @@ test("a new mix that fits every clue pays a Parcel; the crack pays a bonus once 
 	const ruled_out = await brew(["embercoal", "embercoal", "embercoal", "embercoal", "embercoal"]);
 	assert.deepEqual([ruled_out.fits, ruled_out.parcels], [false, 0], "the first clue already rules this out");
 	const crack = await brew(FIVE);
-	assert.deepEqual([crack.cracked, crack.parcels], [true, 5]);
+	assert.deepEqual([crack.cracked, crack.parcels], [true, 50]);
 	assert(c.sent.some(([name, data]) => name == "server_message" && data.phrase == "server.witchcipher.cracked"));
 	// She forgets it at once: the cracked recipe shows above a clean board for a new one
 	assert.deepEqual(plain(c.E.witchcipher.cracked), { by: "Witchling", recipe: FIVE });
@@ -255,14 +255,14 @@ test("a new mix that fits every clue pays a Parcel; the crack pays a bonus once 
 	const again = await brew(FIVE);
 	assert.deepEqual([again.cracked, again.fits, again.parcels], [false, true, 1], "the old answer is a first guess now");
 	const second = await brew(["embercoal", "embercoal", "frostscale", "verdantspore", "gloomfeather"]);
-	assert.deepEqual([second.cracked, second.parcels], [true, 1], "the bonus came with the day's first crack");
+	assert.deepEqual([second.cracked, second.parcels], [true, 1], "the prize came with the day's first crack");
 	assert.equal((await brew(FIVE)).reason, "witchcipher_no_mixes");
 	const parcels = p.items.filter((item) => item && item.name == "witchparcel").reduce((sum, item) => sum + item.q, 0);
-	assert.equal(parcels, 8);
+	assert.equal(parcels, 1 + 50 + 1 + 1);
 	assert.equal(p.items.find((item) => item && item.name == "verdantspore").q, 20 - 3 - 0 - 1 - 1 - 1);
 	await settle();
 	const saved = await c.db.collection("WitchCipher").findOne({ owner: "US_owner" });
-	assert.deepEqual([saved.mixes, saved.parcels, saved.cracks], [5, 8, 2]);
+	assert.deepEqual([saved.mixes, saved.parcels, saved.cracks], [5, 53, 2]);
 });
 
 test("a mix already on the board teaches nothing and pays nothing", async () => {

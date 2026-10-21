@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Jede Mischung liefert einen Hinweis: wie viele ihrer Zutaten an der richtigen Position sind. Zutaten können sich wiederholen, sodass 1.024 Rezepte möglich sind. Die Tafel zeigt die Mischungen der Welt für das aktuelle Rezept und wie viele Rezepte noch zu allen Hinweisen passen. Wenn jemand das Rezept knackt, vergisst die Witch es und beginnt mit einem neuen Rezept und einer leeren Tafel. Das geknackte Rezept und wer es geknackt hat, bleiben über der Tafel sichtbar.",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcel-Belohnungen",
 	"docs.guide.event-witchcipher.pay_other": "Eine Mischung, die durch die Hinweise ausgeschlossen ist oder bereits auf der Tafel steht",
-	"docs.guide.event-witchcipher.pay_crack": "Das erste Rezept, das dein Account an diesem UTC-Tag knackt (1 Parcel + 4 Bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "Das erste Rezept, das dein Account an diesem UTC-Tag knackt",
 	"docs.guide.event-witchcipher.pay_limit": "5 Mischungen pro Account und UTC-Tag, gemeinsam für alle Charaktere, auf der Welt deiner ersten Mischung. Kein tägliches Limit für Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Öffne Witch's Parcels bei der Witch (PAKETE) oder heb sie für ihre Rezepte auf. Ihre Rezepte sind das ganze Jahr verfügbar.",
 	"docs.guide.event-witchcipher.recipes": "Die Rezepte der Witch",

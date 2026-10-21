@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Minden keverék egy nyomot ad: hány hozzávaló van a megfelelő helyen. A hozzávalók ismétlődhetnek, így 1,024 lehetséges recept van. A tábla a Világ aktuális recepthez tartozó keverékeit mutatja, valamint azt, hogy hány recept illik még az összes nyomhoz. Amikor valaki megfejti a receptet, a Witch elfelejti, és új receptet kezd tiszta táblával. A megfejtett recept és a megfejtő neve továbbra is látható marad a tábla felett.",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcel jutalmak",
 	"docs.guide.event-witchcipher.pay_other": "Egy keverék, amelyet a nyomok kizárnak, vagy amely már szerepel a táblán",
-	"docs.guide.event-witchcipher.pay_crack": "A fiókod első receptmegfejtése az adott UTC-napon (1 Parcel + 4 bónusz)",
+	"docs.guide.event-witchcipher.pay_crack": "A fiókod első receptmegfejtése az adott UTC-napon",
 	"docs.guide.event-witchcipher.pay_limit": "Fiókonként 5 keverék UTC-naponként, az összes karakter között megosztva, azon a világon, ahol az első keverékedet készítetted. Nincs napi korlát a Witch's Parcels jutalmakra.",
 	"docs.guide.event-witchcipher.parcels": "Nyisd ki a Witch's Parcels csomagokat a Witchnél (CSOMAGOK), vagy tedd félre őket a receptjeihez. A receptjei egész évben elérhetők.",
 	"docs.guide.event-witchcipher.recipes": "A Witch receptjei",

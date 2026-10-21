@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Każda mieszanka daje jedną wskazówkę: ile jej składników znajduje się na właściwych pozycjach. Składniki mogą się powtarzać, co daje 1024 możliwe receptury. Tablica pokazuje mieszanki ze Świata dla bieżącej receptury oraz liczbę receptur, które wciąż pasują do wszystkich wskazówek. Gdy ktoś rozszyfruje recepturę, Witch ją zapomina i zaczyna nową z pustą tablicą. Rozszyfrowana receptura i imię postaci, która ją odkryła, pozostają widoczne nad tablicą.",
 	"docs.guide.event-witchcipher.payout": "Nagrody Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "Mieszanka wykluczona przez wskazówki lub już obecna na tablicy",
-	"docs.guide.event-witchcipher.pay_crack": "Pierwsze rozszyfrowanie receptury na twoim koncie tego dnia UTC (1 paczka + 4 bonusowe)",
+	"docs.guide.event-witchcipher.pay_crack": "Pierwsze rozszyfrowanie receptury na twoim koncie tego dnia UTC",
 	"docs.guide.event-witchcipher.pay_limit": "5 mieszanek na konto dziennie według UTC, wspólnych dla wszystkich postaci, w Świecie, w którym uwarzysz pierwszą mieszankę. Brak dziennego limitu Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Otwieraj Witch's Parcels u Witch (PACZKI) albo zachowaj je do jej receptur. Jej receptury są dostępne przez cały rok.",
 	"docs.guide.event-witchcipher.recipes": "Receptury Witch",

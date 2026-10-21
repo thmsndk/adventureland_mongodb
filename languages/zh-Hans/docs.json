@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "每次调制都会给出一条线索：有多少种材料处于正确位置。材料可以重复，因此共有1,024种可能的配方。线索板显示整个世界针对当前配方的调制记录，以及还有多少种配方符合所有线索。每当有人破解配方，Witch 就会忘记它，并用清空的线索板开始一个新配方。已破解的配方和破解者会继续显示在线索板上方。",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcel 奖励",
 	"docs.guide.event-witchcipher.pay_other": "已被线索排除或线索板上已有的组合",
-	"docs.guide.event-witchcipher.pay_crack": "账号当天（UTC）首次破解配方（1份包裹 + 4份额外奖励）",
+	"docs.guide.event-witchcipher.pay_crack": "账号当天（UTC）首次破解配方",
 	"docs.guide.event-witchcipher.pay_limit": "每个账号每天（UTC）最多调制5次，所有角色共享次数，且只能在首次调制的世界进行。每天获得 Witch's Parcels 没有数量限制。",
 	"docs.guide.event-witchcipher.parcels": "在 Witch 那里打开 Witch's Parcels（包裹），或者留着制作她的配方物品。她的配方全年可用。",
 	"docs.guide.event-witchcipher.recipes": "Witch 的配方",

@@ -204,8 +204,8 @@ var events={
 		"slots":5,
 		"mixes":5,
 		"board":30,
-		// A new mix that fits every clue pays; the crack bonus comes once per account a day
-		"payout":{"fits":1,"crack":4},
+		// A new mix that fits every clue pays 1; the account's first crack of the UTC day pays 50 in all
+		"payout":{"fits":1,"crack":50},
 		"type":"daily",
 	},
 	"horseman":{

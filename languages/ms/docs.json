@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Setiap bancuhan memberikan satu petunjuk: berapa banyak bahan berada pada kedudukan yang betul. Bahan boleh berulang, menghasilkan 1,024 resipi yang mungkin. Papan menunjukkan bancuhan dalam alam bagi resipi semasa dan jumlah resipi yang masih sepadan dengan semua petunjuk. Apabila seseorang memecahkan rahsia resipi, Witch melupakannya dan memulakan resipi baharu dengan papan kosong. Resipi yang telah dipecahkan dan nama orang yang memecahkannya kekal dipaparkan di atas papan.",
 	"docs.guide.event-witchcipher.payout": "Ganjaran Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "Bancuhan yang tidak sepadan dengan petunjuk atau sudah ada pada papan",
-	"docs.guide.event-witchcipher.pay_crack": "Kali pertama akaun anda memecahkan rahsia resipi pada hari UTC tersebut (1 Parcel + 4 bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "Kali pertama akaun anda memecahkan rahsia resipi pada hari UTC tersebut",
 	"docs.guide.event-witchcipher.pay_limit": "5 bancuhan bagi setiap akaun sehari mengikut UTC, dikongsi oleh semua watak, dalam alam tempat bancuhan pertama anda dibuat. Tiada had Witch's Parcels harian.",
 	"docs.guide.event-witchcipher.parcels": "Buka Witch's Parcels di Witch (PARCELS), atau simpan untuk resipinya. Resipinya tersedia sepanjang tahun.",
 	"docs.guide.event-witchcipher.recipes": "Resipi Witch",

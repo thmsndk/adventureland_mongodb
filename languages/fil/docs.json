@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Bawat timpla ay nagbibigay ng isang clue: kung ilan sa mga sangkap nito ang nasa tamang posisyon. Maaaring maulit ang mga sangkap, kaya may 1,024 na posibleng recipe. Ipinapakita ng board ang mga timpla sa Mundo para sa kasalukuyang recipe at kung ilang recipe pa ang tumutugma sa lahat ng clue. Kapag may nakalutas ng recipe, nakakalimutan ito ng Witch at nagsisimula ng bago na may malinis na board. Nananatiling nakikita sa itaas ng board ang nalutas na recipe at kung sino ang nakalutas nito.",
 	"docs.guide.event-witchcipher.payout": "Mga Gantimpalang Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "Timplang hindi tumutugma sa mga clue o nasa board na",
-	"docs.guide.event-witchcipher.pay_crack": "Unang paglutas ng recipe ng account mo sa araw na iyon sa UTC (1 Parcel + 4 bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "Unang paglutas ng recipe ng account mo sa araw na iyon sa UTC",
 	"docs.guide.event-witchcipher.pay_limit": "5 timpla bawat account kada araw sa UTC, pinagsasaluhan ng lahat ng karakter, sa Mundo kung saan ginawa ang unang timpla mo. Walang pang-araw-araw na limitasyon sa Witch's Parcels.",
 	"docs.guide.event-witchcipher.parcels": "Buksan ang Witch's Parcels sa Witch (MGA PARCEL), o itabi ang mga ito para sa kaniyang mga recipe. Available ang kaniyang mga recipe buong taon.",
 	"docs.guide.event-witchcipher.recipes": "Mga Recipe ng Witch",

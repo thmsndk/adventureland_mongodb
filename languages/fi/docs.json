@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Jokainen sekoitus antaa yhden vihjeen: kuinka monta sen ainesta on oikeassa kohdassa. Ainekset voivat toistua, joten mahdollisia reseptejä on 1 024. Taulu näyttää maailman nykyisen reseptin sekoitukset ja sen, kuinka moni resepti sopii edelleen kaikkiin vihjeisiin. Kun joku ratkaisee reseptin, Witch unohtaa sen ja aloittaa uuden tyhjällä taululla. Ratkaistu resepti ja sen ratkaisija näkyvät edelleen taulun yläpuolella.",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcel -palkinnot",
 	"docs.guide.event-witchcipher.pay_other": "Sekoitus, jonka vihjeet sulkevat pois tai joka on jo taululla",
-	"docs.guide.event-witchcipher.pay_crack": "Tilisi ensimmäinen reseptin ratkaisu UTC-vuorokauden aikana (1 paketti + 4 bonuksena)",
+	"docs.guide.event-witchcipher.pay_crack": "Tilisi ensimmäinen reseptin ratkaisu UTC-vuorokauden aikana",
 	"docs.guide.event-witchcipher.pay_limit": "5 sekoitusta tiliä ja UTC-vuorokautta kohden kaikkien hahmojen kesken, ensimmäisen sekoituksesi maailmassa. Witch's Parcels -palkinnoille ei ole päivittäistä rajaa.",
 	"docs.guide.event-witchcipher.parcels": "Avaa Witch's Parcels Witchin luona (PAKETIT) tai säästä ne hänen resepteihinsä. Hänen reseptinsä ovat saatavilla ympäri vuoden.",
 	"docs.guide.event-witchcipher.recipes": "Witchin reseptit",

@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "การผสมแต่ละครั้งให้เบาะแสหนึ่งค่า คือจำนวนวัตถุดิบที่อยู่ถูกตำแหน่ง วัตถุดิบซ้ำกันได้ จึงมีสูตรที่เป็นไปได้ 1,024 สูตร กระดานจะแสดงการผสมทั้งหมดของโลกสำหรับสูตรปัจจุบัน และจำนวนสูตรที่ยังตรงกับเบาะแสทั้งหมด เมื่อมีคนไขสูตรสำเร็จ Witch จะลืมสูตรนั้นและเริ่มสูตรใหม่พร้อมกระดานว่าง สูตรที่ไขสำเร็จและชื่อผู้ที่ไขได้จะยังแสดงอยู่เหนือกระดาน",
 	"docs.guide.event-witchcipher.payout": "รางวัล Witch's Parcel",
 	"docs.guide.event-witchcipher.pay_other": "การผสมที่เบาะแสตัดออกไปแล้วหรือมีอยู่บนกระดานแล้ว",
-	"docs.guide.event-witchcipher.pay_crack": "ไขสูตรสำเร็จครั้งแรกของบัญชีคุณในวันนั้นตาม UTC (1 Parcel + โบนัส 4)",
+	"docs.guide.event-witchcipher.pay_crack": "ไขสูตรสำเร็จครั้งแรกของบัญชีคุณในวันนั้นตาม UTC",
 	"docs.guide.event-witchcipher.pay_limit": "ผสมได้ 5 ครั้งต่อบัญชีต่อวันตาม UTC โดยตัวละครทุกตัวใช้สิทธิ์ร่วมกันบนโลกที่คุณผสมครั้งแรก ไม่มีขีดจำกัด Witch's Parcels ต่อวัน",
 	"docs.guide.event-witchcipher.parcels": "เปิด Witch's Parcels กับ Witch (พัสดุ) หรือเก็บไว้ใช้กับสูตรของเธอ สูตรของเธอใช้ได้ตลอดทั้งปี",
 	"docs.guide.event-witchcipher.recipes": "สูตรของ Witch",

@@ -2760,7 +2760,7 @@
 	"docs.guide.event-witchcipher.clues": "Her karışım bir ipucu verir: Malzemelerinden kaçının doğru konumda olduğu. Malzemeler tekrarlanabilir; bu nedenle 1.024 olası tarif vardır. Tahta, diyarın mevcut tarif için hazırladığı karışımları ve tüm ipuçlarıyla hâlâ eşleşen tarif sayısını gösterir. Biri tarifin şifresini çözdüğünde Witch tarifi unutur ve boş bir tahtayla yeni bir tarife başlar. Çözülen tarif ve şifreyi kimin çözdüğü tahtanın üstünde gösterilmeye devam eder.",
 	"docs.guide.event-witchcipher.payout": "Witch's Parcel ödülleri",
 	"docs.guide.event-witchcipher.pay_other": "İpuçlarına uymayan veya zaten tahtada bulunan bir karışım",
-	"docs.guide.event-witchcipher.pay_crack": "Hesabının o UTC gününde ilk kez tarifin şifresini çözmesi (1 Witch's Parcel + 4 bonus)",
+	"docs.guide.event-witchcipher.pay_crack": "Hesabının o UTC gününde ilk kez tarifin şifresini çözmesi",
 	"docs.guide.event-witchcipher.pay_limit": "Hesap başına UTC gününde, tüm karakterler arasında paylaşılan 5 karışım hakkı. Yalnızca ilk karışımını hazırladığın diyarda kullanılabilir. Günlük Witch's Parcel sınırı yoktur.",
 	"docs.guide.event-witchcipher.parcels": "Witch's Parcels'ı Witch'in yanında (PAKETLER) açabilir veya tarifleri için saklayabilirsin. Tarifleri yıl boyunca kullanılabilir.",
 	"docs.guide.event-witchcipher.recipes": "Witch'in tarifleri",

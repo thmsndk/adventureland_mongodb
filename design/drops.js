@@ -1217,16 +1217,16 @@ var drops = {
 		[12, "cscroll1"],
 		// The Draught is a strong two-hour elixir now: fewer of them, more potions
 		[8, "cipherdraught"],
-		[12, "hpot1", 10],
-		[11.75, "mpot1", 10],
+		[15.8, "hpot1", 10],
+		[15.56, "mpot1", 10],
 		[9, "gemfragment", 3],
 		[8, "goldnugget"],
 		[7, "funtoken", 4],
-		[6, "offeringp"],
-		[1.5, "scroll2"],
-		[0.25, "offering"],
-		[0.15, "cscroll2"],
-		[0.05, "platinumnugget"],
+		// A first crack pays 50 Parcels a day, so Parcels hold no Primordial Essence or Primling, and the rare
+		// scrolls and Platinum Nuggets come about as often a day as before that prize
+		[0.3, "scroll2"],
+		[0.03, "cscroll2"],
+		[0.01, "platinumnugget"],
 		[0.05, "crookedkey"],
 		[0.05, "patchbuckler"],
 		[0.05, "blackcatbell"],
