@@ -86,8 +86,36 @@ function schedule_icon(event) {
 	return sprite(def.sprite || event, { overflow: true });
 }
 
-function events_button(label, action) {
-	return "<div class='gamebutton events-button' onclick='" + action + "'>" + label + "</div>";
+function events_button(label, action, style) {
+	return "<div class='gamebutton events-button" + (style ? " " + style : "") + "' onclick='" + action + "'>" + label + "</div>";
+}
+
+// Time left as m:ss, or h:mm:ss from an hour up
+function events_clock(ms) {
+	var s = Math.max(0, Math.ceil(ms / 1000)),
+		h = Math.floor(s / 3600),
+		m = Math.floor((s % 3600) / 60);
+	return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(s % 60).padStart(2, "0");
+}
+
+// A countdown that ticks every second while EVENTS is open; id is a phrase with {time} (and {name})
+function events_left(end, id, name) {
+	id = id || "interface.events.time_left";
+	var text = html_escape(phrase(id, { time: events_clock(end - schedule_now()), name: name || "" }));
+	// Past its end (a boss lingering while it is still being hit) it shows 0:00 and stops ticking
+	if (end <= schedule_now()) return text;
+	return "<span class='events-left' data-end='" + end + "' data-phrase='" + id + "' data-name='" + html_escape(name || "") + "'>" + text + "</span>";
+}
+
+// Ticks the countdowns; when one runs out, the window redraws for what comes next
+function events_left_tick() {
+	var ended = false;
+	$("#events-window .events-left").each(function () {
+		var left = +$(this).attr("data-end") - schedule_now();
+		if (left <= 0) ended = true;
+		$(this).text(phrase($(this).attr("data-phrase"), { time: events_clock(left), name: $(this).attr("data-name") }));
+	});
+	if (ended) events_window_refresh();
 }
 
 function events_join_action(event) {
@@ -99,9 +127,9 @@ function events_joinable(event) {
 	return !!(S && S[event] && G.events[event] && G.events[event].join && (S[event].live !== false));
 }
 
-// A live event's end and the time left, e.g. "Live until 01:49 · in 27m"
+// A live event's end and the time left, e.g. "Live until 01:49 · 27:41 left"
 function events_live_left(end) {
-	return phrase.html("interface.events.live_until", { time: schedule_time_text(end) }) + " · " + html_escape(schedule_countdown(end - schedule_now()));
+	return phrase.html("interface.events.live_until", { time: schedule_time_text(end) }) + " · " + events_left(end);
 }
 
 // Events nobody joins: a MOVE button to where they happen
@@ -109,7 +137,7 @@ var events_move_targets = { witchcipher: ["npc", "witch"], trickortreat: ["map",
 function events_move_button(event) {
 	var target = events_move_targets[event];
 	if (!target || !character) return "";
-	return events_button(phrase.html("docs.guide.basics.move"), "pcs(event); smart_smart_move(\"" + target[0] + "\",\"" + target[1] + "\")");
+	return events_button(phrase.html("docs.guide.basics.move"), "pcs(event); smart_smart_move(\"" + target[0] + "\",\"" + target[1] + "\")", "events-move");
 }
 
 function events_guide_action(event) {
@@ -163,6 +191,18 @@ function schedule_end_text(ms, weekday) {
 	return schedule_format(ms, Object.assign(weekday ? { weekday: "short" } : {}, { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hour12: false }));
 }
 
+// Graveyard Rising while it runs: the next wave, then the Gargoyle's latest waking, then its time left
+function events_repeat_live(event) {
+	var state = S[event],
+		rules = G.events[event],
+		wave = phrase.html("interface.events.graveyard_live", { wave: state.wave, waves: state.waves });
+	var gargoyle = phrase.definition("monster", "gargoyle", "name", G.monsters.gargoyle.name);
+	if (state.gargoyle) return html_escape(gargoyle) + " · " + events_left(state.end);
+	if (state.wave < state.waves) return wave + " · " + events_left(state.start + rules.waves[state.wave][0] * 1000, "interface.events.next_wave");
+	// It wakes at the latest a minute before the round's time is up, or sooner once the last wave falls
+	return wave + " · " + events_left(state.start + (rules.duration - 60) * 1000, "interface.events.monster_in", gargoyle);
+}
+
 // Each running season and when it ends. A season with an end time says so in its accent color.
 function events_seasons_html() {
 	var html = "",
@@ -192,9 +232,7 @@ function events_seasons_html() {
 	// Graveyard Rising: one line with its next start and cadence.
 	((S && S.schedule && S.schedule.repeats) || []).forEach(function (repeat) {
 		var live = S[repeat.event] && S[repeat.event].live;
-		var meta = live
-			? phrase.html("interface.events.graveyard_live", { wave: S[repeat.event].wave, waves: S[repeat.event].waves })
-			: phrase.html("interface.events.every_hours", { hours: Math.round(repeat.every / 3600000), left: schedule_countdown(repeat.at - now) });
+		var meta = live ? events_repeat_live(repeat.event) : phrase.html("interface.events.every_hours", { hours: Math.round(repeat.every / 3600000), left: schedule_countdown(repeat.at - now) });
 		html += events_row({
 			time: schedule_time_text(repeat.at),
 			tag: live ? phrase.html("interface.events.live") : "",
@@ -202,7 +240,7 @@ function events_seasons_html() {
 			name: html_escape(schedule_event_name(repeat.event)),
 			meta: meta,
 			meta_color: live ? "#85C76B" : "",
-			buttons: (events_joinable(repeat.event) ? events_button(phrase.html("interface.events.join"), events_join_action(repeat.event)) : "") + events_button(phrase.html("interface.item.info"), events_guide_action(repeat.event)),
+			buttons: (events_joinable(repeat.event) ? events_button(phrase.html("interface.events.join"), events_join_action(repeat.event), "events-join") : "") + events_button(phrase.html("interface.item.info"), events_guide_action(repeat.event)),
 		});
 	});
 	// Seasonal bosses with a published respawn.
@@ -237,7 +275,10 @@ function events_today_html() {
 		var left = day.mixes_left === undefined ? G.events.witchcipher.mixes : day.mixes_left;
 		if (!left) meta = phrase.html("interface.events.cipher_done", { count: day.parcels || 0 });
 		else meta = phrase.html("interface.events.cipher_ready", { count: left });
-		if (live) ((tag = phrase.html("interface.events.live")), (meta += " · " + events_live_left(S.witchcipher.end)));
+		if (live) {
+			tag = phrase.html("interface.events.live");
+			meta += " · " + (now < S.witchcipher.gather_end ? events_left(S.witchcipher.gather_end, "interface.witch.gathering") : events_left(S.witchcipher.end, "interface.witch.brewing"));
+		}
 		html += events_row({
 			time: live ? schedule_time_text(S.witchcipher.start) : next ? schedule_time_text(next.at) : "",
 			tag: tag,
@@ -289,7 +330,7 @@ function events_occurrence_html(occurrence) {
 		meta_color = "#85C76B";
 		var end = (state && state.end && new Date(state.end).getTime()) || (occurrence.event == "witchcipher" && S.witchcipher && S.witchcipher.end);
 		meta = end ? events_live_left(end) : phrase.html("interface.events.live_now");
-		if (events_joinable(occurrence.event)) buttons += events_button(phrase.html("interface.events.join"), events_join_action(occurrence.event));
+		if (events_joinable(occurrence.event)) buttons += events_button(phrase.html("interface.events.join"), events_join_action(occurrence.event), "events-join");
 		else buttons += events_move_button(occurrence.event);
 	} else if (occurrence.status == "done") ((meta = phrase.html("interface.events.finished")), (meta_color = "#9B9B9B"));
 	else if (occurrence.status == "missed") ((meta = phrase.html("interface.events.missed")), (meta_color = "#9B9B9B"));
@@ -376,7 +417,7 @@ function render_events_window() {
 	var html = events_window_html();
 	if ($("#events-window").length) events_window_replace(html);
 	else show_modal(html, { wrap: false, url: "/docs/guide/events-and-home" });
-	// Countdowns tick while the window stays open
+	// Countdowns tick every second while the window stays open; the rest redraws every 20 seconds
 	if (!events_window_timer)
 		events_window_timer = setInterval(function () {
 			if (!$("#events-window").length) {
@@ -384,9 +425,11 @@ function render_events_window() {
 				events_window_timer = null;
 				return;
 			}
-			events_window_refresh();
-		}, 20000);
+			if (++events_window_ticks % 20) events_left_tick();
+			else events_window_refresh();
+		}, 1000);
 }
+var events_window_ticks = 0;
 var events_window_timer = null;
 
 function events_window_refresh() {

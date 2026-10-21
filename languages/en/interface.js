@@ -2067,6 +2067,12 @@ module.exports = {
 	"interface.events.doors_left": "{count} of {total} doors left today · {stamps} stamps",
 	// Events window: a running event and the time it ends, like Live until 20:09.
 	"interface.events.live_until": "Live until {time}",
+	// Events window, after a live event's end time: the time left, counting down every second as m:ss (h:mm:ss from an hour). Short.
+	"interface.events.time_left": "{time} left",
+	// Events window, Graveyard Rising while it runs, after "Wave 1 of 3 · ": the next wave rises in {time} (m:ss, counting down). Lowercase, like "next in".
+	"interface.events.next_wave": "next wave in {time}",
+	// Events window, Graveyard Rising after its last wave: {name} (the Gargoyle) wakes in {time} (m:ss, counting down) at the latest.
+	"interface.events.monster_in": "{name} in {time}",
 	// Events window: a running event without a known end time.
 	"interface.events.live_now": "Live now",
 	// Events window: this scheduled event already took place.
