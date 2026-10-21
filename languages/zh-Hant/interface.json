@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "請先離開銀行。",
 	"interface.exchange_shrine.open": "開啟",
 	"interface.events.cipher_ready.one": "今天剩餘{count}次調製",
-	"interface.witch.fits": "符合所有提示。可獲得1個 Witch's Parcel。",
-	"interface.witch.fits_not": "已被提示排除。不會獲得包裹。",
+	"interface.witch.fits": "符合提示板上的所有提示。",
+	"interface.witch.fits_not": "已被提示板上的提示排除。",
 	"interface.witch.fits_tried": "已在提示板上。不會獲得包裹。",
 	"interface.witch.parcels_none": "沒有包裹"
 }

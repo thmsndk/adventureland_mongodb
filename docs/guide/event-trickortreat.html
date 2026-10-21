@@ -15,6 +15,20 @@
 <div class="title">CODE</div>
 <p>{{ phrase("docs.guide.event-trickortreat.code") }}</p>
 <!-- prettier-ignore -->
+<div class="code" id="trickortreat-data">// What the example reads. Each door is [map, x, y]:
+G.events.trickortreat.doors[0]; // ["halloween", 331, -210]
+
+// character.trickortreat during Halloween
+{
+	doors: [0, 3],     // Doors this character knocked today (UTC), as indexes into the doors list
+	doors_left: 5,     // Doors it can still knock today; an account knocks 14 times a day at most
+	stamps: 12,        // Your account's stamps this season, one per knock
+}
+
+// await knock(i) resolves with the door's answer
+{ success: true, door: 1, stamps: 13, trick: "ghost" } // A trick: "spooked" or "ghost"
+{ success: true, door: 4, stamps: 20, treat: { name: "candy1", q: 3 }, parcel: true } // A treat; every 10th stamp adds a Witch's Parcel</div>
+<!-- prettier-ignore -->
 <div class="code" id="trickortreat-code">async function trick_or_treat() {
     var doors = G.events.trickortreat.doors;
     for (var i = 0; i &lt; doors.length; i++) {

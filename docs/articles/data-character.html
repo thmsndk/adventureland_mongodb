@@ -129,8 +129,21 @@ show_json(character.s);</div>
 <p>{{ phrase_html("docs.articles.data-character.encouragement-reports-your-encouragement-totals-eligibility-and-linked") }}</p>
 
 <p>{{ phrase_html("docs.articles.data-character.witchcipher") }}</p>
-<div class="code">show_json(character.witchcipher); // { mixes, mixes_left, parcels } while a round runs
-show_json(character.trickortreat); // { doors, doors_left, stamps } during Halloween</div>
+<!-- prettier-ignore -->
+<div class="code">show_json(character.witchcipher); // While a Witch's Cipher round runs
+{
+	day: "2026-10-21", // The UTC day these count, after your account's first mix
+	mixes: 2,          // Your account's mixes today, shared by its characters
+	mixes_left: 3,     // Out of 5 a day; 0 when your account brewed on another realm today (server then names it, like "EUI")
+	parcels: 52,       // Witch's Parcels your account earned from the Cipher today
+}
+
+show_json(character.trickortreat); // During Halloween
+{
+	doors: [0, 3],     // Doors this character knocked today (UTC): indexes into G.events.trickortreat.doors, each [map, x, y]
+	doors_left: 5,     // Doors this character can still knock today; an account knocks 14 times a day at most
+	stamps: 12,        // Your account's stamps this season, one per knock
+}</div>
 
 <p>{{ phrase_html("docs.articles.data-character.movement") }}</p>
 

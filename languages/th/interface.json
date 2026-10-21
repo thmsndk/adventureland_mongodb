@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "ออกจากธนาคารก่อน",
 	"interface.exchange_shrine.open": "เปิด",
 	"interface.events.cipher_ready.one": "วันนี้เหลือให้ผสมอีก {count} ครั้ง",
-	"interface.witch.fits": "ตรงกับทุกเบาะแส ได้รับ 1 Witch's Parcel",
-	"interface.witch.fits_not": "เบาะแสตัดการผสมนี้ออก ไม่ได้รับ Parcel",
+	"interface.witch.fits": "ตรงกับทุกเบาะแสบนกระดาน",
+	"interface.witch.fits_not": "เบาะแสบนกระดานตัดการผสมนี้ออก",
 	"interface.witch.fits_tried": "มีการผสมนี้บนกระดานแล้ว ไม่ได้รับ Parcel",
 	"interface.witch.parcels_none": "ไม่ได้รับ Parcel"
 }

@@ -1084,8 +1084,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Quittez d'abord la banque.",
 	"interface.exchange_shrine.open": "OUVRIR",
 	"interface.events.cipher_ready.one": "{count} mélange restant aujourd'hui",
-	"interface.witch.fits": "Compatible avec tous les indices. Rapporte 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Exclu par les indices. Aucun colis.",
+	"interface.witch.fits": "Compatible avec tous les indices du tableau.",
+	"interface.witch.fits_not": "Exclu par les indices du tableau.",
 	"interface.witch.fits_tried": "Déjà sur le tableau. Aucun colis.",
 	"interface.witch.parcels_none": "Aucun colis",
 	"interface.events.cipher_ready.many": "{count} mélanges restants aujourd'hui"

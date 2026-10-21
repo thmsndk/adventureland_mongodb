@@ -1090,8 +1090,8 @@
 	"interface.events.cipher_ready.one": "{count} amestec rămas azi",
 	"interface.events.cipher_ready.few": "{count} amestecuri rămase azi",
 	"interface.events.cipher_ready.many": "{count} de amestecuri rămase azi",
-	"interface.witch.fits": "Respectă toate indiciile. Câștigi 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Exclus de indicii. Niciun Witch's Parcel.",
+	"interface.witch.fits": "Respectă toate indiciile de pe panou.",
+	"interface.witch.fits_not": "Exclus de indiciile de pe panou.",
 	"interface.witch.fits_tried": "Deja pe panou. Niciun Witch's Parcel.",
 	"interface.witch.parcels_none": "Niciun Witch's Parcel"
 }

@@ -25,6 +25,36 @@
 <div class="title">CODE</div>
 <p>{{ phrase("docs.guide.event-witchcipher.code") }}</p>
 <!-- prettier-ignore -->
+<div class="code" id="witchcipher-data">// What the example reads: server.status.witchcipher while a round runs
+{
+	live: true,
+	phase: "brewing",            // "gathering" for the first 20 minutes, while monsters drop ingredients; then "brewing"
+	id: "USII-2026-10-21-0600-witchcipher",
+	start: 1792994400000,        // Unix milliseconds
+	gather_end: 1792995600000,   // Monsters stop dropping ingredients
+	end: 1792996080000,          // The cauldron closes
+	board: [                     // The newest 30 mixes for this recipe, oldest first
+		{ mix: ["verdantspore", "verdantspore", "frostscale", "frostscale", "verdantspore"], right: 2 },
+		{ mix: ["frostscale", "embercoal", "embercoal", "gloomfeather", "gloomfeather"], right: 1 },
+		{ mix: ["gloomfeather", "frostscale", "verdantspore", "embercoal", "verdantspore"], right: 3 },
+	],
+	mixes: 3,                    // Every mix brewed for this recipe, including ones the board no longer shows
+	possible: 12,                // Recipes that still match every clue
+	fit: "000000000000000002800000...", // Which 12: one bit per recipe, 256 hex digits (fits() reads it)
+	cracks: 1,                   // Recipes cracked this round
+	cracked: { by: "Wizard", recipe: ["frostscale", "frostscale", "embercoal", "embercoal", "frostscale"] }, // The last one, shown above the board
+}
+
+// A clue counts the ingredients in the right slot. Here the secret is
+// ["gloomfeather", "frostscale", "embercoal", "frostscale", "verdantspore"], so the third mix,
+// with slots 1, 2 and 5 right, shows right: 3.
+
+// character.witchcipher: your account's day, shared by its characters (await witch_cipher_info() works anywhere)
+{ mixes: 2, mixes_left: 3, parcels: 52 }
+
+// await brew(mix) resolves with the clue and your reward
+{ success: true, mix: ["gloomfeather", "embercoal", "verdantspore", "frostscale", "verdantspore"], right: 3, fits: true, cracked: false, parcels: 3, mixes_left: 2 }</div>
+<!-- prettier-ignore -->
 <div class="code" id="witchcipher-code">var NAMES = ["verdantspore", "frostscale", "embercoal", "gloomfeather"];
 
 // Whether recipe number n still matches every clue on the realm's board.
@@ -95,7 +125,7 @@ witch_cipher_step().catch(show_json);</div>
 		}).join(""));
 		var pay = rules.payout;
 		$(".witch-payout").html([
-			[pay.fits, "{{ phrase('docs.guide.event-witchcipher.pay_fits') }}"],
+			[pay.right, "{{ phrase('docs.guide.event-witchcipher.pay_right') }}"],
 			[pay.crack, "{{ phrase('docs.guide.event-witchcipher.pay_crack') }}"],
 			[0, "{{ phrase('docs.guide.event-witchcipher.pay_other') }}"],
 		].map(function (row) { return "<div class='witch-row'>" + (row[0] ? icon("witchparcel", row[0]) : item_container({ shade: "witchparcel", s_op: 0.36, draggable: false })) + "<span class='witch-text'>" + row[1] + "</span></div>"; }).join(""));

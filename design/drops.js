@@ -1212,30 +1212,32 @@ var drops = {
 	],
 	// An opened Witch's Parcel (exchanged at the Witch). Weights add up to 100.
 	witchparcel: [
-		[12, "cscroll0", 4],
-		[12, "scroll1", 2],
-		[12, "cscroll1"],
-		// The Draught is a strong two-hour elixir now: fewer of them, more potions
-		[8, "cipherdraught"],
-		[15.8, "hpot1", 10],
-		[15.56, "mpot1", 10],
-		[9, "gemfragment", 3],
-		[8, "goldnugget"],
-		[7, "funtoken", 4],
-		// A first crack pays 50 Parcels a day, so Parcels hold no Primordial Essence or Primling, and the rare
-		// scrolls and Platinum Nuggets come about as often a day as before that prize
-		[0.3, "scroll2"],
-		[0.03, "cscroll2"],
+		// Parcels come about six times as often as when the Cipher paid 1 per fitting mix and 5 for a crack
+		// (about 34 a day for an active account, agentic payout_model.py), so every valuable row holds about a
+		// sixth of its old rate: each valuable item's daily supply from Parcels stays where it was. Potions and
+		// plain scrolls fill the rest. Parcels hold no Primordial Essence or Primling.
+		[28, "hpot1", 10],
+		[28, "mpot1", 10],
+		[20, "cscroll0", 4],
+		[14, "scroll0", 5],
+		[2, "scroll1", 2],
+		[2, "cscroll1"],
+		[1.4, "cipherdraught"],
+		[1.6, "gemfragment", 3],
+		[1.4, "goldnugget"],
+		[1.2, "funtoken", 4],
+		[0.25, "scroll2"],
+		[0.025, "cscroll2"],
 		[0.01, "platinumnugget"],
-		[0.05, "crookedkey"],
-		[0.05, "patchbuckler"],
-		[0.05, "blackcatbell"],
-		[0.05, "nightmarketsash"],
-		[0.02, "hexweavegloves"],
-		[0.02, "candleboots"],
-		[0.02, "witchlightmantle"],
-		[0.02, "laughingbook"],
-		[0.02, "cxjar", 1, "sinisterlaugh"],
+		[0.01, "crookedkey"],
+		[0.01, "patchbuckler"],
+		[0.01, "blackcatbell"],
+		[0.01, "nightmarketsash"],
+		[0.004, "hexweavegloves"],
+		[0.004, "candleboots"],
+		[0.004, "witchlightmantle"],
+		[0.004, "laughingbook"],
+		[0.004, "cxjar", 1, "sinisterlaugh"],
 	],
 	candy0: [
 		[0.008, "spookyamulet"],

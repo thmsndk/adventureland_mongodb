@@ -1096,8 +1096,8 @@
 	"interface.events.cipher_ready.few": "المزائج المتبقية اليوم: {count}",
 	"interface.events.cipher_ready.many": "المزائج المتبقية اليوم: {count}",
 	"interface.events.cipher_ready.zero": "المزائج المتبقية اليوم: {count}",
-	"interface.witch.fits": "يطابق جميع الأدلة. يمنح 1 Witch's Parcel.",
-	"interface.witch.fits_not": "تستبعده الأدلة. لا يمنح أي طرد.",
+	"interface.witch.fits": "يطابق جميع الأدلة على اللوحة.",
+	"interface.witch.fits_not": "تستبعده الأدلة على اللوحة.",
 	"interface.witch.fits_tried": "موجود بالفعل على اللوحة. لا يمنح أي طرد.",
 	"interface.witch.parcels_none": "لا توجد طرود"
 }

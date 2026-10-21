@@ -1088,8 +1088,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Prima esci dalla banca.",
 	"interface.exchange_shrine.open": "APRI",
 	"interface.events.cipher_ready.one": "{count} combinazione rimasta oggi",
-	"interface.witch.fits": "Compatibile con tutti gli indizi. Ottieni 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Esclusa dagli indizi. Nessun Parcel.",
+	"interface.witch.fits": "Compatibile con tutti gli indizi della bacheca.",
+	"interface.witch.fits_not": "Esclusa dagli indizi della bacheca.",
 	"interface.witch.fits_tried": "Già sulla bacheca. Nessun Parcel.",
 	"interface.witch.parcels_none": "Nessun Parcel",
 	"interface.events.cipher_ready.many": "{count} combinazioni rimaste oggi"

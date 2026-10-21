@@ -1081,8 +1081,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Verlasse zuerst die Bank.",
 	"interface.exchange_shrine.open": "ÖFFNEN",
 	"interface.events.cipher_ready.one": "Heute noch {count} Mischung übrig",
-	"interface.witch.fits": "Passt zu allen Hinweisen. Bringt 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Durch die Hinweise ausgeschlossen. Kein Parcel.",
+	"interface.witch.fits": "Passt zu allen Hinweisen auf der Tafel.",
+	"interface.witch.fits_not": "Durch die Hinweise auf der Tafel ausgeschlossen.",
 	"interface.witch.fits_tried": "Bereits auf der Tafel. Kein Parcel.",
 	"interface.witch.parcels_none": "Kein Parcel"
 }

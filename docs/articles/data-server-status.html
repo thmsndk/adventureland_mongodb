@@ -84,16 +84,41 @@ server.status.abtesting.<span data-status-field="B">B</span></div>
 <p>{{ phrase_html("docs.articles.data-server-status.schedule-lineup") }}</p>
 
 <p>{{ phrase_html("docs.articles.data-server-status.witchcipher") }}</p>
+<!-- prettier-ignore -->
 <div class="code">show_json(server.status.witchcipher);
-// live, phase: "gathering" or "brewing"; start, gather_end, end (Unix milliseconds)
-// board: the newest 30 mixes for this recipe, each { mix, right }; mixes: all mixes so far
-// possible: how many recipes still match every clue; fit: which ones (the guide's CODE reads it)
-// cracks: recipes cracked this round; cracked: { by, recipe } for the last one</div>
+{
+	live: true,
+	phase: "brewing",            // "gathering" for the first 20 minutes, while monsters drop ingredients; then "brewing"
+	id: "USII-2026-10-21-0600-witchcipher",
+	start: 1792994400000,        // Unix milliseconds
+	gather_end: 1792995600000,   // Monsters stop dropping ingredients
+	end: 1792996080000,          // The cauldron closes
+	board: [                     // The newest 30 mixes for this recipe, oldest first
+		{ mix: ["verdantspore", "verdantspore", "frostscale", "frostscale", "verdantspore"], right: 2 },
+		{ mix: ["frostscale", "embercoal", "embercoal", "gloomfeather", "gloomfeather"], right: 1 },
+		{ mix: ["gloomfeather", "frostscale", "verdantspore", "embercoal", "verdantspore"], right: 3 },
+	],
+	mixes: 3,                    // Every mix brewed for this recipe, including ones the board no longer shows
+	possible: 12,                // Recipes that still match every clue
+	fit: "000000000000000002800000...", // Which 12: one bit per recipe, 256 hex digits (fits() reads it)
+	cracks: 1,                   // Recipes cracked this round
+	cracked: { by: "Wizard", recipe: ["frostscale", "frostscale", "embercoal", "embercoal", "frostscale"] }, // The last one, shown above the board
+}</div>
 
 <p>{{ phrase_html("docs.articles.data-server-status.graveyard") }}</p>
+<!-- prettier-ignore -->
 <div class="code">show_json(server.status.graveyard);
-// live, map, x, y, start, wave, waves, left
-// gargoyle: true once it wakes, with hp, max_hp, target and end</div>
+{
+	live: true,
+	map: "spookytown", x: 255, y: -1545, // The Gargoyle's monument; the waves rise from the graves around it
+	start: 1792994400000,                // Unix milliseconds
+	wave: 2, waves: 3,                   // Waves out so far, of 3 (at 0, 3 and 6 minutes)
+	left: 7,                             // Wave monsters still standing
+	gargoyle: true,                      // Once the Gargoyle wakes, also:
+	hp: 4200000, max_hp: 6000000,
+	target: "Wizard",                    // Who it is attacking
+	end: 1792996200000,                  // It leaves after this, once nobody has hit it for 20 seconds
+}</div>
 
 <p>{{ phrase_html("docs.articles.data-server-status.event-ends") }}</p>
 <div class="code">show_json(server.status.event_ends); // { halloween: 1793664000000 }</div>

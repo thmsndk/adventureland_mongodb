@@ -6434,7 +6434,7 @@ module.exports["docs.articles.4.g-geometry.monster-combat-bounds"] = "For recogn
 module.exports["docs.functions.brew.about"] = "Brews five ingredients in order in the Witch's cauldron during the Witch's Cipher. Stand near the Witch in Spooky Forest with the ingredients in your inventory. No need to join. Pass five item names in order: verdantspore, frostscale, embercoal or gloomfeather. Ingredients may repeat.";
 
 // brew() result. Keep the CODE field names (right, fits, cracked, parcels, mixes_left) and failure reasons unchanged.
-module.exports["docs.functions.brew.returns"] = "Returns a Promise with right (number of ingredients in the correct position), fits (true if the mix fit every clue and paid a Parcel), cracked, parcels received and mixes_left. Rejects with a reason such as witchcipher_not_live, witchcipher_no_mixes, witchcipher_ingredients, witchcipher_elsewhere (your account brewed on another realm today) or distance.";
+module.exports["docs.functions.brew.returns"] = "Returns a Promise with right (number of ingredients in the correct position), fits (true if the mix fits every clue on the board), cracked, parcels received (1 per ingredient in the right place for a new mix, or 50 for your account's first crack of the UTC day) and mixes_left. A mix already on the board pays no Parcels. Rejects with a reason such as witchcipher_not_live, witchcipher_no_mixes, witchcipher_ingredients, witchcipher_elsewhere (your account brewed on another realm today) or distance.";
 
 // witch_cipher_info() reference. Keep the CODE field names (mixes, mixes_left, parcels, live, server) unchanged.
 module.exports["docs.functions.witch_cipher_info.about"] = "Returns a Promise with your account's Witch's Cipher status for today: mixes used, mixes_left, parcels, live and server (the realm of your first mix today, if any). Works any time, from anywhere.";
@@ -6463,11 +6463,11 @@ module.exports["docs.guide.event-witchcipher.clues"] = "Each mix gives one clue:
 // Witch's Cipher guide section title above the payout rows (Witch's Parcel icons with amounts).
 module.exports["docs.guide.event-witchcipher.payout"] = "Witch's Parcel rewards";
 
-// Payout row (1 Parcel): a mix the board hasn't seen that fits every clue on the current recipe's board (the server checks it); later cracks the same day pay this too.
-module.exports["docs.guide.event-witchcipher.pay_fits"] = "A new mix that fits every clue on the current board, including later cracks that day";
+// Payout row beside one Witch's Parcel icon: each ingredient a mix not on the board yet puts in the right place pays 1 Parcel, whether or not the mix fits the clues; later cracks that day pay their 5 this way.
+module.exports["docs.guide.event-witchcipher.pay_right"] = "Each ingredient in the right place in a new mix earns 1 Witch's Parcel (3 right = 3 Parcels)";
 
-// Payout row (no Parcel): a mix the clues already rule out, or one already on the board.
-module.exports["docs.guide.event-witchcipher.pay_other"] = "A mix ruled out by the clues or already on the board";
+// Payout row beside a faded Parcel icon: a mix already on the board pays nothing.
+module.exports["docs.guide.event-witchcipher.pay_other"] = "A mix already on the board earns no Parcels";
 
 // Payout row (the 50 Parcels show as an icon beside it): the account's first crack of the UTC day. Everyone in the realm gets a message and a new recipe starts.
 module.exports["docs.guide.event-witchcipher.pay_crack"] = "Your account's first crack of the UTC day";

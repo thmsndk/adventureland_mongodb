@@ -1085,8 +1085,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Primero sal del banco.",
 	"interface.exchange_shrine.open": "ABRIR",
 	"interface.events.cipher_ready.one": "Queda {count} mezcla hoy",
-	"interface.witch.fits": "Cumple todas las pistas. Otorga 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Descartada por las pistas. Sin Parcel.",
+	"interface.witch.fits": "Cumple todas las pistas del tablero.",
+	"interface.witch.fits_not": "Descartada por las pistas del tablero.",
 	"interface.witch.fits_tried": "Ya está en el tablero. Sin Parcel.",
 	"interface.witch.parcels_none": "Sin Parcel",
 	"interface.events.cipher_ready.many": "Quedan {count} mezclas hoy"

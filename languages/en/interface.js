@@ -2147,10 +2147,10 @@ module.exports = {
 	"interface.witch.parcels_paid.one": "+{count} Parcel",
 	// Cauldron result next to the clue when the mix paid no Witch's Parcel: the clues had already ruled it out, or it was already on the board. Short.
 	"interface.witch.parcels_none": "No Parcel",
-	// Cauldron, under a full mix before brewing: it fits every clue on the board, so it pays a Witch's Parcel. Short.
-	"interface.witch.fits": "Fits every clue. Earns 1 Witch's Parcel.",
-	// Cauldron, same place: the board's clues already rule this mix out, so it pays nothing. Short.
-	"interface.witch.fits_not": "Ruled out by the clues. No Parcel.",
+	// Cauldron, under a full mix before brewing: it fits every clue on the board. A solving hint only; Parcels come from the ingredients in the right place. Short.
+	"interface.witch.fits": "Fits every clue on the board.",
+	// Cauldron, same place: the board's clues already rule this mix out. It still pays for its ingredients in the right place. Short.
+	"interface.witch.fits_not": "Ruled out by the clues on the board.",
 	// Cauldron, same place: this exact mix is already on the board, so it pays nothing. Short.
 	"interface.witch.fits_tried": "Already on the board. No Parcel.",
 	// Game log when BREW is pressed with an empty slot. The cauldron has five slots.

@@ -3,6 +3,19 @@
 <p>{{ phrase("docs.functions.brew.returns") }}</p>
 <!-- prettier-ignore -->
 <div class="code">var result = await brew(["verdantspore", "frostscale", "embercoal", "gloomfeather", "gloomfeather"]);
-show_json(result); // { right, fits, cracked, parcels, mixes_left, ... }</div>
+show_json(result);</div>
+<!-- prettier-ignore -->
+<div class="code">{
+	success: true,
+	mix: ["verdantspore", "frostscale", "embercoal", "gloomfeather", "gloomfeather"],
+	right: 2,          // Ingredients in the right slot: the clue this mix adds to the board
+	fits: true,        // It matched every clue on the board before you brewed it
+	cracked: false,    // true when all five were right; a new recipe starts at once
+	parcels: 2,        // 1 per right ingredient; 50 for your account's first crack of the UTC day; 0 if the mix was already on the board
+	mixes_left: 3,     // Your account's mixes left today (UTC)
+	place: "interaction", interaction: "witchcipher", request_id: "...", // Request bookkeeping
+}
+// A refused brew rejects instead, for example:
+{ failed: true, reason: "witchcipher_no_mixes", place: "interaction", interaction: "witchcipher", request_id: "..." }</div>
 <p><a href="/docs/code/functions/witch_cipher_info">witch_cipher_info</a> · <a href="/docs/guide/world/event-witchcipher">{{ phrase("event.witchcipher.name") }}</a></p>
 <span class="redlabel">{{ phrase("docs.reference.source_code") }}</span>

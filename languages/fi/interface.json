@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Poistu ensin pankista.",
 	"interface.exchange_shrine.open": "AVAA",
 	"interface.events.cipher_ready.one": "{count} sekoitus jäljellä tänään",
-	"interface.witch.fits": "Sopii kaikkiin vihjeisiin. Saat 1 Witch's Parcel -esineen.",
-	"interface.witch.fits_not": "Vihjeet sulkevat tämän pois. Ei pakettia.",
+	"interface.witch.fits": "Sopii kaikkiin taulun vihjeisiin.",
+	"interface.witch.fits_not": "Taulun vihjeet sulkevat tämän pois.",
 	"interface.witch.fits_tried": "Jo taululla. Ei pakettia.",
 	"interface.witch.parcels_none": "Ei pakettia"
 }

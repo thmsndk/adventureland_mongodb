@@ -1096,8 +1096,8 @@
 	"interface.exchange_shrine.open": "OTEVŘÍT",
 	"interface.events.cipher_ready.one": "Dnes zbývá {count} kombinace",
 	"interface.events.cipher_ready.few": "Dnes zbývají {count} kombinace",
-	"interface.witch.fits": "Odpovídá všem vodítkům. Získáte 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Vodítka tuto kombinaci vylučují. Bez balíčku.",
+	"interface.witch.fits": "Odpovídá všem vodítkům na tabuli.",
+	"interface.witch.fits_not": "Vodítka na tabuli tuto kombinaci vylučují.",
 	"interface.witch.fits_tried": "Už je na tabuli. Bez balíčku.",
 	"interface.witch.parcels_none": "Bez balíčku",
 	"interface.events.cipher_ready.many": "Dnes zbývá {count} kombinací"

@@ -4,5 +4,19 @@
 <!-- prettier-ignore -->
 <div class="code">var result = await knock();
 show_json(result);</div>
+<!-- prettier-ignore -->
+<div class="code">{
+	success: true,
+	door: 2,                          // Index into G.events.trickortreat.doors, each [map, x, y]
+	stamps: 10,                       // Your account's stamps this season, one per knock
+	treat: { name: "candy1", q: 3 },  // A treat, or instead
+	// trick: "spooked",              // a trick: "spooked" (Spooked!) or "ghost" (a Ghost floats out of the door)
+	parcel: true,                     // Every 10th stamp adds a Witch's Parcel
+	// laugh: true,                   // The 40th stamp adds a Sinister Laugh jar
+	place: "interaction", interaction: "knock", request_id: "...", // Request bookkeeping
+}
+// The Promise resolves at once; in the game the door answers a moment later.
+// A refused knock rejects instead, for example:
+{ failed: true, reason: "trickortreat_knocked", door: 2, place: "interaction", interaction: "knock", request_id: "..." }</div>
 <p><a href="/docs/guide/world/event-trickortreat">{{ phrase("event.trickortreat.name") }}</a></p>
 <span class="redlabel">{{ phrase("docs.reference.source_code") }}</span>

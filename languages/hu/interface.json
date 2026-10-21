@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Előbb hagyd el a bankot.",
 	"interface.exchange_shrine.open": "KINYITÁS",
 	"interface.events.cipher_ready.one": "Ma még {count} keverék készíthető",
-	"interface.witch.fits": "Minden nyomnak megfelel. Jutalom: 1 Witch's Parcel.",
-	"interface.witch.fits_not": "A nyomok kizárják. Nem jár csomag.",
+	"interface.witch.fits": "Az összes táblán lévő nyomnak megfelel.",
+	"interface.witch.fits_not": "A táblán lévő nyomok kizárják.",
 	"interface.witch.fits_tried": "Már szerepel a táblán. Nem jár csomag.",
 	"interface.witch.parcels_none": "Nem jár csomag"
 }

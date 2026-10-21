@@ -1081,8 +1081,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Forlad banken først.",
 	"interface.exchange_shrine.open": "ÅBN",
 	"interface.events.cipher_ready.one": "{count} blanding tilbage i dag",
-	"interface.witch.fits": "Passer med alle ledetråde. Giver 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Udelukket af ledetrådene. Ingen Parcel.",
+	"interface.witch.fits": "Passer med alle ledetråde på tavlen.",
+	"interface.witch.fits_not": "Udelukket af ledetrådene på tavlen.",
 	"interface.witch.fits_tried": "Findes allerede på tavlen. Ingen Parcel.",
 	"interface.witch.parcels_none": "Ingen Parcel"
 }

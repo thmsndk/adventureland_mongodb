@@ -1081,8 +1081,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Βγες πρώτα από την τράπεζα.",
 	"interface.exchange_shrine.open": "ΑΝΟΙΓΜΑ",
 	"interface.events.cipher_ready.one": "Απομένει {count} μείγμα σήμερα",
-	"interface.witch.fits": "Ταιριάζει με όλες τις ενδείξεις. Κερδίζεις 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Οι ενδείξεις αποκλείουν αυτό το μείγμα. Κανένα Parcel.",
+	"interface.witch.fits": "Ταιριάζει με όλες τις ενδείξεις του πίνακα.",
+	"interface.witch.fits_not": "Οι ενδείξεις του πίνακα αποκλείουν αυτό το μείγμα.",
 	"interface.witch.fits_tried": "Υπάρχει ήδη στον πίνακα. Κανένα Parcel.",
 	"interface.witch.parcels_none": "Κανένα Parcel"
 }

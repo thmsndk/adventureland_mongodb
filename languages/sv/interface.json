@@ -1081,8 +1081,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Lämna banken först.",
 	"interface.exchange_shrine.open": "ÖPPNA",
 	"interface.events.cipher_ready.one": "{count} blandning kvar idag",
-	"interface.witch.fits": "Stämmer med alla ledtrådar. Ger 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Utesluten av ledtrådarna. Inget paket.",
+	"interface.witch.fits": "Stämmer med alla ledtrådar på tavlan.",
+	"interface.witch.fits_not": "Utesluten av ledtrådarna på tavlan.",
 	"interface.witch.fits_tried": "Finns redan på tavlan. Inget paket.",
 	"interface.witch.parcels_none": "Inget paket"
 }

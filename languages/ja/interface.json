@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "先に銀行から出てください。",
 	"interface.exchange_shrine.open": "開く",
 	"interface.events.cipher_ready.one": "今日は残り{count}回調合可能",
-	"interface.witch.fits": "すべての手がかりに一致。Witch's Parcelを1個獲得。",
-	"interface.witch.fits_not": "手がかりと矛盾しています。小包なし。",
+	"interface.witch.fits": "ボード上のすべての手がかりに一致。",
+	"interface.witch.fits_not": "ボード上の手がかりと矛盾しています。",
 	"interface.witch.fits_tried": "すでに手がかりに記録されています。小包なし。",
 	"interface.witch.parcels_none": "小包なし"
 }

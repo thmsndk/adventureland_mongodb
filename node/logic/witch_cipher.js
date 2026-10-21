@@ -3,8 +3,8 @@
 // published by the event schedule. For the first 20 minutes, the monsters of four regions drop four
 // ingredients through their usual loot, more often the more HP they have. Until the end, anyone can
 // brew five-ingredient mixes in her cauldron. The Witch only tells how many ingredients of a mix sit
-// in the right place, and the realm shares one clue board. A new mix that fits every clue pays a
-// Witch's Parcel; the mix that cracks the recipe pays a bonus, once per account a day. Whenever
+// in the right place, and the realm shares one clue board. Each ingredient a new mix puts in the right
+// place pays a Witch's Parcel; the account's first crack of the day pays a big prize instead. Whenever
 // someone cracks the recipe she forgets it at once: a new recipe starts on a clean board, so every
 // mix stays a deduction instead of a copy of a known answer. Mixes are limited per account per UTC
 // day, on the realm of the account's first mix. The account's claim lives in the WitchCipher
@@ -333,14 +333,16 @@ async function witch_cipher_info(player) {
 	var claim = await witch_cipher_claim(player, false),
 		rules = witch_cipher_rules();
 	var info = {
-		mixes: rules.mixes,
+		mixes: 0,
 		mixes_left: rules.mixes,
 		parcels: 0,
 		live: !!(witch_cipher && Date.now() < witch_cipher.end),
 	};
+	// mixes counts the account's mixes today, like character.witchcipher
 	if (claim)
 		Object.assign(info, {
 			server: String(claim.server).slice(3),
+			mixes: claim.mixes,
 			mixes_left: Math.max(0, rules.mixes - claim.mixes),
 			parcels: claim.parcels,
 		});
@@ -419,8 +421,9 @@ async function witch_cipher_brew(player, names) {
 		score = witch_cipher_score(round.secret, names),
 		fits = !tried && witch_cipher_candidates(round.history).some((recipe) => recipe.join(",") === key),
 		cracked_now = score.right === rules.slots,
-		parcels = fits ? rules.payout.fits : 0;
-	// The account's first crack of the day pays the crack prize in all; later cracks pay like any fitting mix
+		// A mix already on the board pays nothing, so copying a clue earns no Parcels
+		parcels = tried ? 0 : score.right * rules.payout.right;
+	// The account's first crack of the day pays the crack prize in all; later cracks pay their five like any mix
 	if (cracked_now && !claim.cracks) parcels = rules.payout.crack;
 	if (cracked_now) {
 		claim.cracks = (claim.cracks || 0) + 1;

@@ -1101,8 +1101,8 @@
 	"interface.events.cipher_ready.one": "Pozostała dzisiaj {count} próba",
 	"interface.events.cipher_ready.few": "Pozostały dzisiaj {count} próby",
 	"interface.events.cipher_ready.many": "Pozostało dzisiaj {count} prób",
-	"interface.witch.fits": "Pasuje do wszystkich wskazówek. Daje 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Wykluczona przez wskazówki. Bez paczki.",
+	"interface.witch.fits": "Pasuje do wszystkich wskazówek na tablicy.",
+	"interface.witch.fits_not": "Wykluczona przez wskazówki na tablicy.",
 	"interface.witch.fits_tried": "Już jest na tablicy. Bez paczki.",
 	"interface.witch.parcels_none": "Bez paczki"
 }

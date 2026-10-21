@@ -1081,8 +1081,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Първо излез от банката.",
 	"interface.exchange_shrine.open": "ОТВОРИ",
 	"interface.events.cipher_ready.one": "Остава {count} смес за днес",
-	"interface.witch.fits": "Отговаря на всички подсказки. Носи 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Подсказките изключват тази смес. Без Witch's Parcel.",
+	"interface.witch.fits": "Отговаря на всички подсказки на таблото.",
+	"interface.witch.fits_not": "Подсказките на таблото изключват тази смес.",
 	"interface.witch.fits_tried": "Вече е на таблото. Без Witch's Parcel.",
 	"interface.witch.parcels_none": "Без Witch's Parcel"
 }

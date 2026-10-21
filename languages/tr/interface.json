@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Önce bankadan çık.",
 	"interface.exchange_shrine.open": "AÇ",
 	"interface.events.cipher_ready.one": "Bugün {count} karışım hakkı kaldı",
-	"interface.witch.fits": "Tüm ipuçlarına uyuyor. 1 Witch's Parcel kazandırır.",
-	"interface.witch.fits_not": "İpuçlarına uymuyor. Paket yok.",
+	"interface.witch.fits": "Tahtadaki tüm ipuçlarına uyuyor.",
+	"interface.witch.fits_not": "Tahtadaki ipuçlarına uymuyor.",
 	"interface.witch.fits_tried": "Zaten tahtada var. Paket yok.",
 	"interface.witch.parcels_none": "Paket yok"
 }

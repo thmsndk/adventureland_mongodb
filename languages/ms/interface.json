@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Keluar dari bank dahulu.",
 	"interface.exchange_shrine.open": "BUKA",
 	"interface.events.cipher_ready.one": "{count} bancuhan berbaki hari ini",
-	"interface.witch.fits": "Sepadan dengan semua petunjuk. Dapat 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Tidak sepadan dengan petunjuk. Tiada Parcel.",
+	"interface.witch.fits": "Sepadan dengan semua petunjuk pada papan.",
+	"interface.witch.fits_not": "Tidak sepadan dengan petunjuk pada papan.",
 	"interface.witch.fits_tried": "Sudah ada pada papan. Tiada Parcel.",
 	"interface.witch.parcels_none": "Tiada Parcel"
 }

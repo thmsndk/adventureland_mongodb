@@ -17,6 +17,15 @@
 <div class="title">CODE</div>
 <p>{{ phrase("docs.guide.event-horseman.code") }}</p>
 <!-- prettier-ignore -->
+<div class="code" id="horseman-data">// What the example reads: server.status.horseman while he rides
+{
+	live: true,
+	map: "halloween", x: -405, y: -1640, // Where he is now
+	hp: 21000000, max_hp: 30000000,
+	target: "Wizard",                    // Who he is attacking
+	end: 1793001600000,                  // He leaves after this, once nobody has hit him for 20 seconds
+}</div>
+<!-- prettier-ignore -->
 <div class="code" id="horseman-code">async function ride_with_the_horseman() {
     var ride = server.status.horseman;
     if (!ride || !ride.live) return;

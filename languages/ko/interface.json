@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "먼저 은행에서 나오세요.",
 	"interface.exchange_shrine.open": "열기",
 	"interface.events.cipher_ready.one": "오늘 조합 {count}회 남음",
-	"interface.witch.fits": "모든 단서에 부합합니다. Witch's Parcel 1개 획득.",
-	"interface.witch.fits_not": "단서와 맞지 않습니다. 꾸러미 없음.",
+	"interface.witch.fits": "단서판의 모든 단서에 부합합니다.",
+	"interface.witch.fits_not": "단서판의 단서와 맞지 않습니다.",
 	"interface.witch.fits_tried": "이미 단서판에 있는 조합입니다. 꾸러미 없음.",
 	"interface.witch.parcels_none": "꾸러미 없음"
 }

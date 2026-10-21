@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Hãy rời ngân hàng trước.",
 	"interface.exchange_shrine.open": "MỞ",
 	"interface.events.cipher_ready.one": "Hôm nay còn {count} lượt pha chế",
-	"interface.witch.fits": "Phù hợp với mọi manh mối. Nhận 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Bị loại theo manh mối. Không nhận Parcel.",
+	"interface.witch.fits": "Phù hợp với mọi manh mối trên bảng.",
+	"interface.witch.fits_not": "Bị loại theo các manh mối trên bảng.",
 	"interface.witch.fits_tried": "Đã có trên bảng. Không nhận Parcel.",
 	"interface.witch.parcels_none": "Không nhận Parcel"
 }

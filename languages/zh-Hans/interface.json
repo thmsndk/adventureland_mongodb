@@ -1080,8 +1080,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "请先离开银行。",
 	"interface.exchange_shrine.open": "打开",
 	"interface.events.cipher_ready.one": "今天还可调制{count}次",
-	"interface.witch.fits": "符合所有线索。可获得1份 Witch's Parcel。",
-	"interface.witch.fits_not": "已被线索排除。无包裹。",
+	"interface.witch.fits": "符合线索板上的所有线索。",
+	"interface.witch.fits_not": "已被线索板上的线索排除。",
 	"interface.witch.fits_tried": "线索板上已有此组合。无包裹。",
 	"interface.witch.parcels_none": "无包裹"
 }

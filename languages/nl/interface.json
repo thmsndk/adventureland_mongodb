@@ -1081,8 +1081,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Verlaat eerst de bank.",
 	"interface.exchange_shrine.open": "OPENEN",
 	"interface.events.cipher_ready.one": "Vandaag nog {count} mix over",
-	"interface.witch.fits": "Voldoet aan alle aanwijzingen. Levert 1 Witch's Parcel op.",
-	"interface.witch.fits_not": "Uitgesloten door de aanwijzingen. Geen Parcel.",
+	"interface.witch.fits": "Voldoet aan alle aanwijzingen op het bord.",
+	"interface.witch.fits_not": "Uitgesloten door de aanwijzingen op het bord.",
 	"interface.witch.fits_tried": "Staat al op het bord. Geen Parcel.",
 	"interface.witch.parcels_none": "Geen Parcel"
 }

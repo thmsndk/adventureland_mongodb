@@ -1084,8 +1084,8 @@
 	"interface.trickortreat.fail.cant_in_bank": "Sai primeiro do banco.",
 	"interface.exchange_shrine.open": "ABRIR",
 	"interface.events.cipher_ready.one": "{count} mistura restante hoje",
-	"interface.witch.fits": "Corresponde a todas as pistas. Ganha 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Excluída pelas pistas. Sem encomenda.",
+	"interface.witch.fits": "Corresponde a todas as pistas do quadro.",
+	"interface.witch.fits_not": "Excluída pelas pistas do quadro.",
 	"interface.witch.fits_tried": "Já está no quadro. Sem encomenda.",
 	"interface.witch.parcels_none": "Sem encomenda",
 	"interface.events.cipher_ready.many": "{count} misturas restantes hoje"

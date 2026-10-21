@@ -1101,8 +1101,8 @@
 	"interface.events.cipher_ready.one": "Сьогодні залишилася {count} суміш",
 	"interface.events.cipher_ready.few": "Сьогодні залишилося {count} суміші",
 	"interface.events.cipher_ready.many": "Сьогодні залишилося {count} сумішей",
-	"interface.witch.fits": "Відповідає всім підказкам. Дає 1 Witch's Parcel.",
-	"interface.witch.fits_not": "Не відповідає підказкам. Без посилки.",
+	"interface.witch.fits": "Відповідає всім підказкам на дошці.",
+	"interface.witch.fits_not": "Не відповідає підказкам на дошці.",
 	"interface.witch.fits_tried": "Уже є на дошці. Без посилки.",
 	"interface.witch.parcels_none": "Без посилки"
 }
