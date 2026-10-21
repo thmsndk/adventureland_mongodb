@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "净化会保留盗贼叠层和怪物身上的燃烧。盗贼叠层最多增加800点伤害。",
 	"update.08_10_26.halloween.support_56": "邮件发送被拒绝时，物品和邮费都会保留。",
 	"update.08_10_26.halloween.support_55": "未领取邮件附件的上限为每个发送账号20份、每个收件角色总计200份。已有邮件和附件都会保留。 自动奖励邮件不计入这些限额。",
-	"update.08_10_26.halloween.reload_login": "修复了刷新页面后，角色卡在重新连接过程中的问题。"
+	"update.08_10_26.halloween.reload_login": "修复了刷新页面后，角色卡在重新连接过程中的问题。",
+	"update.21_10_26.broadcast.title": "Steam 直播",
+	"update.21_10_26.broadcast.scene_memory": "修复了 Steam 直播切换场景时发生的内存泄漏。",
+	"update.21_10_26.broadcast.shiny_history": "物品获得 Shiny 称号后，现在会保留之前的称号记录，但只有 Shiny 生效。"
 }

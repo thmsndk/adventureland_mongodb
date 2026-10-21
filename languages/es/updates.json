@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "Purificar conserva las acumulaciones de pícaro y la quemadura en monstruos. Las acumulaciones añaden hasta 800 de daño.",
 	"update.08_10_26.halloween.support_56": "Si se rechaza un correo, conservas el objeto y el coste del envío.",
 	"update.08_10_26.halloween.support_55": "Los adjuntos de correo sin recoger se limitan a 20 de una misma cuenta remitente y 200 por personaje destinatario. Los correos y adjuntos existentes se conservan. El correo automático de recompensas no cuenta para estos límites.",
-	"update.08_10_26.halloween.reload_login": "Corregido un error que dejaba a los personajes atascados al reconectar tras recargar la página."
+	"update.08_10_26.halloween.reload_login": "Corregido un error que dejaba a los personajes atascados al reconectar tras recargar la página.",
+	"update.21_10_26.broadcast.title": "Retransmisión en Steam",
+	"update.21_10_26.broadcast.scene_memory": "Se ha corregido una fuga de memoria al cambiar de escena en la retransmisión en directo de Steam.",
+	"update.21_10_26.broadcast.shiny_history": "Los objetos que se vuelven Shiny ahora conservan sus títulos anteriores, pero solo Shiny está activo."
 }

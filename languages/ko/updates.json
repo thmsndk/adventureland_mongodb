@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "정화는 도적 중첩과 몬스터의 화상을 유지해요. 도적 중첩은 최대 800의 피해를 추가해요.",
 	"update.08_10_26.halloween.support_56": "우편 발송이 거절되면 아이템과 우편 요금은 그대로 보존돼요.",
 	"update.08_10_26.halloween.support_55": "미수령 우편 첨부물은 같은 발신 계정에서 20개, 수신 캐릭터마다 총 200개로 제한돼요. 기존 우편과 첨부물은 그대로 남아요. 자동 보상 우편은 이 한도에 포함되지 않습니다.",
-	"update.08_10_26.halloween.reload_login": "페이지를 새로고침한 뒤 재접속하는 동안 캐릭터가 멈추는 문제를 수정했습니다."
+	"update.08_10_26.halloween.reload_login": "페이지를 새로고침한 뒤 재접속하는 동안 캐릭터가 멈추는 문제를 수정했습니다.",
+	"update.21_10_26.broadcast.title": "Steam 방송",
+	"update.21_10_26.broadcast.scene_memory": "Steam 생방송에서 장면 전환 시 발생하던 메모리 누수를 수정했습니다.",
+	"update.21_10_26.broadcast.shiny_history": "Shiny가 된 아이템은 이제 이전 칭호도 기록하지만, Shiny만 활성화됩니다."
 }

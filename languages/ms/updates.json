@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "Sucikan mengekalkan tindanan penyelinap dan kesan terbakar pada raksasa. Tindanan menambah sehingga 800 kerosakan.",
 	"update.08_10_26.halloween.support_56": "Jika surat ditolak, item dan bayaran pos kekal pada pengirim.",
 	"update.08_10_26.halloween.support_55": "Lampiran surat yang belum diambil dihadkan kepada 20 daripada akaun pengirim yang sama dan jumlah 200 bagi setiap watak penerima. Surat dan lampiran sedia ada dikekalkan. Surat ganjaran automatik tidak dikira dalam had ini.",
-	"update.08_10_26.halloween.reload_login": "Membaiki masalah watak tersekat ketika menyambung semula selepas halaman dimuat semula."
+	"update.08_10_26.halloween.reload_login": "Membaiki masalah watak tersekat ketika menyambung semula selepas halaman dimuat semula.",
+	"update.21_10_26.broadcast.title": "Siaran Steam",
+	"update.21_10_26.broadcast.scene_memory": "Membaiki kebocoran memori semasa pertukaran babak dalam siaran langsung Steam.",
+	"update.21_10_26.broadcast.shiny_history": "Item yang menjadi Shiny kini menyimpan gelaran terdahulu, tetapi hanya Shiny yang aktif."
 }

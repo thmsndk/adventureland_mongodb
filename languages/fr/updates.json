@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "Purification conserve les cumuls de voleur et la brûlure sur les monstres. Les cumuls ajoutent jusqu’à 800 dégâts.",
 	"update.08_10_26.halloween.support_56": "Un envoi refusé conserve l'objet et les frais de port.",
 	"update.08_10_26.halloween.support_55": "Les pièces jointes non récupérées sont limitées à 20 par compte expéditeur et à 200 au total par personnage destinataire. Les courriers et pièces jointes existants sont conservés. Les courriers de récompense automatiques ne comptent pas dans ces limites.",
-	"update.08_10_26.halloween.reload_login": "Correction d’un blocage des personnages lors de la reconnexion après le rechargement de la page."
+	"update.08_10_26.halloween.reload_login": "Correction d’un blocage des personnages lors de la reconnexion après le rechargement de la page.",
+	"update.21_10_26.broadcast.title": "Diffusion sur Steam",
+	"update.21_10_26.broadcast.scene_memory": "Correction d’une fuite de mémoire lors des changements de scène dans la diffusion en direct sur Steam.",
+	"update.21_10_26.broadcast.shiny_history": "Les objets qui deviennent Shiny conservent désormais leurs anciens titres, mais seul Shiny est actif."
 }

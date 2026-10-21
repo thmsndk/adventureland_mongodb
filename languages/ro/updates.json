@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "Purificare păstrează acumulările pungașului și arsura de pe monștri. Acumulările adaugă până la 800 de daune.",
 	"update.08_10_26.halloween.support_56": "Dacă scrisoarea este refuzată, expeditorul păstrează obiectul și taxa poștală.",
 	"update.08_10_26.halloween.support_55": "Atașamentele poștale neridicate sunt limitate la 20 de la același cont expeditor și 200 pentru fiecare personaj destinatar. Scrisorile și atașamentele existente se păstrează. Scrisorile automate cu recompense nu se numără în aceste limite.",
-	"update.08_10_26.halloween.reload_login": "S-a remediat blocarea personajelor la reconectare după reîncărcarea paginii."
+	"update.08_10_26.halloween.reload_login": "S-a remediat blocarea personajelor la reconectare după reîncărcarea paginii.",
+	"update.21_10_26.broadcast.title": "Transmisiune pe Steam",
+	"update.21_10_26.broadcast.scene_memory": "Am remediat o scurgere de memorie la schimbarea scenelor în transmisiunea în direct pe Steam.",
+	"update.21_10_26.broadcast.shiny_history": "Obiectele care devin Shiny își păstrează acum titlurile anterioare, dar numai Shiny este activ."
 }

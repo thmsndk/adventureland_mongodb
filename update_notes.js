@@ -1,8 +1,22 @@
 // Newest first. UPDATE_NOTES.md explains releases, their change lists, phrases and the scripts that keep them complete.
 module.exports = [
 	{
-		phrase: "update.08_10_26.halloween",
+		phrase: "update.21_10_26.broadcast",
 		deployed: null,
+		date: "[21/10/26]",
+		priority: 0,
+		title: "Steam Broadcast",
+		cover: "item:computer",
+		highlights: [
+		],
+		changes: [
+			{ fixed: "shiny_history", note: "Items that become Shiny now remember their previous titles, but only Shiny is active." },
+			{ fixed: "scene_memory", note: "Fixed a memory leak in the Steam livestream during scene changes." },
+		],
+	},
+	{
+		phrase: "update.08_10_26.halloween",
+		deployed: "[21/10/26]",
 		date: "[08/10/26]",
 		priority: 2,
 		title: "Witch's Cipher, Halloween and Events",

@@ -1,5 +1,11 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Fixed bug listed in the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.shiny_history": "Items that become Shiny now remember their previous titles, but only Shiny is active.",
+	// Title of the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.title": "Steam Broadcast",
+	// Fixed bug listed in the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.scene_memory": "Fixed a memory leak in the Steam livestream during scene changes.",
 	// Fixed bug listed in the [08/10/26] update post "Witch's Cipher, Halloween and Events". Keep names from the game and CODE identifiers unchanged.
 	"update.08_10_26.halloween.reload_login": "Fixed characters getting stuck while reconnecting after a reload.",
 	// Improvement listed in the [08/10/26] update post "Witch's Cipher, Halloween and Events". Keep names from the game and CODE identifiers unchanged.

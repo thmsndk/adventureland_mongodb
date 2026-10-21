@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "Rens beholder snikmorderens stabler og brann på monstre. Stablene gir opptil 800 ekstra skade.",
 	"update.08_10_26.halloween.support_56": "Ved avvist post beholder avsenderen gjenstanden og portoen.",
 	"update.08_10_26.halloween.support_55": "Uavhentede postvedlegg er begrenset til 20 fra samme avsenderkonto og 200 per mottakerfigur. Eksisterende brev og vedlegg beholdes. Automatisk belønningspost teller ikke med i disse grensene.",
-	"update.08_10_26.halloween.reload_login": "Rettet en feil der figurer ble sittende fast under ny tilkobling etter at siden ble lastet inn på nytt."
+	"update.08_10_26.halloween.reload_login": "Rettet en feil der figurer ble sittende fast under ny tilkobling etter at siden ble lastet inn på nytt.",
+	"update.21_10_26.broadcast.title": "Steam-sending",
+	"update.21_10_26.broadcast.scene_memory": "Rettet en minnelekkasje ved sceneskifter i direktesendingen på Steam.",
+	"update.21_10_26.broadcast.shiny_history": "Gjenstander som blir Shiny, lagrer nå sine tidligere titler, men bare Shiny er aktiv."
 }

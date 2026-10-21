@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "Puhdistus säilyttää konnan pinot ja hirviöiden palamisen. Konnan pinot lisäävät enintään 800 vahinkoa.",
 	"update.08_10_26.halloween.support_56": "Jos kirje hylätään, lähettäjä säilyttää esineen ja postimaksun.",
 	"update.08_10_26.halloween.support_55": "Noutamattomia postiliitteitä voi olla enintään 20 samalta lähettäjätililtä ja yhteensä 200 vastaanottavaa hahmoa kohti. Nykyiset kirjeet ja liitteet säilyvät. Automaattisia palkintokirjeitä ei lasketa näihin rajoihin.",
-	"update.08_10_26.halloween.reload_login": "Korjattu hahmojen jumiutuminen yhteyttä muodostettaessa sivun uudelleenlatauksen jälkeen."
+	"update.08_10_26.halloween.reload_login": "Korjattu hahmojen jumiutuminen yhteyttä muodostettaessa sivun uudelleenlatauksen jälkeen.",
+	"update.21_10_26.broadcast.title": "Steam-lähetys",
+	"update.21_10_26.broadcast.scene_memory": "Korjattu muistivuoto Steam-suoratoiston näkymien vaihtuessa.",
+	"update.21_10_26.broadcast.shiny_history": "Shiny-tittelin saavat esineet säilyttävät nyt aiemmat tittelinsä, mutta vain Shiny on aktiivinen."
 }

@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "A Megtisztítás megtartja az orgyilkos halmozódó hatását és a szörnyek égését. A rétegek legfeljebb 800 sebzést adnak hozzá.",
 	"update.08_10_26.halloween.support_56": "Elutasított levélnél a tárgy és a postaköltség a küldőnél marad.",
 	"update.08_10_26.halloween.support_55": "Legfeljebb 20 át nem vett levélmelléklet lehet ugyanattól a küldő fióktól, és összesen 200 fogadó karakterenként. A meglévő levelek és mellékletek megmaradnak. Az automatikus jutalomlevelek nem számítanak bele ezekbe a korlátokba.",
-	"update.08_10_26.halloween.reload_login": "Javítva a karakterek elakadása az oldal újratöltését követő újracsatlakozáskor."
+	"update.08_10_26.halloween.reload_login": "Javítva a karakterek elakadása az oldal újratöltését követő újracsatlakozáskor.",
+	"update.21_10_26.broadcast.title": "Steam-közvetítés",
+	"update.21_10_26.broadcast.scene_memory": "Javítottunk egy memóriaszivárgást, amely a Steam élő közvetítésének jelenetváltásai során jelentkezett.",
+	"update.21_10_26.broadcast.shiny_history": "A Shiny címet kapó tárgyak mostantól megőrzik korábbi címeiket, de csak a Shiny aktív."
 }

@@ -922,5 +922,8 @@
 	"update.08_10_26.halloween.support_57": "Läutern erhält Schurkenstapel und Brennen auf Monstern. Schurkenstapel fügen bis zu 800 Schaden hinzu.",
 	"update.08_10_26.halloween.support_56": "Bei abgelehnter Post behältst du den Gegenstand und das Porto.",
 	"update.08_10_26.halloween.support_55": "Nicht abgeholte Postanhänge sind auf 20 vom selben Absenderkonto und insgesamt 200 pro Empfängercharakter begrenzt. Vorhandene Nachrichten und Anhänge bleiben erhalten. Automatische Belohnungspost zählt nicht zu diesen Grenzen.",
-	"update.08_10_26.halloween.reload_login": "Ein Fehler wurde behoben, durch den Charaktere nach dem Neuladen der Seite beim Verbinden hängen blieben."
+	"update.08_10_26.halloween.reload_login": "Ein Fehler wurde behoben, durch den Charaktere nach dem Neuladen der Seite beim Verbinden hängen blieben.",
+	"update.21_10_26.broadcast.title": "Steam-Übertragung",
+	"update.21_10_26.broadcast.scene_memory": "Ein Speicherleck beim Szenenwechsel im Steam-Livestream wurde behoben.",
+	"update.21_10_26.broadcast.shiny_history": "Gegenstände, die Shiny werden, speichern jetzt ihre früheren Titel. Aktiv ist jedoch nur Shiny."
 }
