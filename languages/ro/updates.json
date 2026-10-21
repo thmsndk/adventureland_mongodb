@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "S-a remediat blocarea personajelor la reconectare după reîncărcarea paginii.",
 	"update.21_10_26.broadcast.title": "Transmisiune pe Steam",
 	"update.21_10_26.broadcast.scene_memory": "Am remediat o scurgere de memorie la schimbarea scenelor în transmisiunea în direct pe Steam.",
-	"update.21_10_26.broadcast.shiny_history": "Obiectele care devin Shiny își păstrează acum titlurile anterioare, dar numai Shiny este activ."
+	"update.21_10_26.broadcast.shiny_history": "Obiectele care devin Shiny își păstrează acum titlurile anterioare, dar numai Shiny este activ.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Ferestrele obiectelor afișează Reducere cost MP abilități ca 12%, nu %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Nu te mai poți înscrie la o tombolă după ce negustorul își închide taraba."
 }

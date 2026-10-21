@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Đã sửa lỗi nhân vật bị kẹt khi kết nối lại sau khi tải lại trang.",
 	"update.21_10_26.broadcast.title": "Phát trực tiếp trên Steam",
 	"update.21_10_26.broadcast.scene_memory": "Đã sửa lỗi rò rỉ bộ nhớ khi chuyển cảnh trong buổi phát trực tiếp trên Steam.",
-	"update.21_10_26.broadcast.shiny_history": "Vật phẩm nhận danh hiệu Shiny giờ sẽ lưu lại các danh hiệu trước đó, nhưng chỉ Shiny có hiệu lực."
+	"update.21_10_26.broadcast.shiny_history": "Vật phẩm nhận danh hiệu Shiny giờ sẽ lưu lại các danh hiệu trước đó, nhưng chỉ Shiny có hiệu lực.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Cửa sổ vật phẩm hiển thị Giảm MP tiêu hao cho kỹ năng là 12%, không còn là %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Không thể tham gia đợt tặng quà sau khi thương nhân đã đóng quầy."
 }

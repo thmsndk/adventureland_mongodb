@@ -413,6 +413,7 @@ function can_stack(a,b,d,args)
 		if((ap || bp) && ap!=bp) return false; // property
 		if(a.name=="cxjar" && a.data!=b.data) return false;
 		if(!args || !args.ignore_pvp) if(a.v && !b.v || !a.v && b.v) return false; // pvp
+		if(!a.acl!=!b.acl) return false; // account locked
 		if(a.l || b.l || a.b || b.b) return false; // blocked and locked
 		return true;
 	}

@@ -701,3 +701,49 @@ test("a withdrawn sale relisted as a trade offer can't be bought, and a withdraw
 	assert.ok(bought && bought.want === undefined);
 	assert.equal(g.buyer.gold, 1000000 - 5000);
 });
+
+test("part of an account-locked stack keeps its lock and never merges with unlocked copies", () => {
+	const h = fixture();
+	assert.deepEqual(plain(h.c.create_new_sitem({ name: "cake", q: 3, acl: 1 }, 1)), { name: "cake", q: 1, acl: 1 });
+	assert.equal(h.c.can_stack({ name: "cake", q: 1, acl: 1 }, { name: "cake", q: 1 }), false);
+	assert.equal(h.c.can_stack({ name: "cake", q: 1 }, { name: "cake", q: 1, acl: 1 }), false);
+	assert.equal(h.c.can_stack({ name: "cake", q: 1, acl: 1 }, { name: "cake", q: 1, acl: 1 }), true);
+	// A buy order from another character on the same account takes part of the stack
+	h.buyer.owner = h.seller.owner;
+	h.put(h.seller, { name: "cake", q: 3, acl: 1 });
+	h.buyer.items[5] = { name: "cake", q: 1 };
+	h.buyer.esize = 41;
+	h.buyer.slots.trade1 = { name: "cake", q: 2, b: true, price: 100, rid: "order" };
+	h.run("trade_sell", "Seller", { id: "Buyer", slot: "trade1", q: 2, rid: "order" });
+	assert.deepEqual(h.failures, []);
+	assert.deepEqual(plain(h.seller.items[0]), { name: "cake", q: 1, acl: 1 });
+	assert.deepEqual(plain(h.buyer.items[0]), { name: "cake", q: 2, acl: 1, oo: "Buyer" });
+	assert.deepEqual(plain(h.buyer.items[5]), { name: "cake", q: 1 });
+	// Another account can't buy any of it
+	const other = fixture();
+	other.put(other.seller, { name: "cake", q: 3, acl: 1 });
+	other.buyer.slots.trade1 = { name: "cake", q: 1, b: true, price: 100, rid: "order" };
+	const before = other.snapshot();
+	other.run("trade_sell", "Seller", { id: "Buyer", slot: "trade1", q: 1, rid: "order" });
+	assert.deepEqual(other.failures, ["item_locked"]);
+	assert.deepEqual(other.snapshot(), before);
+});
+
+test("a giveaway can't be joined through a cached listing after the stand closes", () => {
+	for (const open of [true, false]) {
+		const h = fixture();
+		h.buyer.auth_id = "auth-buyer";
+		h.put(h.seller, { name: "cake", q: 2 });
+		h.run("equip", "Seller", { num: 0, slot: "trade1", q: 1, giveaway: true, minutes: 5 });
+		assert.deepEqual(h.failures, []);
+		if (!open) h.seller.p.trades = false;
+		h.run("join_giveaway", "Buyer", { id: "Seller", slot: "trade1", rid: "listing" });
+		if (open) {
+			assert.deepEqual(h.failures, []);
+			assert.deepEqual(plain(h.seller.slots.trade1.list), ["Buyer"]);
+		} else {
+			assert.deepEqual(h.failures, ["item_gone"]);
+			assert.deepEqual(plain(h.seller.slots.trade1.list), []);
+		}
+	}
+});

@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Memperbaiki karakter yang macet saat menyambung kembali setelah halaman dimuat ulang.",
 	"update.21_10_26.broadcast.title": "Siaran Steam",
 	"update.21_10_26.broadcast.scene_memory": "Memperbaiki kebocoran memori saat pergantian adegan dalam siaran langsung Steam.",
-	"update.21_10_26.broadcast.shiny_history": "Item yang menjadi Shiny kini menyimpan gelar sebelumnya, tetapi hanya Shiny yang aktif."
+	"update.21_10_26.broadcast.shiny_history": "Item yang menjadi Shiny kini menyimpan gelar sebelumnya, tetapi hanya Shiny yang aktif.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Jendela item kini menampilkan Pengurangan Biaya MP Kemampuan sebagai 12%, bukan %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Bagi-bagi hadiah tidak bisa diikuti lagi setelah pedagang menutup lapaknya."
 }

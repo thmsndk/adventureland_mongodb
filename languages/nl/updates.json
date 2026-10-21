@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Een fout verholpen waardoor personages bleven hangen bij het opnieuw verbinden na het herladen van de pagina.",
 	"update.21_10_26.broadcast.title": "Steam-uitzending",
 	"update.21_10_26.broadcast.scene_memory": "Een geheugenlek bij scènewisselingen in de Steam-livestream is verholpen.",
-	"update.21_10_26.broadcast.shiny_history": "Voorwerpen die Shiny worden, bewaren nu hun eerdere titels, maar alleen Shiny is actief."
+	"update.21_10_26.broadcast.shiny_history": "Voorwerpen die Shiny worden, bewaren nu hun eerdere titels, maar alleen Shiny is actief.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Voorwerpvensters tonen Lagere MP-kosten voor vaardigheden als 12% in plaats van %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Je kunt niet meer meedoen aan een weggeefactie nadat de handelaar zijn kraam heeft gesloten."
 }

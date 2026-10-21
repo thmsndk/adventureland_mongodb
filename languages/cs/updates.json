@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Opraveno zaseknutí postav při opětovném připojování po obnovení stránky.",
 	"update.21_10_26.broadcast.title": "Vysílání na Steamu",
 	"update.21_10_26.broadcast.scene_memory": "Opraven únik paměti při změnách scén v živém vysílání na Steamu.",
-	"update.21_10_26.broadcast.shiny_history": "Předměty, které získají titul Shiny, si nyní uchovávají předchozí tituly, ale aktivní je pouze Shiny."
+	"update.21_10_26.broadcast.shiny_history": "Předměty, které získají titul Shiny, si nyní uchovávají předchozí tituly, ale aktivní je pouze Shiny.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Okna předmětů zobrazují Snížení spotřeby MP dovedností jako 12%, ne %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Do rozdávání se už nelze zapojit poté, co obchodník zavře stánek."
 }

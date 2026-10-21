@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "페이지를 새로고침한 뒤 재접속하는 동안 캐릭터가 멈추는 문제를 수정했습니다.",
 	"update.21_10_26.broadcast.title": "Steam 방송",
 	"update.21_10_26.broadcast.scene_memory": "Steam 생방송에서 장면 전환 시 발생하던 메모리 누수를 수정했습니다.",
-	"update.21_10_26.broadcast.shiny_history": "Shiny가 된 아이템은 이제 이전 칭호도 기록하지만, Shiny만 활성화됩니다."
+	"update.21_10_26.broadcast.shiny_history": "Shiny가 된 아이템은 이제 이전 칭호도 기록하지만, Shiny만 활성화됩니다.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "아이템 창에서 스킬 MP 소모 감소가 %12가 아니라 12%로 표시됩니다.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "상인이 가판대를 닫은 뒤에는 더 이상 나눔에 참여할 수 없습니다."
 }

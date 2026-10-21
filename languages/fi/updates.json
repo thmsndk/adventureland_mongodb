@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Korjattu hahmojen jumiutuminen yhteyttä muodostettaessa sivun uudelleenlatauksen jälkeen.",
 	"update.21_10_26.broadcast.title": "Steam-lähetys",
 	"update.21_10_26.broadcast.scene_memory": "Korjattu muistivuoto Steam-suoratoiston näkymien vaihtuessa.",
-	"update.21_10_26.broadcast.shiny_history": "Shiny-tittelin saavat esineet säilyttävät nyt aiemmat tittelinsä, mutta vain Shiny on aktiivinen."
+	"update.21_10_26.broadcast.shiny_history": "Shiny-tittelin saavat esineet säilyttävät nyt aiemmat tittelinsä, mutta vain Shiny on aktiivinen.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Esineikkunat näyttävät Taitojen MP-kulun vähennyksen muodossa 12%, eivät %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Arvontaan ei voi enää liittyä sen jälkeen, kun kauppias on sulkenut myyntikojunsa."
 }

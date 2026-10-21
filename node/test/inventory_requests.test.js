@@ -817,3 +817,24 @@ test("manual exchanges retain the existing acceptance reply and award once", () 
 	assert.equal(p.items[0].q, 5);
 	assert.equal(h.packets.at(-1).hitchhikers.length, 0);
 });
+
+test("sending part of an account-locked stack keeps the lock and stays on the account", () => {
+	const h = fixture();
+	h.receiver.owner = h.player.owner;
+	h.player.items[0] = { name: "hpot0", q: 3, acl: 1 };
+	h.receiver.items[0] = { name: "hpot0", q: 1 };
+	h.receiver.esize = 41;
+	h.run("send", { num: 0, q: 2, name: "Receiver" });
+	assert.deepEqual(h.failures, []);
+	assert.deepEqual(plain(h.player.items[0]), { name: "hpot0", q: 1, acl: 1 });
+	assert.deepEqual(plain(h.receiver.items[0]), { name: "hpot0", q: 1 });
+	assert.deepEqual(plain(h.receiver.items[1]), { name: "hpot0", q: 2, acl: 1, oo: "Receiver" });
+	const other = fixture();
+	other.player.items[0] = { name: "hpot0", q: 3, acl: 1 };
+	other.run("send", { num: 0, q: 1, name: "Receiver" });
+	assert.deepEqual(
+		other.failures.map((failure) => failure.reason),
+		["item_locked"],
+	);
+	assert.deepEqual(plain(other.player.items[0]), { name: "hpot0", q: 3, acl: 1 });
+});

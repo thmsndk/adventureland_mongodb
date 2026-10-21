@@ -12,6 +12,8 @@ module.exports = [
 		changes: [
 			{ fixed: "shiny_history", note: "Items that become Shiny now remember their previous titles, but only Shiny is active." },
 			{ fixed: "scene_memory", note: "Fixed a memory leak in the Steam livestream during scene changes." },
+			{ fixed: "mp_reduction_percent", note: "Item windows show Mana Cost Reduction as 12%, not %12." },
+			{ fixed: "closed_stand_giveaway", note: "Giveaways can no longer be joined after the merchant closes the stand." },
 		],
 	},
 	{

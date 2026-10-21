@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "أُصلحت مشكلة تعلّق الشخصيات أثناء إعادة الاتصال بعد إعادة تحميل الصفحة.",
 	"update.21_10_26.broadcast.title": "بث Steam",
 	"update.21_10_26.broadcast.scene_memory": "أُصلح تسرّب للذاكرة كان يحدث عند تبديل المشاهد في البث المباشر على Steam.",
-	"update.21_10_26.broadcast.shiny_history": "تحتفظ العناصر التي تحصل على لقب Shiny الآن بسجل ألقابها السابقة، لكن لقب Shiny وحده هو الفعّال."
+	"update.21_10_26.broadcast.shiny_history": "تحتفظ العناصر التي تحصل على لقب Shiny الآن بسجل ألقابها السابقة، لكن لقب Shiny وحده هو الفعّال.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "تعرض نوافذ العناصر «خفض تكلفة MP للمهارات» بصيغة 12% بدلًا من %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "لم يعد بالإمكان الانضمام إلى سحب على هدية بعد أن يغلق التاجر بسطته."
 }

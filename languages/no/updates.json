@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Rettet en feil der figurer ble sittende fast under ny tilkobling etter at siden ble lastet inn på nytt.",
 	"update.21_10_26.broadcast.title": "Steam-sending",
 	"update.21_10_26.broadcast.scene_memory": "Rettet en minnelekkasje ved sceneskifter i direktesendingen på Steam.",
-	"update.21_10_26.broadcast.shiny_history": "Gjenstander som blir Shiny, lagrer nå sine tidligere titler, men bare Shiny er aktiv."
+	"update.21_10_26.broadcast.shiny_history": "Gjenstander som blir Shiny, lagrer nå sine tidligere titler, men bare Shiny er aktiv.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Gjenstandsvinduer viser Redusert MP-kostnad for ferdigheter som 12%, ikke %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Det er ikke lenger mulig å bli med i en utdeling etter at kjøpmannen har stengt boden."
 }

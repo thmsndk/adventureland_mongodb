@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "ページ再読み込み後の再接続中にキャラクターが進めなくなる不具合を修正しました。",
 	"update.21_10_26.broadcast.title": "Steam配信",
 	"update.21_10_26.broadcast.scene_memory": "Steamライブ配信でシーンを切り替える際に発生していたメモリリークを修正しました。",
-	"update.21_10_26.broadcast.shiny_history": "Shinyになったアイテムは以前の称号も記録するようになりました。ただし、有効なのはShinyだけです。"
+	"update.21_10_26.broadcast.shiny_history": "Shinyになったアイテムは以前の称号も記録するようになりました。ただし、有効なのはShinyだけです。",
+	"update.21_10_26.broadcast.mp_reduction_percent": "アイテムの詳細で、スキル消費MP軽減が「%12」ではなく「12%」と表示されるようになりました。",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "商人が露店を閉じた後は、プレゼント企画に参加できなくなりました。"
 }

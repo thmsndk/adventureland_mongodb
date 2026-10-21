@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Javítva a karakterek elakadása az oldal újratöltését követő újracsatlakozáskor.",
 	"update.21_10_26.broadcast.title": "Steam-közvetítés",
 	"update.21_10_26.broadcast.scene_memory": "Javítottunk egy memóriaszivárgást, amely a Steam élő közvetítésének jelenetváltásai során jelentkezett.",
-	"update.21_10_26.broadcast.shiny_history": "A Shiny címet kapó tárgyak mostantól megőrzik korábbi címeiket, de csak a Shiny aktív."
+	"update.21_10_26.broadcast.shiny_history": "A Shiny címet kapó tárgyak mostantól megőrzik korábbi címeiket, de csak a Shiny aktív.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "A tárgyablakok a Képességek MP-költségének csökkentését 12% alakban mutatják, nem %12-ként.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Ajándéksorsoláshoz már nem lehet csatlakozni, miután a kereskedő bezárta a standját."
 }

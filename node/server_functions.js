@@ -3596,7 +3596,7 @@ function broadcast(event, data) {
 		if (to_log) {
 			(async function () {
 				try {
-					var srv = await get("SR_" + server_id);
+					var srv = await get(server_id);
 					if (!srv) return;
 					var se_message = srv.region + " " + srv.name + ": " + data.message;
 					await add_event(srv, event, ["noteworthy"], { info: { message: se_message, color: data.color || "" } });
@@ -3661,7 +3661,7 @@ function party_emit(name, event, data, args) {
 						to: names,
 						type: "party",
 						info: { message: data.message },
-						server: "SR_" + server_id,
+						server: server_id,
 						blobs: ["info"],
 					});
 				}
@@ -3877,7 +3877,7 @@ function xy_emit(entity, event, data, must) {
 						to: names,
 						type: "ambient",
 						info: { message: data.message },
-						server: "SR_" + server_id,
+						server: server_id,
 						blobs: ["info"],
 					});
 				}
@@ -3997,7 +3997,7 @@ function server_log(message, important) {
 		if (message && (message + "").indexOf("SEVERE") != -1) {
 			(async function () {
 				try {
-					var srv = await get("SR_" + server_id);
+					var srv = await get(server_id);
 					if (!srv) return;
 					var se_message = srv.region + " " + srv.name + ": " + message;
 					await add_event(srv, "notice", ["noteworthy"], { info: { message: se_message, color: "red" } });
@@ -4015,7 +4015,7 @@ function appengine_log(event, message, color) {
 	}
 	(async function () {
 		try {
-			var srv = await get("SR_" + server_id);
+			var srv = await get(server_id);
 			if (!srv) return;
 			var se_message = srv.region + " " + srv.name + ": " + message;
 			await add_event(srv, event, ["noteworthy"], { info: { message: se_message, color: color } });

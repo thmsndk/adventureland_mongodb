@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Corregido un error que dejaba a los personajes atascados al reconectar tras recargar la página.",
 	"update.21_10_26.broadcast.title": "Retransmisión en Steam",
 	"update.21_10_26.broadcast.scene_memory": "Se ha corregido una fuga de memoria al cambiar de escena en la retransmisión en directo de Steam.",
-	"update.21_10_26.broadcast.shiny_history": "Los objetos que se vuelven Shiny ahora conservan sus títulos anteriores, pero solo Shiny está activo."
+	"update.21_10_26.broadcast.shiny_history": "Los objetos que se vuelven Shiny ahora conservan sus títulos anteriores, pero solo Shiny está activo.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Las ventanas de objetos muestran la Reducción del coste de MP de habilidades como 12%, no %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Ya no es posible unirse a un sorteo después de que el mercader cierre su puesto."
 }

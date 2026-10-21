@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Rettet en fejl, hvor figurer sad fast under genoprettelse af forbindelsen efter genindlæsning af siden.",
 	"update.21_10_26.broadcast.title": "Steam-udsendelse",
 	"update.21_10_26.broadcast.scene_memory": "Rettede en hukommelseslækage ved sceneskift i livestreamen på Steam.",
-	"update.21_10_26.broadcast.shiny_history": "Genstande, der bliver Shiny, gemmer nu deres tidligere titler, men kun Shiny er aktiv."
+	"update.21_10_26.broadcast.shiny_history": "Genstande, der bliver Shiny, gemmer nu deres tidligere titler, men kun Shiny er aktiv.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Genstandsvinduer viser Reduceret MP-forbrug for evner som 12%, ikke %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Man kan ikke længere deltage i en gaveudlodning, når købmanden har lukket boden."
 }

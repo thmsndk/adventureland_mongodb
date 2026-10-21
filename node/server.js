@@ -2035,6 +2035,10 @@ function create_new_sitem(item, quantity) {
 	if (Array.isArray(item.ps)) {
 		s_item.ps = item.ps.slice();
 	}
+	// Part of an account-locked stack stays locked
+	if (item.acl) {
+		s_item.acl = item.acl;
+	}
 	return s_item;
 }
 
@@ -8748,7 +8752,7 @@ function init_socket_io(socket_server, server_index) {
 				return fail_response("hmm");
 			}
 			var item = seller.slots[data.slot];
-			if (!item || (data.rid && item.rid != data.rid)) {
+			if (!item || (data.rid && item.rid != data.rid) || !get_trade_slots(seller).includes(data.slot)) {
 				return fail_response("item_gone");
 			}
 			if (!item.giveaway) {
@@ -9092,7 +9096,7 @@ function init_socket_io(socket_server, server_index) {
 			if (actual.name == "placeholder") {
 				return fail_response("item_placeholder");
 			}
-			// Account-bound items can't pay: a same-account swap earns nothing, and a split stack would lose its binding
+			// Account-bound items can't pay: they can't leave the account, and a same-account swap earns nothing
 			if (actual.l || actual.acl) {
 				return fail_response("item_locked");
 			}

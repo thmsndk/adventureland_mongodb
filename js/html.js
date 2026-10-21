@@ -4913,8 +4913,8 @@ function render_prop_lines(prop, item, args) {
 	if (prop.mp) html += bold_prop_line(phrase.html("stat.mp.name"), prop.mp, colors.mp);
 	if (prop.mp_cost > 0) html += bold_prop_line(phrase.html("interface.item.attack_mp_cost"), "+" + prop.mp_cost, colors.mp);
 	else if (prop.mp_cost) html += bold_prop_line(phrase.html("interface.item.attack_mp_cost"), prop.mp_cost, colors.mp);
-	if (prop.mp_reduction > 0) html += bold_prop_line(phrase.html("interface.item.skill_mp_reduction"), "%" + prop.mp_reduction, colors.mp);
-	else if (prop.mp_reduction) html += bold_prop_line(phrase.html("interface.item.skill_mp_increase"), "%" + -prop.mp_reduction, colors.mp);
+	if (prop.mp_reduction > 0) html += bold_prop_line(phrase.html("interface.item.skill_mp_reduction"), prop.mp_reduction + "%", colors.mp);
+	else if (prop.mp_reduction) html += bold_prop_line(phrase.html("interface.item.skill_mp_increase"), -prop.mp_reduction + "%", colors.mp);
 	if (prop.stat) html += bold_prop_line(phrase.html("interface.item.stat"), prop.stat);
 	if (prop.armor) html += bold_prop_line(phrase.html("interface.item.armor"), prop.armor, colors.armor);
 	if (prop.apiercing) html += bold_prop_line(phrase.html("interface.item.a_piercing"), prop.apiercing, colors.armor);

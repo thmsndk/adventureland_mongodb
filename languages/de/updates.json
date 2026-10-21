@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "Ein Fehler wurde behoben, durch den Charaktere nach dem Neuladen der Seite beim Verbinden hängen blieben.",
 	"update.21_10_26.broadcast.title": "Steam-Übertragung",
 	"update.21_10_26.broadcast.scene_memory": "Ein Speicherleck beim Szenenwechsel im Steam-Livestream wurde behoben.",
-	"update.21_10_26.broadcast.shiny_history": "Gegenstände, die Shiny werden, speichern jetzt ihre früheren Titel. Aktiv ist jedoch nur Shiny."
+	"update.21_10_26.broadcast.shiny_history": "Gegenstände, die Shiny werden, speichern jetzt ihre früheren Titel. Aktiv ist jedoch nur Shiny.",
+	"update.21_10_26.broadcast.mp_reduction_percent": "Gegenstandsfenster zeigen MP-Kostensenkung für Fähigkeiten als 12% statt %12.",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "An Verlosungen kann man nicht mehr teilnehmen, nachdem der Händler seinen Stand geschlossen hat."
 }

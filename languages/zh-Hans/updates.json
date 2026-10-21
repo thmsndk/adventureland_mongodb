@@ -925,5 +925,7 @@
 	"update.08_10_26.halloween.reload_login": "修复了刷新页面后，角色卡在重新连接过程中的问题。",
 	"update.21_10_26.broadcast.title": "Steam 直播",
 	"update.21_10_26.broadcast.scene_memory": "修复了 Steam 直播切换场景时发生的内存泄漏。",
-	"update.21_10_26.broadcast.shiny_history": "物品获得 Shiny 称号后，现在会保留之前的称号记录，但只有 Shiny 生效。"
+	"update.21_10_26.broadcast.shiny_history": "物品获得 Shiny 称号后，现在会保留之前的称号记录，但只有 Shiny 生效。",
+	"update.21_10_26.broadcast.mp_reduction_percent": "物品窗口中的技能法力消耗减免现在显示为 12%，而不是 %12。",
+	"update.21_10_26.broadcast.closed_stand_giveaway": "商人关闭摊位后，无法再参加赠送。"
 }
