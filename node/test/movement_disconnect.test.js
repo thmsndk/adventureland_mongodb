@@ -2,7 +2,7 @@
 const assert = require("node:assert/strict");
 const test = require("node:test");
 const vm = require("node:vm");
-const { socketHandler, load } = require("./helpers/server_vm");
+const { socketHandler, load, read } = require("./helpers/server_vm");
 
 test("disconnect saves the server position, not a nearby untraveled destination", () => {
 	for (const destination of [
@@ -32,6 +32,7 @@ test("disconnect saves the server position, not a nearby untraveled destination"
 			sockets: {},
 			dc_players: {},
 			gameplay: "normal",
+			server: { live: true },
 			instances: { main: { players: { P: player } } },
 			server_information: { remember() {} },
 			generated_entry: () => null,
@@ -51,6 +52,7 @@ test("disconnect saves the server position, not a nearby untraveled destination"
 				saved = { x: player.x, y: player.y, moving: player.moving };
 			},
 		});
+		vm.runInContext(read("node/logic/character_sessions.js"), c);
 		load(c, "node/server.js", ["restore_state"]);
 		socketHandler(c, "disconnect")();
 		assert.deepEqual(saved, { x: 100, y: 200, moving: false });

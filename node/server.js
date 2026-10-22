@@ -13111,13 +13111,42 @@ function init_socket_io(socket_server, server_index) {
 			// send "requesting_ack", to verify someone is actually connected [03/08/16]
 			server_log("requested_ack" + JSON.stringify(data), 1);
 		});
-		socket.on("disconnect", function () {
+		socket.on("disconnect", function (reason) {
 			cancel_waiting_character_login(socket);
 			if (socket.login_attempt) cancel_character_login(socket.login_attempt);
 			//#IMPORTANT: disconnect exceptions are fatal [07/08/16]
 			// console.log("disconnect!");
 			var player = players[socket.id];
 			var observer = observers[socket.id];
+			// Only log known connection fields; error details can contain requests, headers or credentials.
+			var disconnect_info = JSON.stringify({
+				reason: [
+					"transport error",
+					"transport close",
+					"forced close",
+					"ping timeout",
+					"parse error",
+					"server shutting down",
+					"forced server close",
+					"client namespace disconnect",
+					"server namespace disconnect",
+				].includes(reason)
+					? reason
+					: "unknown",
+				transport: ["websocket", "polling"].includes(socket.conn?.transport?.name)
+					? socket.conn.transport.name
+					: "unknown",
+				format: ["json", "msgpack"][socket.al_server_index] || "unknown",
+				duration_ms: Number.isFinite(socket.handshake?.issued)
+					? Math.max(0, Date.now() - socket.handshake.issued)
+					: null,
+				client: player?.mainframe
+					? "mainframe"
+					: ["web", "steam", "mas"].includes(player?.platform)
+						? player.platform
+						: "unknown",
+				server_live: server.live,
+			});
 			try {
 				delete sockets[socket.id];
 			} catch (e) {}
@@ -13153,7 +13182,17 @@ function init_socket_io(socket_server, server_index) {
 					log_trace("#X DCERROR2", e);
 				}
 
-				server_log("Disconnected Player: " + socket.id + " " + player.name + " Calls: " + socket.total_calls, 1);
+				server_log(
+					"Disconnected Player: " +
+						socket.id +
+						" " +
+						player.name +
+						" Calls: " +
+						socket.total_calls +
+						" Connection: " +
+						disconnect_info,
+					1,
+				);
 
 				try {
 					for (var bid in player.bets) {
@@ -13205,7 +13244,9 @@ function init_socket_io(socket_server, server_index) {
 				}
 			}
 			if (observer) {
-				server_log("Disconnected Observer: " + socket.id + " Calls: " + socket.total_calls);
+				server_log(
+					"Disconnected Observer: " + socket.id + " Calls: " + socket.total_calls + " Connection: " + disconnect_info,
+				);
 				try {
 					delete_observer(socket);
 				} catch (e) {
