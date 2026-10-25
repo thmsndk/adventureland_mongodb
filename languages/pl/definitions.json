@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Szyfr Witch",
 	"interaction.witchcipher.summary": "Podczas Halloween warz mikstury o 06:00 i 18:00 czasu Świata. Przez resztę roku Szyfr Witch występuje na zmianę z innymi codziennymi wydarzeniami o 13:00 lub 20:00.",
 	"interaction.trickortreat.title": "Cukierek albo psikus",
-	"interaction.trickortreat.summary": "Zapukaj do tych drzwi podczas Halloween, żeby dostać cukierek lub przeżyć chwilę grozy."
+	"interaction.trickortreat.summary": "Zapukaj do tych drzwi podczas Halloween, żeby dostać cukierek lub przeżyć chwilę grozy.",
+	"npc.titlekeeper.says": "Dawne imiona trwają.",
+	"directory.guide.item-titles.title": "Tytuły przedmiotów",
+	"interaction.item_titles.title": "Tytuły przedmiotów",
+	"interaction.item_titles.summary": "Neris stoi obok Smith w Desertland. Może przełączać przedmiot między zapisanymi na nim tytułami."
 }

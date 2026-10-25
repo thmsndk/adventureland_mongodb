@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Šifra čarodějnice",
 	"interaction.witchcipher.summary": "Během Halloweenu vařte v 06:00 a 18:00 času světa; po zbytek roku se Šifra čarodějnice střídá s dalšími denními událostmi ve 13:00 nebo 20:00.",
 	"interaction.trickortreat.title": "Koledu, nebo zlobu",
-	"interaction.trickortreat.summary": "Během Halloween zaklepejte na tyto dveře pro sladkost nebo pořádné leknutí."
+	"interaction.trickortreat.summary": "Během Halloween zaklepejte na tyto dveře pro sladkost nebo pořádné leknutí.",
+	"npc.titlekeeper.says": "Stará jména přetrvají.",
+	"directory.guide.item-titles.title": "Tituly předmětů",
+	"interaction.item_titles.title": "Tituly předmětů",
+	"interaction.item_titles.summary": "Neris stojí vedle Smith v Desertland. Může přepínat mezi tituly uloženými na předmětu."
 }

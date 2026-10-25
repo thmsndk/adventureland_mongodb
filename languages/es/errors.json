@@ -87,5 +87,6 @@
 	"error.item_changed": "El objeto ha cambiado. Inténtalo de nuevo.",
 	"error.mail_item_untaken": "Recoge el adjunto antes de borrar este correo.",
 	"error.mail_sender_limit": "Este personaje ya tiene 20 adjuntos de correo de tu cuenta sin recoger. Debe recoger algunos antes de que puedas enviar otro.",
-	"error.mailbox_full": "Este personaje ya tiene 200 adjuntos de correo sin recoger. Debe recoger algunos antes de que puedas enviar otro."
+	"error.mailbox_full": "Este personaje ya tiene 200 adjuntos de correo sin recoger. Debe recoger algunos antes de que puedas enviar otro.",
+	"error.title_not_unlocked": "Este objeto no ha ganado ese título."
 }

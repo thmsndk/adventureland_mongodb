@@ -87,5 +87,6 @@
 	"error.item_changed": "Przedmiot się zmienił. Spróbuj ponownie.",
 	"error.mail_item_untaken": "Odbierz załącznik przed usunięciem tej wiadomości.",
 	"error.mail_sender_limit": "Ta postać ma już 20 nieodebranych załączników pocztowych z twojego konta. Musi odebrać część z nich, zanim wyślesz kolejny.",
-	"error.mailbox_full": "Ta postać ma już 200 nieodebranych załączników pocztowych. Musi odebrać część z nich, zanim wyślesz kolejny."
+	"error.mailbox_full": "Ta postać ma już 200 nieodebranych załączników pocztowych. Musi odebrać część z nich, zanim wyślesz kolejny.",
+	"error.title_not_unlocked": "Ten przedmiot nie zdobył tego tytułu."
 }

@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "Tahtadaki tüm ipuçlarına uyuyor.",
 	"interface.witch.fits_not": "Tahtadaki ipuçlarına uymuyor.",
 	"interface.witch.fits_tried": "Zaten tahtada var. Paket yok.",
-	"interface.witch.parcels_none": "Paket yok"
+	"interface.witch.parcels_none": "Paket yok",
+	"interface.titlekeeper.greeting": "Bir eşya birçok unvan kazanabilir, ama aynı anda yalnızca birini taşıyabilir. Kazandığı unvanı {gold} altına değiştirebilirim.",
+	"interface.titlekeeper.service": "UNVANLAR",
+	"interface.titlekeeper.choose_item": "Envanterinden bir eşya seç.",
+	"interface.titlekeeper.no_other_titles": "Bu eşyanın kayıtlı başka unvanı yok.",
+	"interface.titlekeeper.current": "Etkin: {title}",
+	"interface.titlekeeper.switch": "DEĞİŞTİR ({gold} ALTIN)",
+	"interface.titlekeeper.choose_title": "Kayıtlı bir unvan seç.",
+	"interface.titlekeeper.changed": "Unvan {title} olarak değiştirildi.",
+	"interface.titlekeeper.unchanged": "Bu unvan zaten etkin. Ücret alınmadı."
 }

@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "우편 발송이 거절되면 아이템과 우편 요금은 그대로 보존돼요.",
 	"update.08_10_26.halloween.support_55": "미수령 우편 첨부물은 같은 발신 계정에서 20개, 수신 캐릭터마다 총 200개로 제한돼요. 기존 우편과 첨부물은 그대로 남아요. 자동 보상 우편은 이 한도에 포함되지 않습니다.",
 	"update.08_10_26.halloween.reload_login": "페이지를 새로고침한 뒤 재접속하는 동안 캐릭터가 멈추는 문제를 수정했습니다.",
-	"update.21_10_26.broadcast.title": "Steam 방송",
+	"update.21_10_26.broadcast.title": "Neris와 수정 사항",
 	"update.21_10_26.broadcast.scene_memory": "Steam 생방송에서 장면 전환 시 발생하던 메모리 누수를 수정했습니다.",
 	"update.21_10_26.broadcast.shiny_history": "Shiny가 된 아이템은 이제 이전 칭호도 기록하지만, Shiny만 활성화됩니다.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "아이템 창에서 스킬 MP 소모 감소가 %12가 아니라 12%로 표시됩니다.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "상인이 가판대를 닫은 뒤에는 더 이상 나눔에 참여할 수 없습니다."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "상인이 가판대를 닫은 뒤에는 더 이상 나눔에 참여할 수 없습니다.",
+	"update.21_10_26.broadcast.neris": "새 NPC: Neris! 아이템에 저장된 칭호를 변경할 때마다 1,000골드로 바꿀 수 있습니다. Desertland의 Smith 옆에서 만나보세요.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "저장된 보너스 칭호가 다른 아이템은 한 묶음으로 합쳐지지 않습니다."
 }

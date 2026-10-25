@@ -1074,6 +1074,17 @@ var npcs={
 		"atype":"flow",
 		"name":"Cue",
 	},
+	"titlekeeper":{
+		"name":"Neris",
+		"role":"titlekeeper",
+		"skin":"mbody4c",
+		"cx":{"head":"mmakeup02","hair":"hairdo310","face":"face100"},
+		"type":"fullstatic",
+		"color":"#C6B382",
+		"modal":"item-titles",
+		"cost":1000,
+		"says":"Old names endure.",
+	},
 	"locksmith":{
 		"role":"locksmith",
 		"skin":"asoldier",

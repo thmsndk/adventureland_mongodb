@@ -87,5 +87,6 @@
 	"error.item_changed": "Obiectul s-a schimbat. Încearcă din nou.",
 	"error.mail_item_untaken": "Ridică atașamentul înainte să ștergi această scrisoare.",
 	"error.mail_sender_limit": "Acest personaj are deja 20 de atașamente poștale neridicate de la contul tău. Trebuie să ridice câteva înainte să poți trimite altul.",
-	"error.mailbox_full": "Acest personaj are deja 200 de atașamente poștale neridicate. Trebuie să ridice câteva înainte să poți trimite altul."
+	"error.mailbox_full": "Acest personaj are deja 200 de atașamente poștale neridicate. Trebuie să ridice câteva înainte să poți trimite altul.",
+	"error.title_not_unlocked": "Acest obiect nu a câștigat acel titlu."
 }

@@ -1,5 +1,13 @@
 // English display text from loaded game definitions. Canonical G is not localized.
 module.exports = {
+	// Neris idle dialogue. Old names means titles earned by an item.
+	"npc.titlekeeper.says": "Old names endure.",
+	// Guide and service directory title; item titles, not player achievements.
+	"directory.guide.item-titles.title": "Item Titles",
+	// Guide and service directory title; item titles, not player achievements.
+	"interaction.item_titles.title": "Item Titles",
+	// Service directory summary. Preserve Neris, Smith and Desertland.
+	"interaction.item_titles.summary": "Neris stands beside Smith in Desertland. She can switch an item between its saved titles.",
 	// Tooltip of the INFO button near the Underground Cliffs entrance; opens the Mimic guide. The Mimic looks like a chest and never starts a fight.
 	"interaction.mimic.summary": "Not every chest down here is a chest. This one bites back.",
 	// Tooltip of the INFO button near the Underground West entrance; opens the Many Eye guide. Many Eye and One Eye are fixed names; its stare petrifies.

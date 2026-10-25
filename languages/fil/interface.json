@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "Tumutugma sa lahat ng clue sa board.",
 	"interface.witch.fits_not": "Hindi tumutugma sa mga clue sa board.",
 	"interface.witch.fits_tried": "Nasa board na ito. Walang Parcel.",
-	"interface.witch.parcels_none": "Walang Parcel"
+	"interface.witch.parcels_none": "Walang Parcel",
+	"interface.titlekeeper.greeting": "Maaaring makamit ng isang item ang maraming titulo, pero isa lang ang magagamit nito sa bawat pagkakataon. Maipapalit ko ang titulo sa iba nitong nakamit sa halagang {gold} ginto.",
+	"interface.titlekeeper.service": "MGA TITULO",
+	"interface.titlekeeper.choose_item": "Pumili ng item mula sa imbentaryo mo.",
+	"interface.titlekeeper.no_other_titles": "Walang ibang naka-save na titulo ang item na ito.",
+	"interface.titlekeeper.current": "Aktibo: {title}",
+	"interface.titlekeeper.switch": "PALITAN ({gold} GINTO)",
+	"interface.titlekeeper.choose_title": "Pumili ng naka-save na titulo.",
+	"interface.titlekeeper.changed": "Napalitan ang titulo ng {title}.",
+	"interface.titlekeeper.unchanged": "Aktibo na ang titulong iyon. Walang bayad."
 }

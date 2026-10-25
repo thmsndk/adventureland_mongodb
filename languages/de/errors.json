@@ -87,5 +87,6 @@
 	"error.item_changed": "Gegenstand geändert. Versuche es erneut.",
 	"error.mail_item_untaken": "Hole den Anhang ab, bevor du diese Nachricht löschst.",
 	"error.mail_sender_limit": "Dieser Charakter hat bereits 20 nicht abgeholte Postanhänge von deinem Konto. Er muss einige abholen, bevor du einen weiteren senden kannst.",
-	"error.mailbox_full": "Dieser Charakter hat bereits 200 nicht abgeholte Postanhänge. Er muss einige abholen, bevor du einen weiteren senden kannst."
+	"error.mailbox_full": "Dieser Charakter hat bereits 200 nicht abgeholte Postanhänge. Er muss einige abholen, bevor du einen weiteren senden kannst.",
+	"error.title_not_unlocked": "Dieser Gegenstand hat diesen Titel nicht verdient."
 }

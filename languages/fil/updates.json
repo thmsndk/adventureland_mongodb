@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Kapag tinanggihan ang mail, mananatili sa nagpadala ang item at bayad sa pagpapadala.",
 	"update.08_10_26.halloween.support_55": "Ang mga hindi pa nakukuhang kalakip sa mail ay limitado na sa 20 mula sa iisang account na nagpadala at 200 sa kabuuan bawat karakter na tumatanggap. Mananatili ang kasalukuyang mail at mga kalakip. Hindi kasama sa mga limitasyong ito ang awtomatikong mail ng gantimpala.",
 	"update.08_10_26.halloween.reload_login": "Naayos ang pagkatigil ng mga karakter habang muling kumokonekta pagkatapos i-reload ang pahina.",
-	"update.21_10_26.broadcast.title": "Livestream sa Steam",
+	"update.21_10_26.broadcast.title": "Neris at mga pag-aayos",
 	"update.21_10_26.broadcast.scene_memory": "Naayos ang memory leak kapag nagpapalit ng eksena sa livestream sa Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Nakatala na ngayon ang mga dating titulo ng item kapag naging Shiny ito, pero Shiny lang ang aktibo.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Ipinapakita na ng mga window ng item ang Bawas sa MP ng Kasanayan bilang 12%, hindi %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Hindi na makakasali sa pamigay kapag isinara na ng mangangalakal ang kaniyang puwesto."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Hindi na makakasali sa pamigay kapag isinara na ng mangangalakal ang kaniyang puwesto.",
+	"update.21_10_26.broadcast.neris": "Bagong NPC: Neris! Magpalit sa mga naka-save na titulo ng isang item sa halagang 1,000 ginto bawat pagpapalit. Hanapin siya sa tabi ni Smith sa Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Hindi nagsasama sa iisang stack ang mga item na may magkakaibang naka-save na bonus na titulo."
 }

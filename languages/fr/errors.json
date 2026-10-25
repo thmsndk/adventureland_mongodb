@@ -87,5 +87,6 @@
 	"error.item_changed": "L'objet a changé. Réessayez.",
 	"error.mail_item_untaken": "Récupère la pièce jointe avant de supprimer ce courrier.",
 	"error.mail_sender_limit": "Ce personnage a déjà 20 pièces jointes non récupérées provenant de ton compte. Il doit en récupérer avant que tu puisses lui en envoyer une autre.",
-	"error.mailbox_full": "Ce personnage a déjà 200 pièces jointes non récupérées. Il doit en récupérer avant que tu puisses lui en envoyer une autre."
+	"error.mailbox_full": "Ce personnage a déjà 200 pièces jointes non récupérées. Il doit en récupérer avant que tu puisses lui en envoyer une autre.",
+	"error.title_not_unlocked": "Cet objet n'a pas acquis ce titre."
 }

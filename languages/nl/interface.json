@@ -1087,5 +1087,14 @@
 	"interface.witch.fits": "Voldoet aan alle aanwijzingen op het bord.",
 	"interface.witch.fits_not": "Uitgesloten door de aanwijzingen op het bord.",
 	"interface.witch.fits_tried": "Staat al op het bord. Geen Parcel.",
-	"interface.witch.parcels_none": "Geen Parcel"
+	"interface.witch.parcels_none": "Geen Parcel",
+	"interface.titlekeeper.greeting": "Een voorwerp kan veel titels verdienen, maar er maar één tegelijk dragen. Voor {gold} goud kan ik wisselen tussen de titels die het heeft verdiend.",
+	"interface.titlekeeper.service": "TITELS",
+	"interface.titlekeeper.choose_item": "Kies een voorwerp uit je inventaris.",
+	"interface.titlekeeper.no_other_titles": "Dit voorwerp heeft geen andere opgeslagen titels.",
+	"interface.titlekeeper.current": "Actief: {title}",
+	"interface.titlekeeper.switch": "WISSELEN ({gold} GOUD)",
+	"interface.titlekeeper.choose_title": "Kies een opgeslagen titel.",
+	"interface.titlekeeper.changed": "Titel gewijzigd naar {title}.",
+	"interface.titlekeeper.unchanged": "Die titel is al actief. Geen kosten."
 }

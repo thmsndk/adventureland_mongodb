@@ -2806,5 +2806,13 @@
 	"docs.mail.attachment_limits": "每个角色最多可保留200份未领取的邮件附件，其中来自同一发送账号的最多20份。每份附件或一叠物品计为一份。达到任一上限后，便无法发送新附件。已有邮件和附件都会保留。无附件的信件仍可发送。",
 	"docs.mail.automatic_rewards": "自动奖励邮件不计入这些限额。",
 	"docs.mail.giveaway_limits": "玩家举办的抽奖奖品也计入这些限额。如果获奖者的邮箱已满，奖品会留在抽奖栏位中，并在举办者在线时重试发送。",
-	"docs.skills.purify_stacks": "净化会保留盗贼叠层和怪物身上的燃烧。有效的盗贼叠层在400点基础上每层再增加1点，合计最多增加800点伤害。怪物身上的燃烧增加400点。在PvE中，即使用Cupid，净化也无法以不属于你的账号、小队、队伍或公会的玩家为目标。"
+	"docs.skills.purify_stacks": "净化会保留盗贼叠层和怪物身上的燃烧。有效的盗贼叠层在400点基础上每层再增加1点，合计最多增加800点伤害。怪物身上的燃烧增加400点。在PvE中，即使用Cupid，净化也无法以不属于你的账号、小队、队伍或公会的玩家为目标。",
+	"docs.guide.item-titles.guide_intro": "Neris就在Desertland的Smith旁边。她可以为物品切换已保存的称号。",
+	"docs.guide.item-titles.guide_manual": "与Neris交谈并选择“称号”。右键点击背包中的物品，或将其拖入栏位，选择已保存的称号，查看物品预览后确认。",
+	"docs.guide.item-titles.guide_rules": "每次更换花费{gold}金币。选择当前启用的称号免费。只有当前称号的效果生效。物品的等级、已使用的属性卷轴、锁定、封印、数量和其他已保存的称号均保持不变。一叠物品会整体更换。",
+	"docs.guide.item-titles.guide_history": "只能选择物品上已保存的称号。Neris无法恢复从未保存过的称号。",
+	"docs.guide.item-titles.guide_code": "站在Neris附近，或携带Computer。使用set_item_title(num, title)，指定背包栏位和已保存的称号ID。已装备的物品需先卸下。",
+	"docs.guide.item-titles.data": "在character.items[num]中，name是物品ID，level是强化等级，p是当前启用的称号ID，ps列出已保存的称号ID。p和ps可能不存在。已定义的当前称号即使不在ps中，也可以选择。num是从0开始的背包栏位编号，title是已保存的称号ID。",
+	"docs.guide.item-titles.result": "Promise成功时返回response: \"data\"、place: \"item_title\"、success: true、num、title、cost和changed。cost是支付的金币：更换时为{gold}，称号已启用时为0。只有当前称号发生变化时，changed才为true。",
+	"docs.guide.item-titles.failure": "Promise拒绝时不扣金币。服务器拒绝响应包含response: \"data\"、place: \"item_title\"、failed: true和reason。本地参数无效时，以reason: \"invalid\"和place: \"item_title\"拒绝。可能的原因："
 }

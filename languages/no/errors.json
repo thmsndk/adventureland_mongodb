@@ -87,5 +87,6 @@
 	"error.item_changed": "Gjenstanden er endret. Prøv igjen.",
 	"error.mail_item_untaken": "Hent vedlegget før du sletter brevet.",
 	"error.mail_sender_limit": "Denne figuren har allerede 20 uavhentede postvedlegg fra kontoen din. Noen må hentes før du kan sende et nytt.",
-	"error.mailbox_full": "Denne figuren har allerede 200 uavhentede postvedlegg. Noen må hentes før du kan sende et nytt."
+	"error.mailbox_full": "Denne figuren har allerede 200 uavhentede postvedlegg. Noen må hentes før du kan sende et nytt.",
+	"error.title_not_unlocked": "Denne gjenstanden har ikke fortjent den tittelen."
 }

@@ -1087,5 +1087,14 @@
 	"interface.witch.fits": "Stämmer med alla ledtrådar på tavlan.",
 	"interface.witch.fits_not": "Utesluten av ledtrådarna på tavlan.",
 	"interface.witch.fits_tried": "Finns redan på tavlan. Inget paket.",
-	"interface.witch.parcels_none": "Inget paket"
+	"interface.witch.parcels_none": "Inget paket",
+	"interface.titlekeeper.greeting": "Ett föremål kan förtjäna många titlar, men bara bära en åt gången. Jag kan byta mellan dess förtjänade titlar för {gold} guld.",
+	"interface.titlekeeper.service": "TITLAR",
+	"interface.titlekeeper.choose_item": "Välj ett föremål ur ditt inventarium.",
+	"interface.titlekeeper.no_other_titles": "Det här föremålet har inga andra sparade titlar.",
+	"interface.titlekeeper.current": "Aktiv: {title}",
+	"interface.titlekeeper.switch": "BYT ({gold} GULD)",
+	"interface.titlekeeper.choose_title": "Välj en sparad titel.",
+	"interface.titlekeeper.changed": "Titeln har ändrats till {title}.",
+	"interface.titlekeeper.unchanged": "Den titeln är redan aktiv. Ingen avgift."
 }

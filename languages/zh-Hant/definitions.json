@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "女巫密碼",
 	"interaction.witchcipher.summary": "萬聖節期間於世界時間06:00和18:00調製；其餘時間，女巫密碼會與其他每日活動輪流於13:00或20:00舉行。",
 	"interaction.trickortreat.title": "不給糖就搗蛋",
-	"interaction.trickortreat.summary": "萬聖節期間敲敲這扇門，可能拿到糖果，也可能被嚇一跳。"
+	"interaction.trickortreat.summary": "萬聖節期間敲敲這扇門，可能拿到糖果，也可能被嚇一跳。",
+	"npc.titlekeeper.says": "舊名長存。",
+	"directory.guide.item-titles.title": "物品稱號",
+	"interaction.item_titles.title": "物品稱號",
+	"interaction.item_titles.summary": "Neris就在Desertland的Smith旁邊。她能替物品切換已儲存的稱號。"
 }

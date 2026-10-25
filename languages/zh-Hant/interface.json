@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "符合提示板上的所有提示。",
 	"interface.witch.fits_not": "已被提示板上的提示排除。",
 	"interface.witch.fits_tried": "已在提示板上。不會獲得包裹。",
-	"interface.witch.parcels_none": "沒有包裹"
+	"interface.witch.parcels_none": "沒有包裹",
+	"interface.titlekeeper.greeting": "一件物品可以贏得許多稱號，但一次只能使用一個。我能以{gold}金幣，替它切換已獲得的稱號。",
+	"interface.titlekeeper.service": "稱號",
+	"interface.titlekeeper.choose_item": "從背包中選擇一件物品。",
+	"interface.titlekeeper.no_other_titles": "這件物品沒有其他已儲存的稱號。",
+	"interface.titlekeeper.current": "目前啟用：{title}",
+	"interface.titlekeeper.switch": "切換（{gold}金幣）",
+	"interface.titlekeeper.choose_title": "選擇一個已儲存的稱號。",
+	"interface.titlekeeper.changed": "稱號已改為{title}。",
+	"interface.titlekeeper.unchanged": "該稱號已經啟用。不收費。"
 }

@@ -1,0 +1,37 @@
+<p><span class="dlabel">set_item_title(num, title)</span></p>
+<p>{{ phrase("docs.guide.item-titles.guide_intro") }}</p>
+<p>{{ phrase("docs.guide.item-titles.guide_rules", {gold: "1,000"}) }}</p>
+<p>{{ phrase("docs.guide.item-titles.guide_history") }}</p>
+<p>{{ phrase("docs.guide.item-titles.guide_code") }}</p>
+<p>{{ phrase("docs.guide.item-titles.data") }}</p>
+<div class="code">0 &lt;= num &amp;&amp; num &lt; character.items.length
+
+show_json(character.items[0]);
+// {"name":"blade","level":7,"p":"shiny","ps":["shiny","lucky"]}</div>
+<p>{{ phrase("docs.guide.item-titles.result", {gold: "1,000"}) }}</p>
+<div class="code">// {"response":"data","place":"item_title","success":true,"num":0,"title":"lucky","cost":1000,"changed":true}
+// {"response":"data","place":"item_title","success":true,"num":0,"title":"lucky","cost":0,"changed":false}</div>
+<p>{{ phrase("docs.guide.item-titles.failure") }}</p>
+<div class="code">// {"response":"data","place":"item_title","failed":true,"reason":"title_not_unlocked"}
+// {"reason":"invalid","place":"item_title"}</div>
+<table>
+<tr><td><code>invalid</code></td><td>{{ phrase("error.invalid_field") }}</td></tr>
+<tr><td><code>cant_in_bank</code></td><td>{{ phrase("response.cant_in_bank") }}</td></tr>
+<tr><td><code>distance</code></td><td>{{ phrase("response.distance") }}</td></tr>
+<tr><td><code>no_item</code></td><td>{{ phrase("response.no_item") }}</td></tr>
+<tr><td><code>item_blocked</code></td><td>{{ phrase("response.item_blocked") }}</td></tr>
+<tr><td><code>item_changed</code></td><td>{{ phrase("error.item_changed") }}</td></tr>
+<tr><td><code>gold_not_enough</code></td><td>{{ phrase("response.gold_not_enough") }}</td></tr>
+<tr><td><code>title_not_unlocked</code></td><td>{{ phrase("error.title_not_unlocked") }}</td></tr>
+</table>
+<div class="divider"></div>
+<div class="code" data-example="set_item_title">async function restore_title() {
+    const slot = 0;
+    const item = character.items[slot];
+    if (item &amp;&amp; item.ps &amp;&amp; item.ps.includes("lucky")) {
+        show_json(await set_item_title(slot, "lucky"));
+    }
+}
+restore_title().catch(show_json);</div>
+<p><a href="/docs/guide/progression/item-titles">{{ phrase("directory.guide.item-titles.title") }}</a></p>
+<span class="redlabel">{{ phrase("docs.reference.source_code") }}</span>

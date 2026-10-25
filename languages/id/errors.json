@@ -87,5 +87,6 @@
 	"error.item_changed": "Item berubah. Coba lagi.",
 	"error.mail_item_untaken": "Ambil lampirannya sebelum menghapus surat ini.",
 	"error.mail_sender_limit": "Karakter ini sudah memiliki 20 lampiran surat yang belum diambil dari akunmu. Mereka harus mengambil beberapa sebelum kamu bisa mengirim lagi.",
-	"error.mailbox_full": "Karakter ini sudah memiliki 200 lampiran surat yang belum diambil. Mereka harus mengambil beberapa sebelum kamu bisa mengirim lagi."
+	"error.mailbox_full": "Karakter ini sudah memiliki 200 lampiran surat yang belum diambil. Mereka harus mengambil beberapa sebelum kamu bisa mengirim lagi.",
+	"error.title_not_unlocked": "Item ini belum meraih gelar tersebut."
 }

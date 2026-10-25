@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "ตรงกับทุกเบาะแสบนกระดาน",
 	"interface.witch.fits_not": "เบาะแสบนกระดานตัดการผสมนี้ออก",
 	"interface.witch.fits_tried": "มีการผสมนี้บนกระดานแล้ว ไม่ได้รับ Parcel",
-	"interface.witch.parcels_none": "ไม่ได้รับ Parcel"
+	"interface.witch.parcels_none": "ไม่ได้รับ Parcel",
+	"interface.titlekeeper.greeting": "ไอเทมหนึ่งชิ้นอาจได้รับหลายฉายา แต่ใช้ได้ทีละฉายาเท่านั้น ข้าสลับให้เป็นฉายาที่เคยได้รับได้ในราคา {gold} ทอง",
+	"interface.titlekeeper.service": "ฉายา",
+	"interface.titlekeeper.choose_item": "เลือกไอเทมจากช่องเก็บของ",
+	"interface.titlekeeper.no_other_titles": "ไอเทมนี้ไม่มีฉายาอื่นที่บันทึกไว้",
+	"interface.titlekeeper.current": "ใช้อยู่: {title}",
+	"interface.titlekeeper.switch": "สลับ ({gold} ทอง)",
+	"interface.titlekeeper.choose_title": "เลือกฉายาที่บันทึกไว้",
+	"interface.titlekeeper.changed": "เปลี่ยนฉายาเป็น {title} แล้ว",
+	"interface.titlekeeper.unchanged": "ใช้งานฉายานี้อยู่แล้ว ไม่คิดเงิน"
 }

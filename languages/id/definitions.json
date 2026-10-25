@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Sandi Witch",
 	"interaction.witchcipher.summary": "Selama Halloween, racik pukul 06.00 dan 18.00 waktu Dunia; di luar Halloween, Sandi Witch bergiliran dengan acara harian lainnya pukul 13.00 atau 20.00.",
 	"interaction.trickortreat.title": "Permen atau Jahil",
-	"interaction.trickortreat.summary": "Ketuk pintu ini selama Halloween untuk mendapat hadiah atau kejutan menakutkan."
+	"interaction.trickortreat.summary": "Ketuk pintu ini selama Halloween untuk mendapat hadiah atau kejutan menakutkan.",
+	"npc.titlekeeper.says": "Nama lama tetap abadi.",
+	"directory.guide.item-titles.title": "Gelar Item",
+	"interaction.item_titles.title": "Gelar Item",
+	"interaction.item_titles.summary": "Neris berdiri di samping Smith di Desertland. Ia bisa mengganti gelar item dengan gelar lain yang tersimpan pada item itu."
 }

@@ -1091,5 +1091,14 @@
 	"interface.witch.fits_not": "Exclu par les indices du tableau.",
 	"interface.witch.fits_tried": "Déjà sur le tableau. Aucun colis.",
 	"interface.witch.parcels_none": "Aucun colis",
-	"interface.events.cipher_ready.many": "{count} mélanges restants aujourd'hui"
+	"interface.events.cipher_ready.many": "{count} mélanges restants aujourd'hui",
+	"interface.titlekeeper.greeting": "Un objet peut gagner bien des titres, mais n'en porter qu'un à la fois. Je peux lui rendre un autre titre acquis pour {gold} pièces d'or.",
+	"interface.titlekeeper.service": "TITRES",
+	"interface.titlekeeper.choose_item": "Choisissez un objet dans votre inventaire.",
+	"interface.titlekeeper.no_other_titles": "Cet objet n'a aucun autre titre enregistré.",
+	"interface.titlekeeper.current": "Actif : {title}",
+	"interface.titlekeeper.switch": "CHANGER ({gold} PIÈCES D'OR)",
+	"interface.titlekeeper.choose_title": "Choisissez un titre enregistré.",
+	"interface.titlekeeper.changed": "Titre remplacé par {title}.",
+	"interface.titlekeeper.unchanged": "Ce titre est déjà actif. Aucun frais."
 }

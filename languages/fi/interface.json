@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "Sopii kaikkiin taulun vihjeisiin.",
 	"interface.witch.fits_not": "Taulun vihjeet sulkevat tämän pois.",
 	"interface.witch.fits_tried": "Jo taululla. Ei pakettia.",
-	"interface.witch.parcels_none": "Ei pakettia"
+	"interface.witch.parcels_none": "Ei pakettia",
+	"interface.titlekeeper.greeting": "Esine voi ansaita monta arvonimeä, mutta kantaa vain yhtä kerrallaan. Voin vaihtaa sen toiseen ansaittuun arvonimeen {gold} kullalla.",
+	"interface.titlekeeper.service": "ARVONIMET",
+	"interface.titlekeeper.choose_item": "Valitse esine tavaraluettelostasi.",
+	"interface.titlekeeper.no_other_titles": "Tällä esineellä ei ole muita tallennettuja arvonimiä.",
+	"interface.titlekeeper.current": "Käytössä: {title}",
+	"interface.titlekeeper.switch": "VAIHDA ({gold} KULTAA)",
+	"interface.titlekeeper.choose_title": "Valitse tallennettu arvonimi.",
+	"interface.titlekeeper.changed": "Arvonimeksi vaihdettiin {title}.",
+	"interface.titlekeeper.unchanged": "Tämä arvonimi on jo käytössä. Ei maksua."
 }

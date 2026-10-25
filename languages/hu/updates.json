@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Elutasított levélnél a tárgy és a postaköltség a küldőnél marad.",
 	"update.08_10_26.halloween.support_55": "Legfeljebb 20 át nem vett levélmelléklet lehet ugyanattól a küldő fióktól, és összesen 200 fogadó karakterenként. A meglévő levelek és mellékletek megmaradnak. Az automatikus jutalomlevelek nem számítanak bele ezekbe a korlátokba.",
 	"update.08_10_26.halloween.reload_login": "Javítva a karakterek elakadása az oldal újratöltését követő újracsatlakozáskor.",
-	"update.21_10_26.broadcast.title": "Steam-közvetítés",
+	"update.21_10_26.broadcast.title": "Neris és javítások",
 	"update.21_10_26.broadcast.scene_memory": "Javítottunk egy memóriaszivárgást, amely a Steam élő közvetítésének jelenetváltásai során jelentkezett.",
 	"update.21_10_26.broadcast.shiny_history": "A Shiny címet kapó tárgyak mostantól megőrzik korábbi címeiket, de csak a Shiny aktív.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "A tárgyablakok a Képességek MP-költségének csökkentését 12% alakban mutatják, nem %12-ként.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Ajándéksorsoláshoz már nem lehet csatlakozni, miután a kereskedő bezárta a standját."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Ajándéksorsoláshoz már nem lehet csatlakozni, miután a kereskedő bezárta a standját.",
+	"update.21_10_26.broadcast.neris": "Új NPC: Neris! Válts egy tárgy elmentett címei között váltásonként 1 000 aranyért. Smith mellett találod Desertland területén.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "A különböző elmentett bónuszcímű tárgyak nem kerülnek egy halomba."
 }

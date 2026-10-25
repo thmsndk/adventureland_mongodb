@@ -87,5 +87,6 @@
 	"error.item_changed": "Eşya değişti. Tekrar dene.",
 	"error.mail_item_untaken": "Bu postayı silmeden önce ekini al.",
 	"error.mail_sender_limit": "Bu karakterin, senin hesabından gelen ve henüz almadığı 20 posta eki var. Bir yenisini gönderebilmen için önce bazılarını alması gerekiyor.",
-	"error.mailbox_full": "Bu karakterin zaten alınmamış 200 posta eki var. Bir yenisini gönderebilmen için önce bazılarını alması gerekiyor."
+	"error.mailbox_full": "Bu karakterin zaten alınmamış 200 posta eki var. Bir yenisini gönderebilmen için önce bazılarını alması gerekiyor.",
+	"error.title_not_unlocked": "Bu eşya o unvanı kazanmadı."
 }

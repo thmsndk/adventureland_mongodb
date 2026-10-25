@@ -6736,6 +6736,34 @@ function init_socket_io(socket_server, server_index) {
 				},
 			);
 		});
+		socket.on("item_title", function (data) {
+			const fail = (reason) => fail_response("data", "item_title", { reason });
+			const player = players[socket.id];
+			if (!player || !data || typeof data != "object" || Array.isArray(data)) return fail("invalid");
+			if (player.user) return fail("cant_in_bank");
+			if (!player.computer && simple_distance(G.maps.desertland.ref.titlekeeper, player) > B.sell_dist)
+				return fail("distance");
+			if (!Number.isInteger(data.num) || data.num < 0 || data.num >= player.items.length) return fail("invalid");
+			const item = player.items[data.num];
+			if (!item || !G.items[item.name]) return fail("no_item");
+			if (item.b || item.giveaway || item.r) return fail("item_blocked");
+			if (!seen_item_matches(item, data.item) || item.q !== data.item.q) return fail("item_changed");
+			const titles = item_title_choices(item);
+			if (typeof data.title != "string" || !titles.includes(data.title)) return fail("title_not_unlocked");
+			const changed = item.p !== data.title;
+			const cost = changed ? G.npcs.titlekeeper.cost : 0;
+			if (player.gold < cost) return fail("gold_not_enough");
+			if (changed) {
+				// Switching selects an earned title; it does not unlock or discard any title.
+				if (!Array.isArray(item.ps)) item.ps = [];
+				if (item.p && !item.ps.includes(item.p)) item.ps.push(item.p);
+				item.p = data.title;
+				player.gold -= cost;
+				player.citems[data.num] = cache_item(item);
+				resend(player, "reopen+nc");
+			}
+			success_response("data", "item_title", { num: data.num, title: item.p, cost, changed });
+		});
 		socket.on("locksmith", function (data) {
 			var player = players[socket.id];
 			var item = player.items[data.item_num];

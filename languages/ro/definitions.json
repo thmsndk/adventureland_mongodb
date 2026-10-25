@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Cifrul vrăjitoarei",
 	"interaction.witchcipher.summary": "În timpul Halloween, prepară amestecuri la 06:00 și 18:00, ora Tărâmului; în restul anului, Cifrul vrăjitoarei alternează cu alte evenimente zilnice la 13:00 sau 20:00.",
 	"interaction.trickortreat.title": "Ne dați ori nu ne dați?",
-	"interaction.trickortreat.summary": "Bate la această ușă de Halloween ca să primești un dar sau o sperietură."
+	"interaction.trickortreat.summary": "Bate la această ușă de Halloween ca să primești un dar sau o sperietură.",
+	"npc.titlekeeper.says": "Numele vechi dăinuie.",
+	"directory.guide.item-titles.title": "Titlurile obiectelor",
+	"interaction.item_titles.title": "Titlurile obiectelor",
+	"interaction.item_titles.summary": "Neris se află lângă Smith în Desertland. Ea poate schimba titlul unui obiect cu altul dintre titlurile sale salvate."
 }

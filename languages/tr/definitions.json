@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Cadının Şifresi",
 	"interaction.witchcipher.summary": "Cadılar Bayramı boyunca diyar saatiyle 06:00 ve 18:00'de karışım hazırla. Yılın geri kalanında Cadının Şifresi, 13:00 veya 20:00'de diğer günlük etkinliklerle dönüşümlü olarak düzenlenir.",
 	"interaction.trickortreat.title": "Şeker mi Şaka mı",
-	"interaction.trickortreat.summary": "Cadılar Bayramı'nda ödül veya korku dolu bir sürpriz için bu kapıyı çal."
+	"interaction.trickortreat.summary": "Cadılar Bayramı'nda ödül veya korku dolu bir sürpriz için bu kapıyı çal.",
+	"npc.titlekeeper.says": "Eski adlar yaşar.",
+	"directory.guide.item-titles.title": "Eşya Unvanları",
+	"interaction.item_titles.title": "Eşya Unvanları",
+	"interaction.item_titles.summary": "Neris, Desertland'de Smith'in yanında durur. Bir eşyanın kayıtlı unvanları arasında geçiş yapabilir."
 }

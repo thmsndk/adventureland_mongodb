@@ -2806,5 +2806,13 @@
 	"docs.mail.attachment_limits": "未受領のメール添付はキャラクターごとに最大200件、同じ送信元アカウントからは最大20件までです。添付アイテムやスタックはそれぞれ1件と数えます。どちらかの上限に達すると、新たな添付は送れません。既存のメールと添付は残ります。添付のない手紙は引き続き送れます。",
 	"docs.mail.automatic_rewards": "自動で届く報酬メールは、この上限には数えられません。",
 	"docs.mail.giveaway_limits": "プレイヤーが開催する抽選の賞品も、この上限に数えられます。当選者のメールボックスがいっぱいの場合、賞品は抽選スロットに残り、主催者がオンラインの間に送信が再試行されます。",
-	"docs.skills.purify_stacks": "浄化は盗賊のスタックとモンスターの炎上を残します。有効な盗賊スタックによる追加ダメージは400に1スタックにつき1を加えた値で、合計800が上限です。モンスターの炎上は400を加算します。PvEでは、Cupidを使っても、自分のアカウント・パーティー・チーム・ギルドに属さないプレイヤーを浄化の対象にできません。"
+	"docs.skills.purify_stacks": "浄化は盗賊のスタックとモンスターの炎上を残します。有効な盗賊スタックによる追加ダメージは400に1スタックにつき1を加えた値で、合計800が上限です。モンスターの炎上は400を加算します。PvEでは、Cupidを使っても、自分のアカウント・パーティー・チーム・ギルドに属さないプレイヤーを浄化の対象にできません。",
+	"docs.guide.item-titles.guide_intro": "NerisはDesertlandのSmithの隣にいます。アイテムに保存された称号を切り替えてくれます。",
+	"docs.guide.item-titles.guide_manual": "Nerisに話しかけて「称号」を選びます。インベントリのアイテムを右クリックするか枠にドラッグし、保存された称号を選びます。アイテムのプレビューを確認して確定してください。",
+	"docs.guide.item-titles.guide_rules": "変更1回につき{gold}ゴールドです。適用中の称号を選ぶ場合は無料です。効果が発揮されるのは適用中の称号だけです。アイテムのレベル、適用済みの能力値スクロール、ロック、封印、数量、ほかの保存済み称号は保たれます。スタックは全体の称号が変わります。",
+	"docs.guide.item-titles.guide_history": "選べるのはアイテムに保存された称号だけです。Nerisは一度も保存されなかった称号を復元できません。",
+	"docs.guide.item-titles.guide_code": "Nerisの近くに立つか、Computerを持ってください。インベントリのスロット番号と保存済み称号のIDを指定してset_item_title(num, title)を使います。装備中のアイテムは先に外してください。",
+	"docs.guide.item-titles.data": "character.items[num]では、nameはアイテムID、levelは強化レベル、pは適用中の称号ID、psは保存済み称号IDの一覧です。pとpsがない場合もあります。定義に存在する適用中の称号は、psになくても選べます。numは0から始まるインベントリのスロット番号、titleは保存済み称号IDです。",
+	"docs.guide.item-titles.result": "Promiseはresponse: \"data\"、place: \"item_title\"、success: true、num、title、cost、changedを返して成功します。costは支払ったゴールドで、変更時は{gold}、すでに適用中なら0です。changedは適用中の称号が変わったときだけtrueです。",
+	"docs.guide.item-titles.failure": "Promiseが拒否された場合、ゴールドは引かれません。サーバーの拒否応答にはresponse: \"data\"、place: \"item_title\"、failed: true、reasonが含まれます。ローカルで引数が無効な場合はreason: \"invalid\"、place: \"item_title\"で拒否されます。考えられる理由："
 }

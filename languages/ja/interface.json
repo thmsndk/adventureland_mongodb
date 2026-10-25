@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "ボード上のすべての手がかりに一致。",
 	"interface.witch.fits_not": "ボード上の手がかりと矛盾しています。",
 	"interface.witch.fits_tried": "すでに手がかりに記録されています。小包なし。",
-	"interface.witch.parcels_none": "小包なし"
+	"interface.witch.parcels_none": "小包なし",
+	"interface.titlekeeper.greeting": "アイテムはいくつもの称号を得られる。でも、身に帯びるのは一度にひとつ。獲得済みの称号に{gold}ゴールドで切り替えられるよ。",
+	"interface.titlekeeper.service": "称号",
+	"interface.titlekeeper.choose_item": "インベントリからアイテムを選んでね。",
+	"interface.titlekeeper.no_other_titles": "このアイテムには、ほかに保存された称号がないよ。",
+	"interface.titlekeeper.current": "適用中：{title}",
+	"interface.titlekeeper.switch": "切り替える（{gold}ゴールド）",
+	"interface.titlekeeper.choose_title": "保存された称号を選んでね。",
+	"interface.titlekeeper.changed": "称号を{title}に変更しました。",
+	"interface.titlekeeper.unchanged": "その称号はすでに適用中です。料金はかかりません。"
 }

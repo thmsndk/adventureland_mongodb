@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Witch의 암호",
 	"interaction.witchcipher.summary": "핼러윈 기간에는 월드 시간 06:00과 18:00에 조합하세요. 나머지 기간에는 Witch의 암호가 13:00 또는 20:00에 다른 일일 이벤트와 번갈아 진행됩니다.",
 	"interaction.trickortreat.title": "사탕 아니면 장난",
-	"interaction.trickortreat.summary": "핼러윈 동안 이 문을 두드려 간식이나 깜짝 놀랄 일을 만나 보세요."
+	"interaction.trickortreat.summary": "핼러윈 동안 이 문을 두드려 간식이나 깜짝 놀랄 일을 만나 보세요.",
+	"npc.titlekeeper.says": "옛 이름은 남는 법이지.",
+	"directory.guide.item-titles.title": "아이템 칭호",
+	"interaction.item_titles.title": "아이템 칭호",
+	"interaction.item_titles.summary": "Neris는 Desertland의 Smith 옆에 있습니다. 아이템에 저장된 칭호를 서로 바꿔줍니다."
 }

@@ -1096,5 +1096,14 @@
 	"interface.witch.fits": "Respectă toate indiciile de pe panou.",
 	"interface.witch.fits_not": "Exclus de indiciile de pe panou.",
 	"interface.witch.fits_tried": "Deja pe panou. Niciun Witch's Parcel.",
-	"interface.witch.parcels_none": "Niciun Witch's Parcel"
+	"interface.witch.parcels_none": "Niciun Witch's Parcel",
+	"interface.titlekeeper.greeting": "Un obiect poate câștiga multe titluri, dar poate purta doar unul odată. Pot schimba între titlurile câștigate pentru {gold} aur.",
+	"interface.titlekeeper.service": "TITLURI",
+	"interface.titlekeeper.choose_item": "Alege un obiect din inventar.",
+	"interface.titlekeeper.no_other_titles": "Acest obiect nu are alte titluri salvate.",
+	"interface.titlekeeper.current": "Activ: {title}",
+	"interface.titlekeeper.switch": "SCHIMBĂ ({gold} AUR)",
+	"interface.titlekeeper.choose_title": "Alege un titlu salvat.",
+	"interface.titlekeeper.changed": "Titlul a fost schimbat în {title}.",
+	"interface.titlekeeper.unchanged": "Acel titlu este deja activ. Fără plată."
 }

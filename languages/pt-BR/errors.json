@@ -87,5 +87,6 @@
 	"error.item_changed": "O item mudou. Tente novamente.",
 	"error.mail_item_untaken": "Retire o anexo antes de excluir esta mensagem.",
 	"error.mail_sender_limit": "Este personagem já tem 20 anexos de correio da sua conta não retirados. Ele precisa retirar alguns antes que você possa enviar outro.",
-	"error.mailbox_full": "Este personagem já tem 200 anexos de correio não retirados. Ele precisa retirar alguns antes que você possa enviar outro."
+	"error.mailbox_full": "Este personagem já tem 200 anexos de correio não retirados. Ele precisa retirar alguns antes que você possa enviar outro.",
+	"error.title_not_unlocked": "Este item não conquistou esse título."
 }

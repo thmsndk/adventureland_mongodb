@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "メールの送信を拒否されても、アイテムと送料は手元に残ります。",
 	"update.08_10_26.halloween.support_55": "未受領のメール添付は、同じ送信元アカウントから20件、受取キャラクターごとに合計200件までです。既存のメールと添付は残ります。 自動で届く報酬メールは、この上限には数えられません。",
 	"update.08_10_26.halloween.reload_login": "ページ再読み込み後の再接続中にキャラクターが進めなくなる不具合を修正しました。",
-	"update.21_10_26.broadcast.title": "Steam配信",
+	"update.21_10_26.broadcast.title": "Nerisと修正",
 	"update.21_10_26.broadcast.scene_memory": "Steamライブ配信でシーンを切り替える際に発生していたメモリリークを修正しました。",
 	"update.21_10_26.broadcast.shiny_history": "Shinyになったアイテムは以前の称号も記録するようになりました。ただし、有効なのはShinyだけです。",
 	"update.21_10_26.broadcast.mp_reduction_percent": "アイテムの詳細で、スキル消費MP軽減が「%12」ではなく「12%」と表示されるようになりました。",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "商人が露店を閉じた後は、プレゼント企画に参加できなくなりました。"
+	"update.21_10_26.broadcast.closed_stand_giveaway": "商人が露店を閉じた後は、プレゼント企画に参加できなくなりました。",
+	"update.21_10_26.broadcast.neris": "新NPC：Neris！アイテムに保存された称号を1回1,000ゴールドで切り替えられます。DesertlandのSmithの隣にいます。",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "保存されたボーナス称号が異なるアイテムは同じスタックにまとまりません。"
 }

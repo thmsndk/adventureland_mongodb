@@ -2072,6 +2072,82 @@ function render_dismantler() {
 	if (!inventory) (render_inventory(), (inventory_opened_for = topleft_npc));
 }
 
+var titlekeeper_selection = null;
+function render_titlekeeper() {
+	if (no_graphics || no_html || !character) return;
+	var npc = G.npcs.titlekeeper;
+	render_interaction({
+		auto: true, skin: npc.skin, cx: clone(npc.cx),
+		message: phrase.html("interface.titlekeeper.greeting", { gold: to_pretty_num(npc.cost) }),
+		button: phrase.html("interface.titlekeeper.service"), onclick: render_titlekeeper_service,
+		button2: phrase.html("interface.item.info"),
+		onclick2: function () { open_guide("item-titles", get_guide_url("item-titles")); },
+	});
+}
+
+function render_titlekeeper_service() {
+	if (no_graphics || no_html || !character) return;
+	reset_inventory(1);
+	topleft_npc = rendered_target = "titlekeeper";
+	titlekeeper_selection = null;
+	$("#topleftcornerdialog").html("");
+	var html = "<div style='background-color: black; border: 5px solid gray; padding: 20px; font-size: 24px; display: inline-block; vertical-align: top; text-align: center; max-width: 320px'>";
+	html += "<div class='mb10'>" + phrase.html("interface.titlekeeper.choose_item") + "</div>";
+	html += item_container({ shade: "shade_chest", cid: "titleitem", s_op: 0.4, draggable: false, droppable: true });
+	html += "<div id='titlekeeper-choices'></div><div class='mt10 gamebutton clickable' onclick='render_titlekeeper_service()'>" + phrase.html("interface.craftsman.reset") + "</div></div>";
+	render_ui_panel("#topleftcornerui", html);
+	if (!inventory) (render_inventory(), (inventory_opened_for = topleft_npc));
+}
+
+function select_titlekeeper_item(num) {
+	if (no_graphics || no_html || !character || titlekeeper_selection || !character.items[num]) return;
+	var item = clone(character.items[num]);
+	titlekeeper_selection = { num: num, item: item, title: item.p };
+	cache_i[num] = -1;
+	var html = $("#citem" + num).all_html();
+	$("#citem" + num).parent().html("");
+	$("#titleitem").html(html);
+	render_titlekeeper_choices();
+}
+
+function select_titlekeeper_title(title) {
+	if (no_graphics || no_html || !titlekeeper_selection || !item_title_choices(titlekeeper_selection.item).includes(title)) return;
+	titlekeeper_selection.title = title;
+	render_titlekeeper_choices();
+}
+
+function render_titlekeeper_choices() {
+	if (no_graphics || no_html || !titlekeeper_selection) return;
+	var selection = titlekeeper_selection, item = selection.item, titles = item_title_choices(item), html = "";
+	if (G.titles[item.p]) html += "<div class='mt10'>" + phrase.html("interface.titlekeeper.current", { title: phrase.definition("title", item.p, "title", G.titles[item.p].title) }) + "</div>";
+	if (!titles.some(function (title) { return title !== item.p; })) html += "<div class='mt10'>" + phrase.html("interface.titlekeeper.no_other_titles") + "</div>";
+	else {
+		html += "<div class='mt10 mb5'>" + phrase.html("interface.titlekeeper.choose_title") + "</div>";
+		titles.forEach(function (title) {
+			html += "<div class='slimbutton' style='margin: 2px;" + (title == selection.title ? "color: #6DAD47;" : "") + "' onclick='select_titlekeeper_title(\"" + title + "\")'>" + html_escape(phrase.definition("title", title, "title", G.titles[title].title)) + "</div>";
+		});
+		if (selection.title && selection.title !== item.p)
+			html += "<div class='mt10'><div class='gamebutton clickable' onclick='submit_titlekeeper()'>" + phrase.html("interface.titlekeeper.switch", { gold: to_pretty_num(G.npcs.titlekeeper.cost) }) + "</div></div>";
+	}
+	$("#titlekeeper-choices").html(html);
+	var preview = clone(item);
+	preview.p = selection.title;
+	render_item("#topleftcornerdialog", { item: G.items[item.name], actual: preview });
+}
+
+function submit_titlekeeper() {
+	if (no_graphics || no_html || !titlekeeper_selection || titlekeeper_selection.pending) return;
+	var selection = titlekeeper_selection;
+	selection.pending = true;
+	set_item_title(selection.num, selection.title, selection.item).then(function (result) {
+		ui_log(phrase.html(result.changed ? "interface.titlekeeper.changed" : "interface.titlekeeper.unchanged", { title: phrase.definition("title", result.title, "title", G.titles[result.title].title) }), "#6DAD47");
+	}, function (error) {
+		selection.pending = false;
+		var responses = ["cant_in_bank", "distance", "no_item", "item_blocked", "gold_not_enough"];
+		ui_log(responses.includes(error.reason) ? phrase.html("response." + error.reason) : html_escape(phrase.error(error.reason)), "gray");
+	});
+}
+
 var last_lmode = "lock";
 function render_locksmith(mode) {
 	if (!mode) mode = last_lmode;
@@ -3321,6 +3397,7 @@ function render_computer($element, type = "computer", slot = 0) {
 		" " +
 		phrase.html("interface.computer.locksmith") +
 		"</div>";
+	html += "<div onclick='render_titlekeeper()' class='clickable' style='color: #E4E4E4'><span style='color: #BA61A4'>&gt;</span> " + phrase.html("directory.guide.item-titles.title") + "</div>";
 	html +=
 		"<div onclick='render_interaction(\"crafting\");' class='clickable' style='color: #E4E4E4'><span style='color: #BA61A4'>" +
 		"&gt;" +
@@ -5975,6 +6052,8 @@ function on_rclick(current) {
 				.parent()
 				.html("");
 			$("#pitem").html(html);
+		} else if (topleft_npc == "titlekeeper") {
+			select_titlekeeper_item(inum);
 		} else if (topleft_npc == "locksmith") {
 			var current = character.items[inum],
 				def = null;

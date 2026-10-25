@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "단서판의 모든 단서에 부합합니다.",
 	"interface.witch.fits_not": "단서판의 단서와 맞지 않습니다.",
 	"interface.witch.fits_tried": "이미 단서판에 있는 조합입니다. 꾸러미 없음.",
-	"interface.witch.parcels_none": "꾸러미 없음"
+	"interface.witch.parcels_none": "꾸러미 없음",
+	"interface.titlekeeper.greeting": "아이템은 여러 칭호를 얻을 수 있지만, 한 번에 하나만 달 수 있어. 얻은 칭호끼리 {gold}골드에 바꿔줄게.",
+	"interface.titlekeeper.service": "칭호",
+	"interface.titlekeeper.choose_item": "인벤토리에서 아이템을 골라줘.",
+	"interface.titlekeeper.no_other_titles": "이 아이템에는 저장된 다른 칭호가 없어.",
+	"interface.titlekeeper.current": "적용 중: {title}",
+	"interface.titlekeeper.switch": "변경 ({gold}골드)",
+	"interface.titlekeeper.choose_title": "저장된 칭호를 골라줘.",
+	"interface.titlekeeper.changed": "칭호가 {title}(으)로 변경되었습니다.",
+	"interface.titlekeeper.unchanged": "이미 적용 중인 칭호입니다. 비용은 들지 않습니다."
 }

@@ -1087,5 +1087,14 @@
 	"interface.witch.fits": "Отговаря на всички подсказки на таблото.",
 	"interface.witch.fits_not": "Подсказките на таблото изключват тази смес.",
 	"interface.witch.fits_tried": "Вече е на таблото. Без Witch's Parcel.",
-	"interface.witch.parcels_none": "Без Witch's Parcel"
+	"interface.witch.parcels_none": "Без Witch's Parcel",
+	"interface.titlekeeper.greeting": "Един предмет може да спечели много титли, но да носи само една наведнъж. За {gold} злато мога да я сменя с друга спечелена титла.",
+	"interface.titlekeeper.service": "ТИТЛИ",
+	"interface.titlekeeper.choose_item": "Избери предмет от инвентара си.",
+	"interface.titlekeeper.no_other_titles": "Този предмет няма други запазени титли.",
+	"interface.titlekeeper.current": "Активна: {title}",
+	"interface.titlekeeper.switch": "СМЕНИ ({gold} ЗЛАТО)",
+	"interface.titlekeeper.choose_title": "Избери запазена титла.",
+	"interface.titlekeeper.changed": "Титлата е сменена на {title}.",
+	"interface.titlekeeper.unchanged": "Тази титла вече е активна. Без такса."
 }

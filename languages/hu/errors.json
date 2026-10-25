@@ -87,5 +87,6 @@
 	"error.item_changed": "A tárgy megváltozott. Próbáld újra.",
 	"error.mail_item_untaken": "Vedd át a mellékletet a levél törlése előtt.",
 	"error.mail_sender_limit": "Ennek a karakternek már 20 át nem vett levélmelléklete van a fiókodtól. Át kell vennie néhányat, mielőtt újabbat küldhetsz.",
-	"error.mailbox_full": "Ennek a karakternek már 200 át nem vett levélmelléklete van. Át kell vennie néhányat, mielőtt újabbat küldhetsz."
+	"error.mailbox_full": "Ennek a karakternek már 200 át nem vett levélmelléklete van. Át kell vennie néhányat, mielőtt újabbat küldhetsz.",
+	"error.title_not_unlocked": "Ez a tárgy nem szerezte meg ezt a címet."
 }

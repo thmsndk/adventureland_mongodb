@@ -1087,5 +1087,14 @@
 	"interface.witch.fits": "Passt zu allen Hinweisen auf der Tafel.",
 	"interface.witch.fits_not": "Durch die Hinweise auf der Tafel ausgeschlossen.",
 	"interface.witch.fits_tried": "Bereits auf der Tafel. Kein Parcel.",
-	"interface.witch.parcels_none": "Kein Parcel"
+	"interface.witch.parcels_none": "Kein Parcel",
+	"interface.titlekeeper.greeting": "Ein Gegenstand kann viele Titel verdienen, aber nur einen zugleich tragen. Für {gold} Gold wechsle ich zwischen seinen verdienten Titeln.",
+	"interface.titlekeeper.service": "TITEL",
+	"interface.titlekeeper.choose_item": "Wähle einen Gegenstand aus deinem Inventar.",
+	"interface.titlekeeper.no_other_titles": "Dieser Gegenstand hat keine weiteren gespeicherten Titel.",
+	"interface.titlekeeper.current": "Aktiv: {title}",
+	"interface.titlekeeper.switch": "WECHSELN ({gold} GOLD)",
+	"interface.titlekeeper.choose_title": "Wähle einen gespeicherten Titel.",
+	"interface.titlekeeper.changed": "Titel zu {title} geändert.",
+	"interface.titlekeeper.unchanged": "Dieser Titel ist bereits aktiv. Keine Kosten."
 }

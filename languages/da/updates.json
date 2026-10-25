@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Ved afvist post beholder afsenderen genstanden og portoen.",
 	"update.08_10_26.halloween.support_55": "Uafhentede postbilag er begrænset til 20 fra samme afsenderkonto og 200 pr. modtagerfigur. Eksisterende breve og bilag bevares. Automatisk belønningspost tæller ikke med i disse grænser.",
 	"update.08_10_26.halloween.reload_login": "Rettet en fejl, hvor figurer sad fast under genoprettelse af forbindelsen efter genindlæsning af siden.",
-	"update.21_10_26.broadcast.title": "Steam-udsendelse",
+	"update.21_10_26.broadcast.title": "Neris og rettelser",
 	"update.21_10_26.broadcast.scene_memory": "Rettede en hukommelseslækage ved sceneskift i livestreamen på Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Genstande, der bliver Shiny, gemmer nu deres tidligere titler, men kun Shiny er aktiv.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Genstandsvinduer viser Reduceret MP-forbrug for evner som 12%, ikke %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Man kan ikke længere deltage i en gaveudlodning, når købmanden har lukket boden."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Man kan ikke længere deltage i en gaveudlodning, når købmanden har lukket boden.",
+	"update.21_10_26.broadcast.neris": "Ny NPC: Neris! Skift mellem en genstands gemte titler for 1.000 guld pr. skift. Find hende ved siden af Smith i Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Genstande med forskellige gemte bonustitler lægges ikke i samme stak."
 }

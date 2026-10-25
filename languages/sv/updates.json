@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Om ett brev nekas behåller avsändaren föremålet och portot.",
 	"update.08_10_26.halloween.support_55": "Ohämtade postbilagor begränsas till 20 från samma avsändarkonto och 200 per mottagarkaraktär. Befintliga brev och bilagor behålls. Automatisk belöningspost räknas inte in i dessa gränser.",
 	"update.08_10_26.halloween.reload_login": "Åtgärdat ett fel där karaktärer fastnade vid återanslutning efter att sidan laddats om.",
-	"update.21_10_26.broadcast.title": "Steam-sändning",
+	"update.21_10_26.broadcast.title": "Neris och rättningar",
 	"update.21_10_26.broadcast.scene_memory": "Åtgärdade en minnesläcka vid scenbyten i livesändningen på Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Föremål som blir Shiny sparar nu sina tidigare titlar, men bara Shiny är aktiv.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Föremålsfönster visar Minskad MP-kostnad för färdigheter som 12%, inte %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Det går inte längre att gå med i en utlottning efter att handlaren har stängt sitt stånd."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Det går inte längre att gå med i en utlottning efter att handlaren har stängt sitt stånd.",
+	"update.21_10_26.broadcast.neris": "Ny NPC: Neris! Byt mellan ett föremåls sparade titlar för 1 000 guld per byte. Du hittar henne bredvid Smith i Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Föremål med olika sparade bonustitlar staplas inte tillsammans."
 }

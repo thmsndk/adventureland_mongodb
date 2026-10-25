@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Jika surat ditolak, item dan ongkos kirim tetap dimiliki pengirim.",
 	"update.08_10_26.halloween.support_55": "Lampiran surat yang belum diambil dibatasi hingga 20 dari akun pengirim yang sama dan total 200 per karakter penerima. Surat dan lampiran yang sudah ada tetap tersimpan. Surat hadiah otomatis tidak dihitung dalam batas ini.",
 	"update.08_10_26.halloween.reload_login": "Memperbaiki karakter yang macet saat menyambung kembali setelah halaman dimuat ulang.",
-	"update.21_10_26.broadcast.title": "Siaran Steam",
+	"update.21_10_26.broadcast.title": "Neris dan Perbaikan",
 	"update.21_10_26.broadcast.scene_memory": "Memperbaiki kebocoran memori saat pergantian adegan dalam siaran langsung Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Item yang menjadi Shiny kini menyimpan gelar sebelumnya, tetapi hanya Shiny yang aktif.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Jendela item kini menampilkan Pengurangan Biaya MP Kemampuan sebagai 12%, bukan %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Bagi-bagi hadiah tidak bisa diikuti lagi setelah pedagang menutup lapaknya."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Bagi-bagi hadiah tidak bisa diikuti lagi setelah pedagang menutup lapaknya.",
+	"update.21_10_26.broadcast.neris": "NPC baru: Neris! Ganti gelar item ke gelar tersimpan lainnya dengan biaya 1.000 emas per penggantian. Temui dia di samping Smith di Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Item dengan gelar bonus tersimpan yang berbeda tidak digabung dalam satu tumpukan."
 }

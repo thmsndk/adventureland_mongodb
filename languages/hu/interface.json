@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "Az összes táblán lévő nyomnak megfelel.",
 	"interface.witch.fits_not": "A táblán lévő nyomok kizárják.",
 	"interface.witch.fits_tried": "Már szerepel a táblán. Nem jár csomag.",
-	"interface.witch.parcels_none": "Nem jár csomag"
+	"interface.witch.parcels_none": "Nem jár csomag",
+	"interface.titlekeeper.greeting": "Egy tárgy sok címet kiérdemelhet, de egyszerre csak egyet viselhet. {gold} aranyért átválthatok egy másik, már megszerzett címére.",
+	"interface.titlekeeper.service": "CÍMEK",
+	"interface.titlekeeper.choose_item": "Válassz egy tárgyat a táskádból.",
+	"interface.titlekeeper.no_other_titles": "Ennek a tárgynak nincs más elmentett címe.",
+	"interface.titlekeeper.current": "Aktív: {title}",
+	"interface.titlekeeper.switch": "VÁLTÁS ({gold} ARANY)",
+	"interface.titlekeeper.choose_title": "Válassz egy elmentett címet.",
+	"interface.titlekeeper.changed": "A cím erre változott: {title}.",
+	"interface.titlekeeper.unchanged": "Ez a cím már aktív. Nincs díj."
 }

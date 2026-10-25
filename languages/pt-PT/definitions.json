@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "O Enigma da Witch",
 	"interaction.witchcipher.summary": "Durante o Halloween, prepara misturas às 06:00 e às 18:00, hora do Mundo; no resto do ano, o Enigma da Witch alterna com outros eventos diários às 13:00 ou às 20:00.",
 	"interaction.trickortreat.title": "Doçura ou Travessura",
-	"interaction.trickortreat.summary": "Bate a esta porta durante o Halloween para receberes um doce ou um susto."
+	"interaction.trickortreat.summary": "Bate a esta porta durante o Halloween para receberes um doce ou um susto.",
+	"npc.titlekeeper.says": "Os nomes antigos perduram.",
+	"directory.guide.item-titles.title": "Títulos dos itens",
+	"interaction.item_titles.title": "Títulos dos itens",
+	"interaction.item_titles.summary": "Neris está ao lado de Smith em Desertland. Pode trocar o título de um item por outro dos títulos nele guardados."
 }

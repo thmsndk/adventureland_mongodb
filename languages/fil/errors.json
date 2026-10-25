@@ -87,5 +87,6 @@
 	"error.item_changed": "Nagbago ang item. Subukan muli.",
 	"error.mail_item_untaken": "Kunin ang kalakip bago burahin ang mail na ito.",
 	"error.mail_sender_limit": "May 20 nang hindi pa nakukuhang kalakip sa mail ang karakter na ito mula sa account mo. Kailangan muna niyang kunin ang ilan bago ka makapagpadala ulit.",
-	"error.mailbox_full": "May 200 nang hindi pa nakukuhang kalakip sa mail ang karakter na ito. Kailangan muna niyang kunin ang ilan bago ka makapagpadala ulit."
+	"error.mailbox_full": "May 200 nang hindi pa nakukuhang kalakip sa mail ang karakter na ito. Kailangan muna niyang kunin ang ilan bago ka makapagpadala ulit.",
+	"error.title_not_unlocked": "Hindi pa nakamit ng item na ito ang titulong iyon."
 }

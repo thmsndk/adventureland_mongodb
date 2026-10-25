@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "魔女の暗号",
 	"interaction.witchcipher.summary": "ハロウィン期間中はワールド時間06:00と18:00に調合できます。それ以外の期間は、魔女の暗号が13:00または20:00に他の日替わりイベントと交代で開催されます。",
 	"interaction.trickortreat.title": "トリック・オア・トリート",
-	"interaction.trickortreat.summary": "ハロウィン中にこの扉をノックすると、お菓子か恐怖が待っている。"
+	"interaction.trickortreat.summary": "ハロウィン中にこの扉をノックすると、お菓子か恐怖が待っている。",
+	"npc.titlekeeper.says": "古い名は、今も生きている。",
+	"directory.guide.item-titles.title": "アイテムの称号",
+	"interaction.item_titles.title": "アイテムの称号",
+	"interaction.item_titles.summary": "NerisはDesertlandのSmithの隣にいます。アイテムに保存された称号を切り替えてくれます。"
 }

@@ -4007,6 +4007,14 @@ function compound(item0, item1, item2, scroll, offering, code, calculate) {
 	}
 }
 
+function set_item_title(num, title, seen) {
+	if (!Number.isInteger(num) || num < 0 || !character || num >= character.items.length || typeof title != "string")
+		return rejecting_promise({ reason: "invalid", place: "item_title" });
+	var promise = push_deferred("item_title");
+	socket.emit("item_title", { num: num, title: title, item: seen || clone(character.items[num] || null) });
+	return promise;
+}
+
 function lock_item(num) {
 	if (num === undefined) num = l_item;
 	var promise = push_deferred("locksmith");
@@ -4278,6 +4286,7 @@ function reopen() {
 		else if (rendered_target == "dismantler") render_dismantler();
 		else if (rendered_target == "none") render_none_shrine();
 		else if (rendered_target == "locksmith") render_locksmith();
+		else if (rendered_target == "titlekeeper") render_titlekeeper_service();
 		else if (rendered_target == "scrollsmith") render_scrollsmith();
 		// else if(rendered_target=="secondhands") render_secondhands(); // Manual resets
 		if (inventory) reset_inventory();
@@ -4336,7 +4345,7 @@ function toggle_character() {
 
 function reset_inventory(condition) {
 	if (inventory) {
-		if (condition && !in_arr(rendered_target, ["upgrade", "compound", "exchange", "npc", "merchant", "craftsman", "dismantler", "none", "locksmith", "scrollsmith"])) return;
+		if (condition && !in_arr(rendered_target, ["upgrade", "compound", "exchange", "npc", "merchant", "craftsman", "dismantler", "none", "locksmith", "scrollsmith", "titlekeeper"])) return;
 		render_inventory(true);
 	}
 }

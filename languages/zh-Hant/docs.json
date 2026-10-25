@@ -2806,5 +2806,13 @@
 	"docs.mail.attachment_limits": "每個角色最多能保留200份尚未領取的郵件附件，其中來自同一寄件帳號的最多20份。每份附件或一疊物品計為一份。達到任一上限後，就無法寄送新附件。既有郵件與附件都會保留。沒有附件的信件仍可寄送。",
 	"docs.mail.automatic_rewards": "自動獎勵郵件不計入這些限額。",
 	"docs.mail.giveaway_limits": "玩家舉辦的抽獎獎品也計入這些限額。如果得獎者的信箱已滿，獎品會留在抽獎欄位中，並在舉辦者在線上時重試寄送。",
-	"docs.skills.purify_stacks": "淨化會保留盜賊疊層與怪物身上的燃燒。有效的盜賊疊層在400點基礎上每層再增加1點，合計最多增加800點傷害。怪物身上的燃燒增加400點。在PvE中，即使使用Cupid，淨化也無法以不屬於你的帳號、小隊、隊伍或公會的玩家為目標。"
+	"docs.skills.purify_stacks": "淨化會保留盜賊疊層與怪物身上的燃燒。有效的盜賊疊層在400點基礎上每層再增加1點，合計最多增加800點傷害。怪物身上的燃燒增加400點。在PvE中，即使使用Cupid，淨化也無法以不屬於你的帳號、小隊、隊伍或公會的玩家為目標。",
+	"docs.guide.item-titles.guide_intro": "Neris就在Desertland的Smith旁邊。她能替物品切換已儲存的稱號。",
+	"docs.guide.item-titles.guide_manual": "與Neris交談並選擇「稱號」。在背包物品上按滑鼠右鍵，或將物品拖曳至欄位，選擇已儲存的稱號，查看物品預覽後確認。",
+	"docs.guide.item-titles.guide_rules": "每次更換需花費{gold}金幣。選擇目前啟用的稱號免費。只有目前稱號的效果會生效。物品的等級、已使用的屬性卷軸、鎖定、封印、數量及其他已儲存的稱號皆維持不變。整疊物品會一同更換。",
+	"docs.guide.item-titles.guide_history": "只能選擇物品上已儲存的稱號。Neris無法還原從未儲存過的稱號。",
+	"docs.guide.item-titles.guide_code": "請站在Neris附近，或攜帶Computer。使用set_item_title(num, title)，指定背包欄位及已儲存的稱號ID。已裝備的物品須先卸下。",
+	"docs.guide.item-titles.data": "在character.items[num]中，name是物品ID，level是強化等級，p是目前啟用的稱號ID，ps列出已儲存的稱號ID。p和ps可能不存在。已定義的目前稱號即使未列於ps，也能選擇。num是從0起算的背包欄位編號，title是已儲存的稱號ID。",
+	"docs.guide.item-titles.result": "Promise成功時回傳response: \"data\"、place: \"item_title\"、success: true、num、title、cost及changed。cost是支付的金幣：更換時為{gold}，稱號已啟用時為0。只有目前稱號改變時，changed才為true。",
+	"docs.guide.item-titles.failure": "Promise拒絕時不會扣除金幣。伺服器拒絕回應包含response: \"data\"、place: \"item_title\"、failed: true及reason。本機引數無效時，以reason: \"invalid\"及place: \"item_title\"拒絕。可能原因："
 }

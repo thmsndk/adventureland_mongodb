@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Witchs gåte",
 	"interaction.witchcipher.summary": "Under Halloween kan du brygge kl. 06:00 og 18:00 etter klokken i verdenen. Resten av året veksler Witchs gåte med andre daglige arrangementer kl. 13:00 eller 20:00.",
 	"interaction.trickortreat.title": "Knask eller knep",
-	"interaction.trickortreat.summary": "Bank på denne døren under Halloween for å få noe godt eller en skrekkopplevelse."
+	"interaction.trickortreat.summary": "Bank på denne døren under Halloween for å få noe godt eller en skrekkopplevelse.",
+	"npc.titlekeeper.says": "Gamle navn består.",
+	"directory.guide.item-titles.title": "Gjenstandstitler",
+	"interaction.item_titles.title": "Gjenstandstitler",
+	"interaction.item_titles.summary": "Neris står ved siden av Smith i Desertland. Hun kan bytte mellom en gjenstands lagrede titler."
 }

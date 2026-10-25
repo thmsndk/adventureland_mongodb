@@ -1107,5 +1107,14 @@
 	"interface.witch.fits": "Pasuje do wszystkich wskazówek na tablicy.",
 	"interface.witch.fits_not": "Wykluczona przez wskazówki na tablicy.",
 	"interface.witch.fits_tried": "Już jest na tablicy. Bez paczki.",
-	"interface.witch.parcels_none": "Bez paczki"
+	"interface.witch.parcels_none": "Bez paczki",
+	"interface.titlekeeper.greeting": "Przedmiot może zdobyć wiele tytułów, ale nosić tylko jeden naraz. Za {gold} złota mogę zmienić go na inny zdobyty tytuł.",
+	"interface.titlekeeper.service": "TYTUŁY",
+	"interface.titlekeeper.choose_item": "Wybierz przedmiot z ekwipunku.",
+	"interface.titlekeeper.no_other_titles": "Ten przedmiot nie ma innych zapisanych tytułów.",
+	"interface.titlekeeper.current": "Aktywny: {title}",
+	"interface.titlekeeper.switch": "ZMIEŃ ({gold} ZŁOTA)",
+	"interface.titlekeeper.choose_title": "Wybierz zapisany tytuł.",
+	"interface.titlekeeper.changed": "Tytuł zmieniony na {title}.",
+	"interface.titlekeeper.unchanged": "Ten tytuł jest już aktywny. Bez opłaty."
 }

@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "郵件寄送遭拒時，物品與郵資都會保留。",
 	"update.08_10_26.halloween.support_55": "未領取郵件附件的上限為每個寄件帳號20份、每個收件角色總共200份。既有郵件與附件都會保留。 自動獎勵郵件不計入這些限額。",
 	"update.08_10_26.halloween.reload_login": "修正了重新整理頁面後，角色卡在重新連線過程中的問題。",
-	"update.21_10_26.broadcast.title": "Steam 直播",
+	"update.21_10_26.broadcast.title": "Neris與修正",
 	"update.21_10_26.broadcast.scene_memory": "修正了 Steam 直播切換場景時發生的記憶體洩漏。",
 	"update.21_10_26.broadcast.shiny_history": "物品獲得 Shiny 稱號後，現在會保留先前的稱號紀錄，但只有 Shiny 生效。",
 	"update.21_10_26.broadcast.mp_reduction_percent": "物品視窗中的技能魔力消耗減免現在顯示為 12%，而不是 %12。",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "商人關閉攤位後，無法再參加贈送。"
+	"update.21_10_26.broadcast.closed_stand_giveaway": "商人關閉攤位後，無法再參加贈送。",
+	"update.21_10_26.broadcast.neris": "新NPC：Neris！每次花費1,000金幣，就能切換物品已儲存的稱號。她就在Desertland的Smith旁邊。",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "已儲存的加成稱號不同的物品不會堆疊在一起。"
 }

@@ -1,13 +1,19 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Section text in the [21/10/26] update post "Neris and Fixes", under sprites of: npc:titlekeeper. Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.neris": "New NPC: Neris! Switch between an item's saved titles for 1,000 gold per change. Find her beside Smith in Desertland.",
+	// Section heading in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.title_stacks": "Items with different saved bonus titles do not stack together.",
 	// Fixed bug listed in the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.mp_reduction_percent": "Item windows show Mana Cost Reduction as 12%, not %12.",
 	// Fixed bug listed in the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Giveaways can no longer be joined after the merchant closes the stand.",
 	// Fixed bug listed in the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.shiny_history": "Items that become Shiny now remember their previous titles, but only Shiny is active.",
-	// Title of the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
-	"update.21_10_26.broadcast.title": "Steam Broadcast",
+	// Title of the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.title": "Neris and Fixes",
 	// Fixed bug listed in the [21/10/26] update post "Steam Broadcast". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.scene_memory": "Fixed a memory leak in the Steam livestream during scene changes.",
 	// Fixed bug listed in the [08/10/26] update post "Witch's Cipher, Halloween and Events". Keep names from the game and CODE identifiers unchanged.

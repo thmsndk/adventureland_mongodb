@@ -87,5 +87,6 @@
 	"error.item_changed": "Esine vaihtui. Yritä uudelleen.",
 	"error.mail_item_untaken": "Nouda liite ennen tämän kirjeen poistamista.",
 	"error.mail_sender_limit": "Tällä hahmolla on jo 20 noutamatonta postiliitettä tililtäsi. Niitä on noudettava ennen kuin voit lähettää uuden.",
-	"error.mailbox_full": "Tällä hahmolla on jo 200 noutamatonta postiliitettä. Niitä on noudettava ennen kuin voit lähettää uuden."
+	"error.mailbox_full": "Tällä hahmolla on jo 200 noutamatonta postiliitettä. Niitä on noudettava ennen kuin voit lähettää uuden.",
+	"error.title_not_unlocked": "Tämä esine ei ole ansainnut kyseistä arvonimeä."
 }

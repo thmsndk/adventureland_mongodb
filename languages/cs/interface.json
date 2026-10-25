@@ -1103,5 +1103,14 @@
 	"interface.witch.fits_not": "Vodítka na tabuli tuto kombinaci vylučují.",
 	"interface.witch.fits_tried": "Už je na tabuli. Bez balíčku.",
 	"interface.witch.parcels_none": "Bez balíčku",
-	"interface.events.cipher_ready.many": "Dnes zbývá {count} kombinací"
+	"interface.events.cipher_ready.many": "Dnes zbývá {count} kombinací",
+	"interface.titlekeeper.greeting": "Předmět může získat mnoho titulů, ale nosit jen jeden najednou. Za {gold} zlata mu můžu změnit titul na jiný, který už získal.",
+	"interface.titlekeeper.service": "TITULY",
+	"interface.titlekeeper.choose_item": "Vyber předmět z inventáře.",
+	"interface.titlekeeper.no_other_titles": "Tento předmět nemá jiné uložené tituly.",
+	"interface.titlekeeper.current": "Aktivní: {title}",
+	"interface.titlekeeper.switch": "ZMĚNIT ({gold} ZLATA)",
+	"interface.titlekeeper.choose_title": "Vyber uložený titul.",
+	"interface.titlekeeper.changed": "Titul změněn na {title}.",
+	"interface.titlekeeper.unchanged": "Tento titul už je aktivní. Bez poplatku."
 }

@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Шифр відьми",
 	"interaction.witchcipher.summary": "Під час Гелловіну варіть суміші о 06:00 та 18:00 за часом світу. Решту року «Шифр відьми» чергується з іншими щоденними подіями о 13:00 або 20:00.",
 	"interaction.trickortreat.title": "Солодощі чи капості",
-	"interaction.trickortreat.summary": "Постукайте в ці двері під час Гелловіну, щоб отримати ласощі або переляк."
+	"interaction.trickortreat.summary": "Постукайте в ці двері під час Гелловіну, щоб отримати ласощі або переляк.",
+	"npc.titlekeeper.says": "Старі імена живуть далі.",
+	"directory.guide.item-titles.title": "Титули предметів",
+	"interaction.item_titles.title": "Титули предметів",
+	"interaction.item_titles.summary": "Neris стоїть біля Smith у Desertland. Вона може перемикати збережені титули предмета."
 }

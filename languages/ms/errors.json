@@ -87,5 +87,6 @@
 	"error.item_changed": "Item telah berubah. Cuba lagi.",
 	"error.mail_item_untaken": "Ambil lampiran sebelum memadamkan surat ini.",
 	"error.mail_sender_limit": "Watak ini sudah mempunyai 20 lampiran surat yang belum diambil daripada akaun kamu. Mereka perlu mengambil sebahagiannya sebelum kamu boleh menghantar lagi.",
-	"error.mailbox_full": "Watak ini sudah mempunyai 200 lampiran surat yang belum diambil. Mereka perlu mengambil sebahagiannya sebelum kamu boleh menghantar lagi."
+	"error.mailbox_full": "Watak ini sudah mempunyai 200 lampiran surat yang belum diambil. Mereka perlu mengambil sebahagiannya sebelum kamu boleh menghantar lagi.",
+	"error.title_not_unlocked": "Item ini belum meraih gelaran itu."
 }

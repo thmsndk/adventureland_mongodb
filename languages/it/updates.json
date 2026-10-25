@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Se l'invio viene rifiutato, conservi l'oggetto e le spese postali.",
 	"update.08_10_26.halloween.support_55": "Gli allegati non ritirati sono limitati a 20 dallo stesso account mittente e a 200 per personaggio destinatario. Lettere e allegati esistenti restano. La posta automatica con ricompense non conta per questi limiti.",
 	"update.08_10_26.halloween.reload_login": "Risolto un problema che bloccava i personaggi durante la riconnessione dopo aver ricaricato la pagina.",
-	"update.21_10_26.broadcast.title": "Diretta su Steam",
+	"update.21_10_26.broadcast.title": "Neris e correzioni",
 	"update.21_10_26.broadcast.scene_memory": "Corretta una perdita di memoria durante i cambi di scena nella diretta su Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Gli oggetti che diventano Shiny ora conservano i titoli precedenti, ma solo Shiny è attivo.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Le finestre degli oggetti mostrano la Riduzione costo MP abilità come 12%, non %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Non è più possibile partecipare a un'estrazione dopo che il mercante ha chiuso il banco."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Non è più possibile partecipare a un'estrazione dopo che il mercante ha chiuso il banco.",
+	"update.21_10_26.broadcast.neris": "Nuovo NPC: Neris! Passa tra i titoli salvati di un oggetto per 1.000 monete d'oro a cambio. La trovi accanto a Smith a Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Gli oggetti con titoli bonus salvati diversi non si uniscono nella stessa pila."
 }

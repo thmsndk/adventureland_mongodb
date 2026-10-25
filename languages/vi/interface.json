@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "Phù hợp với mọi manh mối trên bảng.",
 	"interface.witch.fits_not": "Bị loại theo các manh mối trên bảng.",
 	"interface.witch.fits_tried": "Đã có trên bảng. Không nhận Parcel.",
-	"interface.witch.parcels_none": "Không nhận Parcel"
+	"interface.witch.parcels_none": "Không nhận Parcel",
+	"interface.titlekeeper.greeting": "Một vật phẩm có thể giành được nhiều danh hiệu, nhưng chỉ mang một danh hiệu mỗi lúc. Ta có thể đổi sang danh hiệu nó đã giành được với giá {gold} vàng.",
+	"interface.titlekeeper.service": "DANH HIỆU",
+	"interface.titlekeeper.choose_item": "Chọn một vật phẩm trong túi đồ.",
+	"interface.titlekeeper.no_other_titles": "Vật phẩm này không có danh hiệu đã lưu nào khác.",
+	"interface.titlekeeper.current": "Đang dùng: {title}",
+	"interface.titlekeeper.switch": "ĐỔI ({gold} VÀNG)",
+	"interface.titlekeeper.choose_title": "Chọn một danh hiệu đã lưu.",
+	"interface.titlekeeper.changed": "Đã đổi danh hiệu thành {title}.",
+	"interface.titlekeeper.unchanged": "Danh hiệu đó đã được kích hoạt. Không thu phí."
 }

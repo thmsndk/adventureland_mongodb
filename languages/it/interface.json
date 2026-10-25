@@ -1095,5 +1095,14 @@
 	"interface.witch.fits_not": "Esclusa dagli indizi della bacheca.",
 	"interface.witch.fits_tried": "Già sulla bacheca. Nessun Parcel.",
 	"interface.witch.parcels_none": "Nessun Parcel",
-	"interface.events.cipher_ready.many": "{count} combinazioni rimaste oggi"
+	"interface.events.cipher_ready.many": "{count} combinazioni rimaste oggi",
+	"interface.titlekeeper.greeting": "Un oggetto può guadagnare molti titoli, ma portarne solo uno alla volta. Posso passare da un titolo guadagnato a un altro per {gold} monete d'oro.",
+	"interface.titlekeeper.service": "TITOLI",
+	"interface.titlekeeper.choose_item": "Scegli un oggetto dall'inventario.",
+	"interface.titlekeeper.no_other_titles": "Questo oggetto non ha altri titoli salvati.",
+	"interface.titlekeeper.current": "Attivo: {title}",
+	"interface.titlekeeper.switch": "CAMBIA ({gold} ORO)",
+	"interface.titlekeeper.choose_title": "Scegli un titolo salvato.",
+	"interface.titlekeeper.changed": "Titolo cambiato in {title}.",
+	"interface.titlekeeper.unchanged": "Quel titolo è già attivo. Nessun costo."
 }

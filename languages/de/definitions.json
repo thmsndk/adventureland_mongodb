@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Hexenrätsel",
 	"interaction.witchcipher.summary": "Während Halloween kannst du um 06:00 und 18:00 Uhr nach der Weltuhr brauen. Den Rest des Jahres wechselt sich das Hexenrätsel um 13:00 oder 20:00 Uhr mit anderen täglichen Ereignissen ab.",
 	"interaction.trickortreat.title": "Süßes oder Saures",
-	"interaction.trickortreat.summary": "Klopfe während Halloween an diese Tür und bekomme etwas Süßes oder einen Schreck."
+	"interaction.trickortreat.summary": "Klopfe während Halloween an diese Tür und bekomme etwas Süßes oder einen Schreck.",
+	"npc.titlekeeper.says": "Alte Namen bleiben.",
+	"directory.guide.item-titles.title": "Gegenstandstitel",
+	"interaction.item_titles.title": "Gegenstandstitel",
+	"interaction.item_titles.summary": "Neris steht neben Smith in Desertland. Sie kann zwischen den gespeicherten Titeln eines Gegenstands wechseln."
 }

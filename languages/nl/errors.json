@@ -87,5 +87,6 @@
 	"error.item_changed": "Voorwerp gewijzigd. Probeer het opnieuw.",
 	"error.mail_item_untaken": "Haal de bijlage op voordat je dit bericht verwijdert.",
 	"error.mail_sender_limit": "Dit personage heeft al 20 niet-opgehaalde postbijlagen van jouw account. Er moeten eerst enkele worden opgehaald voordat je er nog een kunt sturen.",
-	"error.mailbox_full": "Dit personage heeft al 200 niet-opgehaalde postbijlagen. Er moeten eerst enkele worden opgehaald voordat je er nog een kunt sturen."
+	"error.mailbox_full": "Dit personage heeft al 200 niet-opgehaalde postbijlagen. Er moeten eerst enkele worden opgehaald voordat je er nog een kunt sturen.",
+	"error.title_not_unlocked": "Dit voorwerp heeft die titel niet verdiend."
 }

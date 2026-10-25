@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Quando o envio é rejeitado, o objeto e os custos de envio ficam com o remetente.",
 	"update.08_10_26.halloween.support_55": "Os anexos de correio por recolher estão limitados a 20 da mesma conta remetente e a 200 por personagem destinatária. O correio e os anexos existentes são mantidos. O correio automático de recompensas não conta para estes limites.",
 	"update.08_10_26.halloween.reload_login": "Corrigido um erro que bloqueava as personagens ao restabelecer a ligação depois de recarregar a página.",
-	"update.21_10_26.broadcast.title": "Transmissão no Steam",
+	"update.21_10_26.broadcast.title": "Neris e correções",
 	"update.21_10_26.broadcast.scene_memory": "Corrigida uma fuga de memória durante as mudanças de cena na transmissão em direto do Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Os itens que se tornam Shiny passam a guardar os títulos anteriores, mas apenas Shiny fica ativo.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "As janelas de itens mostram a Redução do Custo de MP das Habilidades como 12%, e não %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Já não é possível participar num sorteio depois de o mercador fechar a banca."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Já não é possível participar num sorteio depois de o mercador fechar a banca.",
+	"update.21_10_26.broadcast.neris": "Nova NPC: Neris! Alterna entre os títulos guardados de um item por 1 000 de ouro por troca. Encontra-a ao lado de Smith em Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Itens com títulos de bónus guardados diferentes não se juntam na mesma pilha."
 }

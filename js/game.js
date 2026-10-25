@@ -3754,6 +3754,7 @@ function npc_right_click(event) {
 	if (this.role == "locksmith") {
 		render_interaction({ auto: true, dialog: "locksmith", skin: "asoldier" });
 	}
+	if (this.role == "titlekeeper") render_titlekeeper();
 	if (this.role == "scrollsmith") {
 		render_interaction({ auto: true, dialog: "scrollsmith", skin: "bsoldier" });
 	}

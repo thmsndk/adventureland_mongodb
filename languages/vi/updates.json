@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Nếu thư bị từ chối, người gửi giữ lại vật phẩm và phí gửi.",
 	"update.08_10_26.halloween.support_55": "Thư được giới hạn ở 20 tệp đính kèm chưa nhận từ cùng một tài khoản gửi và tổng cộng 200 tệp cho mỗi nhân vật nhận. Thư và vật phẩm đính kèm hiện có vẫn được giữ nguyên. Thư phần thưởng tự động không được tính vào các giới hạn này.",
 	"update.08_10_26.halloween.reload_login": "Đã sửa lỗi nhân vật bị kẹt khi kết nối lại sau khi tải lại trang.",
-	"update.21_10_26.broadcast.title": "Phát trực tiếp trên Steam",
+	"update.21_10_26.broadcast.title": "Neris và các bản sửa lỗi",
 	"update.21_10_26.broadcast.scene_memory": "Đã sửa lỗi rò rỉ bộ nhớ khi chuyển cảnh trong buổi phát trực tiếp trên Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Vật phẩm nhận danh hiệu Shiny giờ sẽ lưu lại các danh hiệu trước đó, nhưng chỉ Shiny có hiệu lực.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Cửa sổ vật phẩm hiển thị Giảm MP tiêu hao cho kỹ năng là 12%, không còn là %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Không thể tham gia đợt tặng quà sau khi thương nhân đã đóng quầy."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Không thể tham gia đợt tặng quà sau khi thương nhân đã đóng quầy.",
+	"update.21_10_26.broadcast.neris": "NPC mới: Neris! Chuyển giữa các danh hiệu đã lưu của vật phẩm với giá 1.000 vàng mỗi lần. Tìm cô ấy cạnh Smith ở Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Vật phẩm có các danh hiệu cộng thưởng đã lưu khác nhau sẽ không gộp chung một chồng."
 }

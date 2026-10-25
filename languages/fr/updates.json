@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Un envoi refusé conserve l'objet et les frais de port.",
 	"update.08_10_26.halloween.support_55": "Les pièces jointes non récupérées sont limitées à 20 par compte expéditeur et à 200 au total par personnage destinataire. Les courriers et pièces jointes existants sont conservés. Les courriers de récompense automatiques ne comptent pas dans ces limites.",
 	"update.08_10_26.halloween.reload_login": "Correction d’un blocage des personnages lors de la reconnexion après le rechargement de la page.",
-	"update.21_10_26.broadcast.title": "Diffusion sur Steam",
+	"update.21_10_26.broadcast.title": "Neris et corrections",
 	"update.21_10_26.broadcast.scene_memory": "Correction d’une fuite de mémoire lors des changements de scène dans la diffusion en direct sur Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Les objets qui deviennent Shiny conservent désormais leurs anciens titres, mais seul Shiny est actif.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Les fenêtres d’objet affichent la Réduction du coût en MP des compétences sous la forme 12%, et non %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "On ne peut plus participer à un tirage au sort une fois que le marchand a fermé son stand."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "On ne peut plus participer à un tirage au sort une fois que le marchand a fermé son stand.",
+	"update.21_10_26.broadcast.neris": "Nouveau NPC : Neris ! Changez le titre enregistré d'un objet pour 1 000 pièces d'or par changement. Retrouvez-la près de Smith à Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Les objets dont les titres bonus enregistrés diffèrent ne s'empilent pas ensemble."
 }

@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "Cocok dengan semua petunjuk di papan.",
 	"interface.witch.fits_not": "Tidak cocok dengan petunjuk di papan.",
 	"interface.witch.fits_tried": "Sudah ada di papan. Tidak dapat Parcel.",
-	"interface.witch.parcels_none": "Tidak dapat Parcel"
+	"interface.witch.parcels_none": "Tidak dapat Parcel",
+	"interface.titlekeeper.greeting": "Sebuah item bisa meraih banyak gelar, tetapi hanya memakai satu pada satu waktu. Aku bisa mengganti ke gelar yang sudah diraihnya dengan biaya {gold} emas.",
+	"interface.titlekeeper.service": "GELAR",
+	"interface.titlekeeper.choose_item": "Pilih item dari inventarismu.",
+	"interface.titlekeeper.no_other_titles": "Item ini tidak memiliki gelar tersimpan lainnya.",
+	"interface.titlekeeper.current": "Aktif: {title}",
+	"interface.titlekeeper.switch": "GANTI ({gold} EMAS)",
+	"interface.titlekeeper.choose_title": "Pilih gelar yang tersimpan.",
+	"interface.titlekeeper.changed": "Gelar diubah menjadi {title}.",
+	"interface.titlekeeper.unchanged": "Gelar itu sudah aktif. Tanpa biaya."
 }

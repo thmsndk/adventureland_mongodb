@@ -87,5 +87,6 @@
 	"error.item_changed": "Předmět se změnil. Zkus to znovu.",
 	"error.mail_item_untaken": "Před smazáním této zprávy si vyzvedni přílohu.",
 	"error.mail_sender_limit": "Tato postava už má 20 nevyzvednutých poštovních příloh z tvého účtu. Než pošleš další, musí si některé vyzvednout.",
-	"error.mailbox_full": "Tato postava už má 200 nevyzvednutých poštovních příloh. Než pošleš další, musí si některé vyzvednout."
+	"error.mailbox_full": "Tato postava už má 200 nevyzvednutých poštovních příloh. Než pošleš další, musí si některé vyzvednout.",
+	"error.title_not_unlocked": "Tento předmět tento titul nezískal."
 }

@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "A Witch titkos receptje",
 	"interaction.witchcipher.summary": "Halloween alatt 06:00-kor és 18:00-kor főzhetsz, a Világ ideje szerint. Az év többi részében a Witch titkos receptje más napi eseményekkel váltakozik, 13:00-kor vagy 20:00-kor.",
 	"interaction.trickortreat.title": "Csokit vagy csalunk",
-	"interaction.trickortreat.summary": "Halloween alatt kopogj be ezen az ajtón édességért vagy egy kis ijesztgetésért."
+	"interaction.trickortreat.summary": "Halloween alatt kopogj be ezen az ajtón édességért vagy egy kis ijesztgetésért.",
+	"npc.titlekeeper.says": "A régi nevek fennmaradnak.",
+	"directory.guide.item-titles.title": "Tárgyak címei",
+	"interaction.item_titles.title": "Tárgyak címei",
+	"interaction.item_titles.summary": "Neris Smith mellett áll Desertland területén. Váltani tud egy tárgy elmentett címei között."
 }

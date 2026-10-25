@@ -1250,6 +1250,11 @@ function unequip(slot) {
 	return promise;
 }
 
+function set_item_title(num, title) {
+	// Select a title already saved on an inventory item. Neris charges only for a change.
+	return parent.set_item_title(num, title);
+}
+
 function lock_item(num) {
 	// Lock an item to prevent loss
 	return parent.lock_item(num);

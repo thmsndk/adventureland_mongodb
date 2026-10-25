@@ -87,5 +87,6 @@
 	"error.item_changed": "物品已變更。請重試。",
 	"error.mail_item_untaken": "請先領取附件，再刪除這封郵件。",
 	"error.mail_sender_limit": "這個角色已有20份由你的帳號寄送、尚未領取的郵件附件。對方需要先領取一些，你才能繼續寄送。",
-	"error.mailbox_full": "這個角色已有200份尚未領取的郵件附件。對方需要先領取一些，你才能繼續寄送。"
+	"error.mailbox_full": "這個角色已有200份尚未領取的郵件附件。對方需要先領取一些，你才能繼續寄送。",
+	"error.title_not_unlocked": "這件物品尚未獲得該稱號。"
 }

@@ -1087,5 +1087,14 @@
 	"interface.witch.fits": "Passer med alle ledetråde på tavlen.",
 	"interface.witch.fits_not": "Udelukket af ledetrådene på tavlen.",
 	"interface.witch.fits_tried": "Findes allerede på tavlen. Ingen Parcel.",
-	"interface.witch.parcels_none": "Ingen Parcel"
+	"interface.witch.parcels_none": "Ingen Parcel",
+	"interface.titlekeeper.greeting": "En genstand kan fortjene mange titler, men kun bære én ad gangen. Jeg kan skifte mellem dens fortjente titler for {gold} guld.",
+	"interface.titlekeeper.service": "TITLER",
+	"interface.titlekeeper.choose_item": "Vælg en genstand fra dit inventar.",
+	"interface.titlekeeper.no_other_titles": "Denne genstand har ingen andre gemte titler.",
+	"interface.titlekeeper.current": "Aktiv: {title}",
+	"interface.titlekeeper.switch": "SKIFT ({gold} GULD)",
+	"interface.titlekeeper.choose_title": "Vælg en gemt titel.",
+	"interface.titlekeeper.changed": "Titlen er ændret til {title}.",
+	"interface.titlekeeper.unchanged": "Den titel er allerede aktiv. Intet gebyr."
 }

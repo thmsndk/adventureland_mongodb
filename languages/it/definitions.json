@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Il cifrario della Witch",
 	"interaction.witchcipher.summary": "Durante Halloween, prepara le combinazioni alle 06:00 e alle 18:00, ora del reame. Nel resto dell'anno, il cifrario della Witch si alterna con gli altri eventi giornalieri alle 13:00 o alle 20:00.",
 	"interaction.trickortreat.title": "Dolcetto o scherzetto",
-	"interaction.trickortreat.summary": "Bussa a questa porta durante Halloween per ricevere un dolcetto o uno spavento."
+	"interaction.trickortreat.summary": "Bussa a questa porta durante Halloween per ricevere un dolcetto o uno spavento.",
+	"npc.titlekeeper.says": "Gli antichi nomi rimangono.",
+	"directory.guide.item-titles.title": "Titoli degli oggetti",
+	"interaction.item_titles.title": "Titoli degli oggetti",
+	"interaction.item_titles.summary": "Neris si trova accanto a Smith a Desertland. Può cambiare il titolo di un oggetto scegliendo tra quelli salvati."
 }

@@ -87,5 +87,6 @@
 	"error.item_changed": "Föremålet har ändrats. Försök igen.",
 	"error.mail_item_untaken": "Hämta bilagan innan du raderar brevet.",
 	"error.mail_sender_limit": "Den här karaktären har redan 20 ohämtade postbilagor från ditt konto. Några måste hämtas innan du kan skicka en till.",
-	"error.mailbox_full": "Den här karaktären har redan 200 ohämtade postbilagor. Några måste hämtas innan du kan skicka en till."
+	"error.mailbox_full": "Den här karaktären har redan 200 ohämtade postbilagor. Några måste hämtas innan du kan skicka en till.",
+	"error.title_not_unlocked": "Det här föremålet har inte förtjänat den titeln."
 }

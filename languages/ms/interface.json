@@ -1086,5 +1086,14 @@
 	"interface.witch.fits": "Sepadan dengan semua petunjuk pada papan.",
 	"interface.witch.fits_not": "Tidak sepadan dengan petunjuk pada papan.",
 	"interface.witch.fits_tried": "Sudah ada pada papan. Tiada Parcel.",
-	"interface.witch.parcels_none": "Tiada Parcel"
+	"interface.witch.parcels_none": "Tiada Parcel",
+	"interface.titlekeeper.greeting": "Sesuatu item boleh meraih banyak gelaran, tetapi hanya memakai satu pada satu masa. Aku boleh menukarnya kepada gelaran yang telah diraih dengan bayaran {gold} emas.",
+	"interface.titlekeeper.service": "GELARAN",
+	"interface.titlekeeper.choose_item": "Pilih item daripada inventori anda.",
+	"interface.titlekeeper.no_other_titles": "Item ini tiada gelaran tersimpan yang lain.",
+	"interface.titlekeeper.current": "Aktif: {title}",
+	"interface.titlekeeper.switch": "TUKAR ({gold} EMAS)",
+	"interface.titlekeeper.choose_title": "Pilih gelaran yang tersimpan.",
+	"interface.titlekeeper.changed": "Gelaran ditukar kepada {title}.",
+	"interface.titlekeeper.unchanged": "Gelaran itu sudah aktif. Tiada bayaran."
 }

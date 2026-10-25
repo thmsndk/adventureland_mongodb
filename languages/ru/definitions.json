@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Шифр ведьмы",
 	"interaction.witchcipher.summary": "Во время Хэллоуина варите смеси в 06:00 и 18:00 по времени мира. В остальное время года «Шифр ведьмы» чередуется с другими ежедневными событиями в 13:00 или 20:00.",
 	"interaction.trickortreat.title": "Сладость или гадость",
-	"interaction.trickortreat.summary": "Постучите в эту дверь во время Хэллоуина, чтобы получить угощение или испугаться."
+	"interaction.trickortreat.summary": "Постучите в эту дверь во время Хэллоуина, чтобы получить угощение или испугаться.",
+	"npc.titlekeeper.says": "Старые имена не забыты.",
+	"directory.guide.item-titles.title": "Титулы предметов",
+	"interaction.item_titles.title": "Титулы предметов",
+	"interaction.item_titles.summary": "Neris стоит рядом со Smith в Desertland. Она может переключать сохранённые титулы предмета."
 }

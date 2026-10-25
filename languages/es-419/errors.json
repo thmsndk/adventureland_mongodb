@@ -87,5 +87,6 @@
 	"error.item_changed": "El objeto cambió. Inténtalo de nuevo.",
 	"error.mail_item_untaken": "Retira el adjunto antes de eliminar este correo.",
 	"error.mail_sender_limit": "Este personaje ya tiene 20 adjuntos de correo de tu cuenta sin retirar. Debe retirar algunos antes de que puedas enviar otro.",
-	"error.mailbox_full": "Este personaje ya tiene 200 adjuntos de correo sin retirar. Debe retirar algunos antes de que puedas enviar otro."
+	"error.mailbox_full": "Este personaje ya tiene 200 adjuntos de correo sin retirar. Debe retirar algunos antes de que puedas enviar otro.",
+	"error.title_not_unlocked": "Este objeto no ha ganado ese título."
 }

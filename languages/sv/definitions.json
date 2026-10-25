@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Witchs chiffer",
 	"interaction.witchcipher.summary": "Under Halloween kan du brygga kl. 06:00 och 18:00 enligt Världsklockan. Resten av året turas Witchs chiffer om med andra dagliga evenemang kl. 13:00 eller 20:00.",
 	"interaction.trickortreat.title": "Bus eller godis",
-	"interaction.trickortreat.summary": "Knacka på den här dörren under Halloween för att få godis eller bli skrämd."
+	"interaction.trickortreat.summary": "Knacka på den här dörren under Halloween för att få godis eller bli skrämd.",
+	"npc.titlekeeper.says": "Gamla namn består.",
+	"directory.guide.item-titles.title": "Föremålstitlar",
+	"interaction.item_titles.title": "Föremålstitlar",
+	"interaction.item_titles.summary": "Neris står bredvid Smith i Desertland. Hon kan byta mellan ett föremåls sparade titlar."
 }

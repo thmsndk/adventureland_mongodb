@@ -1,5 +1,21 @@
 // English documentation catalog. IDs identify source meaning and usage.
 module.exports = {
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.guide_intro": "Neris stands beside Smith in Desertland. She can switch an item between its saved titles.",
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.guide_manual": "Talk to Neris and choose TITLES. Right-click or drag an inventory item into the slot, choose a saved title, check the item preview, and confirm.",
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.guide_rules": "Each change costs {gold} gold. Selecting the active title is free. Only the active title's effects apply. The item's level, applied stat scroll, locks, seals, quantity, and other saved titles stay intact. A stack changes as a whole.",
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.guide_history": "Only titles saved on the item can be chosen. Neris cannot restore titles that were never saved.",
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.guide_code": "Stand near Neris or carry a Computer. Use set_item_title(num, title) with an inventory slot and a saved title ID. Unequip worn items first.",
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.data": "In character.items[num], name is the item ID, level is its upgrade level, p is the active title ID, and ps lists saved title IDs. p and ps may be absent. A known active title can still be selected even if it is missing from ps. num is a zero-based inventory slot, and title is a saved title ID.",
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.result": "The Promise resolves with response: \"data\", place: \"item_title\", success: true, num, title, cost, and changed. cost is the gold paid: {gold} for a change, or 0 if the title is already active. changed is true only when the active title changes.",
+	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
+	"docs.guide.item-titles.failure": "The Promise rejects without charging gold. Server rejections include response: \"data\", place: \"item_title\", failed: true, and reason. Invalid local arguments reject with reason: \"invalid\" and place: \"item_title\". Possible reasons:",
 	// Manual Purify and use_skill: Rogue stack damage, monster burn, and friendly-only player targeting in PvE. Cupid is a fixed item name.
 	"docs.skills.purify_stacks": "Purify leaves Rogue stacks and burning on monsters in place. Valid Rogue stacks add 400 plus 1 per stack, up to 800 damage in total. Burning on a monster adds 400. In PvE, Purify cannot target players outside your account, party, team or guild, even with Cupid.",
 	// Player-run giveaways use both mail limits; the prize and chosen winner wait in the stand slot, retried when the host is online.

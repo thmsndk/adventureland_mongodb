@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Reddedilen postanın eşyası ve posta ücreti sende kalır.",
 	"update.08_10_26.halloween.support_55": "Alınmamış posta ekleri, aynı gönderici hesaptan 20 ve alıcı karakter başına toplam 200 ile sınırlıdır. Mevcut postalar ve ekler korunur. Otomatik ödül postaları bu sınırlara dahil değildir.",
 	"update.08_10_26.halloween.reload_login": "Sayfa yenilendikten sonra yeniden bağlanırken karakterlerin takılı kalması düzeltildi.",
-	"update.21_10_26.broadcast.title": "Steam Yayını",
+	"update.21_10_26.broadcast.title": "Neris ve Düzeltmeler",
 	"update.21_10_26.broadcast.scene_memory": "Steam canlı yayınında sahne geçişleri sırasında oluşan bellek sızıntısı düzeltildi.",
 	"update.21_10_26.broadcast.shiny_history": "Shiny olan eşyalar artık önceki unvanlarını saklıyor; ancak yalnızca Shiny etkin.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Eşya pencerelerinde Yetenek MP İndirimi artık diğer yüzde değerleriyle aynı biçimde gösteriliyor.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Tüccar tezgâhını kapattıktan sonra çekilişlere artık katılınamıyor."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Tüccar tezgâhını kapattıktan sonra çekilişlere artık katılınamıyor.",
+	"update.21_10_26.broadcast.neris": "Yeni NPC: Neris! Eşyanın kayıtlı unvanları arasında değişiklik başına 1.000 altına geçiş yap. Desertland'de Smith'in yanında.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Kayıtlı bonus unvanları farklı olan eşyalar aynı yığında birleşmez."
 }

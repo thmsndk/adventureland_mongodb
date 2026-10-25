@@ -1,5 +1,7 @@
 // Human-readable API errors. The original reason codes remain unchanged in CODE.
 module.exports = {
+	// Title selection refused: this inventory item has not earned the requested title.
+	"error.title_not_unlocked": "This item hasn't earned that title.",
 	// New attachment refused at 200 untaken mail entries for the addressed character. The sender keeps the item and postage.
 	"error.mailbox_full": "This character already has 200 uncollected mail attachments. They need to collect some before you can send another.",
 	// New attachment refused at 20 untaken entries from the sender account to this character. Self-mail also counts.

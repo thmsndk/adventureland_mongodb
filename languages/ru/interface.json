@@ -1107,5 +1107,14 @@
 	"interface.witch.fits": "Соответствует всем подсказкам на доске.",
 	"interface.witch.fits_not": "Не соответствует подсказкам на доске.",
 	"interface.witch.fits_tried": "Уже есть на доске. Без посылки.",
-	"interface.witch.parcels_none": "Без посылки"
+	"interface.witch.parcels_none": "Без посылки",
+	"interface.titlekeeper.greeting": "Предмет может заслужить много титулов, но носить лишь один. Я могу сменить его на другой заслуженный титул за {gold} золота.",
+	"interface.titlekeeper.service": "ТИТУЛЫ",
+	"interface.titlekeeper.choose_item": "Выберите предмет из инвентаря.",
+	"interface.titlekeeper.no_other_titles": "У этого предмета нет других сохранённых титулов.",
+	"interface.titlekeeper.current": "Активен: {title}",
+	"interface.titlekeeper.switch": "СМЕНИТЬ ({gold} ЗОЛОТА)",
+	"interface.titlekeeper.choose_title": "Выберите сохранённый титул.",
+	"interface.titlekeeper.changed": "Титул изменён на {title}.",
+	"interface.titlekeeper.unchanged": "Этот титул уже активен. Плата не взимается."
 }

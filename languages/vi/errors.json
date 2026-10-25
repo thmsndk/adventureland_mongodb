@@ -87,5 +87,6 @@
 	"error.item_changed": "Vật phẩm đã thay đổi. Hãy thử lại.",
 	"error.mail_item_untaken": "Hãy nhận vật phẩm đính kèm trước khi xóa thư này.",
 	"error.mail_sender_limit": "Nhân vật này đã có 20 tệp đính kèm thư chưa nhận từ tài khoản của bạn. Họ cần nhận bớt trước khi bạn có thể gửi thêm.",
-	"error.mailbox_full": "Nhân vật này đã có 200 tệp đính kèm thư chưa nhận. Họ cần nhận bớt trước khi bạn có thể gửi thêm."
+	"error.mailbox_full": "Nhân vật này đã có 200 tệp đính kèm thư chưa nhận. Họ cần nhận bớt trước khi bạn có thể gửi thêm.",
+	"error.title_not_unlocked": "Vật phẩm này chưa giành được danh hiệu đó."
 }

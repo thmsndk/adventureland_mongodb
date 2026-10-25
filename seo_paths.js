@@ -98,6 +98,8 @@ const DOCS_PATHS = [
 	"/docs/guide/merchant",
 	"/docs/ref",
 	"/docs/ref/boosters",
+	"/docs/code/functions/set_item_title",
+	"/docs/guide/progression/item-titles",
 	"/docs/ref/cave-of-many-dreams", // Includes recovery from blocked return positions, shared with cave_enter.
 	"/docs/ref/cave-story",
 	"/docs/guide/cave-story",

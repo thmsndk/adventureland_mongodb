@@ -1087,5 +1087,14 @@
 	"interface.witch.fits": "Ταιριάζει με όλες τις ενδείξεις του πίνακα.",
 	"interface.witch.fits_not": "Οι ενδείξεις του πίνακα αποκλείουν αυτό το μείγμα.",
 	"interface.witch.fits_tried": "Υπάρχει ήδη στον πίνακα. Κανένα Parcel.",
-	"interface.witch.parcels_none": "Κανένα Parcel"
+	"interface.witch.parcels_none": "Κανένα Parcel",
+	"interface.titlekeeper.greeting": "Ένα αντικείμενο μπορεί να κερδίσει πολλούς τίτλους, αλλά να φέρει μόνο έναν κάθε φορά. Μπορώ να αλλάξω τον τίτλο του σε έναν που έχει ήδη κερδίσει για {gold} χρυσό.",
+	"interface.titlekeeper.service": "ΤΙΤΛΟΙ",
+	"interface.titlekeeper.choose_item": "Διάλεξε ένα αντικείμενο από το απόθεμά σου.",
+	"interface.titlekeeper.no_other_titles": "Αυτό το αντικείμενο δεν έχει άλλους αποθηκευμένους τίτλους.",
+	"interface.titlekeeper.current": "Ενεργός: {title}",
+	"interface.titlekeeper.switch": "ΑΛΛΑΓΗ ({gold} ΧΡΥΣΟΣ)",
+	"interface.titlekeeper.choose_title": "Διάλεξε έναν αποθηκευμένο τίτλο.",
+	"interface.titlekeeper.changed": "Ο τίτλος άλλαξε σε {title}.",
+	"interface.titlekeeper.unchanged": "Αυτός ο τίτλος είναι ήδη ενεργός. Χωρίς χρέωση."
 }

@@ -2292,5 +2292,9 @@
 	"interaction.witchcipher.title": "Het Heksenraadsel",
 	"interaction.witchcipher.summary": "Brouw tijdens Halloween om 06:00 en 18:00 uur volgens de Wereldklok; de rest van het jaar wisselt het Heksenraadsel om 13:00 of 20:00 uur af met andere dagelijkse evenementen.",
 	"interaction.trickortreat.title": "Snoep of Je Leven",
-	"interaction.trickortreat.summary": "Klop tijdens Halloween op deze deur voor iets lekkers of iets engs."
+	"interaction.trickortreat.summary": "Klop tijdens Halloween op deze deur voor iets lekkers of iets engs.",
+	"npc.titlekeeper.says": "Oude namen blijven bestaan.",
+	"directory.guide.item-titles.title": "Titels van voorwerpen",
+	"interaction.item_titles.title": "Titels van voorwerpen",
+	"interaction.item_titles.summary": "Neris staat naast Smith in Desertland. Ze kan wisselen tussen de opgeslagen titels van een voorwerp."
 }

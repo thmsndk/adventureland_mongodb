@@ -1,4 +1,22 @@
 module.exports = {
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.greeting": "An item can bear many titles, but only one at a time. I can switch between titles it has earned for {gold} gold.",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.service": "TITLES",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.choose_item": "Choose an item from your inventory.",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.no_other_titles": "This item has no other saved titles.",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.current": "Active: {title}",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.switch": "SWITCH ({gold} GOLD)",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.choose_title": "Choose a saved title.",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.changed": "Title changed to {title}.",
+	// Neris title service. {gold} is the formatted gold fee; {title} is the localized title. TITLES opens the service; SWITCH confirms the paid change.
+	"interface.titlekeeper.unchanged": "That title is already active. No charge.",
 	// Shared anniversary guide paragraph. Seasonal crafting moves to Cole; Xyn exchanges remain available. Preserve Mira, Cole, Xyn and Anniversary Gifts.
 	"interface.anniversary.offseason_crafting": "Mira crafts anniversary recipes during the event. After she leaves, Cole crafts them instead. Cakes and Anniversary Gifts can still be opened at Xyn.",
 	// Crafting hint. {name} is Mira or Cole. Computer access permits remote crafting; keep Computer unchanged.

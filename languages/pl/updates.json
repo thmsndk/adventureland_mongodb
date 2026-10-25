@@ -923,9 +923,12 @@
 	"update.08_10_26.halloween.support_56": "Odrzucone wysłanie poczty zachowuje przedmiot i opłatę pocztową.",
 	"update.08_10_26.halloween.support_55": "Limit nieodebranych załączników pocztowych wynosi 20 z jednego konta nadawcy i 200 łącznie na postać odbiorcy. Dotychczasowe wiadomości i załączniki pozostają. Automatyczne listy z nagrodami nie wliczają się do tych limitów.",
 	"update.08_10_26.halloween.reload_login": "Naprawiono zawieszanie się postaci podczas ponownego łączenia po odświeżeniu strony.",
-	"update.21_10_26.broadcast.title": "Transmisja na Steam",
+	"update.21_10_26.broadcast.title": "Neris i poprawki",
 	"update.21_10_26.broadcast.scene_memory": "Naprawiono wyciek pamięci podczas zmiany scen w transmisji na żywo na Steam.",
 	"update.21_10_26.broadcast.shiny_history": "Przedmioty, które otrzymują tytuł Shiny, zachowują teraz poprzednie tytuły, ale aktywny jest tylko Shiny.",
 	"update.21_10_26.broadcast.mp_reduction_percent": "Okna przedmiotów pokazują Obniżenie kosztu MP umiejętności jako 12%, a nie %12.",
-	"update.21_10_26.broadcast.closed_stand_giveaway": "Nie można już dołączyć do rozdania po zamknięciu stoiska przez kupca."
+	"update.21_10_26.broadcast.closed_stand_giveaway": "Nie można już dołączyć do rozdania po zamknięciu stoiska przez kupca.",
+	"update.21_10_26.broadcast.neris": "Nowy NPC: Neris! Zmieniaj zapisane tytuły przedmiotu za 1000 złota za zmianę. Znajdziesz ją obok Smith w Desertland.",
+	"update.21_10_26.broadcast.neris.title": "Neris",
+	"update.21_10_26.broadcast.title_stacks": "Przedmioty z różnymi zapisanymi tytułami dającymi premie nie łączą się w jeden stos."
 }

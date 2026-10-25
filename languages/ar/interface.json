@@ -1102,5 +1102,14 @@
 	"interface.witch.fits": "يطابق جميع الأدلة على اللوحة.",
 	"interface.witch.fits_not": "تستبعده الأدلة على اللوحة.",
 	"interface.witch.fits_tried": "موجود بالفعل على اللوحة. لا يمنح أي طرد.",
-	"interface.witch.parcels_none": "لا توجد طرود"
+	"interface.witch.parcels_none": "لا توجد طرود",
+	"interface.titlekeeper.greeting": "قد يكسب العنصر ألقابًا كثيرة، لكنه لا يحمل إلا لقبًا واحدًا في كل مرة. أستطيع تبديل لقبه إلى آخر اكتسبه مقابل {gold} ذهب.",
+	"interface.titlekeeper.service": "الألقاب",
+	"interface.titlekeeper.choose_item": "اختر عنصرًا من مخزونك.",
+	"interface.titlekeeper.no_other_titles": "ليس لهذا العنصر ألقاب محفوظة أخرى.",
+	"interface.titlekeeper.current": "النشط: {title}",
+	"interface.titlekeeper.switch": "تبديل ({gold} ذهب)",
+	"interface.titlekeeper.choose_title": "اختر لقبًا محفوظًا.",
+	"interface.titlekeeper.changed": "تغيّر اللقب إلى {title}.",
+	"interface.titlekeeper.unchanged": "هذا اللقب نشط بالفعل. لا توجد رسوم."
 }

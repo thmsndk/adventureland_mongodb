@@ -1092,5 +1092,14 @@
 	"interface.witch.fits_not": "Descartada pelas pistas do painel.",
 	"interface.witch.fits_tried": "Já está no painel. Nenhum Pacote.",
 	"interface.witch.parcels_none": "Nenhum Pacote",
-	"interface.events.cipher_ready.many": "{count} misturas restantes hoje"
+	"interface.events.cipher_ready.many": "{count} misturas restantes hoje",
+	"interface.titlekeeper.greeting": "Um item pode conquistar muitos títulos, mas só usar um de cada vez. Posso trocar entre os títulos que ele conquistou por {gold} de ouro.",
+	"interface.titlekeeper.service": "TÍTULOS",
+	"interface.titlekeeper.choose_item": "Escolha um item do seu inventário.",
+	"interface.titlekeeper.no_other_titles": "Este item não tem outros títulos salvos.",
+	"interface.titlekeeper.current": "Ativo: {title}",
+	"interface.titlekeeper.switch": "TROCAR ({gold} DE OURO)",
+	"interface.titlekeeper.choose_title": "Escolha um título salvo.",
+	"interface.titlekeeper.changed": "Título alterado para {title}.",
+	"interface.titlekeeper.unchanged": "Esse título já está ativo. Sem cobrança."
 }

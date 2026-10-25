@@ -1092,5 +1092,14 @@
 	"interface.witch.fits_not": "Las pistas del tablero descartan esta mezcla.",
 	"interface.witch.fits_tried": "Ya está en el tablero. Sin paquete.",
 	"interface.witch.parcels_none": "Sin paquete",
-	"interface.events.cipher_ready.many": "Quedan {count} mezclas hoy"
+	"interface.events.cipher_ready.many": "Quedan {count} mezclas hoy",
+	"interface.titlekeeper.greeting": "Un objeto puede ganar muchos títulos, pero solo llevar uno a la vez. Puedo cambiarlo por otro que haya ganado por {gold} de oro.",
+	"interface.titlekeeper.service": "TÍTULOS",
+	"interface.titlekeeper.choose_item": "Elige un objeto de tu inventario.",
+	"interface.titlekeeper.no_other_titles": "Este objeto no tiene otros títulos guardados.",
+	"interface.titlekeeper.current": "Activo: {title}",
+	"interface.titlekeeper.switch": "CAMBIAR ({gold} DE ORO)",
+	"interface.titlekeeper.choose_title": "Elige un título guardado.",
+	"interface.titlekeeper.changed": "Título cambiado a {title}.",
+	"interface.titlekeeper.unchanged": "Ese título ya está activo. No se cobra."
 }

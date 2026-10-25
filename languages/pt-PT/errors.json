@@ -87,5 +87,6 @@
 	"error.item_changed": "O objeto mudou. Tenta novamente.",
 	"error.mail_item_untaken": "Recolhe o anexo antes de apagar esta mensagem.",
 	"error.mail_sender_limit": "Esta personagem já tem 20 anexos de correio por recolher enviados pela tua conta. Tem de recolher alguns antes de poderes enviar outro.",
-	"error.mailbox_full": "Esta personagem já tem 200 anexos de correio por recolher. Tem de recolher alguns antes de poderes enviar outro."
+	"error.mailbox_full": "Esta personagem já tem 200 anexos de correio por recolher. Tem de recolher alguns antes de poderes enviar outro.",
+	"error.title_not_unlocked": "Este item não conquistou esse título."
 }

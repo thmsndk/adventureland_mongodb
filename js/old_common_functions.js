@@ -404,6 +404,13 @@ function hardcore_logic()
 	// G.items.weaponbox.a=0;
 }
 
+function item_title_choices(item)
+{
+	if(!item) return [];
+	var saved=Array.isArray(item.ps)?item.ps:[];
+	return Object.keys(G.titles).filter(function(title){ return title==item.p || saved.includes(title); });
+}
+
 function can_stack(a,b,d,args)
 {
 	if(a && b && a.name && G.items[a.name].s && a.name==b.name && a.q+b.q+(d||0)<=(G.items[a.name].s===true&&9999||G.items[a.name].s))
@@ -411,6 +418,10 @@ function can_stack(a,b,d,args)
 		// Provenance-only titles can share a stack; stat-bearing properties cannot.
 		var ap=G.titles?.[a.p]?.stackable ? null : a.p, bp=G.titles?.[b.p]?.stackable ? null : b.p;
 		if((ap || bp) && ap!=bp) return false; // property
+		// Combining different earned titles would grant or erase a title on part of the stack.
+		var at=item_title_choices(a).filter(function(title){ return !G.titles[title].stackable; });
+		var bt=item_title_choices(b).filter(function(title){ return !G.titles[title].stackable; });
+		if(at.join(",")!=bt.join(",")) return false;
 		if(a.name=="cxjar" && a.data!=b.data) return false;
 		if(!args || !args.ignore_pvp) if(a.v && !b.v || !a.v && b.v) return false; // pvp
 		if(!a.acl!=!b.acl) return false; // account locked
