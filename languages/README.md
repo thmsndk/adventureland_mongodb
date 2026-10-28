@@ -118,7 +118,7 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
-October 28: the note about Neris’s appearance and guide is translated and proofread in all 32 languages. Existing service and guide phrases are unchanged.
+October 28: the note about Neris’s appearance, guide layout and Move button is translated and proofread in all 32 languages. The button reuses each language’s existing Move label. Existing service and guide prose is unchanged.
 
 Item titles (October 25): Neris’s dialogue, service, guide, CODE reference and release notes are translated and proofread in all 32 languages. The 1,000-gold fee, saved-title restriction, whole-stack changes, unchanged locks and seals, response fields, placeholders and fixed names were checked.
 

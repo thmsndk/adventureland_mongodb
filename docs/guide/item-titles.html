@@ -1,6 +1,11 @@
 <div class="guide-title">{{ phrase("directory.guide.item-titles.title") }}</div>
-<div class="item-titles-npc"></div>
-<p>{{ phrase("docs.guide.item-titles.guide_intro") }}</p>
+<div style="display: flex; align-items: flex-start; gap: 16px; text-align: start">
+    <div style="flex: none; text-align: center">
+        <div class="item-titles-npc"></div>
+        <div class="tutorial-travel" data-type="npc" data-target="titlekeeper"></div>
+    </div>
+    <p style="margin: 0">{{ phrase("docs.guide.item-titles.guide_intro") }}</p>
+</div>
 <p>{{ phrase("docs.guide.item-titles.guide_manual") }}</p>
 <p>{{ phrase("docs.guide.item-titles.guide_rules", {gold: "1,000"}) }}</p>
 <p>{{ phrase("docs.guide.item-titles.guide_history") }}</p>
@@ -42,6 +47,7 @@ restore_title().catch(show_json);</div>
 if (!no_graphics) {
     var npc = G.npcs.titlekeeper;
     $(".item-titles-npc").html(sprite(npc.skin, {cx: clone(npc.cx), height: 88, scale: 2}));
+    render_tutorial_travel();
 }
 </script>
 <style>

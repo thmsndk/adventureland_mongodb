@@ -1,7 +1,7 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
 	// Improvement listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
-	"update.21_10_26.broadcast.neris_appearance": "Neris has a new look, and her guide is easier to read.",
+	"update.21_10_26.broadcast.neris_appearance": "Neris has a new look. Her guide is easier to read, with a Move button below her portrait.",
 	// Note under monster:jackowalker (changed) in the change list of the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walkers are now cooperative. Contributors receive achievement credit and shared rewards.",
 	// Section text in the [21/10/26] update post "Neris and Fixes", under sprites of: npc:titlekeeper. Keep names from the game and CODE identifiers unchanged.
