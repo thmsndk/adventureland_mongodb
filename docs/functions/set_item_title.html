@@ -14,15 +14,15 @@ show_json(character.items[0]);
 <p>{{ phrase("docs.guide.item-titles.failure") }}</p>
 <div class="code">// {"response":"data","place":"item_title","failed":true,"reason":"title_not_unlocked"}
 // {"reason":"invalid","place":"item_title"}</div>
-<table>
-<tr><td><code>invalid</code></td><td>{{ phrase("error.invalid_field") }}</td></tr>
-<tr><td><code>cant_in_bank</code></td><td>{{ phrase("response.cant_in_bank") }}</td></tr>
-<tr><td><code>distance</code></td><td>{{ phrase("response.distance") }}</td></tr>
-<tr><td><code>no_item</code></td><td>{{ phrase("response.no_item") }}</td></tr>
-<tr><td><code>item_blocked</code></td><td>{{ phrase("response.item_blocked") }}</td></tr>
-<tr><td><code>item_changed</code></td><td>{{ phrase("error.item_changed") }}</td></tr>
-<tr><td><code>gold_not_enough</code></td><td>{{ phrase("response.gold_not_enough") }}</td></tr>
-<tr><td><code>title_not_unlocked</code></td><td>{{ phrase("error.title_not_unlocked") }}</td></tr>
+<table class="reference-table">
+<tr><td><span class="dlabel">invalid</span></td><td>{{ phrase("error.invalid_field") }}</td></tr>
+<tr><td><span class="dlabel">cant_in_bank</span></td><td>{{ phrase("response.cant_in_bank") }}</td></tr>
+<tr><td><span class="dlabel">distance</span></td><td>{{ phrase("response.distance") }}</td></tr>
+<tr><td><span class="dlabel">no_item</span></td><td>{{ phrase("response.no_item") }}</td></tr>
+<tr><td><span class="dlabel">item_blocked</span></td><td>{{ phrase("response.item_blocked") }}</td></tr>
+<tr><td><span class="dlabel">item_changed</span></td><td>{{ phrase("error.item_changed") }}</td></tr>
+<tr><td><span class="dlabel">gold_not_enough</span></td><td>{{ phrase("response.gold_not_enough") }}</td></tr>
+<tr><td><span class="dlabel">title_not_unlocked</span></td><td>{{ phrase("error.title_not_unlocked") }}</td></tr>
 </table>
 <div class="divider"></div>
 <div class="code" data-example="set_item_title">async function restore_title() {

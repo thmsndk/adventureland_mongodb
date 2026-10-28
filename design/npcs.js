@@ -1077,8 +1077,8 @@ var npcs={
 	"titlekeeper":{
 		"name":"Neris",
 		"role":"titlekeeper",
-		"skin":"mbody4c",
-		"cx":{"head":"mmakeup02","hair":"hairdo310","face":"face100"},
+		"skin":"marmor7h",
+		"cx":{"head":"nfmakeup04","hair":"hairdo519"},
 		"type":"fullstatic",
 		"color":"#C6B382",
 		"modal":"item-titles",

@@ -931,5 +931,6 @@
 	"update.21_10_26.broadcast.neris": "Nové NPC: Neris! Přepínej mezi uloženými tituly předmětu za 1 000 zlata za změnu. Najdeš ji vedle Smith v Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Předměty s různými uloženými bonusovými tituly se nespojí do jednoho stohu.",
-	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker jsou nyní kooperativní monstra. Hráči, kteří přispějí k boji, získají postup v úspěších a podíl na odměnách."
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker jsou nyní kooperativní monstra. Hráči, kteří přispějí k boji, získají postup v úspěších a podíl na odměnách.",
+	"update.21_10_26.broadcast.neris_appearance": "Neris má nový vzhled a její průvodce se lépe čte."
 }

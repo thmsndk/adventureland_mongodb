@@ -931,5 +931,6 @@
 	"update.21_10_26.broadcast.neris": "新NPC：Neris！アイテムに保存された称号を1回1,000ゴールドで切り替えられます。DesertlandのSmithの隣にいます。",
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "保存されたボーナス称号が異なるアイテムは同じスタックにまとまりません。",
-	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walkerが協力型モンスターになりました。戦闘に貢献したプレイヤーにも実績の討伐数が加算され、報酬が分配されます。"
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walkerが協力型モンスターになりました。戦闘に貢献したプレイヤーにも実績の討伐数が加算され、報酬が分配されます。",
+	"update.21_10_26.broadcast.neris_appearance": "Nerisの見た目を一新し、ガイドも読みやすくなりました。"
 }

@@ -931,5 +931,6 @@
 	"update.21_10_26.broadcast.neris": "Nouveau NPC : Neris ! Changez le titre enregistré d'un objet pour 1 000 pièces d'or par changement. Retrouvez-la près de Smith à Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Les objets dont les titres bonus enregistrés diffèrent ne s'empilent pas ensemble.",
-	"update.21_10_26.broadcast.monster_jackowalker": "Les Jack-o Walker sont désormais coopératifs. Les participants au combat reçoivent du crédit pour les succès et une part des récompenses."
+	"update.21_10_26.broadcast.monster_jackowalker": "Les Jack-o Walker sont désormais coopératifs. Les participants au combat reçoivent du crédit pour les succès et une part des récompenses.",
+	"update.21_10_26.broadcast.neris_appearance": "Neris a un nouveau look, et son guide est plus facile à lire."
 }

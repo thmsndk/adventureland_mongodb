@@ -931,5 +931,6 @@
 	"update.21_10_26.broadcast.neris": "Новий NPC: Neris! Перемикайте збережені титули предмета за 1 000 золота за зміну. Шукайте її біля Smith у Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Предмети з різними збереженими бонусними титулами не поєднуються в один стос.",
-	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker тепер є спільними монстрами. Учасники бою отримують зарахування для досягнень і частку нагород."
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker тепер є спільними монстрами. Учасники бою отримують зарахування для досягнень і частку нагород.",
+	"update.21_10_26.broadcast.neris_appearance": "Neris має новий вигляд, а її посібник стало зручніше читати."
 }

@@ -648,6 +648,21 @@ canvas { display:block; } /*replaces the overflow: hidden solution [07/07/16] */
 .dlabel{
 	background: #3C9BC4;
 }
+.reference-table{
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 24px;
+	line-height: 28px;
+	text-align: start;
+}
+.reference-table td{
+	padding: 4px 16px 4px 0;
+	vertical-align: top;
+}
+.reference-table .dlabel{
+	margin: 0;
+	white-space: nowrap;
+}
 .redlabel{
 	background: #C01941;
 }

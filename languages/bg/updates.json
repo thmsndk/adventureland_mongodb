@@ -931,5 +931,6 @@
 	"update.21_10_26.broadcast.neris": "Нов NPC: Neris! Сменяй между запазените титли на предмет за 1 000 злато на смяна. Ще я намериш до Smith в Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Предмети с различни запазени бонус титли не се събират в една купчина.",
-	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker вече са кооперативни чудовища. Играчите, които допринасят в битката, получават напредък за постиженията и дял от наградите."
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker вече са кооперативни чудовища. Играчите, които допринасят в битката, получават напредък за постиженията и дял от наградите.",
+	"update.21_10_26.broadcast.neris_appearance": "Neris има нов облик, а ръководството ѝ се чете по-лесно."
 }

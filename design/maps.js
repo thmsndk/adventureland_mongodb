@@ -1254,7 +1254,7 @@ var maps = {
 		npcs: [
 			{ id: "transporter", position: [-14, -477] },
 			{ id: "locksmith", position: [316, -270] },
-			{ id: "titlekeeper", position: [264, -270] },
+			{ id: "titlekeeper", position: [282, -312] },
 			{ id: "scrollsmith", position: [606, -1590] },
 			{ id: "citizen17", position: [48, 24] },
 		],

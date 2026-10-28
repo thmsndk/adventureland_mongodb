@@ -931,5 +931,6 @@
 	"update.21_10_26.broadcast.neris": "Yeni NPC: Neris! Eşyanın kayıtlı unvanları arasında değişiklik başına 1.000 altına geçiş yap. Desertland'de Smith'in yanında.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Kayıtlı bonus unvanları farklı olan eşyalar aynı yığında birleşmez.",
-	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker artık ortak mücadeleye açık. Katkıda bulunanlar başarımlar için öldürme sayısı kazanır ve ödülleri paylaşır."
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker artık ortak mücadeleye açık. Katkıda bulunanlar başarımlar için öldürme sayısı kazanır ve ödülleri paylaşır.",
+	"update.21_10_26.broadcast.neris_appearance": "Neris'in görünümü yenilendi, rehberini okumak da artık daha kolay."
 }

@@ -16,6 +16,7 @@ module.exports = [
 			},
 		],
 		changes: [
+			{ improved: "neris_appearance", note: "Neris has a new look, and her guide is easier to read." },
 			{ fixed: "title_stacks", note: "Items with different saved bonus titles do not stack together." },
 			{ fixed: "shiny_history", note: "Items that become Shiny now remember their previous titles, but only Shiny is active." },
 			{ fixed: "scene_memory", note: "Fixed a memory leak in the Steam livestream during scene changes." },

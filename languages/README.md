@@ -118,6 +118,8 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+October 28: the note about Neris’s appearance and guide is translated and proofread in all 32 languages. Existing service and guide phrases are unchanged.
+
 Item titles (October 25): Neris’s dialogue, service, guide, CODE reference and release notes are translated and proofread in all 32 languages. The 1,000-gold fee, saved-title restriction, whole-stack changes, unchanged locks and seals, response fields, placeholders and fixed names were checked.
 
 October 21 reconnect fix: the reload login note is translated and proofread in all 32 languages. Existing authorization messages are reused unchanged.
