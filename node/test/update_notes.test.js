@@ -318,3 +318,64 @@ test("UPDATE and landing cards reuse a featured image when an older release has 
 	note.highlights[0].show = ["item:missing", { spawn: "monster:goo", among: "monster:goo", count: 100 }];
 	assert.equal(c.release_cover_ref(note), "monster:goo", "spawn highlights work and missing definitions are skipped");
 });
+
+test("the /allnotes archive names each change as the game does, once, and gives every fix its own line", () => {
+	const localization = require("../../languages");
+	const G = require("./helpers/design");
+	const c = vm.createContext({ phrase: (id) => localization.phrase(id, {}, "en") });
+	for (const name of [
+		"items",
+		"monsters",
+		"maps",
+		"npcs",
+		"events",
+		"skills",
+		"conditions",
+		"sets",
+		"classes",
+		"achievements",
+		"titles",
+		"craft",
+		"dismantle",
+	])
+		c[name] = G[name];
+	vm.runInContext(read("docs/directory.js"), c);
+	vm.runInContext(extract(read("common/js/common_functions.js"), "html_escape"), c);
+	vm.runInContext(read("main.js").match(/^var release_archive_tag_colors = .*$/m)[0], c);
+	vm.runInContext(extract(read("main.js"), "release_archive_groups"), c);
+	const named = {};
+	for (const note of localization.translate_notes(require("../../update_notes.js"), "en")) {
+		if (note.title === undefined) continue;
+		const groups = c.release_archive_groups(note);
+		const fixes = (note.changes || []).filter((entry) => entry.fixed !== undefined).length;
+		assert.equal((groups.find((group) => group.label == "Fixes") || { notes: [] }).notes.length, fixes, note.phrase);
+		for (const group of groups) {
+			if (group.notes) continue;
+			for (const part of group.parts) {
+				assert.equal(new Set(part.names).size, part.names.length, note.phrase + " " + group.label + " repeats a name");
+				for (const name of part.names)
+					assert.doesNotMatch(name, /^(?!\d+$)[a-z0-9_.-]+$/, note.phrase + " " + group.label + " shows an ID");
+				(named[note.phrase + " " + group.label + " " + part.tag] =
+					named[note.phrase + " " + group.label + " " + part.tag] || []).push(...part.names);
+			}
+		}
+	}
+	const halloween = "update.08_10_26.halloween";
+	assert.equal(
+		named[halloween + " Monsters CHANGED"].filter((name) => name == "Chicken").length,
+		1,
+		"two Chicken monsters show once",
+	);
+	assert.deepEqual(
+		named[halloween + " Drops CHANGED"],
+		["Snowman", "Franky", "Dragold", "Grinch", "Giga Crab"],
+		"drop tables name their monsters",
+	);
+	assert(named[halloween + " Guides NEW"].includes("Graveyard Rising"), "guide articles use their titles");
+	assert.deepEqual(named[halloween + " Tables CHANGED"], ["G.multipliers"]);
+	assert.deepEqual(
+		named["update.06_10_26.anniversary_crafting Drops CHANGED"],
+		["Global"],
+		"the global drop table uses the monster window's label",
+	);
+});

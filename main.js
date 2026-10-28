@@ -774,36 +774,102 @@ app.get("/macos", async (req, res, next) => {
 		domain = await get_domain(req, user);
 	res.status(200).send(nunjucks.render("htmls/macos.html", { domain: domain, user: user }));
 });
-// The web archive lists a release's changes as text: one line per group with names, for players without the game open.
+// The web archive shows a release's changes as text, for players without the game open. Each group is one line of the
+// names the game shows (js/functions.js release_name) under the post's NEW, CHANGED and REMOVED tags; fixes and
+// improvements keep one line each.
+var release_archive_tag_colors = { new: "#85C76B", changed: "#F1C054", removed: "#E13758" }; // js/functions.js release_tag_colors
 function release_archive_groups(release) {
 	var order = ["map", "monster", "npc", "event", "item", "set", "craft", "dismantle", "drop", "skill", "condition", "cx", "title", "token", "class", "achievement", "game", "table", "guide", "doc", "code", "fixed", "improved"],
-		sections = { item: items, craft: items, dismantle: items, token: items, monster: monsters, map: maps, npc: npcs, event: events, skill: skills, condition: conditions, set: sets, class: classes, achievement: achievements },
+		sections = { item: items, token: items, craft: craft, dismantle: dismantle, monster: monsters, map: maps, npc: npcs, event: events, skill: skills, condition: conditions, set: sets, class: classes, achievement: achievements, title: titles },
 		groups = {};
-	function name(ref) {
+	function translated(id, fallback) {
+		return phrase(id) !== id ? phrase(id) : fallback;
+	}
+	function article_title(name) {
+		var found = null;
+		(function find(entries) {
+			(entries || []).forEach(function (entry) {
+				if (found || !Array.isArray(entry)) return;
+				if (Array.isArray(entry[4])) find(entry[4]);
+				else if (entry[0] == name) found = entry;
+			});
+		})(docs.guide);
+		return found ? translated("directory.guide." + name + ".title", found[1]) : name;
+	}
+	// A drop table belongs to a monster, a map or a box item; the shared ones use the monster window's own labels.
+	function drop_names(id, entry) {
+		var parts = id.split(".");
+		if (parts[0] == "monsters" && monsters[parts[1]]) return names("monster:" + parts[1]);
+		if (parts[0] == "maps" && maps[parts[1]]) return names("map:" + parts[1]);
+		if (id == "maps.global") return [phrase("interface.monster_info.global").replace(/[\s:：]+$/, "")];
+		if (id == "monsters_home_server")
+			return Object.keys(entry.fields || {})
+				.filter(function (monster) {
+					return monsters[monster];
+				})
+				.map(function (monster) {
+					return monsters[monster].name;
+				});
+		if (parts.length == 1 && items[id]) return names("item:" + id);
+		return [id];
+	}
+	function names(ref, entry) {
 		var at = ref.indexOf(":"),
 			type = ref.slice(0, at),
 			id = ref.slice(at + 1),
-			def = sections[type] && sections[type][id],
-			key = { npc: "name", event: "name", skill: "name", condition: "name", set: "name", class: "name", achievement: "name", guide: "title", article: "title" }[type],
-			phrase_id = type == "guide" ? "interaction." + id + ".title" : type == "article" ? "directory.guide." + id + ".title" : type + "." + id + "." + key;
-		if (key && phrase(phrase_id) !== phrase_id) return phrase(phrase_id);
-		if (type == "guide" && docs.interactions[id]) return docs.interactions[id].title;
-		if (type == "code") return id + "()";
-		return (def && def.name) || id;
+			def = sections[type] && sections[type][id];
+		if (type == "craft") return names("item:" + ((def && def.output && def.output.name) || id));
+		if (type == "dismantle" || type == "token") return names("item:" + id);
+		if (type == "item" || type == "monster" || type == "map") return [(def && def.name) || id];
+		if (["npc", "event", "skill", "condition", "set", "class", "achievement"].includes(type)) return [translated(type + "." + id + ".name", (def && def.name) || id)];
+		if (type == "title") return [translated("title." + id + ".title", (def && def.title) || id)];
+		if (type == "guide") return [translated("interaction." + id + ".title", (docs.interactions[id] && docs.interactions[id].title) || id)];
+		if (type == "article") return [article_title(id)];
+		if (type == "game") return [translated("interface." + id + ".title", id)];
+		if (type == "code") return [id + "()"];
+		if (type == "table") return ["G." + id];
+		if (type == "drop") return drop_names(id, entry);
+		return [id];
 	}
 	(release.changes || []).forEach(function (entry) {
-		var ref = entry.new || entry.changed || entry.removed,
-			type = entry.fixed ? "fixed" : entry.improved ? "improved" : ref.slice(0, ref.indexOf(":")),
-			group = type == "article" ? "guide" : type,
-			line = ref ? name(ref) + (entry.new ? "" : " (" + phrase("client.update_notes.tag." + (entry.changed ? "changed" : "removed")) + ")") : entry.text;
-		(groups[group] = groups[group] || []).push(line);
+		if (entry.fixed !== undefined || entry.improved !== undefined) {
+			var kind = entry.fixed !== undefined ? "fixed" : "improved";
+			// Escaped HTML: CODE names keep their parentheses in place inside right-to-left text (js/functions.js release_text).
+			(groups[kind] = groups[kind] || { notes: [] }).notes.push(html_escape(entry.text).replace(/\b[a-z_][\w.]*\(\)/g, "<bdi>$&</bdi>"));
+			return;
+		}
+		var verb = entry.new !== undefined ? "new" : entry.changed !== undefined ? "changed" : "removed",
+			ref = entry[verb],
+			type = ref.slice(0, ref.indexOf(":")),
+			group = (groups[type == "article" ? "guide" : type] = groups[type == "article" ? "guide" : type] || { verbs: {} }),
+			list = (group.verbs[verb] = group.verbs[verb] || []);
+		// Several definitions can share a name, like the two Chickens: the line names each once.
+		(type == "cx" ? [ref] : names(ref, entry)).forEach(function (name) {
+			if (!list.includes(name)) list.push(name);
+		});
 	});
 	return order
 		.filter(function (group) {
 			return groups[group];
 		})
 		.map(function (group) {
-			return { label: phrase("client.update_notes.group." + group), lines: groups[group] };
+			var label = phrase("client.update_notes.group." + group);
+			if (groups[group].notes) return { label: label, notes: groups[group].notes };
+			return {
+				label: label,
+				parts: ["new", "changed", "removed"]
+					.filter(function (verb) {
+						return (groups[group].verbs[verb] || []).length;
+					})
+					.map(function (verb) {
+						var list = groups[group].verbs[verb];
+						// Cosmetics have no names, so the line counts them, as the post's summary does.
+						return { tag: phrase("client.update_notes.tag." + verb), color: release_archive_tag_colors[verb], names: group == "cx" ? [String(list.length)] : list };
+					}),
+			};
+		})
+		.filter(function (group) {
+			return group.notes || group.parts.length;
 		});
 }
 
