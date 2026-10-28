@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Não é mais possível participar de um sorteio depois que o mercador fecha a banca.",
 	"update.21_10_26.broadcast.neris": "Nova NPC: Neris! Troque entre os títulos salvos de um item por 1.000 de ouro por troca. Ela fica ao lado de Smith em Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Itens com diferentes títulos de bônus salvos não ficam na mesma pilha."
+	"update.21_10_26.broadcast.title_stacks": "Itens com diferentes títulos de bônus salvos não ficam na mesma pilha.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Os Jack-o Walker agora são cooperativos. Quem contribui para o combate recebe crédito para as conquistas e uma parte das recompensas."
 }

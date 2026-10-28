@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Bagi-bagi hadiah tidak bisa diikuti lagi setelah pedagang menutup lapaknya.",
 	"update.21_10_26.broadcast.neris": "NPC baru: Neris! Ganti gelar item ke gelar tersimpan lainnya dengan biaya 1.000 emas per penggantian. Temui dia di samping Smith di Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Item dengan gelar bonus tersimpan yang berbeda tidak digabung dalam satu tumpukan."
+	"update.21_10_26.broadcast.title_stacks": "Item dengan gelar bonus tersimpan yang berbeda tidak digabung dalam satu tumpukan.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker kini menjadi monster kooperatif. Pemain yang berkontribusi dalam pertarungan mendapat kemajuan pencapaian dan bagian hadiah."
 }

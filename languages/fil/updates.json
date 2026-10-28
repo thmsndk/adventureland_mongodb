@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Hindi na makakasali sa pamigay kapag isinara na ng mangangalakal ang kaniyang puwesto.",
 	"update.21_10_26.broadcast.neris": "Bagong NPC: Neris! Magpalit sa mga naka-save na titulo ng isang item sa halagang 1,000 ginto bawat pagpapalit. Hanapin siya sa tabi ni Smith sa Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Hindi nagsasama sa iisang stack ang mga item na may magkakaibang naka-save na bonus na titulo."
+	"update.21_10_26.broadcast.title_stacks": "Hindi nagsasama sa iisang stack ang mga item na may magkakaibang naka-save na bonus na titulo.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Kooperatibo na ang mga Jack-o Walker. Ang mga nag-aambag sa laban ay nakakakuha ng progreso sa mga achievement at bahagi ng mga gantimpala."
 }

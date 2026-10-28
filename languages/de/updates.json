@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "An Verlosungen kann man nicht mehr teilnehmen, nachdem der Händler seinen Stand geschlossen hat.",
 	"update.21_10_26.broadcast.neris": "Neuer NPC: Neris! Wechsle zwischen den gespeicherten Titeln eines Gegenstands für 1.000 Gold pro Wechsel. Du findest sie neben Smith in Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Gegenstände mit unterschiedlichen gespeicherten Bonustiteln lassen sich nicht zusammen stapeln."
+	"update.21_10_26.broadcast.title_stacks": "Gegenstände mit unterschiedlichen gespeicherten Bonustiteln lassen sich nicht zusammen stapeln.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker sind jetzt kooperative Monster. Wer zum Kampf beiträgt, erhält Fortschritt für Erfolge und einen Anteil an den Belohnungen."
 }

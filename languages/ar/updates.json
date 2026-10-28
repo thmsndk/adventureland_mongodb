@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "لم يعد بالإمكان الانضمام إلى سحب على هدية بعد أن يغلق التاجر بسطته.",
 	"update.21_10_26.broadcast.neris": "شخصية NPC جديدة: Neris! بدّل بين ألقاب العنصر المحفوظة مقابل 1,000 ذهب لكل تبديل. ستجدها بجانب Smith في Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "لا تُدمج العناصر ذات ألقاب المكافآت المحفوظة المختلفة في رزمة واحدة."
+	"update.21_10_26.broadcast.title_stacks": "لا تُدمج العناصر ذات ألقاب المكافآت المحفوظة المختلفة في رزمة واحدة.",
+	"update.21_10_26.broadcast.monster_jackowalker": "أصبحت وحوش Jack-o Walker تعاونية الآن. يحصل المساهمون في القتال على تقدم في الإنجازات وحصة من المكافآت."
 }

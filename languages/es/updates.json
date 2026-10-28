@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Ya no es posible unirse a un sorteo después de que el mercader cierre su puesto.",
 	"update.21_10_26.broadcast.neris": "¡Nuevo NPC: Neris! Cambia entre los títulos guardados de un objeto por 1000 de oro por cambio. Está junto a Smith en Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Los objetos con distintos títulos de bonificación guardados no se apilan juntos."
+	"update.21_10_26.broadcast.title_stacks": "Los objetos con distintos títulos de bonificación guardados no se apilan juntos.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Los Jack-o Walker ahora son cooperativos. Quienes contribuyen al combate reciben crédito para los logros y una parte de las recompensas."
 }

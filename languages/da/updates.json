@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Man kan ikke længere deltage i en gaveudlodning, når købmanden har lukket boden.",
 	"update.21_10_26.broadcast.neris": "Ny NPC: Neris! Skift mellem en genstands gemte titler for 1.000 guld pr. skift. Find hende ved siden af Smith i Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Genstande med forskellige gemte bonustitler lægges ikke i samme stak."
+	"update.21_10_26.broadcast.title_stacks": "Genstande med forskellige gemte bonustitler lægges ikke i samme stak.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker er nu samarbejdsmonstre. Spillere, der bidrager til kampen, får fremskridt mod præstationer og en andel af belønningerne."
 }

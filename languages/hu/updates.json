@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Ajándéksorsoláshoz már nem lehet csatlakozni, miután a kereskedő bezárta a standját.",
 	"update.21_10_26.broadcast.neris": "Új NPC: Neris! Válts egy tárgy elmentett címei között váltásonként 1 000 aranyért. Smith mellett találod Desertland területén.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "A különböző elmentett bónuszcímű tárgyak nem kerülnek egy halomba."
+	"update.21_10_26.broadcast.title_stacks": "A különböző elmentett bónuszcímű tárgyak nem kerülnek egy halomba.",
+	"update.21_10_26.broadcast.monster_jackowalker": "A Jack-o Walker mostantól kooperatív szörny. A harchoz hozzájáruló játékosok előrehaladást kapnak a teljesítményekhez, és részesednek a jutalmakból."
 }

@@ -835,6 +835,7 @@ var monsters={
 		"achievements":[[1,"stat","hp",20],[10,"stat","mp",20],[30,"stat","vit",1],[100,"stat","attack",10],[500,"stat","frequency",1]],
 	},
 	"jackowalker":{
+		"cooperative":true,
 		"name":"Jack-o Walker","speed":30,"charge":60,"hp":60000,"xp":40000,"attack":700,"damage_type":"magical",
 		"respawn":-1,"gold":2000,"range":40,"frequency":1,"aggro":1,"rage":1,"resistance":200,
 		"achievements":[[1,"stat","mp",10],[100,"stat","resistance",5],[500,"stat","resistance",10],[5000,"stat","crit",0.5]],

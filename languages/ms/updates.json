@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Pemberian tidak lagi boleh disertai selepas pedagang menutup gerainya.",
 	"update.21_10_26.broadcast.neris": "NPC baharu: Neris! Tukar antara gelaran tersimpan item dengan bayaran 1,000 emas setiap pertukaran. Temuinya di sebelah Smith di Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Item dengan gelaran bonus tersimpan yang berbeza tidak digabungkan dalam tindanan yang sama."
+	"update.21_10_26.broadcast.title_stacks": "Item dengan gelaran bonus tersimpan yang berbeza tidak digabungkan dalam tindanan yang sama.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker kini menjadi raksasa koperatif. Pemain yang menyumbang dalam pertarungan mendapat kemajuan pencapaian dan bahagian ganjaran."
 }

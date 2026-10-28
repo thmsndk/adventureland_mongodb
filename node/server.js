@@ -4402,6 +4402,7 @@ function complete_attack(attacker, target, info) {
 				// console.log("coop heal: "+m)
 			}
 			if (target.master) {
+				if (target.cooperative) add_coop_points(target, attacker, mnet, net > 0 ? net : 0);
 				m = instances[attacker.in].monsters[target.master];
 			}
 			if (m && m.is_monster) {

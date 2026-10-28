@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Det er ikke lenger mulig å bli med i en utdeling etter at kjøpmannen har stengt boden.",
 	"update.21_10_26.broadcast.neris": "Ny NPC: Neris! Bytt mellom en gjenstands lagrede titler for 1 000 gull per bytte. Du finner henne ved siden av Smith i Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Gjenstander med forskjellige lagrede bonustitler legges ikke i samme stabel."
+	"update.21_10_26.broadcast.title_stacks": "Gjenstander med forskjellige lagrede bonustitler legges ikke i samme stabel.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker er nå samarbeidsmonstre. Spillere som bidrar i kampen, får fremgang mot prestasjoner og en andel av belønningene."
 }

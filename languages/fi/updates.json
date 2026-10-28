@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Arvontaan ei voi enää liittyä sen jälkeen, kun kauppias on sulkenut myyntikojunsa.",
 	"update.21_10_26.broadcast.neris": "Uusi NPC: Neris! Vaihda esineen tallennettujen arvonimien välillä 1 000 kullalla per vaihto. Löydät hänet Smithin vierestä Desertlandista.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Esineet, joilla on eri tallennetut bonusarvonimet, eivät yhdisty samaan pinoon."
+	"update.21_10_26.broadcast.title_stacks": "Esineet, joilla on eri tallennetut bonusarvonimet, eivät yhdisty samaan pinoon.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker on nyt yhteistyöhirviö. Taisteluun osallistuvat pelaajat saavat edistystä saavutuksiin ja osuuden palkinnoista."
 }

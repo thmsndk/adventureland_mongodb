@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Nu te mai poți înscrie la o tombolă după ce negustorul își închide taraba.",
 	"update.21_10_26.broadcast.neris": "NPC nou: Neris! Schimbă între titlurile salvate ale unui obiect pentru 1.000 aur pe schimbare. O găsești lângă Smith în Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Obiectele cu titluri bonus salvate diferite nu se combină în aceeași stivă."
+	"update.21_10_26.broadcast.title_stacks": "Obiectele cu titluri bonus salvate diferite nu se combină în aceeași stivă.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker sunt acum monștri cooperativi. Jucătorii care contribuie la luptă primesc progres pentru realizări și o parte din recompense."
 }

@@ -1,5 +1,7 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Note under monster:jackowalker (changed) in the change list of the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walkers are now cooperative. Contributors receive achievement credit and shared rewards.",
 	// Section text in the [21/10/26] update post "Neris and Fixes", under sprites of: npc:titlekeeper. Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.neris": "New NPC: Neris! Switch between an item's saved titles for 1,000 gold per change. Find her beside Smith in Desertland.",
 	// Section heading in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.

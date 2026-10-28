@@ -575,6 +575,7 @@ test("99% damage survives the real disconnect and retarget handlers before a lat
 			observers: {},
 			dc_players: {},
 			S: { gold: 0 },
+			server: { live: true },
 			Dev: false,
 			future_s: (seconds) => new Date(h.now() + seconds * 1000),
 			increase_targets() {},
@@ -584,6 +585,7 @@ test("99% damage survives the real disconnect and retarget handlers before a lat
 			sync_loop() {},
 		});
 		load(h.c, "node/server_functions.js", ["remove_entity_emit"]);
+		vm.runInContext(read("node/logic/character_sessions.js"), h.c);
 		load(h.c, "js/old_common_functions.js", ["get_x", "get_y", "within_xy_range"]);
 		load(h.c, "node/server.js", ["defeat_player", "restore_state", "stop_pursuit", "target_player"]);
 		load(h.c, "node/server_functions.js", ["pmap_remove", "server_tax"]);
@@ -1654,4 +1656,60 @@ test("NPC and unknown damage stays in the denominator without granting player bo
 	assert.equal(m.contribution_total, 1000);
 	assert.equal(Object.keys(m.contributions).length, 1);
 	assert.equal(h.c.encouragement_share(p, m).luck, 0.14);
+});
+
+test("Horseman adds keep their own cooperative credit while still crediting the Horseman", () => {
+	const h = harness(),
+		tank = h.player("Tank"),
+		helper = h.player("Helper"),
+		idle = h.player("Idle");
+	const boss = h.monster(tank, { ...G.monsters.horseman, type: "horseman", max_hp: G.monsters.horseman.hp });
+	const walker = h.monster(tank, {
+		...G.monsters.jackowalker,
+		type: "jackowalker",
+		max_hp: G.monsters.jackowalker.hp,
+		master: boss.id,
+	});
+	h.hit(tank, walker, 40000);
+	h.hit(helper, walker, 19999);
+	assert.equal(walker.points.Tank, 40001);
+	assert.equal(walker.points.Helper, 20000);
+	assert.equal(boss.points.Tank, 40000);
+	assert.equal(boss.points.Helper, 19999);
+	h.hit(helper, walker, 1);
+	assert.equal(walker.dead, true);
+	assert.equal(tank.p.stats.monsters.jackowalker, 1);
+	assert.equal(helper.p.stats.monsters.jackowalker, 1);
+	assert.equal(idle.p.stats.monsters.jackowalker, undefined);
+	assert.equal(boss.points.Helper, 20000);
+	assert.equal(boss.hp, G.monsters.horseman.hp);
+	h.c.kill_monster(helper, walker);
+	assert.equal(helper.p.stats.monsters.jackowalker, 1, "repeated death cannot award twice");
+});
+
+test("healing a Walker's tank earns Walker credit through the actual heal path", () => {
+	const h = harness(),
+		tank = h.player("Tank"),
+		healer = h.player("Healer");
+	const boss = h.monster(tank, { ...G.monsters.horseman, type: "horseman", max_hp: G.monsters.horseman.hp });
+	const walker = h.monster(tank, {
+		...G.monsters.jackowalker,
+		type: "jackowalker",
+		max_hp: G.monsters.jackowalker.hp,
+		master: boss.id,
+	});
+	h.hit(walker, tank, 200);
+	h.hit(healer, tank, 100, { heal: true, positive: true });
+	assert.equal(walker.points.Tank, 200 * h.c.B.dps_tank_mult);
+	assert.equal(walker.points.Healer, 100 * h.c.B.dps_heal_mult);
+});
+
+test("non-cooperative summoned monsters still credit only their parent boss", () => {
+	const h = harness(),
+		p = h.player();
+	const boss = h.monster(p, { cooperative: true });
+	const add = h.monster(p, { master: boss.id });
+	h.hit(p, add, 100);
+	assert.equal(boss.points[p.name], 100);
+	assert.deepEqual(plain(add.points), { Hero: 1 });
 });

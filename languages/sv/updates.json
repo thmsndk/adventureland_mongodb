@@ -930,5 +930,6 @@
 	"update.21_10_26.broadcast.closed_stand_giveaway": "Det går inte längre att gå med i en utlottning efter att handlaren har stängt sitt stånd.",
 	"update.21_10_26.broadcast.neris": "Ny NPC: Neris! Byt mellan ett föremåls sparade titlar för 1 000 guld per byte. Du hittar henne bredvid Smith i Desertland.",
 	"update.21_10_26.broadcast.neris.title": "Neris",
-	"update.21_10_26.broadcast.title_stacks": "Föremål med olika sparade bonustitlar staplas inte tillsammans."
+	"update.21_10_26.broadcast.title_stacks": "Föremål med olika sparade bonustitlar staplas inte tillsammans.",
+	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker är nu samarbetsmonster. Spelare som bidrar till striden får framsteg mot prestationer och en del av belöningarna."
 }

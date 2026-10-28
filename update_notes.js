@@ -24,6 +24,7 @@ module.exports = [
 			{ new: "npc:titlekeeper" },
 			{ new: "guide:item_titles" },
 			{ new: "code:set_item_title" },
+			{ changed: "monster:jackowalker", fields: { cooperative: [null, true] }, note: "Jack-o Walkers are now cooperative. Contributors receive achievement credit and shared rewards." },
 		],
 	},
 	{
