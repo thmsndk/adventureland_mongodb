@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Gjenstander med forskjellige lagrede bonustitler legges ikke i samme stabel.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker er nå samarbeidsmonstre. Spillere som bidrar i kampen, får fremgang mot prestasjoner og en andel av belønningene.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris har fått et nytt utseende. Guiden hennes er lettere å lese og har en «Gå»-knapp under portrettet hennes."
+	"update.21_10_26.broadcast.neris_appearance": "Neris har fått et nytt utseende. Guiden hennes er lettere å lese og har en «Gå»-knapp under portrettet hennes.",
+	"update.21_10_26.broadcast.mail_delete": "Sletting av brev fungerer igjen.",
+	"update.21_10_26.broadcast.mail_unread": "Når du åpner Post, vises uleste brev nå først, merket NYTT, og tallet ved KOM forsvinner.",
+	"update.21_10_26.broadcast.next_event_card": "Kortet NESTE HENDELSE på hovedsiden står nå i linje med kortene under.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nå en skygge.",
+	"update.21_10_26.broadcast.notes_page": "Siden Oppdateringsnotater på nettstedet er lettere å lese."
 }

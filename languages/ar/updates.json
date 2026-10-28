@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "لا تُدمج العناصر ذات ألقاب المكافآت المحفوظة المختلفة في رزمة واحدة.",
 	"update.21_10_26.broadcast.monster_jackowalker": "أصبحت وحوش Jack-o Walker تعاونية الآن. يحصل المساهمون في القتال على تقدم في الإنجازات وحصة من المكافآت.",
-	"update.21_10_26.broadcast.neris_appearance": "ظهرت Neris بمظهر جديد. أصبح دليلها أسهل للقراءة، مع زر «تحرك» أسفل صورتها."
+	"update.21_10_26.broadcast.neris_appearance": "ظهرت Neris بمظهر جديد. أصبح دليلها أسهل للقراءة، مع زر «تحرك» أسفل صورتها.",
+	"update.21_10_26.broadcast.mail_delete": "أصبح حذف البريد يعمل من جديد.",
+	"update.21_10_26.broadcast.mail_unread": "عند فتح «بريد» تظهر الآن الرسائل غير المقروءة أولًا بعلامة «جديدة»، ويختفي العدد على «تواصل».",
+	"update.21_10_26.broadcast.next_event_card": "أصبحت بطاقة «الفعالية التالية» في الصفحة الرئيسية محاذية للبطاقات أسفلها.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "أصبح لـ Gargoyle ظل الآن.",
+	"update.21_10_26.broadcast.notes_page": "أصبحت صفحة «ملاحظات التحديث» على الموقع أسهل في القراءة."
 }

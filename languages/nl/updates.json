@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Voorwerpen met verschillende opgeslagen bonustitels komen niet in dezelfde stapel.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker zijn nu coöperatieve monsters. Spelers die bijdragen aan het gevecht krijgen voortgang voor prestaties en een deel van de beloningen.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris heeft een nieuw uiterlijk. Haar gids is makkelijker te lezen en heeft een knop ‘Bewegen’ onder haar portret."
+	"update.21_10_26.broadcast.neris_appearance": "Neris heeft een nieuw uiterlijk. Haar gids is makkelijker te lezen en heeft een knop ‘Bewegen’ onder haar portret.",
+	"update.21_10_26.broadcast.mail_delete": "Post verwijderen werkt weer.",
+	"update.21_10_26.broadcast.mail_unread": "Als je Post opent, staan ongelezen berichten nu bovenaan, gemarkeerd als NIEUW, en verdwijnt het getal bij COM.",
+	"update.21_10_26.broadcast.next_event_card": "De kaart VOLGEND EVENEMENT op de hoofdpagina sluit nu aan op de kaarten eronder.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "De Gargoyle heeft nu een schaduw.",
+	"update.21_10_26.broadcast.notes_page": "De pagina Updatenotities op de website leest makkelijker."
 }

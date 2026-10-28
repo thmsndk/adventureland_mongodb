@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Item dengan gelar bonus tersimpan yang berbeda tidak digabung dalam satu tumpukan.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker kini menjadi monster kooperatif. Pemain yang berkontribusi dalam pertarungan mendapat kemajuan pencapaian dan bagian hadiah.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris berpenampilan baru. Panduannya lebih mudah dibaca, dengan tombol “Bergerak” di bawah potretnya."
+	"update.21_10_26.broadcast.neris_appearance": "Neris berpenampilan baru. Panduannya lebih mudah dibaca, dengan tombol “Bergerak” di bawah potretnya.",
+	"update.21_10_26.broadcast.mail_delete": "Menghapus surat kembali berfungsi.",
+	"update.21_10_26.broadcast.mail_unread": "Saat membuka Surat, surat yang belum dibaca kini tampil paling atas dengan tanda BARU, dan angka di KOM hilang.",
+	"update.21_10_26.broadcast.next_event_card": "Kartu ACARA BERIKUTNYA di halaman utama kini sejajar dengan kartu di bawahnya.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle kini punya bayangan.",
+	"update.21_10_26.broadcast.notes_page": "Halaman Catatan Pembaruan di situs web kini lebih mudah dibaca."
 }

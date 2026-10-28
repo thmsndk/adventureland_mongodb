@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Föremål med olika sparade bonustitlar staplas inte tillsammans.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker är nu samarbetsmonster. Spelare som bidrar till striden får framsteg mot prestationer och en del av belöningarna.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris har fått ett nytt utseende. Hennes guide är lättare att läsa och har en ”Förflytta dig”-knapp under hennes porträtt."
+	"update.21_10_26.broadcast.neris_appearance": "Neris har fått ett nytt utseende. Hennes guide är lättare att läsa och har en ”Förflytta dig”-knapp under hennes porträtt.",
+	"update.21_10_26.broadcast.mail_delete": "Att radera brev fungerar igen.",
+	"update.21_10_26.broadcast.mail_unread": "När du öppnar Post visas olästa brev nu först, märkta NYTT, och siffran vid KOM försvinner.",
+	"update.21_10_26.broadcast.next_event_card": "Kortet NÄSTA EVENEMANG på startsidan ligger nu i linje med korten under det.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nu en skugga.",
+	"update.21_10_26.broadcast.notes_page": "Sidan Uppdateringsnyheter på webbplatsen är lättare att läsa."
 }

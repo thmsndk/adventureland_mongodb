@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Los objetos con distintos títulos de bonificación guardados no se apilan juntos.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Los Jack-o Walker ahora son cooperativos. Quienes contribuyen al combate reciben crédito para los logros y una parte de las recompensas.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris tiene una nueva apariencia. Su guía es más fácil de leer y tiene un botón «Moverse» debajo de su retrato."
+	"update.21_10_26.broadcast.neris_appearance": "Neris tiene una nueva apariencia. Su guía es más fácil de leer y tiene un botón «Moverse» debajo de su retrato.",
+	"update.21_10_26.broadcast.mail_delete": "Borrar correo funciona de nuevo.",
+	"update.21_10_26.broadcast.mail_unread": "Al abrir Correo, ahora aparece primero el correo sin leer, marcado como NUEVO, y el número de COM desaparece.",
+	"update.21_10_26.broadcast.next_event_card": "La tarjeta PRÓXIMO EVENTO de la página principal ahora queda alineada con las tarjetas de abajo.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "El Gargoyle ahora tiene sombra.",
+	"update.21_10_26.broadcast.notes_page": "La página Notas de actualización del sitio web es más fácil de leer."
 }

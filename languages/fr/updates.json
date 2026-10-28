@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Les objets dont les titres bonus enregistrés diffèrent ne s'empilent pas ensemble.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Les Jack-o Walker sont désormais coopératifs. Les participants au combat reçoivent du crédit pour les succès et une part des récompenses.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris a une nouvelle apparence. Son guide est plus facile à lire, avec un bouton « Se déplacer » sous son portrait."
+	"update.21_10_26.broadcast.neris_appearance": "Neris a une nouvelle apparence. Son guide est plus facile à lire, avec un bouton « Se déplacer » sous son portrait.",
+	"update.21_10_26.broadcast.mail_delete": "La suppression du courrier fonctionne de nouveau.",
+	"update.21_10_26.broadcast.mail_unread": "À l'ouverture de Courrier, le courrier non lu s'affiche désormais en premier, marqué NOUVEAU, et le nombre sur COM disparaît.",
+	"update.21_10_26.broadcast.next_event_card": "La carte PROCHAIN ÉVÉNEMENT de la page d'accueil est désormais alignée sur les cartes en dessous.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Le Gargoyle a désormais une ombre.",
+	"update.21_10_26.broadcast.notes_page": "La page Notes de mise à jour du site est plus facile à lire."
 }

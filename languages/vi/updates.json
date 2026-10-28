@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Vật phẩm có các danh hiệu cộng thưởng đã lưu khác nhau sẽ không gộp chung một chồng.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker giờ là quái vật hợp tác. Người chơi đóng góp vào trận chiến được tính tiến độ thành tựu và chia phần thưởng.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris có diện mạo mới. Hướng dẫn của cô ấy dễ đọc hơn, với nút “Di chuyển” bên dưới chân dung."
+	"update.21_10_26.broadcast.neris_appearance": "Neris có diện mạo mới. Hướng dẫn của cô ấy dễ đọc hơn, với nút “Di chuyển” bên dưới chân dung.",
+	"update.21_10_26.broadcast.mail_delete": "Xóa thư đã hoạt động trở lại.",
+	"update.21_10_26.broadcast.mail_unread": "Khi mở Thư, thư chưa đọc giờ hiện lên đầu với nhãn MỚI, và con số ở LIÊN LẠC biến mất.",
+	"update.21_10_26.broadcast.next_event_card": "Thẻ SỰ KIỆN TIẾP THEO ở trang chính giờ thẳng hàng với các thẻ bên dưới.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle giờ đã có bóng.",
+	"update.21_10_26.broadcast.notes_page": "Trang Ghi chú cập nhật trên website giờ dễ đọc hơn."
 }

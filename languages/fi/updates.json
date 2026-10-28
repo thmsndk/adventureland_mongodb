@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Esineet, joilla on eri tallennetut bonusarvonimet, eivät yhdisty samaan pinoon.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker on nyt yhteistyöhirviö. Taisteluun osallistuvat pelaajat saavat edistystä saavutuksiin ja osuuden palkinnoista.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris on saanut uuden ilmeen. Hänen oppaansa on helppolukuisempi, ja muotokuvan alla on Liiku-painike."
+	"update.21_10_26.broadcast.neris_appearance": "Neris on saanut uuden ilmeen. Hänen oppaansa on helppolukuisempi, ja muotokuvan alla on Liiku-painike.",
+	"update.21_10_26.broadcast.mail_delete": "Postin poistaminen toimii taas.",
+	"update.21_10_26.broadcast.mail_unread": "Kun avaat Postin, lukemattomat viestit näkyvät nyt ensimmäisinä UUSI-merkinnällä, ja YHT-luku katoaa.",
+	"update.21_10_26.broadcast.next_event_card": "Etusivun SEURAAVA TAPAHTUMA -kortti on nyt linjassa sen alla olevien korttien kanssa.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoylella on nyt varjo.",
+	"update.21_10_26.broadcast.notes_page": "Sivuston Päivitysuutiset-sivua on helpompi lukea."
 }

@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Hindi nagsasama sa iisang stack ang mga item na may magkakaibang naka-save na bonus na titulo.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Kooperatibo na ang mga Jack-o Walker. Ang mga nag-aambag sa laban ay nakakakuha ng progreso sa mga achievement at bahagi ng mga gantimpala.",
-	"update.21_10_26.broadcast.neris_appearance": "May bagong anyo si Neris. Mas madaling basahin ang gabay niya, at may button na “Gumalaw” sa ilalim ng kanyang larawan."
+	"update.21_10_26.broadcast.neris_appearance": "May bagong anyo si Neris. Mas madaling basahin ang gabay niya, at may button na “Gumalaw” sa ilalim ng kanyang larawan.",
+	"update.21_10_26.broadcast.mail_delete": "Gumagana na ulit ang pagbura ng liham.",
+	"update.21_10_26.broadcast.mail_unread": "Pagbukas mo ng Liham, nauuna na ang mga hindi pa nababasang liham na may markang BAGO, at nawawala ang bilang sa KOM.",
+	"update.21_10_26.broadcast.next_event_card": "Nakahanay na ang card na SUSUNOD NA KAGANAPAN sa main page sa mga card sa ilalim nito.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "May anino na ang Gargoyle.",
+	"update.21_10_26.broadcast.notes_page": "Mas madali nang basahin ang page na Mga Tala ng Update sa website."
 }

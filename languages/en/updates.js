@@ -1,5 +1,15 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.mail_delete": "Deleting mail works again.",
+	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.mail_unread": "Opening Mail now lists unread mail first, marked NEW, and clears the COM count.",
+	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.next_event_card": "The next event card on the main page lines up with the cards below it.",
+	// Improvement listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.gargoyle_shadow": "The Gargoyle now has a shadow.",
+	// Improvement listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.21_10_26.broadcast.notes_page": "The update notes page on the website is easier to read.",
 	// Improvement listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.neris_appearance": "Neris has a new look. Her guide is easier to read, with a Move button below her portrait.",
 	// Note under monster:jackowalker (changed) in the change list of the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.

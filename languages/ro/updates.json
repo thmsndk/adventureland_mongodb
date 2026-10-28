@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Obiectele cu titluri bonus salvate diferite nu se combină în aceeași stivă.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker sunt acum monștri cooperativi. Jucătorii care contribuie la luptă primesc progres pentru realizări și o parte din recompense.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris are un aspect nou. Ghidul ei este mai ușor de citit și are un buton „Deplasare” sub portretul ei."
+	"update.21_10_26.broadcast.neris_appearance": "Neris are un aspect nou. Ghidul ei este mai ușor de citit și are un buton „Deplasare” sub portretul ei.",
+	"update.21_10_26.broadcast.mail_delete": "Ștergerea scrisorilor funcționează din nou.",
+	"update.21_10_26.broadcast.mail_unread": "Când deschizi Poștă, scrisorile necitite apar acum primele, marcate NOUĂ, iar numărul de la COM dispare.",
+	"update.21_10_26.broadcast.next_event_card": "Cardul URMĂTORUL EVENIMENT de pe pagina principală este acum aliniat cu cardurile de dedesubt.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle are acum o umbră.",
+	"update.21_10_26.broadcast.notes_page": "Pagina Noutăți de pe site se citește mai ușor."
 }

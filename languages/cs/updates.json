@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Předměty s různými uloženými bonusovými tituly se nespojí do jednoho stohu.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker jsou nyní kooperativní monstra. Hráči, kteří přispějí k boji, získají postup v úspěších a podíl na odměnách.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris má nový vzhled. Její průvodce je čitelnější a pod jejím portrétem najdete tlačítko „Pohyb“."
+	"update.21_10_26.broadcast.neris_appearance": "Neris má nový vzhled. Její průvodce je čitelnější a pod jejím portrétem najdete tlačítko „Pohyb“.",
+	"update.21_10_26.broadcast.mail_delete": "Mazání pošty opět funguje.",
+	"update.21_10_26.broadcast.mail_unread": "Po otevření Pošty se nepřečtené zprávy zobrazí jako první s označením NOVÁ a počet u KOM zmizí.",
+	"update.21_10_26.broadcast.next_event_card": "Karta DALŠÍ UDÁLOST na hlavní stránce je teď zarovnaná s kartami pod ní.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle teď má stín.",
+	"update.21_10_26.broadcast.notes_page": "Stránka Novinky na webu se teď lépe čte."
 }

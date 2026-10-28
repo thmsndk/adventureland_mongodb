@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Itens com diferentes títulos de bônus salvos não ficam na mesma pilha.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Os Jack-o Walker agora são cooperativos. Quem contribui para o combate recebe crédito para as conquistas e uma parte das recompensas.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris está de visual novo. O guia dela está mais fácil de ler e tem um botão “Mover” abaixo do retrato."
+	"update.21_10_26.broadcast.neris_appearance": "Neris está de visual novo. O guia dela está mais fácil de ler e tem um botão “Mover” abaixo do retrato.",
+	"update.21_10_26.broadcast.mail_delete": "Excluir cartas voltou a funcionar.",
+	"update.21_10_26.broadcast.mail_unread": "Ao abrir Correio, as cartas não lidas agora aparecem primeiro, marcadas como NOVA, e o número em COM some.",
+	"update.21_10_26.broadcast.next_event_card": "O cartão PRÓXIMO EVENTO na página principal agora fica alinhado com os cartões abaixo.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "O Gargoyle agora tem sombra.",
+	"update.21_10_26.broadcast.notes_page": "A página Notas de Atualização no site está mais fácil de ler."
 }

@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "保存されたボーナス称号が異なるアイテムは同じスタックにまとまりません。",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walkerが協力型モンスターになりました。戦闘に貢献したプレイヤーにも実績の討伐数が加算され、報酬が分配されます。",
-	"update.21_10_26.broadcast.neris_appearance": "Nerisの見た目が新しくなりました。ガイドが読みやすくなり、肖像の下に「移動」ボタンが付きました。"
+	"update.21_10_26.broadcast.neris_appearance": "Nerisの見た目が新しくなりました。ガイドが読みやすくなり、肖像の下に「移動」ボタンが付きました。",
+	"update.21_10_26.broadcast.mail_delete": "メールを再び削除できるようになりました。",
+	"update.21_10_26.broadcast.mail_unread": "メールを開くと、未読のメールが「新着」付きで先頭に表示され、通信の件数が消えるようになりました。",
+	"update.21_10_26.broadcast.next_event_card": "メインページの「次のイベント」カードが、下のカードと揃うようになりました。",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyleに影がつきました。",
+	"update.21_10_26.broadcast.notes_page": "Webサイトの「更新情報」ページが読みやすくなりました。"
 }

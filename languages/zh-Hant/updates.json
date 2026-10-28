@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "已儲存的加成稱號不同的物品不會堆疊在一起。",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker現已成為合作怪物。參與戰鬥並作出貢獻的玩家可獲得成就擊殺計數，並分享獎勵。",
-	"update.21_10_26.broadcast.neris_appearance": "Neris換上了新造型。她的指南更容易閱讀，肖像下方也新增了「移動」按鈕。"
+	"update.21_10_26.broadcast.neris_appearance": "Neris換上了新造型。她的指南更容易閱讀，肖像下方也新增了「移動」按鈕。",
+	"update.21_10_26.broadcast.mail_delete": "刪除郵件恢復正常。",
+	"update.21_10_26.broadcast.mail_unread": "打開郵件時，未讀郵件現在會帶「新郵件」標記排在最前，通訊上的數字也會消失。",
+	"update.21_10_26.broadcast.next_event_card": "主頁上的「下一場活動」卡片現在與下方卡片對齊。",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle 現在有影子了。",
+	"update.21_10_26.broadcast.notes_page": "網站上的「更新說明」頁面更容易閱讀了。"
 }

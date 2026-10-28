@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "A különböző elmentett bónuszcímű tárgyak nem kerülnek egy halomba.",
 	"update.21_10_26.broadcast.monster_jackowalker": "A Jack-o Walker mostantól kooperatív szörny. A harchoz hozzájáruló játékosok előrehaladást kapnak a teljesítményekhez, és részesednek a jutalmakból.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris új külsőt kapott. Az útmutatója könnyebben olvasható, és a portréja alatt egy „Mozgás” gomb is található."
+	"update.21_10_26.broadcast.neris_appearance": "Neris új külsőt kapott. Az útmutatója könnyebben olvasható, és a portréja alatt egy „Mozgás” gomb is található.",
+	"update.21_10_26.broadcast.mail_delete": "A posta törlése ismét működik.",
+	"update.21_10_26.broadcast.mail_unread": "A Posta megnyitásakor az olvasatlan levelek most elöl jelennek meg ÚJ jelöléssel, és a KOM melletti szám eltűnik.",
+	"update.21_10_26.broadcast.next_event_card": "A főoldalon a KÖVETKEZŐ ESEMÉNY kártya most egy vonalban van az alatta lévő kártyákkal.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "A Gargoyle-nak mostantól van árnyéka.",
+	"update.21_10_26.broadcast.notes_page": "A weboldal Frissítési jegyzetek oldala könnyebben olvasható."
 }

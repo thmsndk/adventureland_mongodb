@@ -932,5 +932,10 @@
 	"update.21_10_26.broadcast.neris.title": "Neris",
 	"update.21_10_26.broadcast.title_stacks": "Gegenstände mit unterschiedlichen gespeicherten Bonustiteln lassen sich nicht zusammen stapeln.",
 	"update.21_10_26.broadcast.monster_jackowalker": "Jack-o Walker sind jetzt kooperative Monster. Wer zum Kampf beiträgt, erhält Fortschritt für Erfolge und einen Anteil an den Belohnungen.",
-	"update.21_10_26.broadcast.neris_appearance": "Neris hat ein neues Aussehen. Ihr Leitfaden ist leichter zu lesen und enthält unter ihrem Porträt eine Schaltfläche „Bewegen“."
+	"update.21_10_26.broadcast.neris_appearance": "Neris hat ein neues Aussehen. Ihr Leitfaden ist leichter zu lesen und enthält unter ihrem Porträt eine Schaltfläche „Bewegen“.",
+	"update.21_10_26.broadcast.mail_delete": "Post löschen funktioniert wieder.",
+	"update.21_10_26.broadcast.mail_unread": "Beim Öffnen von Post stehen ungelesene Briefe jetzt oben, mit NEU markiert, und die Zahl bei COM verschwindet.",
+	"update.21_10_26.broadcast.next_event_card": "Die Karte NÄCHSTES EVENT auf der Startseite schließt jetzt bündig mit den Karten darunter ab.",
+	"update.21_10_26.broadcast.gargoyle_shadow": "Der Gargoyle hat jetzt einen Schatten.",
+	"update.21_10_26.broadcast.notes_page": "Die Seite Update-Notizen auf der Website ist leichter zu lesen."
 }
