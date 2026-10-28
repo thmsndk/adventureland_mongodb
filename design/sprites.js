@@ -1035,7 +1035,7 @@ var sprites = {
 		matrix: [["ghoul"]],
 	},
 	gargoyle: {
-		file: "/images/tiles/monsters/gargoyle_1.png",
+		file: "/images/tiles/monsters/gargoyle_shadow.png",
 		rows: 1,
 		columns: 1,
 		matrix: [["gargoyle"]],
