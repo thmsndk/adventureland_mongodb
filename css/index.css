@@ -1774,7 +1774,9 @@ html:lang(ar) #events-ticker-track{left:auto;right:0;direction:rtl}
 #events-bar.coords-on #events-ticker-track{display:none}
 #events-bar.coords-on #coords-view{display:block}
 #events-bar .timeui{flex:0 0 auto;padding:3px 6px 3px 7px;border-left:5px solid gray;color:white;white-space:nowrap}
-.events-next-card{display:block;width:326px;box-sizing:border-box;text-align:left;font-family:inherit;font-size:24px;line-height:26px;padding:10px 12px;margin-bottom:14px;background:black;color:white;border:5px solid gray;cursor:pointer}
+/* Fills the 330px corner column like the gamelog and the event cards below it, with the cards' 6px gap */
+.events-next-card{display:block;width:100%;box-sizing:border-box;text-align:left;font-family:inherit;font-size:24px;line-height:26px;padding:10px 12px;margin:0 0 6px;background:black;color:white;border:5px solid gray;cursor:pointer}
+#event-announcements .events-next-card:last-child{margin-bottom:0}
 .events-next-card small{display:block;font-size:20px;color:#AFAFAF}
 .events-next-card strong{display:block;color:#E8C878;font-size:28px;font-weight:normal}
 .events-next-card .events-season-end{display:block;color:#F5A05B}
