@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Dulo ng mga liham.",
 	"interface.load_mail.no_mail_yet": "Wala pang liham.",
 	"interface.load_mail.item": "GAMIT!",
+	"interface.load_mail.new": "BAGO",
 	"interface.load_mail.from": "Mula kay:",
 	"interface.load_mail.to": "Para kay:",
 	"interface.load_mail.subject": "Paksa:",

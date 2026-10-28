@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Postaların sonu.",
 	"interface.load_mail.no_mail_yet": "Henüz posta yok.",
 	"interface.load_mail.item": "EŞYA!",
+	"interface.load_mail.new": "YENİ",
 	"interface.load_mail.from": "Gönderen:",
 	"interface.load_mail.to": "Alıcı:",
 	"interface.load_mail.subject": "Konu:",

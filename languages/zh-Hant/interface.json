@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "沒有更多郵件了。",
 	"interface.load_mail.no_mail_yet": "暫無郵件。",
 	"interface.load_mail.item": "有物品！",
+	"interface.load_mail.new": "新郵件",
 	"interface.load_mail.from": "寄件人：",
 	"interface.load_mail.to": "收件人：",
 	"interface.load_mail.subject": "主旨：",

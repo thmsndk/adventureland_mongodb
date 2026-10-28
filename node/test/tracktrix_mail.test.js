@@ -23,7 +23,7 @@ function fixture(beforeCommit) {
 		assert.equal(id._id || id, owner._id);
 		return Array.from(store.records.values()).filter((record) => record.type === "mail" && !record.read).length;
 	};
-	load(c, "adventure_functions.js", ["send_tracktrix_mail", "mail_receiver"]);
+	load(c, "adventure_functions.js", ["send_tracktrix_mail", "mail_receiver", "unread_mail_query"]);
 	return { c, owner, mailId: "ML_tracktrix:" + owner._id, ...store };
 }
 
@@ -162,7 +162,10 @@ test("mail responses localize the gift while retaining the canonical letter and 
 			return [mail];
 		},
 	};
-	c.db = { collection: () => ({ find: () => cursor }) };
+	const marked = [];
+	c.db = {
+		collection: () => ({ find: () => cursor, updateMany: async (query, update) => marked.push([query, update]) }),
+	};
 	c.simplify_item = (item) => item;
 	load(c, "api.js", ["pull_mail_api"]);
 	const res = { infs: [] };
@@ -173,4 +176,9 @@ test("mail responses localize the gift while retaining the canonical letter and 
 	assert.equal(result.body_message.phrase, "server.tracktrix.mail_body");
 	assert.deepEqual(JSON.parse(result.item), { name: "tracker", gift: 1 });
 	assert.equal(result.taken, false);
+	// Unread when the mailbox opens: listed as NEW once and marked read.
+	assert.equal(result.unread, true);
+	assert.equal(res.infs[0].mail.length, 1);
+	assert.deepEqual(Array.from(marked[0][0]._id.$in), [f.mailId]);
+	assert.equal(marked[0][1].$set.read, true);
 });

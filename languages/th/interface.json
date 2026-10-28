@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "สุดรายการจดหมายแล้ว",
 	"interface.load_mail.no_mail_yet": "ยังไม่มีจดหมาย",
 	"interface.load_mail.item": "ไอเทม!",
+	"interface.load_mail.new": "ใหม่",
 	"interface.load_mail.from": "จาก:",
 	"interface.load_mail.to": "ถึง:",
 	"interface.load_mail.subject": "เรื่อง:",

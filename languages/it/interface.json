@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Fine della posta.",
 	"interface.load_mail.no_mail_yet": "Ancora nessun messaggio.",
 	"interface.load_mail.item": "OGGETTO!",
+	"interface.load_mail.new": "NUOVO",
 	"interface.load_mail.from": "Da:",
 	"interface.load_mail.to": "A:",
 	"interface.load_mail.subject": "Oggetto:",

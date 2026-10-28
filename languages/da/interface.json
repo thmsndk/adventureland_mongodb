@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Ikke mere post.",
 	"interface.load_mail.no_mail_yet": "Ingen post endnu.",
 	"interface.load_mail.item": "GENSTAND!",
+	"interface.load_mail.new": "NYT",
 	"interface.load_mail.from": "Fra:",
 	"interface.load_mail.to": "Til:",
 	"interface.load_mail.subject": "Emne:",

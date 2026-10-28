@@ -7761,7 +7761,10 @@ function load_mail(info) {
 				html +=
 					"<div class='mailsubject clickable' onclick='pcs(); render_mail(\"" +
 					mail.id +
-					"\")'><span style='color: gray'>" +
+					"\")'>" +
+					// Unread when the mailbox opened: listed first, in the COM [n] colour
+					(mail.unread ? "<span style='color: #9083BC'>" + phrase.html("interface.load_mail.new") + "</span> " : "") +
+					"<span style='color: gray'>" +
 					phrase.html("interface.load_mail.from") +
 					"</span> " +
 					mail.fro +

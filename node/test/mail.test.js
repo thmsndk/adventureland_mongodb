@@ -86,6 +86,18 @@ function fixture(mails, beforeCommit, owner = "US_reader") {
 				},
 			};
 		},
+		async updateMany(query, update) {
+			assert.equal(name, "mail");
+			assert.deepEqual(Object.keys(update), ["$set"]);
+			let modifiedCount = 0;
+			for (const [id, saved] of store.records) {
+				if (!id.startsWith("ML_") || !matches(saved, query)) continue;
+				Object.assign(saved, update.$set);
+				store.versions.set(id, store.versions.get(id) + 1);
+				modifiedCount++;
+			}
+			return { matchedCount: modifiedCount, modifiedCount };
+		},
 		async updateOne(query, update, options) {
 			if (name === "mail") {
 				const saved = store.records.get(query._id);
@@ -107,7 +119,13 @@ function fixture(mails, beforeCommit, owner = "US_reader") {
 	});
 	context.get = async (id) => structuredClone(store.records.get(id));
 	context.remove = async (document) => store.records.delete(document._id);
-	load(context, "adventure_functions.js", ["gf", "mail_receiver", "simplify_item", "update_mail_count"]);
+	load(context, "adventure_functions.js", [
+		"gf",
+		"mail_receiver",
+		"simplify_item",
+		"unread_mail_query",
+		"update_mail_count",
+	]);
 	load(context, "api.js", ["read_mail_api", "pull_mail_api", "delete_mail_api"]);
 	return {
 		...store,
@@ -124,10 +142,11 @@ test("legacy numeric recipients can read and collect old mail, but senders canno
 	const letter = parcel("legacy", "12345", "67890");
 	letter.owner = ["US_67890", "US_12345"];
 	const h = fixture([letter], undefined, "US_12345");
-	const inbox = await h.call("pull_mail");
-	assert.equal(inbox.unread, 1);
-	assert.equal(inbox.infs.find((info) => info.type === "mail").mail[0].can_take, true);
+	assert.equal(await h.context.update_mail_count("US_12345"), 1);
 	assert.equal((await h.call("read_mail", { mail: letter._id })).unread, 0);
+	assert.equal(h.records.get(letter._id).read, true);
+	const inbox = await h.call("pull_mail");
+	assert.equal(inbox.infs.find((info) => info.type === "mail").mail[0].can_take, true);
 	const character = claimCharacters(h);
 	const sender = character("Sender", "US_67890"),
 		receiver = character("Receiver", "US_12345");
@@ -486,11 +505,10 @@ function claimCharacters(h) {
 	};
 }
 
-test("mail IDs returned by the mailbox can be marked read; legacy bare IDs still work", async () => {
+test("a single mail can be marked read by its ID; legacy bare IDs still work", async () => {
 	for (const bare of [false, true]) {
 		const h = fixture([mail("one"), mail("two")]);
-		const inbox = await h.call("pull_mail");
-		const id = inbox.infs.find((info) => info.type === "mail").mail[0].id;
+		const id = "ML_one";
 		const read = await h.call("read_mail", { mail: bare ? id.slice(3) : id });
 		assert.equal(read.result.success, true);
 		assert.equal(read.unread, 1);
@@ -508,14 +526,106 @@ test("unread counts include incoming mail only and mailbox opening repairs a sta
 		...Array.from({ length: 11 }, (_, i) => mail("sent" + i, "US_other", "US_reader")),
 		mail("private", "US_other", "US_stranger"),
 	]);
-	assert.equal((await h.call("pull_mail")).unread, 2);
+	assert.equal(await h.context.update_mail_count("US_reader"), 2);
 	assert.equal((await h.call("read_mail", { mail: "ML_sent0" })).unread, 2);
 	assert.equal(h.records.get("ML_sent0").read, false);
 	assert.equal((await h.call("read_mail", { mail: "ML_private" })).unread, 2);
 	assert.equal(h.records.get("ML_private").read, false);
 	assert.equal((await h.call("read_mail", { mail: "ML_missing" })).unread, 2);
-	await h.call("read_mail", { mail: "ML_incoming" });
-	assert.equal((await h.call("read_mail", { mail: "ML_self" })).unread, 0);
+	h.records.get("IE_userdata-US_reader").info.mail = 99;
+	const inbox = await h.call("pull_mail");
+	const listed = inbox.infs.find((info) => info.type === "mail").mail;
+	// Only the account's own incoming letters are NEW and become read; its sent copies stay unread for their receivers.
+	assert.deepEqual(
+		Array.from(
+			listed.filter((entry) => entry.unread),
+			(entry) => entry.id,
+		).sort(),
+		["ML_incoming", "ML_self"],
+	);
+	assert.equal(inbox.unread, 0);
+	assert.equal(h.records.get("IE_userdata-US_reader").info.mail, 0);
+	assert.equal(h.records.get("ML_sent0").read, false);
+	assert.equal(h.records.get("ML_private").read, false);
+});
+
+test("opening the mailbox lists unread letters from later pages first, once, and clears the count", async () => {
+	const at = (minute) => new Date(Date.UTC(2026, 8, 1, 0, minute));
+	const sent = Array.from({ length: 45 }, (_, i) =>
+		Object.assign(mail("sent" + i, "US_other", "US_reader"), { created: at(100 + i) }),
+	);
+	const h = fixture([
+		...sent,
+		Object.assign(mail("seen"), { created: at(3), read: true }),
+		Object.assign(mail("old"), { created: at(2) }),
+		Object.assign(parcel("gift"), { created: at(1) }),
+	]);
+	assert.equal(await h.context.update_mail_count("US_reader"), 2);
+	const opened = await h.call("pull_mail");
+	const page = opened.infs.find((info) => info.type === "mail");
+	// Both letters are older than the 40 newest mails, yet come first, newest first, and are not repeated on the page.
+	assert.deepEqual(
+		Array.from(page.mail.slice(0, 3), (entry) => [entry.id, !!entry.unread]),
+		[
+			["ML_old", true],
+			["ML_gift", true],
+			["ML_sent44", false],
+		],
+	);
+	assert.equal(page.mail.length, 42);
+	assert.equal(new Set(page.mail.map((entry) => entry.id)).size, 42);
+	assert.equal(page.mail.find((entry) => entry.id === "ML_gift").can_take, true);
+	assert.equal(page.more, true);
+	assert.equal(opened.unread, 0);
+	assert.equal(h.records.get("IE_userdata-US_reader").info.mail, 0);
+	assert.equal(h.records.get("ML_old").read, true);
+	assert.equal(h.records.get("ML_gift").read, true);
+	assert.equal(h.records.get("ML_gift").taken, false);
+	assert(sent.every((letter) => h.records.get(letter._id).read === false));
+	// The next page continues the history in order; nothing is NEW any more.
+	const next = (await h.call("pull_mail", { cursor: page.cursor })).infs.find((info) => info.type === "mail");
+	assert.deepEqual(
+		Array.from(next.mail, (entry) => entry.id),
+		["ML_sent4", "ML_sent3", "ML_sent2", "ML_sent1", "ML_sent0", "ML_seen", "ML_old", "ML_gift"],
+	);
+	assert(!next.mail.some((entry) => entry.unread));
+	assert(!(await h.call("pull_mail")).infs.find((info) => info.type === "mail").mail.some((entry) => entry.unread));
+});
+
+test("the web server's mail API runs without the game client's helpers", async () => {
+	// main.js loads api.js without js/old_common_functions.js: an in_arr call there made every mail deletion fail from 21/10/26.
+	const h = fixture([mail("letter"), mail("sent", "US_other", "US_reader")]);
+	// A script's function declarations cannot be deleted from a context, so remove it by value.
+	h.context.in_arr = undefined;
+	const opened = await h.call("pull_mail");
+	assert.equal(opened.result.success, true);
+	assert.equal(opened.unread, 0);
+	assert.equal((await h.call("read_mail", { mail: "ML_letter" })).result.success, true);
+	for (const id of ["ML_letter", "ML_sent"]) {
+		const removed = await h.call("delete_mail", { mid: id });
+		assert.equal(removed.result.success, true, id);
+		assert(!h.records.get(id).owner.includes("US_reader"), id);
+	}
+});
+
+test("the actual mailbox renderer tags mail that was unread when MAIL opened", async () => {
+	const h = fixture([Object.assign(mail("old"), { read: true }), mail("letter")]),
+		c = h.context;
+	let list;
+	Object.assign(c, {
+		window: {},
+		friends_inside: "mail",
+		html_escape: (value) => value,
+		phrase: Object.assign((id) => id, { html: (id) => id, message: (value) => value }),
+		tut() {},
+		$: (selector) => ({ html: (value) => selector === ".friendslist" && (list = value) }),
+	});
+	load(c, "js/html.js", ["load_mail"]);
+	c.load_mail((await h.call("pull_mail")).infs.find((info) => info.type === "mail"));
+	const rows = list.split("<div class='mailsubject clickable'").slice(1);
+	assert.equal(rows.length, 2);
+	assert.match(rows[0], /render_mail\("ML_letter"\)'><span style='color: #9083BC'>interface\.load_mail\.new<\/span>/);
+	assert.doesNotMatch(rows[1], /interface\.load_mail\.new/);
 });
 
 test("cave mail updates the saved unread count and every connected character on the receiving account", async () => {
@@ -645,9 +755,10 @@ test("sent and received history retain attachments and stable pagination without
 	const gift = mail("gift", "US_other", "US_reader");
 	Object.assign(gift, { item: true, taken: false });
 	gift.info.item = JSON.stringify({ name: "cxjar", data: "ikissyou", q: 2, src: "private-provenance" });
+	// Already read: unread letters would also be listed first on page one.
 	const h = fixture([
 		gift,
-		...Array.from({ length: 85 }, (_, i) => mail("page" + i)),
+		...Array.from({ length: 85 }, (_, i) => Object.assign(mail("page" + i), { read: true })),
 		mail("private", "US_other", "US_stranger"),
 	]);
 	const ids = [];
@@ -822,9 +933,13 @@ test("the mailbox and its actual renderer offer TAKE only to the recipient", asy
 	}
 });
 
-test("the badge keeps its existing 100-message cap", async () => {
+test("the badge keeps its existing 100-message cap, and opening MAIL shows and reads those 100 first", async () => {
 	const h = fixture(Array.from({ length: 110 }, (_, i) => mail(String(i))));
-	assert.equal((await h.call("pull_mail")).unread, 100);
+	assert.equal(await h.context.update_mail_count("US_reader"), 100);
+	const opened = await h.call("pull_mail");
+	assert.equal(opened.infs.find((info) => info.type === "mail").mail.filter((entry) => entry.unread).length, 100);
+	// The ten that were not shown stay unread for the next opening.
+	assert.equal(opened.unread, 10);
 });
 
 test("claim retries recognize their own committed claim after lost acknowledgements", async () => {

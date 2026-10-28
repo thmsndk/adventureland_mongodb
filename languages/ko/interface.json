@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "마지막 편지예요.",
 	"interface.load_mail.no_mail_yet": "아직 편지가 없어요.",
 	"interface.load_mail.item": "아이템!",
+	"interface.load_mail.new": "새 편지",
 	"interface.load_mail.from": "보낸 사람:",
 	"interface.load_mail.to": "받는 사람:",
 	"interface.load_mail.subject": "제목:",

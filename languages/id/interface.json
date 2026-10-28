@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Akhir surat.",
 	"interface.load_mail.no_mail_yet": "Belum ada surat.",
 	"interface.load_mail.item": "ITEM!",
+	"interface.load_mail.new": "BARU",
 	"interface.load_mail.from": "Dari:",
 	"interface.load_mail.to": "Kepada:",
 	"interface.load_mail.subject": "Subjek:",

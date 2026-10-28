@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Sfârșitul corespondenței.",
 	"interface.load_mail.no_mail_yet": "Încă nu ai scrisori.",
 	"interface.load_mail.item": "OBIECT!",
+	"interface.load_mail.new": "NOUĂ",
 	"interface.load_mail.from": "De la:",
 	"interface.load_mail.to": "Către:",
 	"interface.load_mail.subject": "Subiect:",

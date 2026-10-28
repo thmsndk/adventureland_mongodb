@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Ei enempää postia.",
 	"interface.load_mail.no_mail_yet": "Ei vielä postia.",
 	"interface.load_mail.item": "ESINE!",
+	"interface.load_mail.new": "UUSI",
 	"interface.load_mail.from": "Lähettäjä:",
 	"interface.load_mail.to": "Vastaanottaja:",
 	"interface.load_mail.subject": "Aihe:",

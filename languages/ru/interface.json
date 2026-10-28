@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Конец почты.",
 	"interface.load_mail.no_mail_yet": "Писем пока нет.",
 	"interface.load_mail.item": "ПРЕДМЕТ!",
+	"interface.load_mail.new": "НОВОЕ",
 	"interface.load_mail.from": "От:",
 	"interface.load_mail.to": "Кому:",
 	"interface.load_mail.subject": "Тема:",

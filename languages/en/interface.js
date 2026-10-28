@@ -1530,6 +1530,8 @@ module.exports = {
 	"interface.load_mail.no_mail_yet": "No mail yet.",
 	// js/html.js load_mail; authored interface text.
 	"interface.load_mail.item": "ITEM!",
+	// js/html.js load_mail; tag at the start of a mail that was unread when the player opened MAIL. Unread mail is listed first and becomes read once shown, which clears the COM [n] count.
+	"interface.load_mail.new": "NEW",
 	// js/html.js load_mail; authored interface text.
 	"interface.load_mail.from": "From:",
 	// js/html.js load_mail; authored interface text.

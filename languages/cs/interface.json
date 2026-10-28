@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Konec pošty.",
 	"interface.load_mail.no_mail_yet": "Zatím žádná pošta.",
 	"interface.load_mail.item": "PŘEDMĚT!",
+	"interface.load_mail.new": "NOVÁ",
 	"interface.load_mail.from": "Od:",
 	"interface.load_mail.to": "Komu:",
 	"interface.load_mail.subject": "Předmět:",

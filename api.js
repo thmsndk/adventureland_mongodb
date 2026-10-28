@@ -1378,6 +1378,9 @@ async function pull_mail_api(args) {
 	var query = { owner: get_id(user) };
 	var cursor_skip = args.cursor ? Math.max(0, parseInt(args.cursor) || 0) : 0;
 	if (cursor_skip) data.cursored = true;
+	// Opening the mailbox lists every unread letter first, however old, then marks them read, so COM [n] clears.
+	var unread = cursor_skip ? [] : await db.collection("mail").find(unread_mail_query(user)).sort({ created: -1, _id: -1 }).limit(100).toArray();
+	var unread_ids = unread.map(get_id);
 	var mails = await db
 		.collection("mail")
 		.find(query)
@@ -1391,6 +1394,11 @@ async function pull_mail_api(args) {
 		data.cursor = "" + (cursor_skip + page);
 		mails = mails.slice(0, page);
 	}
+	mails = unread.concat(
+		mails.filter(function (mail) {
+			return !unread_ids.includes(get_id(mail));
+		}),
+	);
 
 	for (var i = 0; i < mails.length; i++) {
 		var mail = mails[i];
@@ -1415,8 +1423,10 @@ async function pull_mail_api(args) {
 			mail_data.taken = mail.taken;
 			mail_data.can_take = mail_receiver(mail) === get_id(user);
 		}
+		if (unread_ids.includes(mail_data.id)) mail_data.unread = true;
 		data.mail.push(mail_data);
 	}
+	if (unread_ids.length) await db.collection("mail").updateMany(Object.assign({ _id: { $in: unread_ids } }, unread_mail_query(user)), { $set: { read: true } });
 	args.res.infs.push(data);
 	args.res.infs.push({ type: "unread", count: await update_mail_count(user) });
 	return { success: true };
@@ -1428,7 +1438,7 @@ async function delete_mail_api(args) {
 	// An untaken attachment must remain accessible, including while a claim settles.
 	var result = await tx(async () => {
 		var mail = await tx_get(A.id);
-		if (!mail || !mail.owner || !in_arr(A.owner, mail.owner)) ex("cant_delete");
+		if (!mail || !mail.owner || !mail.owner.includes(A.owner)) ex("cant_delete");
 		if (mail.item && mail.taken !== true && mail_receiver(mail) === A.owner) ex("mail_item_untaken");
 		mail.owner = mail.owner.filter(function (owner) { return owner !== A.owner; });
 		await tx_save(mail);

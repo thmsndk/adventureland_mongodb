@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "نهاية البريد.",
 	"interface.load_mail.no_mail_yet": "لا بريد بعد.",
 	"interface.load_mail.item": "غرض!",
+	"interface.load_mail.new": "جديدة",
 	"interface.load_mail.from": "من:",
 	"interface.load_mail.to": "إلى:",
 	"interface.load_mail.subject": "الموضوع:",

@@ -634,6 +634,7 @@
 	"interface.load_mail.end_of_mail": "Penghujung e-mel.",
 	"interface.load_mail.no_mail_yet": "Belum ada e-mel.",
 	"interface.load_mail.item": "ITEM!",
+	"interface.load_mail.new": "BAHARU",
 	"interface.load_mail.from": "Daripada:",
 	"interface.load_mail.to": "Kepada:",
 	"interface.load_mail.subject": "Subjek:",
