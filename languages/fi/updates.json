@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Kun avaat Postin, lukemattomat viestit näkyvät nyt ensimmäisinä UUSI-merkinnällä, ja YHT-luku katoaa.",
 	"update.21_10_26.broadcast.next_event_card": "Etusivun SEURAAVA TAPAHTUMA -kortti on nyt linjassa sen alla olevien korttien kanssa.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoylella on nyt varjo.",
-	"update.21_10_26.broadcast.notes_page": "Sivuston Päivitysuutiset-sivua on helpompi lukea."
+	"update.21_10_26.broadcast.notes_page": "Sivuston Päivitysuutiset-sivua on helpompi lukea.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle antaa nyt Cave of Darkness -alueella +120 hyökkäystä ja +120 lisävahinkoa aiemman +240 hyökkäyksen sijaan. Elämänriisto pysyy +24%:ssa."
 }

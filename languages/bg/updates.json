@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "При отваряне на „Поща“ непрочетените писма вече са най-отгоре, отбелязани с „НОВО“, а броячът на „КОМ“ се нулира.",
 	"update.21_10_26.broadcast.next_event_card": "Картата „СЛЕДВАЩО СЪБИТИЕ“ на главната страница вече е подравнена с картите под нея.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle вече има сянка.",
-	"update.21_10_26.broadcast.notes_page": "Страницата „Новости“ на сайта вече се чете по-лесно."
+	"update.21_10_26.broadcast.notes_page": "Страницата „Новости“ на сайта вече се чете по-лесно.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle вече дава +120 атака и +120 бонус щети в Cave of Darkness вместо +240 атака. Кражбата на живот остава +24%."
 }

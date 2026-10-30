@@ -939,6 +939,7 @@ function calculate_item_properties(item,args)
 		"hp":0,
 		"mp":0,
 		"attack":0,
+		"damage":0,
 		"range":0,
 		"armor":0,
 		"incdmgamp":0,

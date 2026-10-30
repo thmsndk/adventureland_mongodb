@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "편지를 열면 읽지 않은 편지가 '새 편지' 표시와 함께 맨 위에 나오고, 소통 옆의 숫자가 사라집니다.",
 	"update.21_10_26.broadcast.next_event_card": "메인 페이지의 '다음 이벤트' 카드가 이제 아래 카드들과 나란히 맞춰집니다.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "이제 Gargoyle에 그림자가 있습니다.",
-	"update.21_10_26.broadcast.notes_page": "웹사이트의 '업데이트 내역' 페이지를 더 쉽게 읽을 수 있습니다."
+	"update.21_10_26.broadcast.notes_page": "웹사이트의 '업데이트 내역' 페이지를 더 쉽게 읽을 수 있습니다.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle이 Cave of Darkness에서 주는 효과가 공격력 +240에서 공격력 +120과 추가 피해 +120으로 변경되었습니다. 생명력 흡수는 +24%로 유지됩니다."
 }

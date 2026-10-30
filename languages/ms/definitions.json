@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Panduan Kemajuan",
 	"item.rimeglass.explanation": "Sejuk apabila disentuh. Haba tidak akan mencairkannya.",
 	"item.djinncrown.explanation": "Mahkota dingin untuk fikiran yang gelisah.",
-	"item.covemantle.explanation": "Kegelapan menyuburkan pemakainya. Hanya di Cave of Darkness: +240 serangan dan +24% sedutan nyawa.",
+	"item.covemantle.explanation": "Kegelapan menyuburkan pemakainya. Hanya di Cave of Darkness: +120 serangan, +120 kerosakan bonus dan +24% sedutan nyawa.",
 	"item.stillwaterlens.explanation": "Sesuatu di bawah kaca telah berhenti bergerak.",
 	"monster.rimedjinn.explanation": "Cangkerangnya retak akibat serangan bertalu-talu yang mendadak.",
 	"condition.rimeshell.name": "Cangkerang Embun Beku",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Nama lama tetap kekal.",
 	"directory.guide.item-titles.title": "Gelaran Item",
 	"interaction.item_titles.title": "Gelaran Item",
-	"interaction.item_titles.summary": "Neris berdiri di sebelah Smith di Desertland. Dia boleh menukar gelaran item antara gelaran yang tersimpan padanya."
+	"interaction.item_titles.summary": "Neris berdiri di sebelah Smith di Desertland. Dia boleh menukar gelaran item antara gelaran yang tersimpan padanya.",
+	"stat.damage.name": "Kerosakan Bonus"
 }

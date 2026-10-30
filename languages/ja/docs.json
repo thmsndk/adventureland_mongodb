@@ -2814,5 +2814,7 @@
 	"docs.guide.item-titles.guide_code": "Nerisの近くに立つか、Computerを持ってください。インベントリのスロット番号と保存済み称号のIDを指定してset_item_title(num, title)を使います。装備中のアイテムは先に外してください。",
 	"docs.guide.item-titles.data": "character.items[num]では、nameはアイテムID、levelは強化レベル、pは適用中の称号ID、psは保存済み称号IDの一覧です。pとpsがない場合もあります。定義に存在する適用中の称号は、psになくても選べます。numは0から始まるインベントリのスロット番号、titleは保存済み称号IDです。",
 	"docs.guide.item-titles.result": "Promiseはresponse: \"data\"、place: \"item_title\"、success: true、num、title、cost、changedを返して成功します。costは支払ったゴールドで、変更時は{gold}、すでに適用中なら0です。changedは適用中の称号が変わったときだけtrueです。",
-	"docs.guide.item-titles.failure": "Promiseが拒否された場合、ゴールドは引かれません。サーバーの拒否応答にはresponse: \"data\"、place: \"item_title\"、failed: true、reasonが含まれます。ローカルで引数が無効な場合はreason: \"invalid\"、place: \"item_title\"で拒否されます。考えられる理由："
+	"docs.guide.item-titles.failure": "Promiseが拒否された場合、ゴールドは引かれません。サーバーの拒否応答にはresponse: \"data\"、place: \"item_title\"、failed: true、reasonが含まれます。ローカルで引数が無効な場合はreason: \"invalid\"、place: \"item_title\"で拒否されます。考えられる理由：",
+	"docs.guide.rime-djinn.mantle_stats": "これらのボーナスはCave of Darkness内でのみ適用され、強化しても増えません。attackにはクラスの武器・能力値倍率が適用されます。damageは、防御やクリティカルヒットを含む通常の戦闘補正が適用される前に固定値を加えます。lifestealはパーセント値です。",
+	"docs.functions.item_properties.damage": "attackにはクラスの武器・能力値倍率が適用されます。damageはこれらの倍率を使わずに固定値を加えますが、通常の戦闘補正は適用されます。item_properties(item)が返すのは基本性能で、マップやクラスのボーナスは含みません。Cove MantleのマップボーナスはG.items.covemantle.caveで確認できます。"
 }

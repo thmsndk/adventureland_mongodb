@@ -36,6 +36,7 @@ const DOCS_PATHS = [
 	"/docs/code/functions/use",
 	"/docs/code/functions/equip_cx",
 	"/docs/code/functions/get_progression",
+	"/docs/code/functions/item_properties", // Includes weapon scaling and flat bonus damage.
 	"/docs/code/functions/is_on_cooldown",
 	"/docs/code/functions/load_code",
 	"/docs/code/functions/loot",

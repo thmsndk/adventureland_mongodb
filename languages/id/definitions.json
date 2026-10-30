@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Panduan Perkembangan",
 	"item.rimeglass.explanation": "Dingin saat disentuh. Kehangatan tidak akan melelehkannya.",
 	"item.djinncrown.explanation": "Mahkota dingin untuk pikiran yang gelisah.",
-	"item.covemantle.explanation": "Kegelapan memberi kehidupan kepada pemakainya. Hanya di Cave of Darkness: +240 serangan dan +24% isap nyawa.",
+	"item.covemantle.explanation": "Kegelapan memberi kehidupan kepada pemakainya. Hanya di Cave of Darkness: +120 serangan, +120 bonus kerusakan dan +24% isap nyawa.",
 	"item.stillwaterlens.explanation": "Sesuatu di bawah kaca telah berhenti bergerak.",
 	"monster.rimedjinn.explanation": "Cangkangnya retak oleh rentetan pukulan mendadak.",
 	"condition.rimeshell.name": "Cangkang Embun Beku",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Nama lama tetap abadi.",
 	"directory.guide.item-titles.title": "Gelar Item",
 	"interaction.item_titles.title": "Gelar Item",
-	"interaction.item_titles.summary": "Neris berdiri di samping Smith di Desertland. Ia bisa mengganti gelar item dengan gelar lain yang tersimpan pada item itu."
+	"interaction.item_titles.summary": "Neris berdiri di samping Smith di Desertland. Ia bisa mengganti gelar item dengan gelar lain yang tersimpan pada item itu.",
+	"stat.damage.name": "Bonus Kerusakan"
 }

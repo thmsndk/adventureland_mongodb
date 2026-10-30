@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "メールを開くと、未読のメールが「新着」付きで先頭に表示され、通信の件数が消えるようになりました。",
 	"update.21_10_26.broadcast.next_event_card": "メインページの「次のイベント」カードが、下のカードと揃うようになりました。",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyleに影がつきました。",
-	"update.21_10_26.broadcast.notes_page": "Webサイトの「更新情報」ページが読みやすくなりました。"
+	"update.21_10_26.broadcast.notes_page": "Webサイトの「更新情報」ページが読みやすくなりました。",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove MantleのCave of Darkness内での効果を、攻撃力+240から攻撃力+120と追加ダメージ+120に変更しました。HP吸収は+24%のままです。"
 }

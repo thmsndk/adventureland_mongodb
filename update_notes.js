@@ -1,8 +1,19 @@
 // Newest first. UPDATE_NOTES.md explains releases, their change lists, phrases and the scripts that keep them complete.
 module.exports = [
 	{
-		phrase: "update.21_10_26.broadcast",
+		phrase: "update.30_10_26.release",
 		deployed: null,
+		date: "[30/10/26]",
+		priority: 0,
+		title: "Cove Mantle",
+		cover: "item:covemantle",
+		changes: [
+			{ changed: "item:covemantle", fields: { "cave.attack": [240, 120], "cave.damage": [null, 120] }, note: "Cove Mantle now gives +120 attack and +120 bonus damage in Cave of Darkness instead of +240 attack. Lifesteal stays at +24%." },
+		],
+	},
+	{
+		phrase: "update.21_10_26.broadcast",
+		deployed: "[29/10/26]",
 		date: "[21/10/26]",
 		priority: 1,
 		title: "Neris and Fixes",

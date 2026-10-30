@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Guida alla progressione",
 	"item.rimeglass.explanation": "Freddo al tatto. Il calore non lo scioglie.",
 	"item.djinncrown.explanation": "Una corona fredda per una mente inquieta.",
-	"item.covemantle.explanation": "L'oscurità nutre chi lo indossa. Solo in Cave of Darkness: +240 attacco e +24% furto di vita.",
+	"item.covemantle.explanation": "L'oscurità nutre chi lo indossa. Solo in Cave of Darkness: +120 attacco, +120 danno bonus e +24% furto di vita.",
 	"item.stillwaterlens.explanation": "Qualcosa sotto il vetro ha smesso di muoversi.",
 	"monster.rimedjinn.explanation": "Il suo guscio si incrina sotto un'improvvisa raffica di colpi.",
 	"condition.rimeshell.name": "Guscio di brina",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Gli antichi nomi rimangono.",
 	"directory.guide.item-titles.title": "Titoli degli oggetti",
 	"interaction.item_titles.title": "Titoli degli oggetti",
-	"interaction.item_titles.summary": "Neris si trova accanto a Smith a Desertland. Può cambiare il titolo di un oggetto scegliendo tra quelli salvati."
+	"interaction.item_titles.summary": "Neris si trova accanto a Smith a Desertland. Può cambiare il titolo di un oggetto scegliendo tra quelli salvati.",
+	"stat.damage.name": "Danno bonus"
 }

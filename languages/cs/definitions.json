@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Průvodce postupem",
 	"item.rimeglass.explanation": "Na dotek studené. Teplem neroztaje.",
 	"item.djinncrown.explanation": "Chladná koruna pro neklidnou mysl.",
-	"item.covemantle.explanation": "Temnota živí svého nositele. Pouze v Cave of Darkness: +240 k útoku a +24% vysávání života.",
+	"item.covemantle.explanation": "Temnota živí svého nositele. Pouze v Cave of Darkness: +120 k útoku, +120 bonusového poškození a +24% vysávání života.",
 	"item.stillwaterlens.explanation": "Něco pod sklem se přestalo hýbat.",
 	"monster.rimedjinn.explanation": "Jeho krunýř praská pod náhlou záplavou úderů.",
 	"condition.rimeshell.name": "Jinovatkový krunýř",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Stará jména přetrvají.",
 	"directory.guide.item-titles.title": "Tituly předmětů",
 	"interaction.item_titles.title": "Tituly předmětů",
-	"interaction.item_titles.summary": "Neris stojí vedle Smith v Desertland. Může přepínat mezi tituly uloženými na předmětu."
+	"interaction.item_titles.summary": "Neris stojí vedle Smith v Desertland. Může přepínat mezi tituly uloženými na předmětu.",
+	"stat.damage.name": "Bonusové poškození"
 }

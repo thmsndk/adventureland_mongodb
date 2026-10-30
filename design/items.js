@@ -17,7 +17,8 @@ var items={
 		"skin": "covemantle",
 		"name": "Cove Mantle",
 		"cave": {
-			"attack": 240,
+			"attack": 120,
+			"damage": 120,
 			"lifesteal": 24
 		},
 		"scroll": true,
@@ -43,7 +44,7 @@ var items={
 		"cx": {
 			"accent": "#779DB8"
 		},
-		"explanation": "The dark feeds its wearer. In Cave of Darkness only: +240 attack and +24% lifesteal."
+		"explanation": "The dark feeds its wearer. In Cave of Darkness only: +120 attack, +120 bonus damage and +24% lifesteal."
 	},
 	"stillwaterlens":{
 		"type": "orb",

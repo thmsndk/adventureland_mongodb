@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "成長ガイド",
 	"item.rimeglass.explanation": "触れると冷たい。温めても溶けない。",
 	"item.djinncrown.explanation": "落ち着かない心に、冷たい冠を。",
-	"item.covemantle.explanation": "闇が着用者を養う。Cave of Darkness内でのみ、攻撃力+240、HP吸収+24%。",
+	"item.covemantle.explanation": "闇が着用者を養う。Cave of Darkness内でのみ、攻撃力+120、追加ダメージ+120、HP吸収+24%。",
 	"item.stillwaterlens.explanation": "ガラスの下で、何かが動きを止めた。",
 	"monster.rimedjinn.explanation": "一気に攻撃を浴びせると、殻にひびが入る。",
 	"condition.rimeshell.name": "霜の殻",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "古い名は、今も生きている。",
 	"directory.guide.item-titles.title": "アイテムの称号",
 	"interaction.item_titles.title": "アイテムの称号",
-	"interaction.item_titles.summary": "NerisはDesertlandのSmithの隣にいます。アイテムに保存された称号を切り替えてくれます。"
+	"interaction.item_titles.summary": "NerisはDesertlandのSmithの隣にいます。アイテムに保存された称号を切り替えてくれます。",
+	"stat.damage.name": "追加ダメージ"
 }

@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Путівник розвитку",
 	"item.rimeglass.explanation": "Холодне на дотик. Тепло його не розтопить.",
 	"item.djinncrown.explanation": "Холодна корона для неспокійного розуму.",
-	"item.covemantle.explanation": "Темрява живить того, хто її носить. Лише в Cave of Darkness: +240 до атаки та +24% до викрадення здоров’я.",
+	"item.covemantle.explanation": "Темрява живить того, хто її носить. Лише в Cave of Darkness: +120 до атаки, +120 бонусної шкоди та +24% до викрадення здоров’я.",
 	"item.stillwaterlens.explanation": "Щось під склом перестало рухатися.",
 	"monster.rimedjinn.explanation": "Його панцир тріскається під раптовою зливою ударів.",
 	"condition.rimeshell.name": "Інеєвий панцир",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Старі імена живуть далі.",
 	"directory.guide.item-titles.title": "Титули предметів",
 	"interaction.item_titles.title": "Титули предметів",
-	"interaction.item_titles.summary": "Neris стоїть біля Smith у Desertland. Вона може перемикати збережені титули предмета."
+	"interaction.item_titles.summary": "Neris стоїть біля Smith у Desertland. Вона може перемикати збережені титули предмета.",
+	"stat.damage.name": "Бонусна шкода"
 }

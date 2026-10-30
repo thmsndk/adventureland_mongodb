@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Po otevření Pošty se nepřečtené zprávy zobrazí jako první s označením NOVÁ a počet u KOM zmizí.",
 	"update.21_10_26.broadcast.next_event_card": "Karta DALŠÍ UDÁLOST na hlavní stránce je teď zarovnaná s kartami pod ní.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle teď má stín.",
-	"update.21_10_26.broadcast.notes_page": "Stránka Novinky na webu se teď lépe čte."
+	"update.21_10_26.broadcast.notes_page": "Stránka Novinky na webu se teď lépe čte.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle nyní v Cave of Darkness poskytuje +120 k útoku a +120 bonusového poškození místo +240 k útoku. Vysávání života zůstává na +24%."
 }

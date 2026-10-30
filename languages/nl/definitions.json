@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Voortgangsgids",
 	"item.rimeglass.explanation": "Koud om aan te raken. Warmte doet het niet smelten.",
 	"item.djinncrown.explanation": "Een koude kroon voor een rusteloze geest.",
-	"item.covemantle.explanation": "Het duister voedt de drager. Alleen in Cave of Darkness: +240 aanval en +24% levensroof.",
+	"item.covemantle.explanation": "Het duister voedt de drager. Alleen in Cave of Darkness: +120 aanval, +120 bonusschade en +24% levensroof.",
 	"item.stillwaterlens.explanation": "Iets onder het glas beweegt niet meer.",
 	"monster.rimedjinn.explanation": "Zijn pantser barst onder een plotselinge reeks slagen.",
 	"condition.rimeshell.name": "Rijppantser",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Oude namen blijven bestaan.",
 	"directory.guide.item-titles.title": "Titels van voorwerpen",
 	"interaction.item_titles.title": "Titels van voorwerpen",
-	"interaction.item_titles.summary": "Neris staat naast Smith in Desertland. Ze kan wisselen tussen de opgeslagen titels van een voorwerp."
+	"interaction.item_titles.summary": "Neris staat naast Smith in Desertland. Ze kan wisselen tussen de opgeslagen titels van een voorwerp.",
+	"stat.damage.name": "Bonusschade"
 }

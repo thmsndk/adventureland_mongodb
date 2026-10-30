@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Gabay sa Pag-unlad",
 	"item.rimeglass.explanation": "Malamig hawakan. Hindi ito matutunaw ng init.",
 	"item.djinncrown.explanation": "Isang malamig na korona para sa isip na hindi mapakali.",
-	"item.covemantle.explanation": "Pinapakain ng dilim ang nagsusuot nito. Sa Cave of Darkness lamang: +240 atake at +24% pagsipsip ng buhay.",
+	"item.covemantle.explanation": "Pinapakain ng dilim ang nagsusuot nito. Sa Cave of Darkness lamang: +120 atake, +120 bonus na pinsala at +24% pagsipsip ng buhay.",
 	"item.stillwaterlens.explanation": "May tumigil sa paggalaw sa ilalim ng salamin.",
 	"monster.rimedjinn.explanation": "Nabibitak ang talukab nito sa biglaang sunod-sunod na hampas.",
 	"condition.rimeshell.name": "Talukab ng Yelo",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Nananatili ang mga lumang pangalan.",
 	"directory.guide.item-titles.title": "Mga Titulo ng Item",
 	"interaction.item_titles.title": "Mga Titulo ng Item",
-	"interaction.item_titles.summary": "Nakatayo si Neris sa tabi ni Smith sa Desertland. Maaari niyang palitan ang titulo ng item ng isa pang naka-save na titulo nito."
+	"interaction.item_titles.summary": "Nakatayo si Neris sa tabi ni Smith sa Desertland. Maaari niyang palitan ang titulo ng item ng isa pang naka-save na titulo nito.",
+	"stat.damage.name": "Bonus na Pinsala"
 }

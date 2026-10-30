@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "När du öppnar Post visas olästa brev nu först, märkta NYTT, och siffran vid KOM försvinner.",
 	"update.21_10_26.broadcast.next_event_card": "Kortet NÄSTA EVENEMANG på startsidan ligger nu i linje med korten under det.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nu en skugga.",
-	"update.21_10_26.broadcast.notes_page": "Sidan Uppdateringsnyheter på webbplatsen är lättare att läsa."
+	"update.21_10_26.broadcast.notes_page": "Sidan Uppdateringsnyheter på webbplatsen är lättare att läsa.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle ger nu +120 attack och +120 bonusskada i Cave of Darkness i stället för +240 attack. Livsstöld är fortfarande +24%."
 }

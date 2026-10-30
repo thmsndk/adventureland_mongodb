@@ -199,12 +199,74 @@ test("Cove Mantle's fixed map bonuses do not leak through cached item properties
 		const item = { name: "covemantle", level, stat_type: "int" };
 		const outside = G.calculate_item_properties(item, { map: "winter_cove", class: "mage" });
 		const inside = G.calculate_item_properties(item, { map: "cave", class: "mage" });
-		assert.equal(inside.attack - outside.attack, 240);
+		assert.equal(inside.attack - outside.attack, 120);
+		assert.equal(inside.damage - outside.damage, 120);
 		assert.equal(inside.lifesteal - outside.lifesteal, 24);
 		for (const map of ["main", "winter_cove"]) {
 			const properties = G.calculate_item_properties(item, { map, class: "mage" });
 			assert.equal(properties.attack, outside.attack);
+			assert.equal(properties.damage, outside.damage);
 			assert.equal(properties.lifesteal, outside.lifesteal);
+		}
+	}
+});
+
+test("Cove Mantle splits weapon scaling from flat damage in the real player calculation", () => {
+	const context = vm.createContext({
+		...G,
+		G: { ...G, items: { ...G.items, covemantle: { ...G.items.covemantle } } },
+		clone: (value) => JSON.parse(JSON.stringify(value)),
+		prop_cache: {},
+		goldm: 1,
+		luckm: 1,
+		xpm: 1,
+		mode: {},
+		parties: {},
+		perfc: { cps: 0 },
+		recalculate_vxy() {},
+	});
+	const source = read("node/server.js");
+	vm.runInContext(source.slice(source.indexOf("var stat_to_attr ="), source.indexOf("function apply_stats")), context);
+	load(context, "js/old_common_functions.js", ["calculate_item_properties", "adopt_extras"]);
+	load(context, "node/server.js", ["apply_stats", "calculate_common_stats", "calculate_player_stats"]);
+	function calculate(type, level, bonus) {
+		context.G.items.covemantle.cave = bonus;
+		context.prop_cache = {};
+		const player = {
+			type,
+			level,
+			xp: 0,
+			gold: 0,
+			hp: 0,
+			mp: 0,
+			items: [],
+			citems: [],
+			s: {},
+			p: {},
+			map: "cave",
+			targets_p: 0,
+			targets_m: 0,
+			targets_u: 0,
+			damage_type: G.classes[type].damage_type,
+			slots: { ...structuredClone(G.classes[type].base_slots), cape: { name: "covemantle", level: 8 } },
+		};
+		context.calculate_player_stats(player);
+		return player;
+	}
+	for (const type of Object.keys(G.classes)) {
+		for (const level of [45, 85]) {
+			const base = calculate(type, level, { lifesteal: 24 });
+			const flat = calculate(type, level, { damage: 120, lifesteal: 24 });
+			const split = calculate(type, level, G.items.covemantle.cave);
+			const old = calculate(type, level, { attack: 240, lifesteal: 24 });
+			const multiplier = ((type === "priest" ? 1.6 : 1) * base.output) / 100;
+			assert.ok(
+				Math.abs(flat.attack - base.attack - 120 * multiplier) <= 1,
+				type + ": flat damage must bypass combat-stat scaling",
+			);
+			assert.ok(split.attack > flat.attack, type + ": the attack portion must still scale");
+			assert.ok(split.attack < old.attack, type + ": the split must reduce total attack");
+			assert.equal(split.lifesteal, old.lifesteal);
 		}
 	}
 });

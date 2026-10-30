@@ -1301,6 +1301,7 @@ var stat_to_attr = {
 	rpiercing: "rpiercing",
 	output: "output",
 	attack: "a_attack",
+	damage: "a_attack",
 	mp_cost: "a_mp_cost",
 	mp_reduction: "mp_reduction",
 	xp: "xxp",

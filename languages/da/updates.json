@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Når du åbner Post, vises ulæst post nu først, markeret NYT, og tallet ved KOM forsvinder.",
 	"update.21_10_26.broadcast.next_event_card": "Kortet NÆSTE EVENT på forsiden flugter nu med kortene under det.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nu en skygge.",
-	"update.21_10_26.broadcast.notes_page": "Siden Opdateringsnoter på hjemmesiden er nemmere at læse."
+	"update.21_10_26.broadcast.notes_page": "Siden Opdateringsnoter på hjemmesiden er nemmere at læse.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle giver nu +120 angreb og +120 bonusskade i Cave of Darkness i stedet for +240 angreb. Livstyveri er stadig +24%."
 }

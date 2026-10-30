@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Οδηγός προόδου",
 	"item.rimeglass.explanation": "Κρύο στην αφή. Η ζέστη δεν το λιώνει.",
 	"item.djinncrown.explanation": "Ένα κρύο στέμμα για έναν ανήσυχο νου.",
-	"item.covemantle.explanation": "Το σκοτάδι θρέφει όποιον τον φορά. Μόνο στο Cave of Darkness: +240 επίθεση και +24% κλοπή ζωής.",
+	"item.covemantle.explanation": "Το σκοτάδι θρέφει όποιον τον φορά. Μόνο στο Cave of Darkness: +120 επίθεση, +120 επιπλέον ζημιά και +24% κλοπή ζωής.",
 	"item.stillwaterlens.explanation": "Κάτι κάτω από το γυαλί σταμάτησε να κινείται.",
 	"monster.rimedjinn.explanation": "Το κέλυφός του ραγίζει κάτω από μια ξαφνική καταιγίδα χτυπημάτων.",
 	"condition.rimeshell.name": "Κέλυφος πάχνης",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Τα παλιά ονόματα αντέχουν.",
 	"directory.guide.item-titles.title": "Τίτλοι αντικειμένων",
 	"interaction.item_titles.title": "Τίτλοι αντικειμένων",
-	"interaction.item_titles.summary": "Η Neris στέκεται δίπλα στον Smith στο Desertland. Μπορεί να αλλάζει τον τίτλο ενός αντικειμένου μεταξύ των αποθηκευμένων τίτλων του."
+	"interaction.item_titles.summary": "Η Neris στέκεται δίπλα στον Smith στο Desertland. Μπορεί να αλλάζει τον τίτλο ενός αντικειμένου μεταξύ των αποθηκευμένων τίτλων του.",
+	"stat.damage.name": "Επιπλέον ζημιά"
 }

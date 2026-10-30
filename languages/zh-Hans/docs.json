@@ -2814,5 +2814,7 @@
 	"docs.guide.item-titles.guide_code": "站在Neris附近，或携带Computer。使用set_item_title(num, title)，指定背包栏位和已保存的称号ID。已装备的物品需先卸下。",
 	"docs.guide.item-titles.data": "在character.items[num]中，name是物品ID，level是强化等级，p是当前启用的称号ID，ps列出已保存的称号ID。p和ps可能不存在。已定义的当前称号即使不在ps中，也可以选择。num是从0开始的背包栏位编号，title是已保存的称号ID。",
 	"docs.guide.item-titles.result": "Promise成功时返回response: \"data\"、place: \"item_title\"、success: true、num、title、cost和changed。cost是支付的金币：更换时为{gold}，称号已启用时为0。只有当前称号发生变化时，changed才为true。",
-	"docs.guide.item-titles.failure": "Promise拒绝时不扣金币。服务器拒绝响应包含response: \"data\"、place: \"item_title\"、failed: true和reason。本地参数无效时，以reason: \"invalid\"和place: \"item_title\"拒绝。可能的原因："
+	"docs.guide.item-titles.failure": "Promise拒绝时不扣金币。服务器拒绝响应包含response: \"data\"、place: \"item_title\"、failed: true和reason。本地参数无效时，以reason: \"invalid\"和place: \"item_title\"拒绝。可能的原因：",
+	"docs.guide.rime-djinn.mantle_stats": "这些加成仅在Cave of Darkness内生效，且不会随强化等级提升。attack使用职业的武器和属性倍率。damage在防御、暴击等常规战斗修正生效前增加一个固定数值。lifesteal的单位是百分比。",
+	"docs.functions.item_properties.damage": "attack使用职业的武器和属性倍率。damage直接增加固定数值，不受这些倍率影响，但仍受常规战斗修正影响。item_properties(item)返回基础属性，不包含地图或职业加成。Cove Mantle的地图加成可查看G.items.covemantle.cave。"
 }

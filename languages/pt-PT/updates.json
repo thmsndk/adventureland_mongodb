@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Ao abrir o Correio, as mensagens não lidas aparecem agora primeiro, marcadas como NOVA, e o número em COM desaparece.",
 	"update.21_10_26.broadcast.next_event_card": "O cartão PRÓXIMO EVENTO na página principal está agora alinhado com os cartões abaixo.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "O Gargoyle tem agora sombra.",
-	"update.21_10_26.broadcast.notes_page": "A página Notas de Atualização no site é mais fácil de ler."
+	"update.21_10_26.broadcast.notes_page": "A página Notas de Atualização no site é mais fácil de ler.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle passa a dar +120 de ataque e +120 de dano adicional em Cave of Darkness, em vez de +240 de ataque. O roubo de vida mantém-se em +24%."
 }

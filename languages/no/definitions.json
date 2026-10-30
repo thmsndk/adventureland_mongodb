@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Utviklingsguide",
 	"item.rimeglass.explanation": "Kald å ta på. Varme smelter den ikke.",
 	"item.djinncrown.explanation": "En kald krone for et rastløst sinn.",
-	"item.covemantle.explanation": "Mørket nærer den som bærer den. Kun i Cave of Darkness: +240 angrep og +24% livstyveri.",
+	"item.covemantle.explanation": "Mørket nærer den som bærer den. Kun i Cave of Darkness: +120 angrep, +120 bonusskade og +24% livstyveri.",
 	"item.stillwaterlens.explanation": "Noe under glasset har sluttet å bevege seg.",
 	"monster.rimedjinn.explanation": "Skallet sprekker under en plutselig byge av slag.",
 	"condition.rimeshell.name": "Rimskall",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Gamle navn består.",
 	"directory.guide.item-titles.title": "Gjenstandstitler",
 	"interaction.item_titles.title": "Gjenstandstitler",
-	"interaction.item_titles.summary": "Neris står ved siden av Smith i Desertland. Hun kan bytte mellom en gjenstands lagrede titler."
+	"interaction.item_titles.summary": "Neris står ved siden av Smith i Desertland. Hun kan bytte mellom en gjenstands lagrede titler.",
+	"stat.damage.name": "Bonusskade"
 }

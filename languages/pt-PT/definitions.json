@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Guia de progressão",
 	"item.rimeglass.explanation": "Frio ao toque. O calor não o derrete.",
 	"item.djinncrown.explanation": "Uma coroa fria para uma mente inquieta.",
-	"item.covemantle.explanation": "A escuridão alimenta quem o veste. Apenas em Cave of Darkness: +240 de ataque e +24% de roubo de vida.",
+	"item.covemantle.explanation": "A escuridão alimenta quem o veste. Apenas em Cave of Darkness: +120 de ataque, +120 de dano adicional e +24% de roubo de vida.",
 	"item.stillwaterlens.explanation": "Algo debaixo do vidro deixou de se mover.",
 	"monster.rimedjinn.explanation": "A sua carapaça racha sob uma súbita sequência de golpes.",
 	"condition.rimeshell.name": "Carapaça de Geada",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Os nomes antigos perduram.",
 	"directory.guide.item-titles.title": "Títulos dos itens",
 	"interaction.item_titles.title": "Títulos dos itens",
-	"interaction.item_titles.summary": "Neris está ao lado de Smith em Desertland. Pode trocar o título de um item por outro dos títulos nele guardados."
+	"interaction.item_titles.summary": "Neris está ao lado de Smith em Desertland. Pode trocar o título de um item por outro dos títulos nele guardados.",
+	"stat.damage.name": "Dano adicional"
 }

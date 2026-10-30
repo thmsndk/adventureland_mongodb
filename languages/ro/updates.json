@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Când deschizi Poștă, scrisorile necitite apar acum primele, marcate NOUĂ, iar numărul de la COM dispare.",
 	"update.21_10_26.broadcast.next_event_card": "Cardul URMĂTORUL EVENIMENT de pe pagina principală este acum aliniat cu cardurile de dedesubt.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle are acum o umbră.",
-	"update.21_10_26.broadcast.notes_page": "Pagina Noutăți de pe site se citește mai ușor."
+	"update.21_10_26.broadcast.notes_page": "Pagina Noutăți de pe site se citește mai ușor.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle oferă acum +120 atac și +120 daune bonus în Cave of Darkness în loc de +240 atac. Furtul de viață rămâne la +24%."
 }

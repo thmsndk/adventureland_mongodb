@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "A Posta megnyitásakor az olvasatlan levelek most elöl jelennek meg ÚJ jelöléssel, és a KOM melletti szám eltűnik.",
 	"update.21_10_26.broadcast.next_event_card": "A főoldalon a KÖVETKEZŐ ESEMÉNY kártya most egy vonalban van az alatta lévő kártyákkal.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "A Gargoyle-nak mostantól van árnyéka.",
-	"update.21_10_26.broadcast.notes_page": "A weboldal Frissítési jegyzetek oldala könnyebben olvasható."
+	"update.21_10_26.broadcast.notes_page": "A weboldal Frissítési jegyzetek oldala könnyebben olvasható.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "A Cove Mantle most +240 támadás helyett +120 támadást és +120 bónuszsebzést ad a Cave of Darkness területén. Az életlopás +24% marad."
 }

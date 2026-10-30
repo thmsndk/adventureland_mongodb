@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Kehitysopas",
 	"item.rimeglass.explanation": "Kylmä koskettaa. Lämpö ei sulata sitä.",
 	"item.djinncrown.explanation": "Kylmä kruunu levottomalle mielelle.",
-	"item.covemantle.explanation": "Pimeys ravitsee kantajaansa. Vain Cave of Darkness -alueella: +240 hyökkäystä ja +24% elämänriistoa.",
+	"item.covemantle.explanation": "Pimeys ravitsee kantajaansa. Vain Cave of Darkness -alueella: +120 hyökkäystä, +120 lisävahinkoa ja +24% elämänriistoa.",
 	"item.stillwaterlens.explanation": "Jokin lasin alla on lakannut liikkumasta.",
 	"monster.rimedjinn.explanation": "Sen kuori halkeaa äkillisen iskusarjan alla.",
 	"condition.rimeshell.name": "Huurrekuori",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Vanhat nimet säilyvät.",
 	"directory.guide.item-titles.title": "Esineiden arvonimet",
 	"interaction.item_titles.title": "Esineiden arvonimet",
-	"interaction.item_titles.summary": "Neris seisoo Smithin vieressä Desertlandissa. Hän voi vaihtaa esineen tallennettujen arvonimien välillä."
+	"interaction.item_titles.summary": "Neris seisoo Smithin vieressä Desertlandissa. Hän voi vaihtaa esineen tallennettujen arvonimien välillä.",
+	"stat.damage.name": "Lisävahinko"
 }

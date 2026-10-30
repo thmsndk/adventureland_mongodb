@@ -4975,6 +4975,7 @@ function render_prop_lines(prop, item, args) {
 	if (prop.crit) html += bold_prop_line(phrase.html("interface.item.crit"), to_pretty_float(prop.crit) + "%", "#E52967");
 	if (prop.critdamage) html += bold_prop_line(phrase.html("interface.item.crit_damage"), "+" + to_pretty_float(prop.critdamage) + "%", "#A8214E");
 	if (prop.attack) html += bold_prop_line(phrase.html("interface.item.damage"), prop.attack, colors.attack);
+	if (prop.damage) html += bold_prop_line(phrase.html("stat.damage.name"), prop.damage, colors.attack);
 	if (item.damage_type) {
 		if (item.damage_type == "pure") html += bold_prop_line(phrase.html("interface.item.type"), phrase.html("interface.item.pure"), "#AA9B55");
 		else if (item.damage_type == "magical") html += bold_prop_line(phrase.html("interface.item.type"), phrase.html("interface.item.magical"), "#8998AA");

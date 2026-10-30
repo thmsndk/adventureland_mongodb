@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Guía de progresión",
 	"item.rimeglass.explanation": "Frío al tacto. El calor no lo derrite.",
 	"item.djinncrown.explanation": "Una corona fría para una mente inquieta.",
-	"item.covemantle.explanation": "La oscuridad alimenta a quien lo lleva. Solo en Cave of Darkness: +240 de ataque y +24% de robo de vida.",
+	"item.covemantle.explanation": "La oscuridad alimenta a quien lo lleva. Solo en Cave of Darkness: +120 de ataque, +120 de daño adicional y +24% de robo de vida.",
 	"item.stillwaterlens.explanation": "Algo bajo el cristal ha dejado de moverse.",
 	"monster.rimedjinn.explanation": "Su caparazón se agrieta ante una ráfaga repentina de golpes.",
 	"condition.rimeshell.name": "Caparazón de escarcha",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Los viejos nombres perduran.",
 	"directory.guide.item-titles.title": "Títulos de objetos",
 	"interaction.item_titles.title": "Títulos de objetos",
-	"interaction.item_titles.summary": "Neris está junto a Smith en Desertland. Puede cambiar el título de un objeto por otro de sus títulos guardados."
+	"interaction.item_titles.summary": "Neris está junto a Smith en Desertland. Puede cambiar el título de un objeto por otro de sus títulos guardados.",
+	"stat.damage.name": "Daño adicional"
 }

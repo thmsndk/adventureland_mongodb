@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "عند فتح «بريد» تظهر الآن الرسائل غير المقروءة أولًا بعلامة «جديدة»، ويختفي العدد على «تواصل».",
 	"update.21_10_26.broadcast.next_event_card": "أصبحت بطاقة «الفعالية التالية» في الصفحة الرئيسية محاذية للبطاقات أسفلها.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "أصبح لـ Gargoyle ظل الآن.",
-	"update.21_10_26.broadcast.notes_page": "أصبحت صفحة «ملاحظات التحديث» على الموقع أسهل في القراءة."
+	"update.21_10_26.broadcast.notes_page": "أصبحت صفحة «ملاحظات التحديث» على الموقع أسهل في القراءة.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "يمنح Cove Mantle الآن +120 هجوم و+120 ضرر إضافي داخل Cave of Darkness بدلًا من +240 هجوم. يظل امتصاص الصحة عند +24%."
 }

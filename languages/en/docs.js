@@ -1,5 +1,9 @@
 // English documentation catalog. IDs identify source meaning and usage.
 module.exports = {
+	// Cove Mantle and item-property CODE. Keep attack, damage, lifesteal, item_properties(item), G.items.covemantle.cave and game names unchanged. Only attack gets weapon/stat scaling.
+	"docs.functions.item_properties.damage": "attack uses your class's weapon and stat multipliers. damage adds a flat amount without those multipliers, but normal combat modifiers still apply. item_properties(item) returns base properties, not map or class bonuses. See G.items.covemantle.cave for Cove Mantle's map bonuses.",
+	// Cove Mantle and item-property CODE. Keep attack, damage, lifesteal, item_properties(item), G.items.covemantle.cave and game names unchanged. Only attack gets weapon/stat scaling.
+	"docs.guide.rime-djinn.mantle_stats": "These bonuses apply only in Cave of Darkness and do not increase with upgrades. attack uses your class's weapon and stat multipliers. damage adds a flat amount before normal combat modifiers, including defenses and critical hits. lifesteal is a percentage.",
 	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.
 	"docs.guide.item-titles.guide_intro": "Neris stands beside Smith in Desertland. She can switch an item between its saved titles.",
 	// Item Titles guide and set_item_title reference. Preserve Neris, Smith, Desertland, Computer, CODE identifiers and quoted response values. {gold} is the formatted fee. Translate TITLES using interface.titlekeeper.service.

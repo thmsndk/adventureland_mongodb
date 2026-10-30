@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Ghid de progres",
 	"item.rimeglass.explanation": "Rece la atingere. Căldura nu-l topește.",
 	"item.djinncrown.explanation": "O coroană rece pentru o minte neliniștită.",
-	"item.covemantle.explanation": "Întunericul îl hrănește pe purtător. Numai în Cave of Darkness: +240 atac și +24% furt de viață.",
+	"item.covemantle.explanation": "Întunericul îl hrănește pe purtător. Numai în Cave of Darkness: +120 atac, +120 daune bonus și +24% furt de viață.",
 	"item.stillwaterlens.explanation": "Ceva de sub sticlă a încetat să se miște.",
 	"monster.rimedjinn.explanation": "Carapacea i se crapă sub o rafală bruscă de lovituri.",
 	"condition.rimeshell.name": "Carapace de chiciură",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Numele vechi dăinuie.",
 	"directory.guide.item-titles.title": "Titlurile obiectelor",
 	"interaction.item_titles.title": "Titlurile obiectelor",
-	"interaction.item_titles.summary": "Neris se află lângă Smith în Desertland. Ea poate schimba titlul unui obiect cu altul dintre titlurile sale salvate."
+	"interaction.item_titles.summary": "Neris se află lângă Smith în Desertland. Ea poate schimba titlul unui obiect cu altul dintre titlurile sale salvate.",
+	"stat.damage.name": "Daune bonus"
 }

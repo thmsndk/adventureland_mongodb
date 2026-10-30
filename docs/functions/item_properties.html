@@ -3,6 +3,12 @@
 <p>{{ phrase_html("docs.functions.item_properties.returns-properties-object-or-null-for-invalid-input") }}</p>
 <p>{{ phrase_html("docs.functions.item_properties.example") }}</p>
 <div class='code'>show_json(item_properties(character.items[0]));</div>
+<p>{{ phrase("docs.functions.item_properties.damage") }}</p>
+<div class="code" id="item-damage-stats">var properties = item_properties({ name: "blade", level: 0 });
+show_json({ attack: properties.attack, damage: properties.damage });
+// {"attack":15,"damage":0}
+show_json(G.items.covemantle.cave);
+// {"attack":120,"damage":120,"lifesteal":24}</div>
 
 <p></p>
 <span class='redlabel'>{{ phrase("docs.reference.source_code") }}</span>

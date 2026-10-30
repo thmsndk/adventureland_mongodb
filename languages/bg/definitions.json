@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Наръчник за развитие",
 	"item.rimeglass.explanation": "Студено на допир. Топлината не го разтапя.",
 	"item.djinncrown.explanation": "Студена корона за неспокоен ум.",
-	"item.covemantle.explanation": "Мракът подхранва този, който я носи. Само в Cave of Darkness: +240 атака и +24% кражба на живот.",
+	"item.covemantle.explanation": "Мракът подхранва този, който я носи. Само в Cave of Darkness: +120 атака, +120 бонус щети и +24% кражба на живот.",
 	"item.stillwaterlens.explanation": "Нещо под стъклото е спряло да се движи.",
 	"monster.rimedjinn.explanation": "Черупката му се пропуква под внезапна поредица от удари.",
 	"condition.rimeshell.name": "Скрежна черупка",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Старите имена остават.",
 	"directory.guide.item-titles.title": "Титли на предметите",
 	"interaction.item_titles.title": "Титли на предметите",
-	"interaction.item_titles.summary": "Neris стои до Smith в Desertland. Тя може да сменя титлата на предмет с друга от запазените му титли."
+	"interaction.item_titles.summary": "Neris стои до Smith в Desertland. Тя може да сменя титлата на предмет с друга от запазените му титли.",
+	"stat.damage.name": "Бонус щети"
 }

@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "성장 가이드",
 	"item.rimeglass.explanation": "만지면 차갑습니다. 따뜻하게 해도 녹지 않습니다.",
 	"item.djinncrown.explanation": "쉬지 못하는 마음을 위한 차가운 왕관.",
-	"item.covemantle.explanation": "어둠이 착용자를 먹여 살립니다. Cave of Darkness 안에서만 공격력 +240, 생명력 흡수 +24%.",
+	"item.covemantle.explanation": "어둠이 착용자를 먹여 살립니다. Cave of Darkness 안에서만 공격력 +120, 추가 피해 +120, 생명력 흡수 +24%.",
 	"item.stillwaterlens.explanation": "유리 아래 무언가가 움직임을 멈췄다.",
 	"monster.rimedjinn.explanation": "갑작스러운 연속 타격에 껍질이 갈라진다.",
 	"condition.rimeshell.name": "서리 껍질",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "옛 이름은 남는 법이지.",
 	"directory.guide.item-titles.title": "아이템 칭호",
 	"interaction.item_titles.title": "아이템 칭호",
-	"interaction.item_titles.summary": "Neris는 Desertland의 Smith 옆에 있습니다. 아이템에 저장된 칭호를 서로 바꿔줍니다."
+	"interaction.item_titles.summary": "Neris는 Desertland의 Smith 옆에 있습니다. 아이템에 저장된 칭호를 서로 바꿔줍니다.",
+	"stat.damage.name": "추가 피해"
 }

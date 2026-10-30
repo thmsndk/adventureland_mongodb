@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Als je Post opent, staan ongelezen berichten nu bovenaan, gemarkeerd als NIEUW, en verdwijnt het getal bij COM.",
 	"update.21_10_26.broadcast.next_event_card": "De kaart VOLGEND EVENEMENT op de hoofdpagina sluit nu aan op de kaarten eronder.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "De Gargoyle heeft nu een schaduw.",
-	"update.21_10_26.broadcast.notes_page": "De pagina Updatenotities op de website leest makkelijker."
+	"update.21_10_26.broadcast.notes_page": "De pagina Updatenotities op de website leest makkelijker.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle geeft in Cave of Darkness nu +120 aanval en +120 bonusschade in plaats van +240 aanval. Levensroof blijft op +24%."
 }

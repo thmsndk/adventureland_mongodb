@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "İlerleme Rehberi",
 	"item.rimeglass.explanation": "Dokununca soğuk. Sıcaklık eritmez.",
 	"item.djinncrown.explanation": "Huzursuz bir zihin için soğuk bir taç.",
-	"item.covemantle.explanation": "Karanlık, giyeni besler. Yalnızca Cave of Darkness içinde: +240 saldırı ve +%24 can çalma.",
+	"item.covemantle.explanation": "Karanlık, giyeni besler. Yalnızca Cave of Darkness içinde: +120 saldırı, +120 bonus hasar ve +%24 can çalma.",
 	"item.stillwaterlens.explanation": "Camın altında bir şeyin hareketi durmuş.",
 	"monster.rimedjinn.explanation": "Ani bir darbe yağmuru kabuğunu çatlatır.",
 	"condition.rimeshell.name": "Kırağı Kabuğu",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Eski adlar yaşar.",
 	"directory.guide.item-titles.title": "Eşya Unvanları",
 	"interaction.item_titles.title": "Eşya Unvanları",
-	"interaction.item_titles.summary": "Neris, Desertland'de Smith'in yanında durur. Bir eşyanın kayıtlı unvanları arasında geçiş yapabilir."
+	"interaction.item_titles.summary": "Neris, Desertland'de Smith'in yanında durur. Bir eşyanın kayıtlı unvanları arasında geçiş yapabilir.",
+	"stat.damage.name": "Bonus Hasar"
 }

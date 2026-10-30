@@ -2814,5 +2814,7 @@
 	"docs.guide.item-titles.guide_code": "Neris 근처에 서 있거나 Computer를 소지하세요. 인벤토리 칸 번호와 저장된 칭호 ID로 set_item_title(num, title)을 사용하세요. 착용 중인 아이템은 먼저 해제해야 합니다.",
 	"docs.guide.item-titles.data": "character.items[num]에서 name은 아이템 ID, level은 강화 레벨, p는 적용 중인 칭호 ID, ps는 저장된 칭호 ID 목록입니다. p와 ps는 없을 수 있습니다. 정의된 활성 칭호는 ps에 없어도 선택할 수 있습니다. num은 0부터 시작하는 인벤토리 칸 번호이며, title은 저장된 칭호 ID입니다.",
 	"docs.guide.item-titles.result": "Promise는 response: \"data\", place: \"item_title\", success: true, num, title, cost, changed를 반환하며 성공합니다. cost는 지불한 골드로, 변경 시 {gold}, 이미 적용 중이면 0입니다. changed는 적용 중인 칭호가 바뀐 경우에만 true입니다.",
-	"docs.guide.item-titles.failure": "Promise가 거부되면 골드는 차감되지 않습니다. 서버 거부 응답에는 response: \"data\", place: \"item_title\", failed: true, reason이 포함됩니다. 잘못된 로컬 인수는 reason: \"invalid\", place: \"item_title\"로 거부됩니다. 가능한 사유:"
+	"docs.guide.item-titles.failure": "Promise가 거부되면 골드는 차감되지 않습니다. 서버 거부 응답에는 response: \"data\", place: \"item_title\", failed: true, reason이 포함됩니다. 잘못된 로컬 인수는 reason: \"invalid\", place: \"item_title\"로 거부됩니다. 가능한 사유:",
+	"docs.guide.rime-djinn.mantle_stats": "이 보너스는 Cave of Darkness 안에서만 적용되며 강화해도 증가하지 않습니다. attack에는 클래스의 무기 및 능력치 배율이 적용됩니다. damage는 방어와 치명타를 포함한 일반 전투 보정이 적용되기 전에 고정 수치를 더합니다. lifesteal은 백분율입니다.",
+	"docs.functions.item_properties.damage": "attack에는 클래스의 무기 및 능력치 배율이 적용됩니다. damage는 이 배율 없이 고정 수치를 더하지만, 일반 전투 보정은 그대로 적용됩니다. item_properties(item)는 기본 속성을 반환하며 맵이나 클래스 보너스는 포함하지 않습니다. Cove Mantle의 맵 보너스는 G.items.covemantle.cave에서 확인하세요."
 }

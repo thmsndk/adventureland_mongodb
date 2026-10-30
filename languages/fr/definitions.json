@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Guide de progression",
 	"item.rimeglass.explanation": "Froid au toucher. La chaleur ne le fera pas fondre.",
 	"item.djinncrown.explanation": "Une couronne froide pour un esprit tourmenté.",
-	"item.covemantle.explanation": "Les ténèbres nourrissent celui qui le porte. Dans Cave of Darkness uniquement : +240 d'attaque et +24% de vol de vie.",
+	"item.covemantle.explanation": "Les ténèbres nourrissent celui qui le porte. Dans Cave of Darkness uniquement : +120 d'attaque, +120 de dégâts bonus et +24% de vol de vie.",
 	"item.stillwaterlens.explanation": "Quelque chose sous le verre a cessé de bouger.",
 	"monster.rimedjinn.explanation": "Sa carapace se fissure sous une soudaine pluie de coups.",
 	"condition.rimeshell.name": "Carapace de givre",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Les anciens noms perdurent.",
 	"directory.guide.item-titles.title": "Titres des objets",
 	"interaction.item_titles.title": "Titres des objets",
-	"interaction.item_titles.summary": "Neris se tient près de Smith à Desertland. Elle peut changer le titre d'un objet parmi ceux qui y sont enregistrés."
+	"interaction.item_titles.summary": "Neris se tient près de Smith à Desertland. Elle peut changer le titre d'un objet parmi ceux qui y sont enregistrés.",
+	"stat.damage.name": "Dégâts bonus"
 }

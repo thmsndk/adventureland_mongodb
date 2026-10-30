@@ -1,5 +1,9 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Note under item:covemantle (changed) in the change list of the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.item_covemantle": "Cove Mantle now gives +120 attack and +120 bonus damage in Cave of Darkness instead of +240 attack. Lifesteal stays at +24%.",
+	// Title of the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.title": "Cove Mantle",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.mail_delete": "Deleting mail works again.",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.

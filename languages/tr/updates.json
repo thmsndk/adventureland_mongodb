@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Posta açıldığında okunmamış postalar artık YENİ etiketiyle en üstte gösteriliyor ve İLT üzerindeki sayı kayboluyor.",
 	"update.21_10_26.broadcast.next_event_card": "Ana sayfadaki SIRADAKİ ETKİNLİK kartı artık altındaki kartlarla hizalı.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle'un artık bir gölgesi var.",
-	"update.21_10_26.broadcast.notes_page": "Sitedeki Güncelleme Notları sayfası artık daha kolay okunuyor."
+	"update.21_10_26.broadcast.notes_page": "Sitedeki Güncelleme Notları sayfası artık daha kolay okunuyor.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle artık Cave of Darkness içinde +240 saldırı yerine +120 saldırı ve +120 bonus hasar veriyor. Can çalma +%24 olarak kalıyor."
 }

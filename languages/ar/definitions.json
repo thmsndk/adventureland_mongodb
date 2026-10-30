@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "دليل التقدم",
 	"item.rimeglass.explanation": "بارد عند اللمس. الدفء لن يذيبه.",
 	"item.djinncrown.explanation": "تاج بارد لعقل لا يهدأ.",
-	"item.covemantle.explanation": "الظلام يغذّي من يرتديه. داخل Cave of Darkness فقط: زيادة 240 في الهجوم و24% في امتصاص الصحة.",
+	"item.covemantle.explanation": "الظلام يغذّي من يرتديه. داخل Cave of Darkness فقط: +120 هجوم و+120 ضرر إضافي و+24% امتصاص صحة.",
 	"item.stillwaterlens.explanation": "شيء تحت الزجاج توقف عن الحركة.",
 	"monster.rimedjinn.explanation": "تتشقق قشرته تحت وابل مفاجئ من الضربات.",
 	"condition.rimeshell.name": "قشرة الصقيع",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "الأسماء القديمة تبقى.",
 	"directory.guide.item-titles.title": "ألقاب العناصر",
 	"interaction.item_titles.title": "ألقاب العناصر",
-	"interaction.item_titles.summary": "تقف Neris بجانب Smith في Desertland. يمكنها تبديل لقب العنصر بين ألقابه المحفوظة."
+	"interaction.item_titles.summary": "تقف Neris بجانب Smith في Desertland. يمكنها تبديل لقب العنصر بين ألقابه المحفوظة.",
+	"stat.damage.name": "ضرر إضافي"
 }

@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Khi mở Thư, thư chưa đọc giờ hiện lên đầu với nhãn MỚI, và con số ở LIÊN LẠC biến mất.",
 	"update.21_10_26.broadcast.next_event_card": "Thẻ SỰ KIỆN TIẾP THEO ở trang chính giờ thẳng hàng với các thẻ bên dưới.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle giờ đã có bóng.",
-	"update.21_10_26.broadcast.notes_page": "Trang Ghi chú cập nhật trên website giờ dễ đọc hơn."
+	"update.21_10_26.broadcast.notes_page": "Trang Ghi chú cập nhật trên website giờ dễ đọc hơn.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle giờ cho +120 tấn công và +120 sát thương cộng thêm trong Cave of Darkness thay vì +240 tấn công. Hút máu vẫn là +24%."
 }

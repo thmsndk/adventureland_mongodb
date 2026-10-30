@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Przewodnik rozwoju",
 	"item.rimeglass.explanation": "Zimne w dotyku. Ciepło go nie stopi.",
 	"item.djinncrown.explanation": "Zimna korona dla niespokojnego umysłu.",
-	"item.covemantle.explanation": "Mrok karmi tego, kto go nosi. Tylko w Cave of Darkness: +240 do ataku i +24% do kradzieży życia.",
+	"item.covemantle.explanation": "Mrok karmi tego, kto go nosi. Tylko w Cave of Darkness: +120 do ataku, +120 dodatkowych obrażeń i +24% do kradzieży życia.",
 	"item.stillwaterlens.explanation": "Coś pod szkłem przestało się poruszać.",
 	"monster.rimedjinn.explanation": "Jego pancerz pęka pod nagłą serią ciosów.",
 	"condition.rimeshell.name": "Pancerz szronu",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Dawne imiona trwają.",
 	"directory.guide.item-titles.title": "Tytuły przedmiotów",
 	"interaction.item_titles.title": "Tytuły przedmiotów",
-	"interaction.item_titles.summary": "Neris stoi obok Smith w Desertland. Może przełączać przedmiot między zapisanymi na nim tytułami."
+	"interaction.item_titles.summary": "Neris stoi obok Smith w Desertland. Może przełączać przedmiot między zapisanymi na nim tytułami.",
+	"stat.damage.name": "Dodatkowe obrażenia"
 }

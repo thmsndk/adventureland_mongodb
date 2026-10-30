@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "เมื่อเปิดจดหมาย จดหมายที่ยังไม่ได้อ่านจะแสดงก่อนพร้อมป้าย ใหม่ และตัวเลขที่ สื่อสาร จะหายไป",
 	"update.21_10_26.broadcast.next_event_card": "การ์ด กิจกรรมถัดไป ในหน้าหลักเรียงตรงกับการ์ดด้านล่างแล้ว",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle มีเงาแล้ว",
-	"update.21_10_26.broadcast.notes_page": "หน้า บันทึกอัปเดต บนเว็บไซต์อ่านง่ายขึ้นแล้ว"
+	"update.21_10_26.broadcast.notes_page": "หน้า บันทึกอัปเดต บนเว็บไซต์อ่านง่ายขึ้นแล้ว",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "ตอนนี้ Cove Mantle ให้พลังโจมตี +120 และความเสียหายเพิ่มเติม +120 ใน Cave of Darkness แทนพลังโจมตี +240 ส่วนดูดพลังชีวิตยังคงอยู่ที่ +24%"
 }

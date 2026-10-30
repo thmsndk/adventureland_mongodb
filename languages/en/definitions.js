@@ -1,5 +1,7 @@
 // English display text from loaded game definitions. Canonical G is not localized.
 module.exports = {
+	// Item stat damage: flat attack bonus that skips weapon/stat scaling. Normal combat modifiers still apply.
+	"stat.damage.name": "Bonus Damage",
 	// Neris idle dialogue. Old names means titles earned by an item.
 	"npc.titlekeeper.says": "Old names endure.",
 	// Guide and service directory title; item titles, not player achievements.
@@ -92,8 +94,8 @@ module.exports = {
 	"item.rimeglass.explanation": "Cold to the touch. Warmth won't melt it.",
 	// Item tooltip prose. Preserve the item name when referenced; concise in-world voice.
 	"item.djinncrown.explanation": "A cold crown for a restless mind.",
-	// Item tooltip and guide. Bonuses apply only in Cave of Darkness; preserve the map name and quantities. Attack uses normal equipment scaling.
-	"item.covemantle.explanation": "The dark feeds its wearer. In Cave of Darkness only: +240 attack and +24% lifesteal.",
+	// Item tooltip and guide. Bonuses apply only in Cave of Darkness; preserve the map name and quantities. attack uses weapon/stat scaling; damage is a flat bonus before normal combat modifiers.
+	"item.covemantle.explanation": "The dark feeds its wearer. In Cave of Darkness only: +120 attack, +120 bonus damage and +24% lifesteal.",
 	// Item tooltip prose. Preserve the item name when referenced; concise in-world voice.
 	"item.stillwaterlens.explanation": "Something beneath the glass has stopped moving.",
 	// Rime Djinn tooltip; a shell broken by a burst of damage.

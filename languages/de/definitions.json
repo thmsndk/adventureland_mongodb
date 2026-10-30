@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Fortschrittsratgeber",
 	"item.rimeglass.explanation": "Kalt bei Berührung. Wärme bringt es nicht zum Schmelzen.",
 	"item.djinncrown.explanation": "Eine kalte Krone für einen ruhelosen Geist.",
-	"item.covemantle.explanation": "Die Dunkelheit nährt den Träger. Nur in Cave of Darkness: +240 Angriff und +24% Lebensraub.",
+	"item.covemantle.explanation": "Die Dunkelheit nährt den Träger. Nur in Cave of Darkness: +120 Angriff, +120 Bonusschaden und +24% Lebensraub.",
 	"item.stillwaterlens.explanation": "Etwas unter dem Glas bewegt sich nicht mehr.",
 	"monster.rimedjinn.explanation": "Sein Panzer reißt unter einem plötzlichen Hagel von Schlägen.",
 	"condition.rimeshell.name": "Raureifpanzer",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Alte Namen bleiben.",
 	"directory.guide.item-titles.title": "Gegenstandstitel",
 	"interaction.item_titles.title": "Gegenstandstitel",
-	"interaction.item_titles.summary": "Neris steht neben Smith in Desertland. Sie kann zwischen den gespeicherten Titeln eines Gegenstands wechseln."
+	"interaction.item_titles.summary": "Neris steht neben Smith in Desertland. Sie kann zwischen den gespeicherten Titeln eines Gegenstands wechseln.",
+	"stat.damage.name": "Bonusschaden"
 }

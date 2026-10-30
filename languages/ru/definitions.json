@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Путеводитель развития",
 	"item.rimeglass.explanation": "Холодное на ощупь. Тепло его не растопит.",
 	"item.djinncrown.explanation": "Холодная корона для беспокойного ума.",
-	"item.covemantle.explanation": "Тьма питает того, кто её носит. Только в Cave of Darkness: +240 к атаке и +24% к краже жизни.",
+	"item.covemantle.explanation": "Тьма питает того, кто её носит. Только в Cave of Darkness: +120 к атаке, +120 бонусного урона и +24% к краже жизни.",
 	"item.stillwaterlens.explanation": "Что-то под стеклом перестало двигаться.",
 	"monster.rimedjinn.explanation": "Его панцирь трескается под внезапным шквалом ударов.",
 	"condition.rimeshell.name": "Инеевый панцирь",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Старые имена не забыты.",
 	"directory.guide.item-titles.title": "Титулы предметов",
 	"interaction.item_titles.title": "Титулы предметов",
-	"interaction.item_titles.summary": "Neris стоит рядом со Smith в Desertland. Она может переключать сохранённые титулы предмета."
+	"interaction.item_titles.summary": "Neris стоит рядом со Smith в Desertland. Она может переключать сохранённые титулы предмета.",
+	"stat.damage.name": "Бонусный урон"
 }

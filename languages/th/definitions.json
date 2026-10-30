@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "คู่มือพัฒนาตัวละคร",
 	"item.rimeglass.explanation": "เย็นเมื่อสัมผัส ความอุ่นก็ละลายมันไม่ได้",
 	"item.djinncrown.explanation": "มงกุฎเย็นเยียบสำหรับจิตใจที่ไม่เคยสงบ",
-	"item.covemantle.explanation": "ความมืดหล่อเลี้ยงผู้สวมใส่ เฉพาะใน Cave of Darkness: พลังโจมตี +240 และดูดพลังชีวิต +24%",
+	"item.covemantle.explanation": "ความมืดหล่อเลี้ยงผู้สวมใส่ เฉพาะใน Cave of Darkness: พลังโจมตี +120 ความเสียหายเพิ่มเติม +120 และดูดพลังชีวิต +24%",
 	"item.stillwaterlens.explanation": "บางสิ่งใต้แก้วหยุดเคลื่อนไหวแล้ว",
 	"monster.rimedjinn.explanation": "เปลือกของมันแตกร้าวเมื่อถูกโจมตีรัวอย่างฉับพลัน",
 	"condition.rimeshell.name": "เปลือกน้ำค้างแข็ง",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "ชื่อเก่ายังคงอยู่",
 	"directory.guide.item-titles.title": "ฉายาของไอเทม",
 	"interaction.item_titles.title": "ฉายาของไอเทม",
-	"interaction.item_titles.summary": "Neris อยู่ข้าง Smith ใน Desertland เธอสามารถสลับฉายาที่บันทึกไว้บนไอเทมได้"
+	"interaction.item_titles.summary": "Neris อยู่ข้าง Smith ใน Desertland เธอสามารถสลับฉายาที่บันทึกไว้บนไอเทมได้",
+	"stat.damage.name": "ความเสียหายเพิ่มเติม"
 }

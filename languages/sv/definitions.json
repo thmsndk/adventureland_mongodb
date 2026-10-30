@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Utvecklingsguide",
 	"item.rimeglass.explanation": "Kall vid beröring. Värme smälter den inte.",
 	"item.djinncrown.explanation": "En kall krona för ett rastlöst sinne.",
-	"item.covemantle.explanation": "Mörkret livnär den som bär den. Endast i Cave of Darkness: +240 attack och +24% livsstöld.",
+	"item.covemantle.explanation": "Mörkret livnär den som bär den. Endast i Cave of Darkness: +120 attack, +120 bonusskada och +24% livsstöld.",
 	"item.stillwaterlens.explanation": "Något under glaset har slutat röra sig.",
 	"monster.rimedjinn.explanation": "Skalet spricker under en plötslig skur av slag.",
 	"condition.rimeshell.name": "Rimfrostskal",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Gamla namn består.",
 	"directory.guide.item-titles.title": "Föremålstitlar",
 	"interaction.item_titles.title": "Föremålstitlar",
-	"interaction.item_titles.summary": "Neris står bredvid Smith i Desertland. Hon kan byta mellan ett föremåls sparade titlar."
+	"interaction.item_titles.summary": "Neris står bredvid Smith i Desertland. Hon kan byta mellan ett föremåls sparade titlar.",
+	"stat.damage.name": "Bonusskada"
 }

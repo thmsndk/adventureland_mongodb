@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Pagbukas mo ng Liham, nauuna na ang mga hindi pa nababasang liham na may markang BAGO, at nawawala ang bilang sa KOM.",
 	"update.21_10_26.broadcast.next_event_card": "Nakahanay na ang card na SUSUNOD NA KAGANAPAN sa main page sa mga card sa ilalim nito.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "May anino na ang Gargoyle.",
-	"update.21_10_26.broadcast.notes_page": "Mas madali nang basahin ang page na Mga Tala ng Update sa website."
+	"update.21_10_26.broadcast.notes_page": "Mas madali nang basahin ang page na Mga Tala ng Update sa website.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Nagbibigay na ngayon ang Cove Mantle ng +120 atake at +120 bonus na pinsala sa Cave of Darkness sa halip na +240 atake. Nananatili sa +24% ang pagsipsip ng buhay."
 }

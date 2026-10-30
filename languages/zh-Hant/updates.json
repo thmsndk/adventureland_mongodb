@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "打開郵件時，未讀郵件現在會帶「新郵件」標記排在最前，通訊上的數字也會消失。",
 	"update.21_10_26.broadcast.next_event_card": "主頁上的「下一場活動」卡片現在與下方卡片對齊。",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle 現在有影子了。",
-	"update.21_10_26.broadcast.notes_page": "網站上的「更新說明」頁面更容易閱讀了。"
+	"update.21_10_26.broadcast.notes_page": "網站上的「更新說明」頁面更容易閱讀了。",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle在Cave of Darkness內的效果，從攻擊力+240調整為攻擊力+120與額外傷害+120。生命竊取仍為+24%。"
 }

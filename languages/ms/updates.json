@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Apabila membuka E-mel, e-mel yang belum dibaca kini dipaparkan dahulu dengan tanda BAHARU, dan nombor pada KOM hilang.",
 	"update.21_10_26.broadcast.next_event_card": "Kad ACARA SETERUSNYA di halaman utama kini sejajar dengan kad di bawahnya.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle kini mempunyai bayang-bayang.",
-	"update.21_10_26.broadcast.notes_page": "Halaman Nota Kemas Kini di laman web lebih mudah dibaca."
+	"update.21_10_26.broadcast.notes_page": "Halaman Nota Kemas Kini di laman web lebih mudah dibaca.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle kini memberikan +120 serangan dan +120 kerosakan bonus di Cave of Darkness, menggantikan +240 serangan. Sedutan nyawa kekal +24%."
 }

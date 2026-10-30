@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "成长指南",
 	"item.rimeglass.explanation": "触手冰冷。温暖也无法让它融化。",
 	"item.djinncrown.explanation": "为不安的心灵戴上一顶冰冷的王冠。",
-	"item.covemantle.explanation": "黑暗滋养着穿戴者。仅在Cave of Darkness内：攻击力+240，生命偷取+24%。",
+	"item.covemantle.explanation": "黑暗滋养着穿戴者。仅在Cave of Darkness内：攻击力+120，额外伤害+120，生命偷取+24%。",
 	"item.stillwaterlens.explanation": "玻璃下的某个东西不再动了。",
 	"monster.rimedjinn.explanation": "骤雨般的连击会击裂它的外壳。",
 	"condition.rimeshell.name": "霜壳",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "旧名长存。",
 	"directory.guide.item-titles.title": "物品称号",
 	"interaction.item_titles.title": "物品称号",
-	"interaction.item_titles.summary": "Neris就在Desertland的Smith旁边。她可以为物品切换已保存的称号。"
+	"interaction.item_titles.summary": "Neris就在Desertland的Smith旁边。她可以为物品切换已保存的称号。",
+	"stat.damage.name": "额外伤害"
 }

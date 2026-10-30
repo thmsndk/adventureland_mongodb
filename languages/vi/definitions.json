@@ -1599,7 +1599,7 @@
 	"directory.guide.progression-guide.title": "Hướng dẫn phát triển",
 	"item.rimeglass.explanation": "Lạnh khi chạm vào. Hơi ấm không làm nó tan.",
 	"item.djinncrown.explanation": "Chiếc vương miện lạnh dành cho một tâm trí không yên.",
-	"item.covemantle.explanation": "Bóng tối nuôi dưỡng người mặc. Chỉ trong Cave of Darkness: +240 tấn công và +24% hút máu.",
+	"item.covemantle.explanation": "Bóng tối nuôi dưỡng người mặc. Chỉ trong Cave of Darkness: +120 tấn công, +120 sát thương cộng thêm và +24% hút máu.",
 	"item.stillwaterlens.explanation": "Thứ gì đó bên dưới lớp kính đã ngừng chuyển động.",
 	"monster.rimedjinn.explanation": "Lớp vỏ nứt ra trước một loạt đòn đánh dồn dập bất ngờ.",
 	"condition.rimeshell.name": "Vỏ Sương Giá",
@@ -2296,5 +2296,6 @@
 	"npc.titlekeeper.says": "Tên xưa vẫn còn mãi.",
 	"directory.guide.item-titles.title": "Danh hiệu vật phẩm",
 	"interaction.item_titles.title": "Danh hiệu vật phẩm",
-	"interaction.item_titles.summary": "Neris đứng cạnh Smith ở Desertland. Cô ấy có thể chuyển giữa các danh hiệu đã lưu trên một vật phẩm."
+	"interaction.item_titles.summary": "Neris đứng cạnh Smith ở Desertland. Cô ấy có thể chuyển giữa các danh hiệu đã lưu trên một vật phẩm.",
+	"stat.damage.name": "Sát thương cộng thêm"
 }

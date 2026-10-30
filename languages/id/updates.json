@@ -937,5 +937,7 @@
 	"update.21_10_26.broadcast.mail_unread": "Saat membuka Surat, surat yang belum dibaca kini tampil paling atas dengan tanda BARU, dan angka di KOM hilang.",
 	"update.21_10_26.broadcast.next_event_card": "Kartu ACARA BERIKUTNYA di halaman utama kini sejajar dengan kartu di bawahnya.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle kini punya bayangan.",
-	"update.21_10_26.broadcast.notes_page": "Halaman Catatan Pembaruan di situs web kini lebih mudah dibaca."
+	"update.21_10_26.broadcast.notes_page": "Halaman Catatan Pembaruan di situs web kini lebih mudah dibaca.",
+	"update.30_10_26.release.title": "Cove Mantle",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle kini memberi +120 serangan dan +120 bonus kerusakan di Cave of Darkness, bukan lagi +240 serangan. Isap nyawa tetap +24%."
 }
