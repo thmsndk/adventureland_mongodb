@@ -79,7 +79,10 @@ async function fixture(t, options = {}) {
 	vm.runInContext(["restore_state", "init_socket_io"].map((name) => extract(source, name)).join("\n"), c);
 	if (options.looseLimit) {
 		vm.runInContext(["is_socket_allowed", "disconnect_old_sockets"].map((name) => extract(source, name)).join("\n"), c);
-		vm.runInContext(["get_ip_raw", "get_ip_server"].map((name) => extract(read("node/server_functions.js"), name)).join("\n"), c);
+		vm.runInContext(
+			["get_ip_raw", "get_ip_server"].map((name) => extract(read("node/server_functions.js"), name)).join("\n"),
+			c,
+		);
 	}
 	const httpServer = http.createServer();
 	const server = new Server(httpServer, {
@@ -147,7 +150,12 @@ async function fixture(t, options = {}) {
 	}
 	async function connectObserver() {
 		const connected = waitFor(server, "connection");
-		const client = connect(address, { path: "/disconnect-test/", forceNew: true, reconnection: false, transports: ["websocket"] });
+		const client = connect(address, {
+			path: "/disconnect-test/",
+			forceNew: true,
+			reconnection: false,
+			transports: ["websocket"],
+		});
 		clients.push(client);
 		const [socket] = await connected;
 		await waitFor(client, "connect");

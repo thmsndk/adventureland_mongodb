@@ -60,7 +60,13 @@ function gather_fixture() {
 	});
 	c.Math.random = () => 0;
 	load(c, "js/old_common_functions.js", ["can_stack", "can_add_item"]);
-	load(c, "node/server_functions.js", ["cache_item", "exchange", "item_to_phrase", "startswith_an", "add_item_property"]);
+	load(c, "node/server_functions.js", [
+		"cache_item",
+		"exchange",
+		"item_to_phrase",
+		"startswith_an",
+		"add_item_property",
+	]);
 	load(c, "node/server.js", ["create_new_item", "add_item"]);
 	const ignore = read("node/server_functions.js").match(/var item_p_ignore = \{[\s\S]*?\};/)[0];
 	vm.runInContext(ignore, c);
@@ -166,7 +172,14 @@ test("non-item rewards never claim an inventory slot", () => {
 test("stacked gathering rewards report the updated public stack without private item fields", () => {
 	const h = gather_fixture();
 	h.c.Math.random = () => 0.05;
-	h.player.items[0] = { name: "gemfragment", q: 7, o: "private-owner", oo: "private-history", src: "private-source", grace: 2 };
+	h.player.items[0] = {
+		name: "gemfragment",
+		q: 7,
+		o: "private-owner",
+		oo: "private-history",
+		src: "private-source",
+		grace: 2,
+	};
 	h.complete("mining", "m1");
 	const data = h.packets.find(([event, data]) => event === "game_response" && data.cevent === "mining_success")[1];
 	assert.equal(data.reward, "gemfragment");
