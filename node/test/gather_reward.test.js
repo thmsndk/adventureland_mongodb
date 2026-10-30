@@ -73,9 +73,9 @@ function gather_fixture() {
 		c,
 		player,
 		packets,
-		complete(skill, drop) {
+		complete(skill, drop, request_id = skill + "-req") {
 			packets.length = 0;
-			player.c[skill] = { ms: 0, drop, request_id: skill + "-req" };
+			player.c[skill] = { ms: 0, drop, request_id };
 			c.ref = player.c[skill];
 			c.name = skill;
 			delete player.c[skill];
@@ -147,4 +147,29 @@ test("fishing and mining misses stay without reward", () => {
 			["ui", { name: "Fisher", type: skill + "_none", cevent: true, request_id: skill + "-req" }],
 		]);
 	}
+});
+
+test("non-item rewards never claim an inventory slot", () => {
+	for (const reward of ["gold", "shells"]) {
+		const h = gather_fixture();
+		h.c.Math.random = () => 0.05;
+		h.player.gold = 0;
+		h.c.D.drops.currency = [[1, reward, 10]];
+		h.complete("fishing", "currency");
+		const data = h.packets.find(([event, data]) => event === "game_response" && data.cevent === "fishing_success")[1];
+		assert.equal(data.reward, undefined);
+		assert.equal(data.num, undefined);
+		assert.equal(data.item, undefined);
+	}
+});
+
+test("stacked gathering rewards report the updated public stack without private item fields", () => {
+	const h = gather_fixture();
+	h.c.Math.random = () => 0.05;
+	h.player.items[0] = { name: "gemfragment", q: 7, o: "private-owner", oo: "private-history", src: "private-source", grace: 2 };
+	h.complete("mining", "m1");
+	const data = h.packets.find(([event, data]) => event === "game_response" && data.cevent === "mining_success")[1];
+	assert.equal(data.reward, "gemfragment");
+	assert.equal(data.num, 0);
+	assert.deepEqual(data.item, { name: "gemfragment", q: 8 });
 });

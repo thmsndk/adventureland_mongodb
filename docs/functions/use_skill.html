@@ -4,6 +4,7 @@
 <p>{{ phrase_html("docs.functions.use_skill.returns-one-promise-pickpocket-fishing-and-mining-wait") }}</p>
 <p>{{ phrase_html("docs.functions.use_skill.promise-failures-unless-a-function-specific-note-says") }}</p>
 <p>{{ phrase_html("docs.functions.use_skill.notes-targets-may-be-entity-objects-character-names") }}</p>
+{% include "docs/shared/gathering-results.html" %}
 <p>{{ phrase_html("docs.functions.use_skill.example") }}</p>
 <div class='code'>async function example() {
 	var result = await use_skill("fishing", null, null, 20000);

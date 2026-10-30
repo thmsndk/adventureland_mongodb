@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Kortet NÄSTA EVENEMANG på startsidan ligger nu i linje med korten under det.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nu en skugga.",
 	"update.21_10_26.broadcast.notes_page": "Sidan Uppdateringsnyheter på webbplatsen är lättare att läsa.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle ger nu +120 attack och +120 bonusskada i Cave of Darkness i stället för +240 attack. Livsstöld är fortfarande +24%."
+	"update.30_10_26.release.title": "Cove Mantle och rättningar",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle ger nu +120 attack och +120 bonusskada i Cave of Darkness i stället för +240 attack. Livsstöld är fortfarande +24%.",
+	"update.30_10_26.release.connection_limit": "För många öppna anslutningar kopplar inte längre bort alla väntande inloggningar.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe visar återanslutning så länge det fortsätter att försöka ansluta.",
+	"update.30_10_26.release.cosmetic_sources": "INFO för en kosmetikburk visar bara källorna till just det utseendet.",
+	"update.30_10_26.release.ingredient_labels": "Tillverkningsmaterial visar rätt etikett: Kan samlas eller Kan användas.",
+	"update.30_10_26.release.home_drop_info": "Föremålets INFO visar nu hemserverns byten under ”Byten på hemservern”.",
+	"update.30_10_26.release.recipe_output_info": "Make a Wish-burken visar nu sitt recept i INFO.",
+	"update.30_10_26.release.gathering_sources": "Föremålets INFO visar var det kan fås genom fiske eller gruvdrift.",
+	"update.30_10_26.release.gathering_results": "Resultat från fiske och gruvdrift innehåller belöningsuppgifter när du får ett föremål.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() hoppar över neutrala och allierade karaktärer i Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe tar hänsyn till path_check vid get_nearest_monster({path_check:true})."
 }

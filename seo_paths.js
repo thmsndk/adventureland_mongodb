@@ -17,7 +17,7 @@ const DOCS_PATHS = [
 	"/docs/code/functions/compound",
 	"/docs/code/functions/upgrade",
 	"/docs/code/functions/enter",
-	"/docs/code/functions/get_nearest_monster",
+	"/docs/code/functions/get_nearest_monster", // Cave allies and optional path checks.
 	"/docs/code/functions/buy",
 	"/docs/code/functions/sell",
 	"/docs/code/functions/get_socket",
@@ -49,7 +49,7 @@ const DOCS_PATHS = [
 	"/docs/code/functions/say",
 	"/docs/code/functions/smart_move",
 	"/docs/code/functions/upload_code",
-	"/docs/code/functions/use_skill",
+	"/docs/code/functions/use_skill", // Gathering result, miss and failure examples.
 	"/docs/code/game/events",
 	"/docs/code/links",
 	"/docs/code/monster/reference", // Includes single-map and multi-map spawn boundaries.

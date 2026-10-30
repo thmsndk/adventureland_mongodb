@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Kortet NÆSTE EVENT på forsiden flugter nu med kortene under det.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nu en skygge.",
 	"update.21_10_26.broadcast.notes_page": "Siden Opdateringsnoter på hjemmesiden er nemmere at læse.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle giver nu +120 angreb og +120 bonusskade i Cave of Darkness i stedet for +240 angreb. Livstyveri er stadig +24%."
+	"update.30_10_26.release.title": "Cove Mantle og rettelser",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle giver nu +120 angreb og +120 bonusskade i Cave of Darkness i stedet for +240 angreb. Livstyveri er stadig +24%.",
+	"update.30_10_26.release.connection_limit": "For mange åbne forbindelser afbryder ikke længere alle ventende loginforsøg.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe viser genoprettelse af forbindelsen, så længe det fortsat forsøger at oprette forbindelse.",
+	"update.30_10_26.release.cosmetic_sources": "INFO for en kosmetikbeholder viser kun kilderne til netop det udseende.",
+	"update.30_10_26.release.ingredient_labels": "Fremstillingsmaterialer viser den korrekte etiket: Kan indsamles eller Kan bruges.",
+	"update.30_10_26.release.home_drop_info": "Genstandens INFO viser nu hjemmeserverens bytte under »Bytte på hjemserveren«.",
+	"update.30_10_26.release.recipe_output_info": "Make a Wish-beholderen viser nu sin opskrift i INFO.",
+	"update.30_10_26.release.gathering_sources": "Genstandens INFO viser, hvor den kan skaffes gennem fiskeri eller minedrift.",
+	"update.30_10_26.release.gathering_results": "Resultater fra fiskeri og minedrift indeholder oplysninger om belønningen, når du får en genstand.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() springer neutrale og allierede figurer i Cave over.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe tager højde for path_check ved brug af get_nearest_monster({path_check:true})."
 }

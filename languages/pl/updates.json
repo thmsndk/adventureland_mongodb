@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Karta NASTĘPNE WYDARZENIE na stronie głównej jest teraz wyrównana z kartami pod nią.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle ma teraz cień.",
 	"update.21_10_26.broadcast.notes_page": "Stronę Aktualizacje w serwisie łatwiej teraz czytać.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle daje teraz +120 do ataku i +120 dodatkowych obrażeń w Cave of Darkness zamiast +240 do ataku. Kradzież życia pozostaje na poziomie +24%."
+	"update.30_10_26.release.title": "Cove Mantle i poprawki",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle daje teraz +120 do ataku i +120 dodatkowych obrażeń w Cave of Darkness zamiast +240 do ataku. Kradzież życia pozostaje na poziomie +24%.",
+	"update.30_10_26.release.connection_limit": "Zbyt wiele otwartych połączeń nie rozłącza już wszystkich oczekujących logowań.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe pokazuje ponowne łączenie, dopóki nadal próbuje się połączyć.",
+	"update.30_10_26.release.cosmetic_sources": "Sekcja INFO słoika z wyglądem pokazuje tylko źródła tego wyglądu.",
+	"update.30_10_26.release.ingredient_labels": "Materiały rzemieślnicze mają prawidłową etykietę: Do zbierania lub Do użycia.",
+	"update.30_10_26.release.home_drop_info": "Sekcja INFO przedmiotu pokazuje teraz łupy z serwera macierzystego pod nagłówkiem „Łupy na serwerze macierzystym”.",
+	"update.30_10_26.release.recipe_output_info": "Słoik Make a Wish pokazuje teraz swój przepis w INFO.",
+	"update.30_10_26.release.gathering_sources": "Sekcja INFO przedmiotu pokazuje, gdzie można go zdobyć przez łowienie lub wydobycie.",
+	"update.30_10_26.release.gathering_results": "Wyniki łowienia i wydobycia zawierają szczegóły nagrody, gdy otrzymasz przedmiot.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() pomija neutralne i sojusznicze postacie w Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe uwzględnia path_check przy użyciu get_nearest_monster({path_check:true})."
 }

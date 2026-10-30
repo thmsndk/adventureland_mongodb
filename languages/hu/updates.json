@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "A főoldalon a KÖVETKEZŐ ESEMÉNY kártya most egy vonalban van az alatta lévő kártyákkal.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "A Gargoyle-nak mostantól van árnyéka.",
 	"update.21_10_26.broadcast.notes_page": "A weboldal Frissítési jegyzetek oldala könnyebben olvasható.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "A Cove Mantle most +240 támadás helyett +120 támadást és +120 bónuszsebzést ad a Cave of Darkness területén. Az életlopás +24% marad."
+	"update.30_10_26.release.title": "Cove Mantle és javítások",
+	"update.30_10_26.release.item_covemantle": "A Cove Mantle most +240 támadás helyett +120 támadást és +120 bónuszsebzést ad a Cave of Darkness területén. Az életlopás +24% marad.",
+	"update.30_10_26.release.connection_limit": "A túl sok nyitott kapcsolat többé nem szakítja meg az összes várakozó bejelentkezést.",
+	"update.30_10_26.release.mainframe_retry_status": "A Mainframe újracsatlakozást jelez, amíg tovább próbál kapcsolódni.",
+	"update.30_10_26.release.cosmetic_sources": "A kozmetikai üveg INFÓ része csak az adott külső beszerzési helyeit mutatja.",
+	"update.30_10_26.release.ingredient_labels": "A készítéshez használt alapanyagokon a megfelelő Gyűjthető vagy Használható címke jelenik meg.",
+	"update.30_10_26.release.home_drop_info": "A tárgy INFÓ része mostantól a „Zsákmány a hazai szerveren” alatt mutatja az otthoni szerver zsákmányát.",
+	"update.30_10_26.release.recipe_output_info": "A Make a Wish üveg receptje mostantól megjelenik az INFÓ részben.",
+	"update.30_10_26.release.gathering_sources": "A tárgy INFÓ része megmutatja, hol szerezhető meg horgászattal vagy bányászattal.",
+	"update.30_10_26.release.gathering_results": "A horgászat és bányászat eredménye tartalmazza a jutalom adatait, ha tárgyat kapsz.",
+	"update.30_10_26.release.cave_monster_targets": "A get_nearest_monster() kihagyja a Cave semleges és szövetséges karaktereit.",
+	"update.30_10_26.release.mainframe_path_check": "A Mainframe figyelembe veszi a path_check beállítást a get_nearest_monster({path_check:true}) használatakor."
 }

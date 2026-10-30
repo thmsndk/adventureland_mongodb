@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "La carte PROCHAIN ÉVÉNEMENT de la page d'accueil est désormais alignée sur les cartes en dessous.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Le Gargoyle a désormais une ombre.",
 	"update.21_10_26.broadcast.notes_page": "La page Notes de mise à jour du site est plus facile à lire.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle accorde désormais +120 d'attaque et +120 de dégâts bonus dans Cave of Darkness au lieu de +240 d'attaque. Le vol de vie reste à +24%."
+	"update.30_10_26.release.title": "Cove Mantle et correctifs",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle accorde désormais +120 d'attaque et +120 de dégâts bonus dans Cave of Darkness au lieu de +240 d'attaque. Le vol de vie reste à +24%.",
+	"update.30_10_26.release.connection_limit": "Un trop grand nombre de connexions ouvertes ne déconnecte plus toutes les connexions en attente.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe affiche une reconnexion tant qu’il continue d’essayer de se connecter.",
+	"update.30_10_26.release.cosmetic_sources": "La section INFO d’un bocal cosmétique n’affiche que les sources de cette apparence.",
+	"update.30_10_26.release.ingredient_labels": "Les matériaux d’artisanat affichent la bonne mention : À collectionner ou Utilisable.",
+	"update.30_10_26.release.home_drop_info": "La section INFO des objets affiche désormais le butin du serveur d’origine sous « Butin du serveur d’origine  ».",
+	"update.30_10_26.release.recipe_output_info": "Le bocal Make a Wish affiche désormais sa recette dans INFO.",
+	"update.30_10_26.release.gathering_sources": "La section INFO des objets indique où les obtenir par la pêche ou l’extraction minière.",
+	"update.30_10_26.release.gathering_results": "Les résultats de pêche et d’extraction minière incluent les détails de la récompense lorsqu’un objet est reçu.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ignore les personnages neutres et alliés de Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe tient compte de path_check lors de l’appel à get_nearest_monster({path_check:true})."
 }

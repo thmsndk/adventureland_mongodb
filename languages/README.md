@@ -118,6 +118,8 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+October 30 support fixes: the release title, ten fix notes and three CODE explanations are translated and proofread in all 32 languages. Existing INFO, Collectable, Usable and Home Server Drops labels are reused. Gathering hits, actual item awards, zero-based slots, whole-stack quantities and Cave targeting rules were checked. Arabic CODE identifiers keep their left-to-right order.
+
 October 30: Cove Mantle's revised bonuses, Bonus Damage label, CODE explanations and release note are translated and proofread in all 32 languages. The 120/120 split, unchanged 24% lifesteal, map restriction and CODE identifiers were checked.
 
 October 28 mail and page fixes: the mail list's NEW tag and five release notes (mail deletion, unread mail and the COM count, the NEXT EVENT card, the Gargoyle's shadow, the update notes page) are translated and proofread in all 32 languages. The NEW tag agrees with each catalog's own word for one letter (for example Polish NOWA for wiadomość, Ukrainian НОВИЙ for лист, Swedish NYTT for brev, Japanese 新着). The notes reuse each language's Mail, COM, NEW, NEXT EVENT and Update Notes labels, and the Gargoyle keeps its English name.

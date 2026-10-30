@@ -68,6 +68,7 @@
 	<div class="code" id="cave-map-code">var cave = character.cave;
 if (cave) show_json({ floor: cave.floor + 1, map: character.map });</div>
 	<p>{{ phrase("docs.cave.target_code") }}</p>
+	<p>{{ phrase("docs.nearest_monster.cave_paths") }}</p>
 	<!-- prettier-ignore -->
 	<div class="code" id="cave-target-code">var monster = get_nearest_monster({ target: character.name });
 if (monster) show_json({ id: monster.id, target: monster.target });</div>

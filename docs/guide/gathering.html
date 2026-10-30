@@ -33,6 +33,7 @@
 
 <div class="divider"></div>
 <div class="title mt15">CODE</div>
+{% include "docs/shared/gathering-results.html" %}
 <div class="code">async function gather(kind) {
 	if (character.ctype !== "merchant" || character.level &lt; 16) return;
 	if (character.moving || character.mp &lt; 120 || character.esize &lt; 1) return;
@@ -51,7 +52,6 @@
 }
 
 gather("fishing").catch(show_json); // or "mining"</div>
-<p>{{ phrase_html("docs.guide.gathering.use-skill-waits-for-the-gathering-animation-and") }}</p>
 <p>{{ phrase_html("docs.guide.gathering.references-use-skill-is-on-cooldown-equip") }}</p>
 
 <div class="guide-related">{{ phrase_html("docs.guide.gathering.gathered-materials-often-continue-into-crafting-and-dismantling") }}</div>

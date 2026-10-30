@@ -2816,5 +2816,8 @@
 	"docs.guide.item-titles.result": "Promise成功時回傳response: \"data\"、place: \"item_title\"、success: true、num、title、cost及changed。cost是支付的金幣：更換時為{gold}，稱號已啟用時為0。只有目前稱號改變時，changed才為true。",
 	"docs.guide.item-titles.failure": "Promise拒絕時不會扣除金幣。伺服器拒絕回應包含response: \"data\"、place: \"item_title\"、failed: true及reason。本機引數無效時，以reason: \"invalid\"及place: \"item_title\"拒絕。可能原因：",
 	"docs.guide.rime-djinn.mantle_stats": "這些加成僅在Cave of Darkness內生效，且不會隨強化等級提升。attack使用職業的武器與屬性倍率。damage會在防禦、暴擊等一般戰鬥修正生效前，加上一個固定數值。lifesteal的單位是百分比。",
-	"docs.functions.item_properties.damage": "attack使用職業的武器與屬性倍率。damage直接加上固定數值，不受這些倍率影響，但仍會受到一般戰鬥修正影響。item_properties(item)傳回基本屬性，不包含地圖或職業加成。Cove Mantle的地圖加成可查看G.items.covemantle.cave。"
+	"docs.functions.item_properties.damage": "attack使用職業的武器與屬性倍率。damage直接加上固定數值，不受這些倍率影響，但仍會受到一般戰鬥修正影響。item_properties(item)傳回基本屬性，不包含地圖或職業加成。Cove Mantle的地圖加成可查看G.items.covemantle.cave。",
+	"docs.gathering.results": "use_skill會等待這次採集結束。found表示是否有魚咬鉤或挖中目標。只有取得物品時，結果才包含reward、num和item。即使咬鉤或挖中，背包已滿或隨機結果沒有物品時，仍可能一無所獲。操作失敗時，Promise會遭拒絕並附帶原因。",
+	"docs.gathering.fields": "num是背包欄位編號，從0開始。item是該欄位目前的物品。若有item.q，表示整疊物品的總數量，而非僅這次取得的數量。request_id用來識別這次嘗試。採礦使用mining_success、mining_none和mining_fail。失敗原因location表示未觸及採集區域。moving表示角色當時正在移動。",
+	"docs.nearest_monster.cave_paths": "Cave中的中立與友方角色會被略過。啟用path_check時，也會略過無法直接步行抵達的怪物。"
 }

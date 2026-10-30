@@ -77,6 +77,10 @@ async function fixture(t, options = {}) {
 	vm.runInContext(extract(read("node/server_functions.js"), "delete_observer"), c);
 	const source = read("node/server.js");
 	vm.runInContext(["restore_state", "init_socket_io"].map((name) => extract(source, name)).join("\n"), c);
+	if (options.looseLimit) {
+		vm.runInContext(["is_socket_allowed", "disconnect_old_sockets"].map((name) => extract(source, name)).join("\n"), c);
+		vm.runInContext(["get_ip_raw", "get_ip_server"].map((name) => extract(read("node/server_functions.js"), name)).join("\n"), c);
+	}
 	const httpServer = http.createServer();
 	const server = new Server(httpServer, {
 		path: "/disconnect-test/",
@@ -141,7 +145,18 @@ async function fixture(t, options = {}) {
 		// Publish an isolated player; account authentication and MongoDB are outside this test.
 		c.players[socket.id] = c.instances.main.players[player.id] = player;
 	}
-	return { c, server, client, socket, player, logs, saves };
+	async function connectObserver() {
+		const connected = waitFor(server, "connection");
+		const client = connect(address, { path: "/disconnect-test/", forceNew: true, reconnection: false, transports: ["websocket"] });
+		clients.push(client);
+		const [socket] = await connected;
+		await waitFor(client, "connect");
+		const loaded = waitFor(socket, "loaded");
+		client.emit("loaded", {});
+		await loaded;
+		return { client, socket };
+	}
+	return { c, server, client, socket, player, logs, saves, connectObserver };
 }
 
 function check(f, reason, options = {}) {
@@ -228,4 +243,17 @@ test("observers are removed without promoting their logs to production", async (
 	f.client.disconnect();
 	await disconnected;
 	check(f, "client namespace disconnect", options);
+});
+
+test("the loose-connection limit removes only the excess connection, preserving waiting logins", async (t) => {
+	const f = await fixture(t, { observer: true, looseLimit: true });
+	const waiting = [];
+	for (let i = 0; i < 4; i++) waiting.push(await f.connectObserver());
+	assert.equal(Object.keys(f.c.sockets).length, 5);
+	const newest = await f.connectObserver();
+	assert.equal(f.socket.connected, false, "the oldest observer is removed");
+	assert.equal(newest.socket.connected, true);
+	for (const { socket } of waiting) assert.equal(socket.connected, true, "other waiting connections survive");
+	assert.equal(Object.keys(f.c.sockets).length, 5, "the existing limit still applies");
+	assert.equal(Object.keys(f.c.observers).length, 5);
 });

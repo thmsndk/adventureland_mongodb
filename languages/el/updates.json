@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Η κάρτα ΕΠΟΜΕΝΗ ΕΚΔΗΛΩΣΗ στην αρχική σελίδα ευθυγραμμίζεται πλέον με τις κάρτες από κάτω.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Το Gargoyle έχει πλέον σκιά.",
 	"update.21_10_26.broadcast.notes_page": "Η σελίδα Σημειώσεις ενημερώσεων στον ιστότοπο διαβάζεται πιο εύκολα.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Το Cove Mantle δίνει πλέον +120 επίθεση και +120 επιπλέον ζημιά στο Cave of Darkness αντί για +240 επίθεση. Η κλοπή ζωής παραμένει στο +24%."
+	"update.30_10_26.release.title": "Cove Mantle και διορθώσεις",
+	"update.30_10_26.release.item_covemantle": "Το Cove Mantle δίνει πλέον +120 επίθεση και +120 επιπλέον ζημιά στο Cave of Darkness αντί για +240 επίθεση. Η κλοπή ζωής παραμένει στο +24%.",
+	"update.30_10_26.release.connection_limit": "Οι υπερβολικά πολλές ανοιχτές συνδέσεις δεν αποσυνδέουν πλέον όλες τις συνδέσεις που περιμένουν είσοδο.",
+	"update.30_10_26.release.mainframe_retry_status": "Το Mainframe εμφανίζει επανασύνδεση όσο συνεχίζει να προσπαθεί να συνδεθεί.",
+	"update.30_10_26.release.cosmetic_sources": "Το ΠΛΗΡ. ενός βάζου εμφάνισης δείχνει μόνο τις πηγές της συγκεκριμένης εμφάνισης.",
+	"update.30_10_26.release.ingredient_labels": "Τα υλικά κατασκευής εμφανίζουν τη σωστή ένδειξη: Συλλέξιμο ή Χρησιμοποιήσιμο.",
+	"update.30_10_26.release.home_drop_info": "Το ΠΛΗΡ. του αντικειμένου δείχνει πλέον τα λάφυρα του αρχικού διακομιστή στην ενότητα «Πτώσεις οικείου διακομιστή».",
+	"update.30_10_26.release.recipe_output_info": "Το βάζο Make a Wish εμφανίζει πλέον τη συνταγή του στο ΠΛΗΡ..",
+	"update.30_10_26.release.gathering_sources": "Το ΠΛΗΡ. του αντικειμένου δείχνει πού μπορεί να αποκτηθεί με ψάρεμα ή εξόρυξη.",
+	"update.30_10_26.release.gathering_results": "Τα αποτελέσματα ψαρέματος και εξόρυξης περιλαμβάνουν στοιχεία ανταμοιβής όταν λαμβάνεις αντικείμενο.",
+	"update.30_10_26.release.cave_monster_targets": "Η get_nearest_monster() παραλείπει τους ουδέτερους και συμμαχικούς χαρακτήρες του Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Το Mainframe λαμβάνει υπόψη το path_check όταν χρησιμοποιείται η get_nearest_monster({path_check:true})."
 }

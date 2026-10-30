@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "O cartão PRÓXIMO EVENTO na página principal agora fica alinhado com os cartões abaixo.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "O Gargoyle agora tem sombra.",
 	"update.21_10_26.broadcast.notes_page": "A página Notas de Atualização no site está mais fácil de ler.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle agora concede +120 de ataque e +120 de dano adicional em Cave of Darkness, em vez de +240 de ataque. O roubo de vida continua em +24%."
+	"update.30_10_26.release.title": "Cove Mantle e correções",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle agora concede +120 de ataque e +120 de dano adicional em Cave of Darkness, em vez de +240 de ataque. O roubo de vida continua em +24%.",
+	"update.30_10_26.release.connection_limit": "Conexões abertas em excesso não desconectam mais todos os acessos que aguardam entrada.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe mostra que está reconectando enquanto continua tentando se conectar.",
+	"update.30_10_26.release.cosmetic_sources": "A seção INFO do frasco cosmético mostra apenas as fontes daquele cosmético.",
+	"update.30_10_26.release.ingredient_labels": "Os materiais de fabricação mostram a indicação correta: Colecionável ou Utilizável.",
+	"update.30_10_26.release.home_drop_info": "A seção INFO dos itens agora mostra os saques do servidor de origem em «Saques no Servidor de Origem».",
+	"update.30_10_26.release.recipe_output_info": "O frasco Make a Wish agora mostra sua receita em INFO.",
+	"update.30_10_26.release.gathering_sources": "A seção INFO dos itens mostra onde eles podem ser obtidos por pesca ou mineração.",
+	"update.30_10_26.release.gathering_results": "Os resultados de pesca e mineração incluem os detalhes da recompensa quando você recebe um item.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ignora os personagens neutros e aliados de Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respeita path_check ao usar get_nearest_monster({path_check:true})."
 }

@@ -4930,6 +4930,8 @@ function is_socket_allowed(socket) {
 
 function disconnect_old_sockets(socket) {
 	for (var id in sockets) {
+		// Keep the remaining connections so their pending logins can finish.
+		if (is_socket_allowed(socket)) break;
 		if (id != socket.id && !players[id] && get_ip_server(sockets[id]) == get_ip_server(socket)) {
 			sockets[id].emit("disconnect_reason", "Too many loose connections from your network. Simply reload to play.");
 			if (sockets[id]) {

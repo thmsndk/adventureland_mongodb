@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "أصبحت بطاقة «الفعالية التالية» في الصفحة الرئيسية محاذية للبطاقات أسفلها.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "أصبح لـ Gargoyle ظل الآن.",
 	"update.21_10_26.broadcast.notes_page": "أصبحت صفحة «ملاحظات التحديث» على الموقع أسهل في القراءة.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "يمنح Cove Mantle الآن +120 هجوم و+120 ضرر إضافي داخل Cave of Darkness بدلًا من +240 هجوم. يظل امتصاص الصحة عند +24%."
+	"update.30_10_26.release.title": "⁦Cove Mantle⁩ وإصلاحات",
+	"update.30_10_26.release.item_covemantle": "يمنح Cove Mantle الآن +120 هجوم و+120 ضرر إضافي داخل Cave of Darkness بدلًا من +240 هجوم. يظل امتصاص الصحة عند +24%.",
+	"update.30_10_26.release.connection_limit": "لم يعد فتح اتصالات كثيرة يقطع جميع الاتصالات التي تنتظر تسجيل الدخول.",
+	"update.30_10_26.release.mainframe_retry_status": "يعرض ⁦Mainframe⁩ حالة إعادة الاتصال ما دام يواصل محاولة الاتصال.",
+	"update.30_10_26.release.cosmetic_sources": "يعرض قسم معلومات في وعاء المظهر مصادر ذلك المظهر فقط.",
+	"update.30_10_26.release.ingredient_labels": "تعرض مواد التصنيع الوسم الصحيح: قابل للجمع أو قابل للاستخدام.",
+	"update.30_10_26.release.home_drop_info": "يعرض قسم معلومات للعنصر الآن غنائم الخادم الأصلي تحت «غنائم الخادم الأصلي».",
+	"update.30_10_26.release.recipe_output_info": "أصبح وعاء ⁦Make a Wish⁩ يعرض وصفته في معلومات.",
+	"update.30_10_26.release.gathering_sources": "يوضح قسم معلومات للعنصر أماكن الحصول عليه بالصيد أو التعدين.",
+	"update.30_10_26.release.gathering_results": "تتضمن نتائج الصيد والتعدين تفاصيل المكافأة عند حصولك على عنصر.",
+	"update.30_10_26.release.cave_monster_targets": "تتجاهل ⁦get_nearest_monster()⁩ الشخصيات المحايدة والحليفة في ⁦Cave⁩.",
+	"update.30_10_26.release.mainframe_path_check": "يراعي ⁦Mainframe⁩ خيار ⁦path_check⁩ عند استخدام ⁦get_nearest_monster({path_check:true})⁩."
 }

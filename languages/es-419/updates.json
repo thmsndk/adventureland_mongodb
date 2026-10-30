@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "La tarjeta PRÓXIMO EVENTO de la página principal ahora queda alineada con las tarjetas de abajo.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "El Gargoyle ahora tiene sombra.",
 	"update.21_10_26.broadcast.notes_page": "La página Notas de actualización del sitio web es más fácil de leer.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle ahora da +120 de ataque y +120 de daño adicional en Cave of Darkness en vez de +240 de ataque. El robo de vida sigue en +24%."
+	"update.30_10_26.release.title": "Cove Mantle y correcciones",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle ahora da +120 de ataque y +120 de daño adicional en Cave of Darkness en vez de +240 de ataque. El robo de vida sigue en +24%.",
+	"update.30_10_26.release.connection_limit": "Tener demasiadas conexiones abiertas ya no desconecta todos los inicios de sesión en espera.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe muestra que está reconectándose mientras sigue intentando conectarse.",
+	"update.30_10_26.release.cosmetic_sources": "La sección INFO de un frasco cosmético muestra solo las fuentes de esa apariencia.",
+	"update.30_10_26.release.ingredient_labels": "Los materiales de fabricación muestran la etiqueta correcta: Coleccionable o Utilizable.",
+	"update.30_10_26.release.home_drop_info": "La sección INFO de los objetos ahora muestra el botín del servidor de origen en «Botín del servidor de origen».",
+	"update.30_10_26.release.recipe_output_info": "El frasco Make a Wish ahora muestra su receta en INFO.",
+	"update.30_10_26.release.gathering_sources": "La sección INFO de los objetos muestra dónde puedes conseguirlos pescando o minando.",
+	"update.30_10_26.release.gathering_results": "Los resultados de pesca y minería incluyen los detalles de la recompensa cuando recibes un objeto.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() omite los personajes neutrales y aliados de Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respeta path_check al utilizar get_nearest_monster({path_check:true})."
 }

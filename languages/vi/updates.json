@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Thẻ SỰ KIỆN TIẾP THEO ở trang chính giờ thẳng hàng với các thẻ bên dưới.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle giờ đã có bóng.",
 	"update.21_10_26.broadcast.notes_page": "Trang Ghi chú cập nhật trên website giờ dễ đọc hơn.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle giờ cho +120 tấn công và +120 sát thương cộng thêm trong Cave of Darkness thay vì +240 tấn công. Hút máu vẫn là +24%."
+	"update.30_10_26.release.title": "Cove Mantle và các bản sửa lỗi",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle giờ cho +120 tấn công và +120 sát thương cộng thêm trong Cave of Darkness thay vì +240 tấn công. Hút máu vẫn là +24%.",
+	"update.30_10_26.release.connection_limit": "Quá nhiều kết nối đang mở sẽ không còn ngắt toàn bộ lượt đăng nhập đang chờ.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe hiển thị trạng thái đang kết nối lại khi vẫn tiếp tục thử kết nối.",
+	"update.30_10_26.release.cosmetic_sources": "THÔNG TIN của lọ ngoại hình chỉ hiển thị nguồn của ngoại hình đó.",
+	"update.30_10_26.release.ingredient_labels": "Nguyên liệu chế tạo hiển thị đúng nhãn Có thể thu thập hoặc Có thể sử dụng.",
+	"update.30_10_26.release.home_drop_info": "THÔNG TIN của vật phẩm nay hiển thị vật phẩm rơi riêng ở máy chủ nhà dưới mục Vật phẩm rơi ở máy chủ quê nhà.",
+	"update.30_10_26.release.recipe_output_info": "Lọ Make a Wish nay hiển thị công thức trong THÔNG TIN.",
+	"update.30_10_26.release.gathering_sources": "THÔNG TIN của vật phẩm cho biết nơi có thể kiếm được bằng câu cá hoặc khai khoáng.",
+	"update.30_10_26.release.gathering_results": "Kết quả câu cá và khai khoáng có thông tin phần thưởng khi bạn nhận được vật phẩm.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() bỏ qua các nhân vật trung lập và đồng minh trong Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe áp dụng path_check khi dùng get_nearest_monster({path_check:true})."
 }

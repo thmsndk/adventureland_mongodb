@@ -274,6 +274,15 @@ character.remove(listener);</div>
 <p>{{ phrase_html("docs.articles.events-character.bank-new-pack-and-bank-new-pack-failed") }}</p>
 
 <p>{{ phrase_html("docs.articles.events-character.picked-pick-failed-and-the-fishing-mining-result") }}</p>
+<p>{{ phrase("docs.gathering.fields") }}</p>
+<div class="code" data-gathering-event>character.on("fishing_success", show_json);
+
+show_json({
+    response: "data", slot: "mainhand",
+    request_id: "gather_sample_0000000000000000",
+    reward: "coat1", num: 1, item: {name: "coat1", level: 0}
+});</div>
+<p><a href="/docs/code/functions/use_skill">use_skill</a></p>
 
 <p>{{ phrase_html("docs.articles.events-character.merrit-a-delivered-market-parcel-with-item-quantity") }}</p>
 

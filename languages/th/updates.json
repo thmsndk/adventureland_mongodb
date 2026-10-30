@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "การ์ด กิจกรรมถัดไป ในหน้าหลักเรียงตรงกับการ์ดด้านล่างแล้ว",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle มีเงาแล้ว",
 	"update.21_10_26.broadcast.notes_page": "หน้า บันทึกอัปเดต บนเว็บไซต์อ่านง่ายขึ้นแล้ว",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "ตอนนี้ Cove Mantle ให้พลังโจมตี +120 และความเสียหายเพิ่มเติม +120 ใน Cave of Darkness แทนพลังโจมตี +240 ส่วนดูดพลังชีวิตยังคงอยู่ที่ +24%"
+	"update.30_10_26.release.title": "Cove Mantle และการแก้ไขข้อผิดพลาด",
+	"update.30_10_26.release.item_covemantle": "ตอนนี้ Cove Mantle ให้พลังโจมตี +120 และความเสียหายเพิ่มเติม +120 ใน Cave of Darkness แทนพลังโจมตี +240 ส่วนดูดพลังชีวิตยังคงอยู่ที่ +24%",
+	"update.30_10_26.release.connection_limit": "การเปิดการเชื่อมต่อมากเกินไปจะไม่ตัดการเชื่อมต่อของการเข้าสู่ระบบที่รออยู่ทั้งหมดอีกต่อไป",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe จะแสดงว่ากำลังเชื่อมต่อใหม่ขณะที่ยังพยายามเชื่อมต่ออยู่",
+	"update.30_10_26.release.cosmetic_sources": "ข้อมูล ของขวดรูปลักษณ์จะแสดงเฉพาะแหล่งที่มาของรูปลักษณ์นั้น",
+	"update.30_10_26.release.ingredient_labels": "วัสดุคราฟต์จะแสดงป้าย สะสมได้ หรือ ใช้งานได้ อย่างถูกต้อง",
+	"update.30_10_26.release.home_drop_info": "ข้อมูล ของไอเทมจะแสดงของดรอปเฉพาะเซิร์ฟเวอร์บ้านใต้หัวข้อ ของดรอปในเซิร์ฟเวอร์บ้าน",
+	"update.30_10_26.release.recipe_output_info": "ขวด Make a Wish จะแสดงสูตรคราฟต์ใน ข้อมูล แล้ว",
+	"update.30_10_26.release.gathering_sources": "ข้อมูล ของไอเทมจะแสดงสถานที่ที่หาไอเทมนั้นได้จากการตกปลาหรือขุดแร่",
+	"update.30_10_26.release.gathering_results": "ผลการตกปลาและขุดแร่จะมีรายละเอียดรางวัลเมื่อคุณได้รับไอเทม",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() จะข้ามตัวละครฝ่ายเป็นกลางและฝ่ายพันธมิตรใน Cave",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe ใช้การตรวจสอบ path_check เมื่อเรียก get_nearest_monster({path_check:true})"
 }

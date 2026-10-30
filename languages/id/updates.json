@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Kartu ACARA BERIKUTNYA di halaman utama kini sejajar dengan kartu di bawahnya.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle kini punya bayangan.",
 	"update.21_10_26.broadcast.notes_page": "Halaman Catatan Pembaruan di situs web kini lebih mudah dibaca.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle kini memberi +120 serangan dan +120 bonus kerusakan di Cave of Darkness, bukan lagi +240 serangan. Isap nyawa tetap +24%."
+	"update.30_10_26.release.title": "Cove Mantle dan perbaikan",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle kini memberi +120 serangan dan +120 bonus kerusakan di Cave of Darkness, bukan lagi +240 serangan. Isap nyawa tetap +24%.",
+	"update.30_10_26.release.connection_limit": "Terlalu banyak koneksi terbuka tidak lagi memutus semua proses masuk yang sedang menunggu.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe menampilkan status menyambungkan kembali selama masih mencoba terhubung.",
+	"update.30_10_26.release.cosmetic_sources": "INFO stoples kosmetik hanya menampilkan sumber untuk tampilan tersebut.",
+	"update.30_10_26.release.ingredient_labels": "Bahan pembuatan menampilkan label Bisa Dikumpulkan atau Bisa Digunakan yang benar.",
+	"update.30_10_26.release.home_drop_info": "INFO item kini menampilkan jarahan khusus server asal di bagian Jarahan Server Asal.",
+	"update.30_10_26.release.recipe_output_info": "Stoples Make a Wish kini menampilkan resepnya di INFO.",
+	"update.30_10_26.release.gathering_sources": "INFO item menunjukkan tempat mendapatkannya lewat memancing atau menambang.",
+	"update.30_10_26.release.gathering_results": "Hasil memancing dan menambang menyertakan detail hadiah saat kamu memperoleh item.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() melewati karakter netral dan sekutu di Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe mengikuti path_check saat menggunakan get_nearest_monster({path_check:true})."
 }

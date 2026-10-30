@@ -1,0 +1,31 @@
+<p>{{ phrase("docs.gathering.results") }}</p>
+<p>{{ phrase("docs.gathering.fields") }}</p>
+<div class="code" data-gathering-results>show_json({
+    response: "fishing_success",
+    slot: "mainhand",
+    request_id: "gather_sample_0000000000000000",
+    reward: "coat1",
+    num: 1,
+    item: {name: "coat1", level: 0},
+    place: "fishing",
+    success: true,
+    found: true
+});
+
+show_json({
+    response: "fishing_success", slot: "mainhand",
+    request_id: "gather_sample_0000000000000000",
+    place: "fishing", success: true, found: true
+});
+
+show_json({
+    type: "fishing_none", name: "Fisher", cevent: true,
+    request_id: "gather_sample_0000000000000000",
+    response: "fishing_none", place: "fishing", success: true, found: false
+});
+
+show_json({
+    type: "fishing_fail", name: "Fisher", cevent: true,
+    request_id: "gather_sample_0000000000000000", reason: "location",
+    response: "fishing_fail", place: "fishing", failed: true
+});</div>

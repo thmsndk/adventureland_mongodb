@@ -522,6 +522,7 @@
 		var performance = (runtime.performance && runtime.performance.session) || {};
 		var phase = runtime.phase || (assignment.desired_state === "running" ? "queued" : "stopped");
 		var running = assignment.desired_state === "running";
+		if (running && (phase === "stopped" || phase === "failed")) phase = "reconnecting";
 		card.mainframeState = { entry: entry, state: state };
 		card.className = "card " + phase + (movement.stuck ? " stuck" : "");
 		nodes.name.textContent = entry.character;

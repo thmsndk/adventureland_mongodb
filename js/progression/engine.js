@@ -345,6 +345,8 @@
 							return order.indexOf(a.kind) - order.indexOf(b.kind);
 						})
 						.forEach(function (source) {
+							// Farming estimates use ordinary drops; INFO also lists home-server extras.
+							if (source.home) return;
 							if (node.alternatives.length >= 18) return;
 							var a = Object.assign({ cost: 0, resources: [], priority: 0, name: req.name, level: 0, quantity: node.remaining }, source);
 							if (a.kind === "shop") {

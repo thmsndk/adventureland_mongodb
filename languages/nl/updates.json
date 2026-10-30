@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "De kaart VOLGEND EVENEMENT op de hoofdpagina sluit nu aan op de kaarten eronder.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "De Gargoyle heeft nu een schaduw.",
 	"update.21_10_26.broadcast.notes_page": "De pagina Updatenotities op de website leest makkelijker.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle geeft in Cave of Darkness nu +120 aanval en +120 bonusschade in plaats van +240 aanval. Levensroof blijft op +24%."
+	"update.30_10_26.release.title": "Cove Mantle en verbeteringen",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle geeft in Cave of Darkness nu +120 aanval en +120 bonusschade in plaats van +240 aanval. Levensroof blijft op +24%.",
+	"update.30_10_26.release.connection_limit": "Te veel open verbindingen verbreken niet langer alle wachtende aanmeldingen.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe toont dat het opnieuw verbinding maakt zolang het blijft proberen.",
+	"update.30_10_26.release.cosmetic_sources": "De INFO van een cosmeticapot toont alleen de bronnen van dat uiterlijk.",
+	"update.30_10_26.release.ingredient_labels": "Maakmaterialen tonen het juiste label: Te verzamelen of Bruikbaar.",
+	"update.30_10_26.release.home_drop_info": "Voorwerp-INFO toont buit van je thuisserver nu onder ‘Buit op de thuisserver’.",
+	"update.30_10_26.release.recipe_output_info": "De Make a Wish-pot toont zijn recept nu in INFO.",
+	"update.30_10_26.release.gathering_sources": "Voorwerp-INFO toont waar je voorwerpen kunt krijgen door te vissen of te mijnen.",
+	"update.30_10_26.release.gathering_results": "Resultaten van vissen en mijnen bevatten beloningsgegevens wanneer je een voorwerp ontvangt.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() slaat neutrale en bevriende Cave-personages over.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe houdt rekening met path_check bij get_nearest_monster({path_check:true})."
 }

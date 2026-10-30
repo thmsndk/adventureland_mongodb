@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Kortet NESTE HENDELSE på hovedsiden står nå i linje med kortene under.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nå en skygge.",
 	"update.21_10_26.broadcast.notes_page": "Siden Oppdateringsnotater på nettstedet er lettere å lese.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle gir nå +120 angrep og +120 bonusskade i Cave of Darkness i stedet for +240 angrep. Livstyveri er fortsatt +24%."
+	"update.30_10_26.release.title": "Cove Mantle og rettelser",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle gir nå +120 angrep og +120 bonusskade i Cave of Darkness i stedet for +240 angrep. Livstyveri er fortsatt +24%.",
+	"update.30_10_26.release.connection_limit": "For mange åpne forbindelser kobler ikke lenger fra alle ventende innlogginger.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe viser ny tilkobling så lenge det fortsetter å prøve å koble til.",
+	"update.30_10_26.release.cosmetic_sources": "INFO for en kosmetikkrukke viser bare kildene til dette utseendet.",
+	"update.30_10_26.release.ingredient_labels": "Materialer til fremstilling viser riktig merking: Kan samles eller Kan brukes.",
+	"update.30_10_26.release.home_drop_info": "Gjenstandens INFO viser nå bytte fra hjemmeserveren under «Bytte på hjemmeserveren».",
+	"update.30_10_26.release.recipe_output_info": "Make a Wish-krukken viser nå oppskriften sin i INFO.",
+	"update.30_10_26.release.gathering_sources": "Gjenstandens INFO viser hvor den kan skaffes gjennom fiske eller gruvedrift.",
+	"update.30_10_26.release.gathering_results": "Resultater fra fiske og gruvedrift inneholder belønningsdetaljer når du får en gjenstand.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() hopper over nøytrale og allierte figurer i Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe tar hensyn til path_check ved bruk av get_nearest_monster({path_check:true})."
 }

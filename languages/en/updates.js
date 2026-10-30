@@ -1,9 +1,29 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.connection_limit": "Too many open connections no longer disconnect all waiting logins.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe shows reconnecting while it keeps trying to connect.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.cosmetic_sources": "Cosmetic jar INFO shows only sources for that cosmetic.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.ingredient_labels": "Crafting materials show the correct Collectable or Usable label.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.home_drop_info": "Item INFO now shows home-realm drops under Home Server Drops.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.recipe_output_info": "The Make a Wish jar now shows its recipe in INFO.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.gathering_sources": "Item INFO shows where items can be fished or mined.",
+	// Improvement listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.gathering_results": "Fishing and mining results include reward details when you receive an item.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() skips neutral and allied Cave characters.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respects path_check when using get_nearest_monster({path_check:true}).",
 	// Note under item:covemantle (changed) in the change list of the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.item_covemantle": "Cove Mantle now gives +120 attack and +120 bonus damage in Cave of Darkness instead of +240 attack. Lifesteal stays at +24%.",
-	// Title of the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
-	"update.30_10_26.release.title": "Cove Mantle",
+	// Title of the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.title": "Cove Mantle and Fixes",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.mail_delete": "Deleting mail works again.",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.

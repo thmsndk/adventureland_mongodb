@@ -38,6 +38,10 @@
 				if (!(e[0] > 0)) return;
 				var child = e[1] === "open" ? e[2] : e[1];
 				(parents[child] || (parents[child] = [])).push(id);
+				if (e[1] === "cxjar" && e[3]) {
+					var cosmetic = JSON.stringify(["cxjar", e[3]]);
+					(parents[cosmetic] || (parents[cosmetic] = [])).push(id);
+				}
 			});
 		});
 		Object.keys(G.craft || {}).forEach(function (id) {
@@ -60,11 +64,13 @@
 				(dismantles[i[1]] || (dismantles[i[1]] = [])).push({ kind: "dismantle", name: id, npc: "craftsman", fee: recipe.cost, quantity: i[0], level: i[2] || 0 });
 			});
 		});
-		function sources(name) {
-			if (found[name]) return found[name];
+		function sources(name, data) {
+			var cosmetic = name === "cxjar" && typeof data === "string" && data;
+			var key = cosmetic ? JSON.stringify([name, data]) : name;
+			if (found[key]) return found[key];
 			if (!G.items[name]) return [];
-			var ancestry = new Set([name]),
-				queue = [name],
+			var ancestry = new Set([key]),
+				queue = [key],
 				result = [];
 			for (var i = 0; i < queue.length; i++)
 				(parents[queue[i]] || []).forEach(function (id) {
@@ -76,20 +82,28 @@
 			function has(table) {
 				if (typeof table === "string") table = (G.drops[table] || []).concat(G.drops[table + "_bonus"] || []);
 				return (table || []).some(function (e) {
-					return e[0] > 0 && (e[1] === name || (e[1] === "open" && ancestry.has(e[2])));
+					return e[0] > 0 && ((e[1] === name && (!cosmetic || e[3] === data)) || (e[1] === "open" && ancestry.has(e[2])));
 				});
 			}
 			Object.keys(G.npcs || {}).forEach(function (npc) {
 				var def = G.npcs[npc];
-				if (!def.ignore && (def.items || []).includes(name)) result.push({ kind: "shop", npc: npc, price: G.items[name].cash || G.items[name].g, currency: G.items[name].cash ? "shells" : "gold" });
+				if (!cosmetic && !def.ignore && (def.items || []).includes(name)) result.push({ kind: "shop", npc: npc, price: G.items[name].cash || G.items[name].g, currency: G.items[name].cash ? "shells" : "gold" });
 			});
 			Object.keys((G.drops || {}).monsters || {}).forEach(function (monster) {
 				var table = G.drops.monsters[monster];
 				if (!has(table)) return;
 				var direct = table.find(function (e) {
-					return e[0] > 0 && e[1] === name;
+					return e[0] > 0 && e[1] === name && (!cosmetic || e[3] === data);
 				});
 				result.push({ kind: "monster", monster: monster, chance: direct ? direct[0] : false });
+			});
+			Object.keys((G.drops || {}).monsters_home_server || {}).forEach(function (monster) {
+				var table = G.drops.monsters_home_server[monster];
+				if (!has(table)) return;
+				var direct = table.find(function (e) {
+					return e[0] > 0 && e[1] === name && (!cosmetic || e[3] === data);
+				});
+				result.push({ kind: "monster", monster: monster, chance: direct ? direct[0] : false, home: true });
 			});
 			Object.keys((G.drops || {}).maps || {}).forEach(function (map) {
 				if ((map === "global" || (G.maps[map] && !G.maps[map].ignore)) && has(G.drops.maps[map])) result.push({ kind: "map", map: map });
@@ -104,7 +118,7 @@
 				}
 			});
 			Object.keys(G.tokens || {}).forEach(function (token) {
-				if (G.tokens[token][name] > 0)
+				if (!cosmetic && G.tokens[token][name] > 0)
 					result.push({
 						kind: "token",
 						token: token,
@@ -114,7 +128,7 @@
 						}),
 					});
 			});
-			result = result.concat(recipes[name] || [], dismantles[name] || []);
+			result = result.concat((recipes[name] || []).filter(function (recipe) { return !cosmetic || (recipe.output && recipe.output.data === data); }), cosmetic ? [] : dismantles[name] || []);
 			if (name === "monstertoken") result.push({ kind: "hunt", npc: "monsterhunter" });
 			// Sources implemented in server logic, not ordinary drop tables.
 			Object.keys(G.maps || {}).forEach(function (map) {
@@ -123,7 +137,7 @@
 						result.push({ kind: "gather", skill: zone.type, tool: zone.type === "fishing" ? "rod" : "pickaxe", map: map, polygon: zone.polygon });
 				});
 			});
-			found[name] = result;
+			found[key] = result;
 			return result;
 		}
 		function yields(table, name, trail) {

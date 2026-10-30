@@ -1516,6 +1516,7 @@ function get_nearest_monster(args) {
 	for (id in parent.entities) {
 		var current = parent.entities[id];
 		if (current.type != "monster" || !current.visible || current.dead) continue;
+		if (current.cave && ["neutral", "ally"].includes(current.cave.side)) continue;
 		if (args.type && current.mtype != args.type) continue;
 		if (args.min_xp && current.xp < args.min_xp) continue;
 		if (args.max_att && current.attack > args.max_att) continue;

@@ -2936,10 +2936,10 @@ function render_equip_info(name) {
 	show_modal(html, { wrap: false, hideinbackground: true });
 }
 
-function render_item_help(container, name, level, pure) {
+function render_item_help(container, name, level, pure, data) {
 	var html = "<div style='background-color: black; border: 5px solid gray; font-size: 24px; display: inline-block; padding: 20px; line-height: 24px; max-width: 240px;' class='buyitem'>";
 	var source_index = ProgressionSources.get(G),
-		sources = source_index.sources(name);
+		sources = source_index.sources(name, data);
 	var npcs = sources
 		.filter(function (s) {
 			return s.kind === "shop";
@@ -2952,7 +2952,7 @@ function render_item_help(container, name, level, pure) {
 			return s.kind === "monster";
 		})
 		.map(function (s) {
-			return [s.monster, s.chance];
+			return [s.monster, s.chance, s.home];
 		});
 	var maps = sources
 		.filter(function (s) {
@@ -3094,17 +3094,18 @@ function render_item_help(container, name, level, pure) {
 			html += item_container({ skin: G.items[i].skin, onclick: "stpr(event); render_recipe(null,'mcollector','" + i + "')" }, { name: i });
 		});
 	}
-	if (G.craft[name]) {
+	sources.filter(function (source) { return source.kind === "craft"; }).forEach(function (source) {
+		var recipe_name = source.recipe;
 		var display_phrase = phrase.html("interface.item_help.craftable_at"),
 			npc = G.npcs.craftsman,
 			id = "craftsman",
 			rphrase = phrase.html("interface.item_help.recipe");
-		if (G.craft[name].quest == "mcollector")
+		if (G.craft[recipe_name].quest == "mcollector")
 			((display_phrase = phrase.html("interface.item_help.obtainable_from")), (npc = G.npcs.mcollector), (id = "mcollector"), (rphrase = phrase.html("interface.item_help.materials")));
-		if (G.craft[name].quest == "witch")
+		if (G.craft[recipe_name].quest == "witch")
 			((display_phrase = phrase.html("interface.item_help.concocted_at")), (npc = G.npcs.witch), (id = "witch"), (rphrase = phrase.html("interface.item_help.materials")));
-		if (G.craft[name].quest == "anniversary_baker") {
-			id = crafting_npc(G.craft[name], typeof S != "undefined" ? S : {});
+		if (G.craft[recipe_name].quest == "anniversary_baker") {
+			id = crafting_npc(G.craft[recipe_name], typeof S != "undefined" ? S : {});
 			npc = G.npcs[id];
 		}
 		html += "<div style='color:#DDDDDD'>" + display_phrase + ":</div>";
@@ -3116,8 +3117,8 @@ function render_item_help(container, name, level, pure) {
 			"</div><div></div><div class='tinybutton' style='margin-top: -6px'>" +
 			npc.name +
 			"</div></div>";
-		html += "<span class='clickable' onclick='stpr(event); show_recipe(\"" + name + "\")'>" + bold_prop_line(phrase.html("interface.item_help.show"), rphrase, "#6F75DC") + "</span>";
-	}
+		html += "<span class='clickable' onclick='stpr(event); show_recipe(\"" + recipe_name + "\")'>" + bold_prop_line(phrase.html("interface.item_help.show"), rphrase, "#6F75DC") + "</span>";
+	});
 	if (G.dismantle[name]) {
 		html += "<div style='color:#DDDDDD'>" + phrase.html("interface.item_help.dismantle_at") + "</div>";
 		var npc = G.npcs.craftsman,
@@ -3140,6 +3141,7 @@ function render_item_help(container, name, level, pure) {
 			html += sprite(m, { scale: 1.5 });
 			html += "</div>";
 			if (mo[1]) html += "<div>" + to_pretty_fraction(mo[1]) + "</div>";
+			if (mo[2]) html += "<div style='color:#FF9933'>" + phrase.html("interface.monster_info.home_server_drops") + "</div>";
 			// html+="<div></div><div class='tinybutton' style='margin-top: -9px'>"+G.monsters[m].name+"</div>";
 			html += "</div>";
 		});
@@ -3149,6 +3151,18 @@ function render_item_help(container, name, level, pure) {
 		maps.forEach(function (map) {
 			if (map == "global") html += "<div style='color:#DD3177' onclick='stpr(event); render_all_monsters()' class='clickable'>" + phrase.html("interface.item_help.everywhere") + "</div>";
 			else html += "<div style='color:#47A642' onclick='render_travel(\"" + map + "\")' class='clickable'>" + G.maps[map].name + "</div>";
+		});
+	}
+	var gathering = sources.filter(function (source) { return source.kind === "gather"; });
+	if (gathering.length) {
+		html += "<div style='color:#DDDDDD'>" + phrase.html("interface.item_help.obtainable_from_2") + "</div>";
+		var shown_gathering = {};
+		gathering.forEach(function (source) {
+			var key = source.skill + ":" + source.map;
+			if (shown_gathering[key]) return;
+			shown_gathering[key] = true;
+			html += "<div>" + item_container({ skin: G.items[source.tool].skin, onclick: "stpr(event); render_item_popup('" + source.tool + "')" }, { name: source.tool });
+			html += phrase.definition("skill", source.skill, "name", G.skills[source.skill].name) + " · <span class='clickable' onclick='stpr(event); render_travel(\"" + source.map + "\")'>" + G.maps[source.map].name + "</span></div>";
 		});
 	}
 	if (items.length) {
@@ -3204,7 +3218,7 @@ function render_item_info(name, level, data) {
 	} else {
 		html += render_item("html", { item: G.items[name], name: name, actual: { name: name }, guide: true });
 	}
-	if (G.items[name]) html += "<div></div><div style='display: inline-block; margin: 5px'>" + render_item_help(null, name, level, true) + "</div>";
+	if (G.items[name]) html += "<div></div><div style='display: inline-block; margin: 5px'>" + render_item_help(null, name, level, true, data) + "</div>";
 	html += "</div>";
 	show_modal(html, { wrap: false, hideinbackground: true, url: "/docs/guide/all/items/" + name });
 }
@@ -5327,14 +5341,14 @@ function render_item(selector, args) {
 				for (var iname in G.craft) {
 					if (G.craft[iname].quest != "mcollector") continue;
 					G.craft[iname].items.forEach(function (i) {
-						if (i[1] == iname) ((done = true), (display_phrase = phrase.html("interface.item.collectable")));
+						if (i[1] == name) ((done = true), (display_phrase = phrase.html("interface.item.collectable")));
 					});
 				}
 				if (!done) {
 					for (var iname in G.craft) {
 						if (G.craft[iname].quest == "mcollector") continue;
 						G.craft[iname].items.forEach(function (i) {
-							if (i[1] == iname) ((done = true), (display_phrase = phrase.html("interface.item.usable")));
+							if (i[1] == name) ((done = true), (display_phrase = phrase.html("interface.item.usable")));
 						});
 					}
 				}
@@ -5379,6 +5393,7 @@ function render_item(selector, args) {
 				args.name +
 				'",' +
 				((actual && actual.level) || 0) +
+				(name === "cxjar" && actual && typeof actual.data === "string" ? ",false," + html_escape(JSON.stringify(actual.data)) : "") +
 				")'>" +
 				"[i]" +
 				"<span style='color: white'>: " +

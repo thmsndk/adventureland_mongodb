@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Nakahanay na ang card na SUSUNOD NA KAGANAPAN sa main page sa mga card sa ilalim nito.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "May anino na ang Gargoyle.",
 	"update.21_10_26.broadcast.notes_page": "Mas madali nang basahin ang page na Mga Tala ng Update sa website.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Nagbibigay na ngayon ang Cove Mantle ng +120 atake at +120 bonus na pinsala sa Cave of Darkness sa halip na +240 atake. Nananatili sa +24% ang pagsipsip ng buhay."
+	"update.30_10_26.release.title": "Cove Mantle at mga pag-aayos",
+	"update.30_10_26.release.item_covemantle": "Nagbibigay na ngayon ang Cove Mantle ng +120 atake at +120 bonus na pinsala sa Cave of Darkness sa halip na +240 atake. Nananatili sa +24% ang pagsipsip ng buhay.",
+	"update.30_10_26.release.connection_limit": "Hindi na pinuputol ng sobrang daming bukas na koneksyon ang lahat ng naghihintay na pag-log in.",
+	"update.30_10_26.release.mainframe_retry_status": "Ipinapakita ng Mainframe na kumokonekta itong muli habang patuloy itong sumusubok kumonekta.",
+	"update.30_10_26.release.cosmetic_sources": "Ipinapakita lang ng IMP. ng cosmetic jar ang mga pinagmumulan ng mismong anyong iyon.",
+	"update.30_10_26.release.ingredient_labels": "Ipinapakita ng mga materyales sa paggawa ang tamang label na Makokolekta o Magagamit.",
+	"update.30_10_26.release.home_drop_info": "Ipinapakita na ng IMP. ng item ang mga drop sa home server sa ilalim ng Mga Nahuhulog sa Sariling Server.",
+	"update.30_10_26.release.recipe_output_info": "Ipinapakita na ng Make a Wish jar ang recipe nito sa IMP..",
+	"update.30_10_26.release.gathering_sources": "Ipinapakita ng IMP. ng item kung saan ito makukuha sa pangingisda o pagmimina.",
+	"update.30_10_26.release.gathering_results": "Kasama sa resulta ng pangingisda at pagmimina ang detalye ng gantimpala kapag nakatanggap ka ng item.",
+	"update.30_10_26.release.cave_monster_targets": "Nilalaktawan ng get_nearest_monster() ang mga neutral at kakamping karakter sa Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Sinusunod na ng Mainframe ang path_check kapag ginagamit ang get_nearest_monster({path_check:true})."
 }

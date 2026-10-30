@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Die Karte NÄCHSTES EVENT auf der Startseite schließt jetzt bündig mit den Karten darunter ab.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Der Gargoyle hat jetzt einen Schatten.",
 	"update.21_10_26.broadcast.notes_page": "Die Seite Update-Notizen auf der Website ist leichter zu lesen.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle gibt in Cave of Darkness jetzt +120 Angriff und +120 Bonusschaden statt +240 Angriff. Lebensraub bleibt bei +24%."
+	"update.30_10_26.release.title": "Cove Mantle und Fehlerbehebungen",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle gibt in Cave of Darkness jetzt +120 Angriff und +120 Bonusschaden statt +240 Angriff. Lebensraub bleibt bei +24%.",
+	"update.30_10_26.release.connection_limit": "Zu viele offene Verbindungen trennen nicht mehr alle wartenden Anmeldungen.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe zeigt die erneute Verbindungssuche an, solange es weiter versucht, sich zu verbinden.",
+	"update.30_10_26.release.cosmetic_sources": "Die INFO eines Kosmetikglases zeigt nur die Quellen dieses Aussehens.",
+	"update.30_10_26.release.ingredient_labels": "Handwerksmaterialien zeigen die richtige Kennzeichnung: Sammelbar oder Nutzbar.",
+	"update.30_10_26.release.home_drop_info": "Gegenstands-INFO zeigt Beute des Heimatservers jetzt unter „Heimatserver-Beute“.",
+	"update.30_10_26.release.recipe_output_info": "Das Make a Wish-Glas zeigt sein Rezept jetzt in INFO.",
+	"update.30_10_26.release.gathering_sources": "Gegenstands-INFO zeigt, wo Gegenstände beim Angeln oder Bergbau erhältlich sind.",
+	"update.30_10_26.release.gathering_results": "Ergebnisse beim Angeln und Bergbau enthalten die Belohnungsdaten, wenn du einen Gegenstand erhältst.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() überspringt neutrale und verbündete Charaktere in Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe berücksichtigt path_check bei get_nearest_monster({path_check:true})."
 }

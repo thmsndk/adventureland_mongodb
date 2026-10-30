@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "La scheda PROSSIMO EVENTO nella pagina principale ora è allineata alle schede sottostanti.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Il Gargoyle ora ha un'ombra.",
 	"update.21_10_26.broadcast.notes_page": "La pagina Note di aggiornamento sul sito è più facile da leggere.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle ora conferisce +120 attacco e +120 danno bonus in Cave of Darkness invece di +240 attacco. Il furto di vita resta a +24%."
+	"update.30_10_26.release.title": "Cove Mantle e correzioni",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle ora conferisce +120 attacco e +120 danno bonus in Cave of Darkness invece di +240 attacco. Il furto di vita resta a +24%.",
+	"update.30_10_26.release.connection_limit": "Troppe connessioni aperte non disconnettono più tutti gli accessi in attesa.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe mostra la riconnessione mentre continua a tentare di collegarsi.",
+	"update.30_10_26.release.cosmetic_sources": "La sezione INFO di un vasetto cosmetico mostra solo le fonti di quell’aspetto.",
+	"update.30_10_26.release.ingredient_labels": "I materiali di creazione mostrano l’etichetta corretta: Collezionabile o Utilizzabile.",
+	"update.30_10_26.release.home_drop_info": "La sezione INFO degli oggetti mostra ora il bottino del server di casa sotto «Bottino sul server di origine».",
+	"update.30_10_26.release.recipe_output_info": "Il vasetto Make a Wish mostra ora la sua ricetta in INFO.",
+	"update.30_10_26.release.gathering_sources": "La sezione INFO degli oggetti mostra dove ottenerli pescando o estraendo minerali.",
+	"update.30_10_26.release.gathering_results": "I risultati di pesca ed estrazione includono i dettagli della ricompensa quando ricevi un oggetto.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ignora i personaggi neutrali e alleati di Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe rispetta path_check quando si usa get_nearest_monster({path_check:true})."
 }

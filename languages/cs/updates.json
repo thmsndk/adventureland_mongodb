@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Karta DALŠÍ UDÁLOST na hlavní stránce je teď zarovnaná s kartami pod ní.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle teď má stín.",
 	"update.21_10_26.broadcast.notes_page": "Stránka Novinky na webu se teď lépe čte.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle nyní v Cave of Darkness poskytuje +120 k útoku a +120 bonusového poškození místo +240 k útoku. Vysávání života zůstává na +24%."
+	"update.30_10_26.release.title": "Cove Mantle a opravy",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle nyní v Cave of Darkness poskytuje +120 k útoku a +120 bonusového poškození místo +240 k útoku. Vysávání života zůstává na +24%.",
+	"update.30_10_26.release.connection_limit": "Příliš mnoho otevřených spojení už neodpojí všechna čekající přihlášení.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe ukazuje opětovné připojování, dokud se dál pokouší připojit.",
+	"update.30_10_26.release.cosmetic_sources": "INFO kosmetické sklenice ukazuje pouze zdroje daného vzhledu.",
+	"update.30_10_26.release.ingredient_labels": "Výrobní materiály zobrazují správný štítek: Lze sbírat nebo Lze použít.",
+	"update.30_10_26.release.home_drop_info": "INFO předmětu nyní uvádí kořist z domovského serveru pod nadpisem „Kořist na domovském serveru“.",
+	"update.30_10_26.release.recipe_output_info": "Sklenice Make a Wish nyní zobrazuje svůj recept v INFO.",
+	"update.30_10_26.release.gathering_sources": "INFO předmětu ukazuje, kde jej lze získat rybolovem nebo těžbou.",
+	"update.30_10_26.release.gathering_results": "Pokud získáš předmět, výsledky rybolovu a těžby obsahují podrobnosti o odměně.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() vynechává neutrální a spojenecké postavy v Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respektuje path_check při použití get_nearest_monster({path_check:true})."
 }

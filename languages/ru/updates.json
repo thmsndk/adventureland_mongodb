@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Карточка «СЛЕДУЮЩЕЕ СОБЫТИЕ» на главной странице теперь выровнена с карточками под ней.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "У Gargoyle теперь есть тень.",
 	"update.21_10_26.broadcast.notes_page": "Страницу «Обновления» на сайте стало легче читать.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Теперь Cove Mantle даёт +120 к атаке и +120 бонусного урона в Cave of Darkness вместо +240 к атаке. Кража жизни остаётся на уровне +24%."
+	"update.30_10_26.release.title": "Cove Mantle и исправления",
+	"update.30_10_26.release.item_covemantle": "Теперь Cove Mantle даёт +120 к атаке и +120 бонусного урона в Cave of Darkness вместо +240 к атаке. Кража жизни остаётся на уровне +24%.",
+	"update.30_10_26.release.connection_limit": "Слишком много открытых соединений больше не отключает все ожидающие входы.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe показывает переподключение, пока продолжает попытки соединиться.",
+	"update.30_10_26.release.cosmetic_sources": "В разделе ИНФО банки с обликом показаны только источники этого облика.",
+	"update.30_10_26.release.ingredient_labels": "У материалов для изготовления теперь правильная пометка: Для коллекции или Можно использовать.",
+	"update.30_10_26.release.home_drop_info": "В ИНФО предмета добыча домашнего сервера теперь указана в разделе «Добыча на домашнем сервере».",
+	"update.30_10_26.release.recipe_output_info": "У банки Make a Wish теперь показан рецепт в ИНФО.",
+	"update.30_10_26.release.gathering_sources": "В ИНФО предмета указано, где его можно получить рыбалкой или добычей руды.",
+	"update.30_10_26.release.gathering_results": "Если получен предмет, результаты рыбалки и добычи руды содержат сведения о награде.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() пропускает нейтральных и союзных персонажей Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe учитывает path_check при вызове get_nearest_monster({path_check:true})."
 }

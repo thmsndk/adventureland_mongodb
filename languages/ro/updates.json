@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Cardul URMĂTORUL EVENIMENT de pe pagina principală este acum aliniat cu cardurile de dedesubt.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle are acum o umbră.",
 	"update.21_10_26.broadcast.notes_page": "Pagina Noutăți de pe site se citește mai ușor.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle oferă acum +120 atac și +120 daune bonus în Cave of Darkness în loc de +240 atac. Furtul de viață rămâne la +24%."
+	"update.30_10_26.release.title": "Cove Mantle și corecturi",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle oferă acum +120 atac și +120 daune bonus în Cave of Darkness în loc de +240 atac. Furtul de viață rămâne la +24%.",
+	"update.30_10_26.release.connection_limit": "Prea multe conexiuni deschise nu mai deconectează toate autentificările aflate în așteptare.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe afișează reconectarea cât timp continuă să încerce să se conecteze.",
+	"update.30_10_26.release.cosmetic_sources": "Secțiunea INFO a borcanului cosmetic arată numai sursele acelui aspect.",
+	"update.30_10_26.release.ingredient_labels": "Materialele de fabricare afișează eticheta corectă: De colecție sau Se poate folosi.",
+	"update.30_10_26.release.home_drop_info": "Secțiunea INFO a obiectului arată acum prada serverului de origine sub „Pradă pe serverul de origine”.",
+	"update.30_10_26.release.recipe_output_info": "Borcanul Make a Wish își afișează acum rețeta în INFO.",
+	"update.30_10_26.release.gathering_sources": "Secțiunea INFO a obiectului arată unde poate fi obținut prin pescuit sau minerit.",
+	"update.30_10_26.release.gathering_results": "Rezultatele pescuitului și mineritului includ detaliile recompensei atunci când primești un obiect.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ignoră personajele neutre și aliate din Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respectă path_check la folosirea get_nearest_monster({path_check:true})."
 }

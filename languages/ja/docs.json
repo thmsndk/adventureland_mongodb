@@ -2816,5 +2816,8 @@
 	"docs.guide.item-titles.result": "Promiseはresponse: \"data\"、place: \"item_title\"、success: true、num、title、cost、changedを返して成功します。costは支払ったゴールドで、変更時は{gold}、すでに適用中なら0です。changedは適用中の称号が変わったときだけtrueです。",
 	"docs.guide.item-titles.failure": "Promiseが拒否された場合、ゴールドは引かれません。サーバーの拒否応答にはresponse: \"data\"、place: \"item_title\"、failed: true、reasonが含まれます。ローカルで引数が無効な場合はreason: \"invalid\"、place: \"item_title\"で拒否されます。考えられる理由：",
 	"docs.guide.rime-djinn.mantle_stats": "これらのボーナスはCave of Darkness内でのみ適用され、強化しても増えません。attackにはクラスの武器・能力値倍率が適用されます。damageは、防御やクリティカルヒットを含む通常の戦闘補正が適用される前に固定値を加えます。lifestealはパーセント値です。",
-	"docs.functions.item_properties.damage": "attackにはクラスの武器・能力値倍率が適用されます。damageはこれらの倍率を使わずに固定値を加えますが、通常の戦闘補正は適用されます。item_properties(item)が返すのは基本性能で、マップやクラスのボーナスは含みません。Cove MantleのマップボーナスはG.items.covemantle.caveで確認できます。"
+	"docs.functions.item_properties.damage": "attackにはクラスの武器・能力値倍率が適用されます。damageはこれらの倍率を使わずに固定値を加えますが、通常の戦闘補正は適用されます。item_properties(item)が返すのは基本性能で、マップやクラスのボーナスは含みません。Cove MantleのマップボーナスはG.items.covemantle.caveで確認できます。",
+	"docs.gathering.results": "use_skillは採集の試行が終わるまで待機します。foundは当たりだったかを示します。reward、num、itemはアイテムを獲得した場合にだけ含まれます。当たりでも、バッグが満杯か抽選でアイテムが出なかった場合は何も得られません。行動が失敗すると、Promiseは理由を伴って拒否されます。",
+	"docs.gathering.fields": "numは0から始まるバッグのスロット番号です。itemはそのスロットに現在あるアイテムです。item.qがある場合は、今回得た数だけでなくスタック全体の数を示します。request_idは試行を識別します。採掘ではmining_success、mining_none、mining_failを使います。失敗理由のlocationは採集可能な範囲に届かなかったことを示します。movingはキャラクターが移動中だったことを示します。",
+	"docs.nearest_monster.cave_paths": "Caveの中立・味方キャラクターは除外されます。path_checkを指定すると、直接歩いて到達できないモンスターも除外されます。"
 }

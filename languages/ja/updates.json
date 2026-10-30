@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "メインページの「次のイベント」カードが、下のカードと揃うようになりました。",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyleに影がつきました。",
 	"update.21_10_26.broadcast.notes_page": "Webサイトの「更新情報」ページが読みやすくなりました。",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove MantleのCave of Darkness内での効果を、攻撃力+240から攻撃力+120と追加ダメージ+120に変更しました。HP吸収は+24%のままです。"
+	"update.30_10_26.release.title": "Cove Mantleと不具合修正",
+	"update.30_10_26.release.item_covemantle": "Cove MantleのCave of Darkness内での効果を、攻撃力+240から攻撃力+120と追加ダメージ+120に変更しました。HP吸収は+24%のままです。",
+	"update.30_10_26.release.connection_limit": "接続が多すぎる場合でも、ログイン待ちの接続がすべて切断されることはなくなりました。",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframeは接続を再試行している間、再接続中と表示します。",
+	"update.30_10_26.release.cosmetic_sources": "外見アイテムの瓶の情報には、その外見の入手先だけが表示されます。",
+	"update.30_10_26.release.ingredient_labels": "製作素材に正しい「収集可能」または「使用可能」の表示が付くようになりました。",
+	"update.30_10_26.release.home_drop_info": "アイテムの情報で、所属サーバー限定のドロップが「所属サーバーのドロップ」に表示されます。",
+	"update.30_10_26.release.recipe_output_info": "Make a Wishの瓶の情報にレシピが表示されるようになりました。",
+	"update.30_10_26.release.gathering_sources": "アイテムの情報に、釣りや採掘で入手できる場所が表示されます。",
+	"update.30_10_26.release.gathering_results": "釣りや採掘でアイテムを獲得したとき、結果に報酬の詳細が含まれます。",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster()はCaveの中立・味方キャラクターを対象から除外します。",
+	"update.30_10_26.release.mainframe_path_check": "Mainframeがget_nearest_monster({path_check:true})のpath_checkを反映するようになりました。"
 }

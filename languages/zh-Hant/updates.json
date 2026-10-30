@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "主頁上的「下一場活動」卡片現在與下方卡片對齊。",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle 現在有影子了。",
 	"update.21_10_26.broadcast.notes_page": "網站上的「更新說明」頁面更容易閱讀了。",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle在Cave of Darkness內的效果，從攻擊力+240調整為攻擊力+120與額外傷害+120。生命竊取仍為+24%。"
+	"update.30_10_26.release.title": "Cove Mantle 與修正",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle在Cave of Darkness內的效果，從攻擊力+240調整為攻擊力+120與額外傷害+120。生命竊取仍為+24%。",
+	"update.30_10_26.release.connection_limit": "開啟過多連線時，不會再中斷所有等候登入的連線。",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe持續嘗試連線時，會顯示正在重新連線。",
+	"update.30_10_26.release.cosmetic_sources": "外觀罐的詳情只會顯示該外觀的取得來源。",
+	"update.30_10_26.release.ingredient_labels": "製作材料現在會顯示正確的「可收集」或「可使用」標籤。",
+	"update.30_10_26.release.home_drop_info": "物品詳情現在會在「主伺服器掉落」下顯示主伺服器專屬掉落物。",
+	"update.30_10_26.release.recipe_output_info": "Make a Wish罐現在會在詳情顯示其配方。",
+	"update.30_10_26.release.gathering_sources": "物品詳情會顯示可透過釣魚或採礦取得該物品的地點。",
+	"update.30_10_26.release.gathering_results": "釣魚或採礦取得物品時，結果會包含獎勵詳細資料。",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster()會略過Cave中的中立與友方角色。",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe現在會在使用get_nearest_monster({path_check:true})時遵循path_check設定。"
 }

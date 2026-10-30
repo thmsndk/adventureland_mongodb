@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Картка «НАСТУПНА ПОДІЯ» на головній сторінці тепер вирівняна з картками під нею.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle тепер має тінь.",
 	"update.21_10_26.broadcast.notes_page": "Сторінку «Примітки до оновлень» на сайті тепер легше читати.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Тепер Cove Mantle дає +120 до атаки та +120 бонусної шкоди в Cave of Darkness замість +240 до атаки. Викрадення здоров’я залишається на рівні +24%."
+	"update.30_10_26.release.title": "Cove Mantle та виправлення",
+	"update.30_10_26.release.item_covemantle": "Тепер Cove Mantle дає +120 до атаки та +120 бонусної шкоди в Cave of Darkness замість +240 до атаки. Викрадення здоров’я залишається на рівні +24%.",
+	"update.30_10_26.release.connection_limit": "Надмірна кількість відкритих з’єднань більше не розриває всі з’єднання, що очікують входу.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe показує повторне підключення, доки продовжує спроби з’єднатися.",
+	"update.30_10_26.release.cosmetic_sources": "Розділ ІНФО банки з виглядом показує лише джерела цього вигляду.",
+	"update.30_10_26.release.ingredient_labels": "Матеріали для виготовлення мають правильну позначку: Для колекції або Для використання.",
+	"update.30_10_26.release.home_drop_info": "Розділ ІНФО предмета тепер показує здобич домашнього сервера під заголовком «Здобич на домашньому сервері».",
+	"update.30_10_26.release.recipe_output_info": "Банка Make a Wish тепер показує свій рецепт у ІНФО.",
+	"update.30_10_26.release.gathering_sources": "Розділ ІНФО предмета показує, де його можна здобути риболовлею чи видобуванням руди.",
+	"update.30_10_26.release.gathering_results": "Результати риболовлі й видобування руди містять відомості про нагороду, якщо отримано предмет.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() пропускає нейтральних і союзних персонажів Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe враховує path_check під час виклику get_nearest_monster({path_check:true})."
 }

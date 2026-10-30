@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "메인 페이지의 '다음 이벤트' 카드가 이제 아래 카드들과 나란히 맞춰집니다.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "이제 Gargoyle에 그림자가 있습니다.",
 	"update.21_10_26.broadcast.notes_page": "웹사이트의 '업데이트 내역' 페이지를 더 쉽게 읽을 수 있습니다.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle이 Cave of Darkness에서 주는 효과가 공격력 +240에서 공격력 +120과 추가 피해 +120으로 변경되었습니다. 생명력 흡수는 +24%로 유지됩니다."
+	"update.30_10_26.release.title": "Cove Mantle 및 오류 수정",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle이 Cave of Darkness에서 주는 효과가 공격력 +240에서 공격력 +120과 추가 피해 +120으로 변경되었습니다. 생명력 흡수는 +24%로 유지됩니다.",
+	"update.30_10_26.release.connection_limit": "열린 연결이 너무 많아도 대기 중인 로그인이 모두 끊어지지는 않습니다.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe이 연결을 계속 시도하는 동안 재연결 중으로 표시됩니다.",
+	"update.30_10_26.release.cosmetic_sources": "외형 병의 정보에는 해당 외형의 획득처만 표시됩니다.",
+	"update.30_10_26.release.ingredient_labels": "제작 재료에 올바른 수집 가능 또는 사용 가능 표시가 붙습니다.",
+	"update.30_10_26.release.home_drop_info": "아이템 정보의 ‘홈 서버 드롭’에 홈 서버 전용 드롭이 표시됩니다.",
+	"update.30_10_26.release.recipe_output_info": "Make a Wish 병의 제작법이 이제 정보에 표시됩니다.",
+	"update.30_10_26.release.gathering_sources": "아이템 정보에 낚시나 채광으로 획득할 수 있는 장소가 표시됩니다.",
+	"update.30_10_26.release.gathering_results": "낚시나 채광으로 아이템을 받으면 결과에 보상 정보가 포함됩니다.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster()가 Cave의 중립 및 아군 캐릭터를 제외합니다.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe이 get_nearest_monster({path_check:true})를 사용할 때 path_check를 반영합니다."
 }

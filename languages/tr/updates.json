@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Ana sayfadaki SIRADAKİ ETKİNLİK kartı artık altındaki kartlarla hizalı.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle'un artık bir gölgesi var.",
 	"update.21_10_26.broadcast.notes_page": "Sitedeki Güncelleme Notları sayfası artık daha kolay okunuyor.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle artık Cave of Darkness içinde +240 saldırı yerine +120 saldırı ve +120 bonus hasar veriyor. Can çalma +%24 olarak kalıyor."
+	"update.30_10_26.release.title": "Cove Mantle ve Düzeltmeler",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle artık Cave of Darkness içinde +240 saldırı yerine +120 saldırı ve +120 bonus hasar veriyor. Can çalma +%24 olarak kalıyor.",
+	"update.30_10_26.release.connection_limit": "Çok fazla açık bağlantı artık bekleyen tüm girişlerin bağlantısını kesmiyor.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe bağlantı kurmayı denemeye devam ederken yeniden bağlanıyor durumunu gösterir.",
+	"update.30_10_26.release.cosmetic_sources": "Kozmetik kavanozunun BİLGİ bölümünde yalnızca o kozmetiğin kaynakları gösterilir.",
+	"update.30_10_26.release.ingredient_labels": "Üretim malzemelerinde doğru Toplanabilir veya Kullanılabilir etiketi gösterilir.",
+	"update.30_10_26.release.home_drop_info": "Eşyanın BİLGİ bölümünde ana sunucuya özel ganimetler artık Ana Sunucu Ganimetleri başlığı altında gösterilir.",
+	"update.30_10_26.release.recipe_output_info": "Make a Wish kavanozunun tarifi artık BİLGİ bölümünde gösterilir.",
+	"update.30_10_26.release.gathering_sources": "Eşyanın BİLGİ bölümünde, balıkçılık veya madencilikle nereden elde edilebileceği gösterilir.",
+	"update.30_10_26.release.gathering_results": "Bir eşya elde ettiğinizde balıkçılık ve madencilik sonuçları ödül bilgilerini de içerir.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster(), Cave içindeki tarafsız ve dost karakterleri atlar.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe, get_nearest_monster({path_check:true}) kullanılırken path_check seçeneğini dikkate alır."
 }

@@ -938,6 +938,16 @@
 	"update.21_10_26.broadcast.next_event_card": "Картата „СЛЕДВАЩО СЪБИТИЕ“ на главната страница вече е подравнена с картите под нея.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle вече има сянка.",
 	"update.21_10_26.broadcast.notes_page": "Страницата „Новости“ на сайта вече се чете по-лесно.",
-	"update.30_10_26.release.title": "Cove Mantle",
-	"update.30_10_26.release.item_covemantle": "Cove Mantle вече дава +120 атака и +120 бонус щети в Cave of Darkness вместо +240 атака. Кражбата на живот остава +24%."
+	"update.30_10_26.release.title": "Cove Mantle и поправки",
+	"update.30_10_26.release.item_covemantle": "Cove Mantle вече дава +120 атака и +120 бонус щети в Cave of Darkness вместо +240 атака. Кражбата на живот остава +24%.",
+	"update.30_10_26.release.connection_limit": "Твърде много отворени връзки вече не прекъсват всички чакащи влизания.",
+	"update.30_10_26.release.mainframe_retry_status": "Mainframe показва повторно свързване, докато продължава да опитва да се свърже.",
+	"update.30_10_26.release.cosmetic_sources": "ИНФО на буркан с външен вид показва само източниците на този външен вид.",
+	"update.30_10_26.release.ingredient_labels": "Материалите за изработка показват правилния етикет: За събиране или За употреба.",
+	"update.30_10_26.release.home_drop_info": "ИНФО на предмета вече показва плячката от домашния сървър под „Плячка на родния сървър“.",
+	"update.30_10_26.release.recipe_output_info": "Бурканът Make a Wish вече показва рецептата си в ИНФО.",
+	"update.30_10_26.release.gathering_sources": "ИНФО на предмета показва къде може да се получи чрез риболов или добив.",
+	"update.30_10_26.release.gathering_results": "Резултатите от риболов и добив включват подробности за наградата, когато получите предмет.",
+	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() пропуска неутралните и съюзническите герои в Cave.",
+	"update.30_10_26.release.mainframe_path_check": "Mainframe спазва path_check при използване на get_nearest_monster({path_check:true})."
 }
