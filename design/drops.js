@@ -226,6 +226,8 @@ var drops = {
 			[500, "cclaw"],
 			[10000, "cshell"],
 			[1000, "funtoken"],
+			[250, "funtoken"],
+			[250, "funtoken"],
 			[10, "funtoken"],
 			[10, "funtoken"],
 		],

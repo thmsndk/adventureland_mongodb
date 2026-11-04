@@ -55,7 +55,7 @@ test("home rewards roll once, separately from repeated ordinary boss drops", () 
 	for (const repeats of [1, 4, 20]) {
 		const crab = roll("crabxx", { repeats });
 		assert.equal(crab.reefglass, 3);
-		assert.equal(crab.funtoken, repeats * 3 + 3);
+		assert.equal(crab.funtoken, repeats * 5 + 3);
 		const dragon = roll("dragold", { repeats });
 		assert.equal(dragon.lmace, repeats + 2);
 		assert.equal(dragon.embercore, repeats + 2);
@@ -63,6 +63,13 @@ test("home rewards roll once, separately from repeated ordinary boss drops", () 
 		assert.equal(franky.mpxgloves, 1);
 		assert.equal(franky.ukey, 1);
 	}
+});
+
+test("Giga Crab's extra ordinary tokens repeat and retain contribution odds", () => {
+	assert.equal(roll("crabxx", { home: false, repeats: 3, share: 0.005, random: 0.9 }).funtoken, 9);
+	assert.equal(roll("crabxx", { repeats: 3, share: 0.005, random: 0.9 }).funtoken, 12);
+	assert.equal(roll("crabxx", { home: false, share: 0.003, random: 0.9 }).funtoken, 1);
+	assert.equal(roll("crabxx", { home: false, share: 0.003, random: 0.5 }).funtoken, 3);
 });
 
 test("away and realm-fatigued characters cannot receive home-only rewards", () => {
