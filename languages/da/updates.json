@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "CODE-dokumentationen forklarer nu låsegebyrer og ventetiden ved fjernelse af forseglinger.",
 	"update.30_10_26.release.support_equip_batch": "CODE-dokumentationen forklarer nu grænser og delvise resultater for equip_batch().",
 	"update.30_10_26.release.support_bank": "Bankens CODE-dokumentation forklarer nu boksindhold og udtrykkelige målpladser.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nu to ekstra chancer for at tabe Fun Tokens."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nu to ekstra chancer for at tabe Fun Tokens.",
+	"update.30_10_26.release.hub_favicon": "Hub har nu sit eget faneikon."
 }

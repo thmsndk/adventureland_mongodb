@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "La documentación de CODE ahora explica los costos de bloqueo y el tiempo de desellado.",
 	"update.30_10_26.release.support_equip_batch": "La documentación de CODE ahora explica los límites y resultados parciales de equip_batch().",
 	"update.30_10_26.release.support_bank": "La documentación de CODE del banco ahora explica el contenido de los compartimentos y cómo indicar espacios específicos.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ahora tiene dos oportunidades adicionales de soltar Fun Tokens."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ahora tiene dos oportunidades adicionales de soltar Fun Tokens.",
+	"update.30_10_26.release.hub_favicon": "Hub ahora tiene su propio ícono de pestaña."
 }

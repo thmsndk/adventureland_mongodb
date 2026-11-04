@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "يوضح توثيق CODE الآن رسوم القفل ومدة إزالة الختم.",
 	"update.30_10_26.release.support_equip_batch": "يوضح توثيق CODE الآن حدود ⁦equip_batch()⁩ ونتائجها الجزئية.",
 	"update.30_10_26.release.support_bank": "يوضح توثيق CODE للبنك الآن محتوى وحدات التخزين وكيفية تحديد خانات الوجهة.",
-	"update.30_10_26.release.drop_monsters_crabxx": "أصبح لدى Giga Crab فرصتان إضافيتان لإسقاط Fun Tokens."
+	"update.30_10_26.release.drop_monsters_crabxx": "أصبح لدى Giga Crab فرصتان إضافيتان لإسقاط Fun Tokens.",
+	"update.30_10_26.release.hub_favicon": "أصبح لدى Hub الآن رمز خاص بعلامة التبويب."
 }

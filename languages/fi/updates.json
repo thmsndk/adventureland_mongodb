@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "CODE-ohjeet selittävät nyt lukituskulut ja sinetin poistamisen odotusajan.",
 	"update.30_10_26.release.support_equip_batch": "CODE-ohjeet selittävät nyt equip_batch()-rajat ja osittaiset tulokset.",
 	"update.30_10_26.release.support_bank": "Pankin CODE-ohjeet selittävät nyt lokeroiden sisällön ja kohdepaikan tarkan valinnan.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab saa nyt kaksi lisämahdollisuutta pudottaa Fun Token -esineitä."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab saa nyt kaksi lisämahdollisuutta pudottaa Fun Token -esineitä.",
+	"update.30_10_26.release.hub_favicon": "Hubilla on nyt oma välilehtikuvake."
 }

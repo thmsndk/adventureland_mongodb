@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "CODE 문서에 잠금 비용과 봉인 해제 대기 시간을 설명했습니다.",
 	"update.30_10_26.release.support_equip_batch": "CODE 문서에 equip_batch()의 제한과 부분 처리 결과를 설명했습니다.",
 	"update.30_10_26.release.support_bank": "은행 CODE 문서에 보관함 내용과 대상 칸을 지정하는 방법을 설명했습니다.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab이 Fun Token을 드롭할 기회가 두 번 추가되었습니다."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab이 Fun Token을 드롭할 기회가 두 번 추가되었습니다.",
+	"update.30_10_26.release.hub_favicon": "Hub에 전용 탭 아이콘이 생겼습니다."
 }

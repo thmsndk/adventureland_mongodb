@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "Dokumentace CODE nyní vysvětluje ceny zamykání a dobu odstranění pečeti.",
 	"update.30_10_26.release.support_equip_batch": "Dokumentace CODE nyní vysvětluje omezení a částečné výsledky equip_batch().",
 	"update.30_10_26.release.support_bank": "Dokumentace CODE k bance nyní vysvětluje obsah přihrádek a výslovný výběr pozic.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab má nyní dvě další šance na upuštění Fun Token."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab má nyní dvě další šance na upuštění Fun Token.",
+	"update.30_10_26.release.hub_favicon": "Hub má nyní vlastní ikonu karty prohlížeče."
 }

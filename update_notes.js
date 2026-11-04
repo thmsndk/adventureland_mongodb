@@ -8,6 +8,7 @@ module.exports = [
 		title: "Cove Mantle and Fixes",
 		cover: "item:covemantle",
 		changes: [
+			{ improved: "hub_favicon", note: "The Hub now has its own tab icon." },
 			{ improved: "support_frozen", note: "Freeze Resistance now weakens Frozen from unowned monsters." },
 			{ fixed: "support_authfail", note: "Clearer recovery instructions for Authorization Failure." },
 			{ fixed: "support_tutorial_alert", note: "The tutorial no longer closes Steam sign-in alerts." },

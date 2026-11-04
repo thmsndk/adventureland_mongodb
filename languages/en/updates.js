@@ -1,6 +1,8 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
 	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.hub_favicon": "The Hub now has its own tab icon.",
+	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.support_frozen": "Freeze Resistance now weakens Frozen from unowned monsters.",
 	// Fixed bug listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.support_authfail": "Clearer recovery instructions for Authorization Failure.",

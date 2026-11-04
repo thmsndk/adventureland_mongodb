@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "CODE文件現在說明鎖定費用及解除封印的等待時間。",
 	"update.30_10_26.release.support_equip_batch": "CODE文件現在說明equip_batch()的限制與部分完成的結果。",
 	"update.30_10_26.release.support_bank": "銀行CODE文件現在說明儲物包內容及如何指定目標格子。",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab現在額外獲得兩次掉落Fun Token的判定機會。"
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab現在額外獲得兩次掉落Fun Token的判定機會。",
+	"update.30_10_26.release.hub_favicon": "Hub現在有了專屬的分頁圖示。"
 }

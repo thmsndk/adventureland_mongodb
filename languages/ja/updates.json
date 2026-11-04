@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "CODEドキュメントにロック料金と封印解除の待機時間の説明を追加しました。",
 	"update.30_10_26.release.support_equip_batch": "CODEドキュメントにequip_batch()の制限と部分的な結果の説明を追加しました。",
 	"update.30_10_26.release.support_bank": "銀行のCODEドキュメントに保管枠の内容と移動先スロットを指定する方法の説明を追加しました。",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crabに、Fun Tokenをドロップする抽選が2回追加されました。"
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crabに、Fun Tokenをドロップする抽選が2回追加されました。",
+	"update.30_10_26.release.hub_favicon": "Hubに専用のタブアイコンが付きました。"
 }

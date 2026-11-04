@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "De CODE-documentatie legt nu vergrendelingskosten en de ontzegelingstijd uit.",
 	"update.30_10_26.release.support_equip_batch": "De CODE-documentatie legt nu de limieten en gedeeltelijke resultaten van equip_batch() uit.",
 	"update.30_10_26.release.support_bank": "De CODE-documentatie van de bank legt nu de inhoud van bankvakken en expliciete doelposities uit.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab heeft nu twee extra kansen om Fun Tokens te laten vallen."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab heeft nu twee extra kansen om Fun Tokens te laten vallen.",
+	"update.30_10_26.release.hub_favicon": "De Hub heeft nu een eigen tabbladpictogram."
 }

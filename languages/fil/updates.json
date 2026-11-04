@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "Ipinapaliwanag na ng dokumentasyon ng CODE ang bayad sa pag-lock at oras ng pagtanggal ng seal.",
 	"update.30_10_26.release.support_equip_batch": "Ipinapaliwanag na ng dokumentasyon ng CODE ang mga limitasyon at bahagyang resulta ng equip_batch().",
 	"update.30_10_26.release.support_bank": "Ipinapaliwanag na ng dokumentasyon ng CODE ng bangko ang laman ng mga lalagyan at pagtukoy ng destinasyong puwesto.",
-	"update.30_10_26.release.drop_monsters_crabxx": "May dalawa pang dagdag na pagkakataon ngayon ang Giga Crab na mag-drop ng Fun Tokens."
+	"update.30_10_26.release.drop_monsters_crabxx": "May dalawa pang dagdag na pagkakataon ngayon ang Giga Crab na mag-drop ng Fun Tokens.",
+	"update.30_10_26.release.hub_favicon": "May sarili nang icon ng tab ang Hub."
 }

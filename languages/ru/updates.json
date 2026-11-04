@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "Документация CODE теперь объясняет стоимость блокировки и срок распечатывания.",
 	"update.30_10_26.release.support_equip_batch": "Документация CODE теперь объясняет ограничения и частичные результаты equip_batch().",
 	"update.30_10_26.release.support_bank": "Документация CODE для банка теперь объясняет содержимое отделений и явное указание ячеек.",
-	"update.30_10_26.release.drop_monsters_crabxx": "У Giga Crab теперь есть ещё два шанса на выпадение Fun Token."
+	"update.30_10_26.release.drop_monsters_crabxx": "У Giga Crab теперь есть ещё два шанса на выпадение Fun Token.",
+	"update.30_10_26.release.hub_favicon": "У Hub теперь есть собственный значок вкладки."
 }

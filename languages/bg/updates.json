@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "Документацията на CODE вече обяснява таксите за заключване и времето за разпечатване.",
 	"update.30_10_26.release.support_equip_batch": "Документацията на CODE вече обяснява ограниченията и частичните резултати на equip_batch().",
 	"update.30_10_26.release.support_bank": "Документацията на CODE за банката вече обяснява съдържанието на отделенията и изричния избор на позиции.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab вече има още два шанса да пусне Fun Token."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab вече има още два шанса да пусне Fun Token.",
+	"update.30_10_26.release.hub_favicon": "Hub вече има собствена икона на раздела."
 }

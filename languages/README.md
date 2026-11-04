@@ -118,6 +118,8 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+November 4: the release note about the Hub's tab icon is translated and proofread in all 32 languages. Hub remains the page name in every locale.
+
 November 4 support round: 30 Frozen, sign-in help, item and bank CODE, and release phrases are translated and proofread in all 32 languages. CODE identifiers, 0-based indexes, partial equipment results, 250,000-gold Locksmith costs, the 48-hour unsealing timer, resistance sampled at impact, and Arabic direction markers were checked.
 
 November 4: Giga Crab’s two additional ordinary Fun Token chances are described in all 32 languages. The note promises additional chances, not a fixed quantity; the home-server bonus is unchanged.

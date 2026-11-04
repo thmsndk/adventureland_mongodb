@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "Documentația CODE explică acum costurile de blocare și timpul de desigilare.",
 	"update.30_10_26.release.support_equip_batch": "Documentația CODE explică acum limitele și rezultatele parțiale ale equip_batch().",
 	"update.30_10_26.release.support_bank": "Documentația CODE pentru bancă explică acum conținutul compartimentelor și alegerea explicită a pozițiilor.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab are acum două șanse suplimentare să lase Fun Tokens ca pradă."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab are acum două șanse suplimentare să lase Fun Tokens ca pradă.",
+	"update.30_10_26.release.hub_favicon": "Hub are acum propria pictogramă de filă."
 }

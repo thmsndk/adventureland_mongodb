@@ -959,5 +959,6 @@
 	"update.30_10_26.release.support_locksmith": "CODE belgeleri artık kilitleme ücretlerini ve mühür açma süresini açıklıyor.",
 	"update.30_10_26.release.support_equip_batch": "CODE belgeleri artık equip_batch() sınırlarını ve kısmi sonuçlarını açıklıyor.",
 	"update.30_10_26.release.support_bank": "Banka CODE belgeleri artık bölme içeriklerini ve açıkça belirtilen yuvaları açıklıyor.",
-	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab artık Fun Token düşürmek için iki ek şansa sahip."
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab artık Fun Token düşürmek için iki ek şansa sahip.",
+	"update.30_10_26.release.hub_favicon": "Hub artık kendine ait bir sekme simgesine sahip."
 }

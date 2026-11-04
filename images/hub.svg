@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <title>Hub</title>
+  <path fill="#B28AE8" d="M2 1h12v1h1v9h-1v1H7v1H6v1H4v-2H2v-1H1V2h1z"/>
+  <path fill="#68428E" d="M2 2h12v9H6v1H5v-1H2z"/>
+  <path fill="#F4EBFF" d="M4 3h2v3h4V3h2v7h-2V8H6v2H4z"/>
+</svg>
