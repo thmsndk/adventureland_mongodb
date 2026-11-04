@@ -440,7 +440,7 @@ var conditions = {
 		skin: "notverified",
 		name: "Authorization Failure",
 		explanation:
-			"Your account has failed an internal authorization routine. This might've happened if you haven't logged on from Steam or Mac App Store since this new system was implemented. Just visit the bank with a game client and the issue should resolve. If it persists unexpectedly email hello@adventure.land.",
+			"Restart Adventure Land through Steam or the Mac App Store, then sign in again. If you use Steam, restart Steam first. If the problem continues, email hello@adventure.land.",
 		luck: -85,
 		gold: -85,
 		xp: -20,
@@ -526,7 +526,7 @@ var conditions = {
 		frequencym: 0.3,
 		speed: -40,
 		defense: "fzresistance",
-		explanation: "Reduces speed by 40 and frequency by 70%.",
+		explanation: "Slows movement and attacks. Freeze Resistance also weakens Frozen from unowned monsters.",
 	},
 	burned: {
 		name: "Burned",

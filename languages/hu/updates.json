@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "A tárgy INFÓ része megmutatja, hol szerezhető meg horgászattal vagy bányászattal.",
 	"update.30_10_26.release.gathering_results": "A horgászat és bányászat eredménye tartalmazza a jutalom adatait, ha tárgyat kapsz.",
 	"update.30_10_26.release.cave_monster_targets": "A get_nearest_monster() kihagyja a Cave semleges és szövetséges karaktereit.",
-	"update.30_10_26.release.mainframe_path_check": "A Mainframe figyelembe veszi a path_check beállítást a get_nearest_monster({path_check:true}) használatakor."
+	"update.30_10_26.release.mainframe_path_check": "A Mainframe figyelembe veszi a path_check beállítást a get_nearest_monster({path_check:true}) használatakor.",
+	"update.30_10_26.release.support_frozen": "A Fagyellenállás mostantól gyengíti a játékoshoz nem tartozó szörnyek Megfagyva hatását.",
+	"update.30_10_26.release.support_authfail": "Érthetőbb helyreállítási útmutató a Sikertelen jogosultság-ellenőrzés állapothoz.",
+	"update.30_10_26.release.support_tutorial_alert": "Az oktatóanyag már nem zárja be a Steam bejelentkezési figyelmeztetéseit.",
+	"update.30_10_26.release.support_buy": "A buy() mostantól megvárja a Kagylós vásárlások végét, és jelzi a hibákat.",
+	"update.30_10_26.release.support_upgrade": "Javítottuk az upgrade() eredményeit és hibáit a CODE dokumentációjában.",
+	"update.30_10_26.release.support_compound": "Javítottuk a compound() eredményeit és hibáit a CODE dokumentációjában.",
+	"update.30_10_26.release.support_locksmith": "A CODE dokumentációja már ismerteti a zárolási díjakat és a pecsétfeloldás idejét.",
+	"update.30_10_26.release.support_equip_batch": "A CODE dokumentációja már ismerteti az equip_batch() korlátait és részleges eredményeit.",
+	"update.30_10_26.release.support_bank": "A bank CODE dokumentációja már ismerteti a rekeszek tartalmát és a célhelyek pontos megadását.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab mostantól két további eséllyel dobhat Fun Token zsákmányt."
 }

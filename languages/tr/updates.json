@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Eşyanın BİLGİ bölümünde, balıkçılık veya madencilikle nereden elde edilebileceği gösterilir.",
 	"update.30_10_26.release.gathering_results": "Bir eşya elde ettiğinizde balıkçılık ve madencilik sonuçları ödül bilgilerini de içerir.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster(), Cave içindeki tarafsız ve dost karakterleri atlar.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe, get_nearest_monster({path_check:true}) kullanılırken path_check seçeneğini dikkate alır."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe, get_nearest_monster({path_check:true}) kullanılırken path_check seçeneğini dikkate alır.",
+	"update.30_10_26.release.support_frozen": "Donma Direnci artık oyunculara ait olmayan canavarların Donmuş etkisini zayıflatır.",
+	"update.30_10_26.release.support_authfail": "Yetkilendirme Başarısız durumu için daha açık çözüm talimatları.",
+	"update.30_10_26.release.support_tutorial_alert": "Öğretici artık Steam giriş uyarılarını kapatmıyor.",
+	"update.30_10_26.release.support_buy": "buy() artık Deniz Kabuğuyla satın alma işlemlerinin bitmesini bekler ve hataları bildirir.",
+	"update.30_10_26.release.support_upgrade": "CODE belgelerindeki upgrade() sonuçları ve hataları düzeltildi.",
+	"update.30_10_26.release.support_compound": "CODE belgelerindeki compound() sonuçları ve hataları düzeltildi.",
+	"update.30_10_26.release.support_locksmith": "CODE belgeleri artık kilitleme ücretlerini ve mühür açma süresini açıklıyor.",
+	"update.30_10_26.release.support_equip_batch": "CODE belgeleri artık equip_batch() sınırlarını ve kısmi sonuçlarını açıklıyor.",
+	"update.30_10_26.release.support_bank": "Banka CODE belgeleri artık bölme içeriklerini ve açıkça belirtilen yuvaları açıklıyor.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab artık Fun Token düşürmek için iki ek şansa sahip."
 }

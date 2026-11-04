@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Sekcja INFO przedmiotu pokazuje, gdzie można go zdobyć przez łowienie lub wydobycie.",
 	"update.30_10_26.release.gathering_results": "Wyniki łowienia i wydobycia zawierają szczegóły nagrody, gdy otrzymasz przedmiot.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() pomija neutralne i sojusznicze postacie w Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe uwzględnia path_check przy użyciu get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe uwzględnia path_check przy użyciu get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Odporność na zamrożenie osłabia teraz Zamrożenie od potworów, które nie należą do graczy.",
+	"update.30_10_26.release.support_authfail": "Jaśniejsze wskazówki postępowania przy Błędzie autoryzacji.",
+	"update.30_10_26.release.support_tutorial_alert": "Samouczek nie zamyka już ostrzeżeń dotyczących logowania przez Steam.",
+	"update.30_10_26.release.support_buy": "buy() czeka teraz na zakończenie zakupów za Muszle i zgłasza błędy.",
+	"update.30_10_26.release.support_upgrade": "Poprawiono wyniki i błędy upgrade() w dokumentacji CODE.",
+	"update.30_10_26.release.support_compound": "Poprawiono wyniki i błędy compound() w dokumentacji CODE.",
+	"update.30_10_26.release.support_locksmith": "Dokumentacja CODE wyjaśnia teraz koszty blokowania i czas zdejmowania pieczęci.",
+	"update.30_10_26.release.support_equip_batch": "Dokumentacja CODE wyjaśnia teraz ograniczenia i częściowe wyniki equip_batch().",
+	"update.30_10_26.release.support_bank": "Dokumentacja CODE banku wyjaśnia teraz zawartość schowków i wskazywanie konkretnych miejsc.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ma teraz dwie dodatkowe szanse na upuszczenie Fun Token."
 }

@@ -3882,7 +3882,12 @@ function render_tutorial_index(track) {
 	show_modal(html, { wrap: false, hideinbackground: true, url: "/docs/tutorial" });
 }
 
-var last_rendered_step = 0, last_rendered_track = "";
+var last_rendered_step = 0, last_rendered_track = "", pending_tutorial = null;
+function resume_tutorial_after_alert(cancel) {
+	var pending = pending_tutorial;
+	pending_tutorial = null;
+	if (pending && !cancel) render_tutorial.apply(null, pending);
+}
 function continue_tutorial() {
 	var view = get_tutorial_view(last_rendered_track);
 	if (last_rendered_step !== view.progress.step || !view.lessons[last_rendered_step]) return;
@@ -3891,6 +3896,11 @@ function continue_tutorial() {
 }
 
 function render_tutorial(article, step, url, track) {
+	// An automatic lesson response must not dismiss a sign-in error or another alert.
+	if ($(".modal.alert-modal").length) {
+		pending_tutorial = [article, step, url, track];
+		return;
+	}
 	// Keep the lesson list underneath; closing a lesson returns to the same track.
 	while (modal_count && !$(".modal:last .tutorial-index").length) hide_modal(true);
 	if ($(".tutorial-index").length && $(".tutorial-index").attr("data-track") !== (track === "merchant" ? "merchant" : "")) render_tutorial_index(track);
@@ -5025,6 +5035,7 @@ function render_prop_lines(prop, item, args) {
 			colors.speed,
 		);
 	if (prop.frequency || args.monster) html += bold_prop_line(phrase.html("interface.item.a_speed"), (prop.frequency || 1) * ((args.monster && 100) || 1), "#3BE681");
+	if (Number.isFinite(prop.frequencym) && prop.frequencym !== 1) html += bold_prop_line(phrase.html("interface.item.a_speed"), round((prop.frequencym - 1) * 10000) / 100 + "%", "#3BE681");
 	if (prop.output) html += bold_prop_line(phrase.html("interface.item.damage_output"), ((prop.output > 0 && "+") || "") + prop.output + "%", "#D93319");
 	if (prop.incdmgamp) html += bold_prop_line(phrase.html("interface.item.incoming_damage"), prop.incdmgamp + "%", "#D93319");
 	if (prop.stun) html += bold_prop_line(phrase.html("interface.item.stun"), prop.stun + "%", "#784224");

@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Розділ ІНФО предмета показує, де його можна здобути риболовлею чи видобуванням руди.",
 	"update.30_10_26.release.gathering_results": "Результати риболовлі й видобування руди містять відомості про нагороду, якщо отримано предмет.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() пропускає нейтральних і союзних персонажів Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe враховує path_check під час виклику get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe враховує path_check під час виклику get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Опір замороженню тепер послаблює Замороження від монстрів, які не належать гравцям.",
+	"update.30_10_26.release.support_authfail": "Зрозуміліші вказівки для виправлення Помилки авторизації.",
+	"update.30_10_26.release.support_tutorial_alert": "Навчання більше не закриває попередження про вхід через Steam.",
+	"update.30_10_26.release.support_buy": "buy() тепер чекає завершення покупок за Мушлі й повідомляє про помилки.",
+	"update.30_10_26.release.support_upgrade": "У документації CODE виправлено результати й помилки upgrade().",
+	"update.30_10_26.release.support_compound": "У документації CODE виправлено результати й помилки compound().",
+	"update.30_10_26.release.support_locksmith": "Документація CODE тепер пояснює вартість блокування та час зняття печатки.",
+	"update.30_10_26.release.support_equip_batch": "Документація CODE тепер пояснює обмеження й часткові результати equip_batch().",
+	"update.30_10_26.release.support_bank": "Документація CODE для банку тепер пояснює вміст відділень і явний вибір комірок.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab тепер має ще два шанси на випадіння Fun Token."
 }

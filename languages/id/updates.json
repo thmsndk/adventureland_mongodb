@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "INFO item menunjukkan tempat mendapatkannya lewat memancing atau menambang.",
 	"update.30_10_26.release.gathering_results": "Hasil memancing dan menambang menyertakan detail hadiah saat kamu memperoleh item.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() melewati karakter netral dan sekutu di Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe mengikuti path_check saat menggunakan get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe mengikuti path_check saat menggunakan get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Resistansi Pembekuan kini melemahkan Membeku dari monster yang bukan milik pemain.",
+	"update.30_10_26.release.support_authfail": "Petunjuk pemulihan Otorisasi Gagal kini lebih jelas.",
+	"update.30_10_26.release.support_tutorial_alert": "Tutorial tidak lagi menutup peringatan masuk Steam.",
+	"update.30_10_26.release.support_buy": "buy() kini menunggu pembelian dengan Kerang selesai dan melaporkan kegagalan.",
+	"update.30_10_26.release.support_upgrade": "Hasil dan kesalahan upgrade() dalam dokumentasi CODE telah diperbaiki.",
+	"update.30_10_26.release.support_compound": "Hasil dan kesalahan compound() dalam dokumentasi CODE telah diperbaiki.",
+	"update.30_10_26.release.support_locksmith": "Dokumentasi CODE kini menjelaskan biaya penguncian dan waktu pembukaan segel.",
+	"update.30_10_26.release.support_equip_batch": "Dokumentasi CODE kini menjelaskan batas dan hasil parsial equip_batch().",
+	"update.30_10_26.release.support_bank": "Dokumentasi CODE bank kini menjelaskan isi ruang penyimpanan dan penentuan slot tujuan.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab kini memiliki dua peluang tambahan untuk menjatuhkan Fun Token."
 }

@@ -3,11 +3,6 @@
 <p>{{ phrase_html("docs.functions.buy_with_shells.returns-promise-resolving-with-the-matching-shell-purchase") }}</p>
 <p>{{ phrase_html("docs.functions.buy_with_shells.promise-failures-unless-a-function-specific-note-says") }}</p>
 <p>{{ phrase_html("docs.functions.buy_with_shells.notes-the-optional-timeout-defaults-to-15-000ms") }}</p>
-<p>{{ phrase_html("docs.functions.buy_with_shells.example") }}</p>
-<div class='code'>async function example() {
-	await buy_with_shells("computer", 1, 15000);
-}
-example();</div>
-
+{% include "docs/shared/shell-purchase-results.html" %}
 <p></p>
-<span class='redlabel'>{{ phrase("docs.reference.source_code") }}</span>
+<span class="redlabel">{{ phrase("docs.reference.source_code") }}</span>

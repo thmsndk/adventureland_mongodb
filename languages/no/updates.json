@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Gjenstandens INFO viser hvor den kan skaffes gjennom fiske eller gruvedrift.",
 	"update.30_10_26.release.gathering_results": "Resultater fra fiske og gruvedrift inneholder belønningsdetaljer når du får en gjenstand.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() hopper over nøytrale og allierte figurer i Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe tar hensyn til path_check ved bruk av get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe tar hensyn til path_check ved bruk av get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Frostmotstand svekker nå Frosset fra monstre som ikke tilhører spillere.",
+	"update.30_10_26.release.support_authfail": "Tydeligere hjelp ved Autorisasjon mislyktes.",
+	"update.30_10_26.release.support_tutorial_alert": "Opplæringen lukker ikke lenger Steams innloggingsvarsler.",
+	"update.30_10_26.release.support_buy": "buy() venter nå til kjøp med Skjell er fullført og rapporterer feil.",
+	"update.30_10_26.release.support_upgrade": "Rettet resultater og feil for upgrade() i CODE-dokumentasjonen.",
+	"update.30_10_26.release.support_compound": "Rettet resultater og feil for compound() i CODE-dokumentasjonen.",
+	"update.30_10_26.release.support_locksmith": "CODE-dokumentasjonen forklarer nå låsekostnader og ventetiden for å fjerne forseglinger.",
+	"update.30_10_26.release.support_equip_batch": "CODE-dokumentasjonen forklarer nå grensene og delresultatene for equip_batch().",
+	"update.30_10_26.release.support_bank": "Bankens CODE-dokumentasjon forklarer nå innholdet i bankbokser og uttrykkelige målplasser.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nå to ekstra sjanser til å slippe Fun Tokens."
 }

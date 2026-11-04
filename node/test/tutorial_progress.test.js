@@ -288,6 +288,9 @@ function tutorialUI(context, data) {
 			removeClass() {
 				return chain;
 			},
+			hasClass(name) {
+				return nodes.some((node) => (node.classes || []).includes(name));
+			},
 			codemirror() {
 				return chain;
 			},
@@ -371,6 +374,91 @@ test("reading renders an enabled Continue with the stable lesson key; gameplay s
 	assert.match(r.context.modal, /class='tutprogress'/, "gameplay tasks keep their progress counter");
 	assert.equal(ui.elements[".tutcontinue"].visible, false);
 	assert.equal(ui.elements[".tutincomplete"].visible, true);
+});
+
+function alertTutorialRuntime() {
+	const r = runtime(),
+		c = r.context,
+		ui = tutorialUI(c, r.get());
+	const stack = [],
+		originalDollar = c.$;
+	c.pending_tutorial = null;
+	c.modals = [];
+	c.tauri_data = {};
+	c.tauri_debug = () => {};
+	c.$ = (selector) => {
+		if (selector.includes(".mprotected")) return { filter: () => ({ length: 0 }) };
+		if (selector === ".modal.alert-modal")
+			return { length: stack.filter((entry) => (entry.args.classes || "").split(" ").includes("alert-modal")).length };
+		if (selector === ".modal:last")
+			return {
+				hasClass: (name) => (stack.at(-1)?.args.classes || "").split(" ").includes(name),
+				find: () => ({ length: 0 }),
+				remove() {
+					stack.pop();
+					c.modal = stack.at(-1)?.html;
+				},
+				show() {},
+			};
+		return originalDollar(selector);
+	};
+	c.show_modal = (html, args = {}) => {
+		c.modals[c.modal_count++] = args;
+		stack.push({ html, args });
+		c.modal = html;
+	};
+	load(c, "js/functions.js", ["show_alert", "hide_modal", "hide_modals"]);
+	load(c, "js/html.js", ["resume_tutorial_after_alert"]);
+	load(c, "js/tauri_functions.js", ["tauri_auth_error"]);
+	return { c, stack, ui };
+}
+
+test("a waiting lesson resumes after the actual sign-in alert close handler", () => {
+	const { c, stack } = alertTutorialRuntime();
+	c.tauri_auth_error({ reason: "steam_auth_failed" });
+	const alert = c.modal;
+	assert.match(alert, /restart Adventure Land through Steam/);
+	assert.match(alert, /white-space: pre-wrap; overflow-wrap: anywhere/);
+	c.render_tutorial("Reading content", 0);
+	assert.equal(c.modal, alert);
+	assert.equal(stack.length, 1);
+	c.hide_modal();
+	assert.match(c.modal, /Reading content/);
+	assert.equal(stack.length, 1);
+	assert.equal(c.pending_tutorial, null);
+});
+
+test("nested alerts retain the latest lesson; closing all windows cancels it", () => {
+	const { c, stack } = alertTutorialRuntime();
+	c.show_alert("First alert");
+	c.show_alert("Second alert");
+	c.render_tutorial("Old lesson", 0);
+	c.render_tutorial("Latest lesson", 0);
+	c.hide_modal();
+	assert.match(c.modal, /First alert/);
+	assert.equal(stack.length, 1);
+	c.hide_modal();
+	assert.match(c.modal, /Latest lesson/);
+	assert.equal(stack.length, 1);
+	c.hide_modal();
+	c.show_alert("Third alert");
+	c.render_tutorial("Cancelled lesson", 0);
+	c.hide_modals();
+	assert.equal(stack.length, 0);
+	assert.equal(c.pending_tutorial, null);
+});
+
+test("another window above an alert cannot cause a tutorial to discard that alert", () => {
+	const { c, stack } = alertTutorialRuntime();
+	c.show_alert("Sign-in error");
+	c.show_modal("Other window");
+	c.render_tutorial("Waiting lesson", 0);
+	assert.equal(stack.length, 2);
+	c.hide_modal();
+	assert.match(c.modal, /Sign-in error/);
+	c.hide_modal(true);
+	assert.match(c.modal, /Waiting lesson/);
+	assert.equal(stack.length, 1);
 });
 
 test("completed later lessons remain marked completed while reading a newly inserted lesson", () => {
@@ -471,10 +559,14 @@ test("one party invite, join request or membership persists credit without an ac
 	for (const event of ["invite", "request", "membership"]) {
 		const r = actionRuntime();
 		if (event === "membership") r.handlers.party_update({ list: ["Mira", "Finn"] });
-		else r.handlers.game_log({ phrase: event === "invite" ? "server.game_log.invited_to_party" : "server.game_log.requested_to_join_s_party", message: "Confirmed" });
+		else
+			r.handlers.game_log({
+				phrase: event === "invite" ? "server.game_log.invited_to_party" : "server.game_log.requested_to_join_s_party",
+				message: "Confirmed",
+			});
 		await r.flush();
 		assert.ok(r.saved().includes("com"), event);
-		assert.equal(r.context.docs.tutorial.find(lesson => lesson.key === "parties-friends").tasks.join(","), "com");
+		assert.equal(r.context.docs.tutorial.find((lesson) => lesson.key === "parties-friends").tasks.join(","), "com");
 	}
 });
 
@@ -519,7 +611,7 @@ test("simultaneous task saves retry conflicts without losing credit or replaying
 test("actual HP and MP regeneration preserve potion credit and also complete skill use", async () => {
 	for (const used of ["hp", "mp"]) {
 		const r = actionRuntime();
-		const player = { hp: 10, max_hp: 100, mp: 0, max_mp: 200, last: {}, cid: 0 };
+		const player = { hp: 10, max_hp: 100, mp: 0, max_mp: 200, last: {}, s: {}, cid: 0 };
 		const server = vm.createContext({
 			G: design,
 			players: { test: player },
@@ -683,6 +775,7 @@ test("Leo's recipe list and individual recipe, plus event INFO, grant saved cred
 			randomStr: () => "test",
 			object_sort: (object) => Object.entries(object),
 		});
+		load(c, "js/old_common_functions.js", ["crafting_npc"]);
 		load(c, "js/html.js", [render]);
 		if (render === "render_recipe") c.render_recipe(null, "", "computer");
 		else c.render_recipes();

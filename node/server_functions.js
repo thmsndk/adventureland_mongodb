@@ -3305,6 +3305,22 @@ function add_item_property(item, prop) {
 	item.p = prop;
 }
 
+function set_frozen_strength(condition) {
+	var def = G.conditions.frozen;
+	var strength = condition.full_ms > 0 ? 1 : condition.monster_strength;
+	strength = Number.isFinite(strength) ? max(0, min(1, strength)) : 1;
+	condition.speed = def.speed * strength;
+	condition.frequencym = strength === 1 ? def.frequencym : 1 - (1 - def.frequencym) * strength;
+}
+
+function decay_frozen(condition, ms) {
+	if (!(condition.full_ms > 0)) return false;
+	condition.full_ms = max(0, condition.full_ms - ms);
+	if (condition.full_ms || condition.ms <= 0) return false;
+	set_frozen_strength(condition);
+	return true;
+}
+
 function add_condition(target, condition, args) {
 	var def = G.conditions[condition];
 	if (!def) {
@@ -3401,6 +3417,22 @@ function add_condition(target, condition, args) {
 	}
 	if (target.stresistance && def && def.debuff) {
 		duration *= (100 - target.stresistance) / 100.0;
+	}
+	if (condition === "frozen" && target.is_player) {
+		var previous = target.s.frozen;
+		var monster_hit = args.monster === true;
+		var resistance = Number.isFinite(target.fzresistance) ? max(0, min(100, target.fzresistance)) : 0;
+		// Keep the full-strength source's own lifetime when weaker monster hits refresh Frozen.
+		C.full_ms = max(
+			previous ? (previous.full_ms === undefined ? previous.ms : previous.full_ms) : 0,
+			monster_hit ? 0 : duration,
+		);
+		C.monster_strength = monster_hit
+			? 1 - resistance / 100
+			: previous && previous.monster_strength !== undefined
+				? previous.monster_strength
+				: 1;
+		set_frozen_strength(C);
 	}
 	duration = max((target.s[condition] && target.s[condition].ms) || 0, duration);
 	target.s[condition] = C;

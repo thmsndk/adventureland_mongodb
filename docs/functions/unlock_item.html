@@ -1,9 +1,6 @@
-<p><span class='dlabel'>unlock_item(num)</span></p>
-<p>{{ phrase("docs.functions.unlock_item.unlocks-an-inventory-item-or-reports-the-remaining") }}</p>
-<p>{{ phrase_html("docs.functions.unlock_item.returns-promise-resolving-with-the-unlock-response-a") }}</p>
-<p>{{ phrase_html("docs.functions.unlock_item.promise-failures-unless-a-function-specific-note-says") }}</p>
+<p><span class="dlabel">unlock_item(num)</span></p>
+{% include "docs/shared/locksmith-results.html" %}
 <p>{{ phrase_html("docs.functions.unlock_item.example") }}</p>
-<div class='code'>unlock_item(0);</div>
-
+<div class="code" id="unlock_item-example">unlock_item(0).then(show_json).catch(show_json);</div>
 <p></p>
-<span class='redlabel'>{{ phrase("docs.reference.source_code") }}</span>
+<span class="redlabel">{{ phrase("docs.reference.source_code") }}</span>

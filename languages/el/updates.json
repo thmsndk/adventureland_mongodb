@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Το ΠΛΗΡ. του αντικειμένου δείχνει πού μπορεί να αποκτηθεί με ψάρεμα ή εξόρυξη.",
 	"update.30_10_26.release.gathering_results": "Τα αποτελέσματα ψαρέματος και εξόρυξης περιλαμβάνουν στοιχεία ανταμοιβής όταν λαμβάνεις αντικείμενο.",
 	"update.30_10_26.release.cave_monster_targets": "Η get_nearest_monster() παραλείπει τους ουδέτερους και συμμαχικούς χαρακτήρες του Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Το Mainframe λαμβάνει υπόψη το path_check όταν χρησιμοποιείται η get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Το Mainframe λαμβάνει υπόψη το path_check όταν χρησιμοποιείται η get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Η Αντίσταση στο πάγωμα αποδυναμώνει πλέον το Πάγωμα από τέρατα που δεν ανήκουν σε παίκτες.",
+	"update.30_10_26.release.support_authfail": "Σαφέστερες οδηγίες αποκατάστασης για την Αποτυχία εξουσιοδότησης.",
+	"update.30_10_26.release.support_tutorial_alert": "Ο οδηγός εκμάθησης δεν κλείνει πλέον τις ειδοποιήσεις σύνδεσης στο Steam.",
+	"update.30_10_26.release.support_buy": "Το buy() περιμένει πλέον να ολοκληρωθούν οι αγορές με Κοχύλια και αναφέρει σφάλματα.",
+	"update.30_10_26.release.support_upgrade": "Διορθώθηκαν τα αποτελέσματα και τα σφάλματα του upgrade() στην τεκμηρίωση CODE.",
+	"update.30_10_26.release.support_compound": "Διορθώθηκαν τα αποτελέσματα και τα σφάλματα του compound() στην τεκμηρίωση CODE.",
+	"update.30_10_26.release.support_locksmith": "Η τεκμηρίωση CODE εξηγεί πλέον το κόστος κλειδώματος και τον χρόνο αποσφράγισης.",
+	"update.30_10_26.release.support_equip_batch": "Η τεκμηρίωση CODE εξηγεί πλέον τα όρια και τα μερικά αποτελέσματα του equip_batch().",
+	"update.30_10_26.release.support_bank": "Η τεκμηρίωση CODE της τράπεζας εξηγεί πλέον τα περιεχόμενα των θηκών και την επιλογή συγκεκριμένων θέσεων.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Το Giga Crab έχει πλέον δύο επιπλέον ευκαιρίες να αφήσει Fun Tokens ως λάφυρα."
 }

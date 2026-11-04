@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "يوضح قسم معلومات للعنصر أماكن الحصول عليه بالصيد أو التعدين.",
 	"update.30_10_26.release.gathering_results": "تتضمن نتائج الصيد والتعدين تفاصيل المكافأة عند حصولك على عنصر.",
 	"update.30_10_26.release.cave_monster_targets": "تتجاهل ⁦get_nearest_monster()⁩ الشخصيات المحايدة والحليفة في ⁦Cave⁩.",
-	"update.30_10_26.release.mainframe_path_check": "يراعي ⁦Mainframe⁩ خيار ⁦path_check⁩ عند استخدام ⁦get_nearest_monster({path_check:true})⁩."
+	"update.30_10_26.release.mainframe_path_check": "يراعي ⁦Mainframe⁩ خيار ⁦path_check⁩ عند استخدام ⁦get_nearest_monster({path_check:true})⁩.",
+	"update.30_10_26.release.support_frozen": "تقلل مقاومة التجميد الآن شدة حالة متجمد التي تسببها الوحوش غير المملوكة للاعبين.",
+	"update.30_10_26.release.support_authfail": "تعليمات أوضح للتعافي من فشل التفويض.",
+	"update.30_10_26.release.support_tutorial_alert": "لم يعد الدليل التعليمي يغلق تنبيهات تسجيل الدخول عبر Steam.",
+	"update.30_10_26.release.support_buy": "تنتظر ⁦buy()⁩ الآن اكتمال الشراء بالأصداف وتبلغ عن حالات الفشل.",
+	"update.30_10_26.release.support_upgrade": "تصحيح نتائج وأخطاء ⁦upgrade()⁩ في توثيق CODE.",
+	"update.30_10_26.release.support_compound": "تصحيح نتائج وأخطاء ⁦compound()⁩ في توثيق CODE.",
+	"update.30_10_26.release.support_locksmith": "يوضح توثيق CODE الآن رسوم القفل ومدة إزالة الختم.",
+	"update.30_10_26.release.support_equip_batch": "يوضح توثيق CODE الآن حدود ⁦equip_batch()⁩ ونتائجها الجزئية.",
+	"update.30_10_26.release.support_bank": "يوضح توثيق CODE للبنك الآن محتوى وحدات التخزين وكيفية تحديد خانات الوجهة.",
+	"update.30_10_26.release.drop_monsters_crabxx": "أصبح لدى Giga Crab فرصتان إضافيتان لإسقاط Fun Tokens."
 }

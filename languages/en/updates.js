@@ -1,5 +1,25 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_frozen": "Freeze Resistance now weakens Frozen from unowned monsters.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_authfail": "Clearer recovery instructions for Authorization Failure.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_tutorial_alert": "The tutorial no longer closes Steam sign-in alerts.",
+	// Fixed bug listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_buy": "buy() now waits for Shell purchases to finish and reports failures.",
+	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_upgrade": "Corrected upgrade() results and errors in CODE docs.",
+	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_compound": "Corrected compound() results and errors in CODE docs.",
+	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_locksmith": "CODE docs now explain locking costs and the unsealing timer.",
+	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_equip_batch": "CODE docs now explain equip_batch() limits and partial results.",
+	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.support_bank": "Bank CODE docs now explain pack contents and explicit slots.",
+	// Note under drop:monsters.crabxx (changed) in the change list of the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab now has two extra chances to drop Fun Tokens.",
 	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.connection_limit": "Too many open connections no longer disconnect all waiting logins.",
 	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.

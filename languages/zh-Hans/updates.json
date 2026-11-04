@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "物品详情会显示可通过钓鱼或采矿获取该物品的地点。",
 	"update.30_10_26.release.gathering_results": "钓鱼或采矿获得物品时，结果会包含奖励详情。",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster()会跳过Cave中的中立和友方角色。",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe现在会在使用get_nearest_monster({path_check:true})时执行path_check检查。"
+	"update.30_10_26.release.mainframe_path_check": "Mainframe现在会在使用get_nearest_monster({path_check:true})时执行path_check检查。",
+	"update.30_10_26.release.support_frozen": "冰冻抗性现在还会减弱不属于玩家的怪物施加的冰冻。",
+	"update.30_10_26.release.support_authfail": "授权失败的恢复说明更加清楚。",
+	"update.30_10_26.release.support_tutorial_alert": "教程不再关闭Steam登录警告。",
+	"update.30_10_26.release.support_buy": "buy()现在会等待贝壳购买完成，并报告失败。",
+	"update.30_10_26.release.support_upgrade": "修正了CODE文档中upgrade()的结果和错误说明。",
+	"update.30_10_26.release.support_compound": "修正了CODE文档中compound()的结果和错误说明。",
+	"update.30_10_26.release.support_locksmith": "CODE文档现在说明锁定费用和解除封印的等待时间。",
+	"update.30_10_26.release.support_equip_batch": "CODE文档现在说明equip_batch()的限制和部分完成的结果。",
+	"update.30_10_26.release.support_bank": "银行CODE文档现在说明储物包内容及如何指定目标格子。",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab现在额外获得两次掉落Fun Token的判定机会。"
 }

@@ -276,7 +276,7 @@ module.exports = {
 	"condition.anniversary_visit.name": "Anniversary Visit",
 	// design/conditions.js; authfail explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.authfail.explanation":
-		"Your account has failed an internal authorization routine. This might've happened if you haven't logged on from Steam or Mac App Store since this new system was implemented. Just visit the bank with a game client and the issue should resolve. If it persists unexpectedly email hello@adventure.land.",
+		"Restart Adventure Land through Steam or the Mac App Store, then sign in again. If you use Steam, restart Steam first. If the problem continues, email hello@adventure.land.",
 	// design/conditions.js; authfail name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.authfail.name": "Authorization Failure",
 	// design/conditions.js; beacon_of_resolve explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
@@ -358,7 +358,7 @@ module.exports = {
 	// design/conditions.js; fishing name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.fishing.name": "Fishing",
 	// design/conditions.js; frozen explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
-	"condition.frozen.explanation": "Reduces speed by 40 and frequency by 70%.",
+	"condition.frozen.explanation": "Slows movement and attacks. Freeze Resistance also weakens Frozen from unowned monsters.",
 	// design/conditions.js; frozen name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.frozen.name": "Frozen",
 	// design/conditions.js; fullguard explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.

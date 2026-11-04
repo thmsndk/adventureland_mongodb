@@ -1,0 +1,60 @@
+<hr>
+<p>{{ phrase("docs.bank.contents") }}</p>
+<div class="code">show_json({
+	"gold": 100000,
+	"items0": [
+		{
+			"name": "mpot0",
+			"q": 50
+		},
+		null
+	]
+});</div>
+<p>{{ phrase("docs.bank.example") }}</p>
+<div class="code" id="bank-slots-example">async function store_and_retrieve() {
+	if (!character.bank || !character.bank.items0 || character.bank.items0[41]) return;
+	var num = locate_item("hpot0");
+	if (num === -1) return;
+	show_json(await bank_store(num,"items0",41));
+	show_json(await bank_retrieve("items0",41));
+}
+store_and_retrieve().catch(show_json);</div>
+<p>{{ phrase("docs.bank.results") }}</p>
+<p>{{ phrase("docs.actions.response_metadata") }}</p>
+<span class="dlabel">{{ phrase("docs.reference.fulfilled") }}</span>
+<div class="code" data-contract-sample="bankStore">show_json({
+	"operation": "swap",
+	"bank_action": "swap",
+	"stored": true,
+	"pack": "items0",
+	"inv": 0,
+	"str": 41,
+	"success": true,
+	"response": "data",
+	"place": "bank"
+});</div>
+<div class="code" data-contract-sample="bankRetrieve">show_json({
+	"operation": "swap",
+	"bank_action": "retrieve",
+	"pack": "items0",
+	"inv": 0,
+	"str": 41,
+	"success": true,
+	"response": "data",
+	"place": "bank"
+});</div>
+<span class="dlabel">{{ phrase("docs.reference.rejected") }}</span>
+<div class="code">show_json({reason:"not_in_bank",failed:true});</div>
+<div class="code">show_json({response:"invalid",place:"bank",failed:true,reason:"invalid"});</div>
+<span class="dlabel">reason</span>
+<div class="code">[
+	"not_in_bank",
+	"no_item",
+	"bank_full",
+	"bank_unavailable",
+	"invalid",
+	"storage_full",
+	"inventory_full",
+	"item_placeholder",
+	"item_blocked"
+]</div>

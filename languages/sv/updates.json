@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Föremålets INFO visar var det kan fås genom fiske eller gruvdrift.",
 	"update.30_10_26.release.gathering_results": "Resultat från fiske och gruvdrift innehåller belöningsuppgifter när du får ett föremål.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() hoppar över neutrala och allierade karaktärer i Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe tar hänsyn till path_check vid get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe tar hänsyn till path_check vid get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Frysresistens försvagar nu Fryst från monster som inte ägs av spelare.",
+	"update.30_10_26.release.support_authfail": "Tydligare återställningsanvisningar för Behörighetsfel.",
+	"update.30_10_26.release.support_tutorial_alert": "Introduktionen stänger inte längre Steams inloggningsvarningar.",
+	"update.30_10_26.release.support_buy": "buy() väntar nu på att köp med Snäckor slutförs och rapporterar fel.",
+	"update.30_10_26.release.support_upgrade": "Rättade resultat och fel för upgrade() i CODE-dokumentationen.",
+	"update.30_10_26.release.support_compound": "Rättade resultat och fel för compound() i CODE-dokumentationen.",
+	"update.30_10_26.release.support_locksmith": "CODE-dokumentationen förklarar nu låskostnader och väntetiden för att ta bort förseglingar.",
+	"update.30_10_26.release.support_equip_batch": "CODE-dokumentationen förklarar nu begränsningar och delresultat för equip_batch().",
+	"update.30_10_26.release.support_bank": "Bankens CODE-dokumentation förklarar nu bankfackens innehåll och uttryckliga målplatser.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nu två extra chanser att släppa Fun Tokens."
 }

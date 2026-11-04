@@ -126,6 +126,18 @@ show_json(character.s);</div>
 
 <p>{{ phrase_html("docs.articles.data-character.s-contains-active-conditions-buffs-and-debuffs-c") }}</p>
 
+<hr>
+<p><span class="dlabel" data-field="s.frozen">character.s.frozen</span></p>
+<p>{{ phrase("docs.conditions.frozen") }}</p>
+<div class="code" id="frozen-state-sample">show_json({
+	"ms": 5000,
+	"full_ms": 0,
+	"monster_strength": 0.5,
+	"speed": -20,
+	"frequencym": 0.65
+});</div>
+<p>{{ phrase("docs.conditions.frozen_fields") }}</p>
+<div class="code" id="frozen-inspection-example">show_json(character.s.frozen || null);</div>
 <p>{{ phrase_html("docs.articles.data-character.encouragement-reports-your-encouragement-totals-eligibility-and-linked") }}</p>
 
 <p>{{ phrase_html("docs.articles.data-character.witchcipher") }}</p>

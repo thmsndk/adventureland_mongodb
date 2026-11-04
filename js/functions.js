@@ -509,7 +509,8 @@ function show_opensource_info() {
 
 function hide_modal(force) {
 	var old_url = null,
-		new_url = null;
+		new_url = null,
+		was_alert = $(".modal:last").hasClass("alert-modal");
 	if (
 		!force &&
 		$('.modal:last input.mprotected[type="text"], .modal:last input.mprotected[type="email"], .modal:last input.mprotected[type="password"], .modal:last textarea.mprotected').filter(function () {
@@ -540,9 +541,11 @@ function hide_modal(force) {
 		$(".showwithmodals").hide();
 		$(".hidewithmodals").show();
 	}
+	if (was_alert && typeof resume_tutorial_after_alert === "function") resume_tutorial_after_alert();
 }
 
 function hide_modals() {
+	if (typeof resume_tutorial_after_alert === "function") resume_tutorial_after_alert(true);
 	while (modal_count) hide_modal(true);
 }
 
@@ -606,7 +609,7 @@ function show_modal(mhtml, args) {
 }
 
 function show_alert(x) {
-	show_modal("<div style='padding: 20px; text-align:center'><pre style='font-family: var(--pixel-font, pixel); font-size: 48px;'>" + x + "</pre></div>");
+	show_modal("<div style='padding: 20px; text-align:center'><pre style='font-family: var(--pixel-font, pixel); font-size: 48px; white-space: pre-wrap; overflow-wrap: anywhere;'>" + x + "</pre></div>", { classes: "alert-modal" });
 }
 
 function position_modals() {

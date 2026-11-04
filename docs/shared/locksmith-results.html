@@ -1,0 +1,30 @@
+<p>{{ phrase("docs.locksmith.rules") }}</p>
+<p>{{ phrase("docs.locksmith.seal_timer") }}</p>
+<p>{{ phrase("docs.locksmith.results") }}</p>
+<p>{{ phrase("docs.actions.response_metadata") }}</p>
+<p>{{ phrase_html("docs.functions.lock_item.promise-failures-unless-a-function-specific-note-says") }}</p>
+<span class="dlabel">{{ phrase("docs.reference.fulfilled") }}</span>
+<div class="code" data-contract-sample="lock">show_json({
+	"success": true,
+	"response": "data",
+	"place": "locksmith"
+});</div>
+<div class="code" data-contract-sample="unsealing">show_json({
+	"hours": 48,
+	"success": false,
+	"in_progress": true,
+	"response": "locksmith_unsealing",
+	"place": "locksmith"
+});</div>
+<span class="dlabel">{{ phrase("docs.reference.rejected") }}</span>
+<div class="code">show_json({failed:true,reason:"gold_not_enough",response:"gold_not_enough",place:"locksmith"});</div>
+<span class="dlabel">reason</span>
+<div class="code">[
+	"distance",
+	"cant_in_bank",
+	"no_item",
+	"locksmith_cant",
+	"gold_not_enough",
+	"already_locked",
+	"already_unlocked"
+]</div>

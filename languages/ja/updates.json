@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "アイテムの情報に、釣りや採掘で入手できる場所が表示されます。",
 	"update.30_10_26.release.gathering_results": "釣りや採掘でアイテムを獲得したとき、結果に報酬の詳細が含まれます。",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster()はCaveの中立・味方キャラクターを対象から除外します。",
-	"update.30_10_26.release.mainframe_path_check": "Mainframeがget_nearest_monster({path_check:true})のpath_checkを反映するようになりました。"
+	"update.30_10_26.release.mainframe_path_check": "Mainframeがget_nearest_monster({path_check:true})のpath_checkを反映するようになりました。",
+	"update.30_10_26.release.support_frozen": "凍結耐性が、プレイヤーが所有していないモンスターから受ける凍結の強さも軽減するようになりました。",
+	"update.30_10_26.release.support_authfail": "認証失敗から復旧するための説明を分かりやすくしました。",
+	"update.30_10_26.release.support_tutorial_alert": "チュートリアルがSteamのログイン警告を閉じなくなりました。",
+	"update.30_10_26.release.support_buy": "buy()がシェル購入の完了を待ち、失敗を通知するようになりました。",
+	"update.30_10_26.release.support_upgrade": "CODEドキュメントのupgrade()の結果とエラーを修正しました。",
+	"update.30_10_26.release.support_compound": "CODEドキュメントのcompound()の結果とエラーを修正しました。",
+	"update.30_10_26.release.support_locksmith": "CODEドキュメントにロック料金と封印解除の待機時間の説明を追加しました。",
+	"update.30_10_26.release.support_equip_batch": "CODEドキュメントにequip_batch()の制限と部分的な結果の説明を追加しました。",
+	"update.30_10_26.release.support_bank": "銀行のCODEドキュメントに保管枠の内容と移動先スロットを指定する方法の説明を追加しました。",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crabに、Fun Tokenをドロップする抽選が2回追加されました。"
 }

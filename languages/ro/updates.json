@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Secțiunea INFO a obiectului arată unde poate fi obținut prin pescuit sau minerit.",
 	"update.30_10_26.release.gathering_results": "Rezultatele pescuitului și mineritului includ detaliile recompensei atunci când primești un obiect.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ignoră personajele neutre și aliate din Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe respectă path_check la folosirea get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respectă path_check la folosirea get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Rezistența la îngheț slăbește acum Înghețul de la monștri care nu aparțin jucătorilor.",
+	"update.30_10_26.release.support_authfail": "Instrucțiuni de recuperare mai clare pentru Autorizare eșuată.",
+	"update.30_10_26.release.support_tutorial_alert": "Tutorialul nu mai închide alertele de autentificare prin Steam.",
+	"update.30_10_26.release.support_buy": "buy() așteaptă acum finalizarea cumpărăturilor cu Scoici și raportează erorile.",
+	"update.30_10_26.release.support_upgrade": "Rezultatele și erorile upgrade() au fost corectate în documentația CODE.",
+	"update.30_10_26.release.support_compound": "Rezultatele și erorile compound() au fost corectate în documentația CODE.",
+	"update.30_10_26.release.support_locksmith": "Documentația CODE explică acum costurile de blocare și timpul de desigilare.",
+	"update.30_10_26.release.support_equip_batch": "Documentația CODE explică acum limitele și rezultatele parțiale ale equip_batch().",
+	"update.30_10_26.release.support_bank": "Documentația CODE pentru bancă explică acum conținutul compartimentelor și alegerea explicită a pozițiilor.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab are acum două șanse suplimentare să lase Fun Tokens ca pradă."
 }

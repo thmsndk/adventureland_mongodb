@@ -1593,6 +1593,10 @@ function calculate_player_stats(player) {
 	}
 	for (var condition in player.s) {
 		var prop = G.conditions[condition];
+		if (condition === "frozen" && Number.isFinite(player.s[condition].frequencym)) {
+			apply_stats(player, Object.assign({}, prop, player.s[condition]));
+			continue;
+		}
 		apply_stats(player, player.s[condition]);
 		if (!prop) {
 			continue;
@@ -1806,7 +1810,10 @@ function calculate_common_stats(entity) {
 		entity.frequency *= 0.9;
 	}
 	if (entity.s.frozen) {
-		entity.frequency *= 0.3;
+		entity.frequency *=
+			entity.is_player && Number.isFinite(entity.s.frozen.frequencym)
+				? max(G.conditions.frozen.frequencym, min(1, entity.s.frozen.frequencym))
+				: G.conditions.frozen.frequencym;
 	}
 	if (entity.speed < 1) {
 		entity.speed = 1;
@@ -4137,7 +4144,7 @@ function complete_attack(attacker, target, info) {
 				o_attack = attack = ceil(attack);
 
 				if (info.conditions.includes("frozen") && !target.immune && target.hp > attack) {
-					add_condition(target, "frozen");
+					add_condition(target, "frozen", { monster: !!(attacker.is_monster && !attacker.owner) });
 				}
 
 				if (info.conditions.includes("burned") && !target.immune && target.hp > attack) {
@@ -14831,6 +14838,7 @@ function update_instance(instance) {
 			if (name == "guardians_oath" && !guardians_oath_source(player)) player.s[name].ms = 0;
 			var value = player.s[name].ms;
 			player.s[name].ms -= ms;
+			if (name === "frozen" && decay_frozen(ref, ms)) resend(player, "u+cid");
 			if (def && def.interval) {
 				if (!player.s[name].last || mssince(player.s[name].last) >= def.interval) {
 					player.s[name].last = new Date();

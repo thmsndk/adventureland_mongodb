@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "La section INFO des objets indique où les obtenir par la pêche ou l’extraction minière.",
 	"update.30_10_26.release.gathering_results": "Les résultats de pêche et d’extraction minière incluent les détails de la récompense lorsqu’un objet est reçu.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ignore les personnages neutres et alliés de Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe tient compte de path_check lors de l’appel à get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe tient compte de path_check lors de l’appel à get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "La Résistance au gel atténue désormais le Gel infligé par les monstres qui n'appartiennent pas à des joueurs.",
+	"update.30_10_26.release.support_authfail": "Instructions de récupération plus claires pour Échec d’autorisation.",
+	"update.30_10_26.release.support_tutorial_alert": "Le tutoriel ne ferme plus les alertes de connexion à Steam.",
+	"update.30_10_26.release.support_buy": "buy() attend désormais la fin des achats en Coquillages et signale les échecs.",
+	"update.30_10_26.release.support_upgrade": "Résultats et erreurs d'upgrade() corrigés dans la documentation CODE.",
+	"update.30_10_26.release.support_compound": "Résultats et erreurs de compound() corrigés dans la documentation CODE.",
+	"update.30_10_26.release.support_locksmith": "La documentation CODE explique désormais les frais de verrouillage et le délai de retrait des sceaux.",
+	"update.30_10_26.release.support_equip_batch": "La documentation CODE explique désormais les limites et les résultats partiels d'equip_batch().",
+	"update.30_10_26.release.support_bank": "La documentation CODE de la banque explique désormais le contenu des compartiments et le choix explicite des emplacements.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab a désormais deux chances supplémentaires de laisser tomber des Fun Tokens."
 }

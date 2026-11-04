@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "ИНФО на предмета показва къде може да се получи чрез риболов или добив.",
 	"update.30_10_26.release.gathering_results": "Резултатите от риболов и добив включват подробности за наградата, когато получите предмет.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() пропуска неутралните и съюзническите герои в Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe спазва path_check при използване на get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe спазва path_check при използване на get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Устойчивостта на замразяване вече отслабва Замразяване от чудовища, които не принадлежат на играчи.",
+	"update.30_10_26.release.support_authfail": "По-ясни инструкции при Неуспешно удостоверяване.",
+	"update.30_10_26.release.support_tutorial_alert": "Обучението вече не затваря предупрежденията за влизане през Steam.",
+	"update.30_10_26.release.support_buy": "buy() вече изчаква покупките с Раковини да завършат и съобщава за грешки.",
+	"update.30_10_26.release.support_upgrade": "Поправени резултати и грешки на upgrade() в документацията на CODE.",
+	"update.30_10_26.release.support_compound": "Поправени резултати и грешки на compound() в документацията на CODE.",
+	"update.30_10_26.release.support_locksmith": "Документацията на CODE вече обяснява таксите за заключване и времето за разпечатване.",
+	"update.30_10_26.release.support_equip_batch": "Документацията на CODE вече обяснява ограниченията и частичните резултати на equip_batch().",
+	"update.30_10_26.release.support_bank": "Документацията на CODE за банката вече обяснява съдържанието на отделенията и изричния избор на позиции.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab вече има още два шанса да пусне Fun Token."
 }

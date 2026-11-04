@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Voorwerp-INFO toont waar je voorwerpen kunt krijgen door te vissen of te mijnen.",
 	"update.30_10_26.release.gathering_results": "Resultaten van vissen en mijnen bevatten beloningsgegevens wanneer je een voorwerp ontvangt.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() slaat neutrale en bevriende Cave-personages over.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe houdt rekening met path_check bij get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe houdt rekening met path_check bij get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Vorstweerstand verzwakt nu Bevroren door monsters die niet van spelers zijn.",
+	"update.30_10_26.release.support_authfail": "Duidelijkere herstelinstructies bij Autorisatie mislukt.",
+	"update.30_10_26.release.support_tutorial_alert": "De tutorial sluit geen Steam-aanmeldingsmeldingen meer.",
+	"update.30_10_26.release.support_buy": "buy() wacht nu tot Schelpenaankopen zijn afgerond en meldt fouten.",
+	"update.30_10_26.release.support_upgrade": "Resultaten en fouten van upgrade() in de CODE-documentatie gecorrigeerd.",
+	"update.30_10_26.release.support_compound": "Resultaten en fouten van compound() in de CODE-documentatie gecorrigeerd.",
+	"update.30_10_26.release.support_locksmith": "De CODE-documentatie legt nu vergrendelingskosten en de ontzegelingstijd uit.",
+	"update.30_10_26.release.support_equip_batch": "De CODE-documentatie legt nu de limieten en gedeeltelijke resultaten van equip_batch() uit.",
+	"update.30_10_26.release.support_bank": "De CODE-documentatie van de bank legt nu de inhoud van bankvakken en expliciete doelposities uit.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab heeft nu twee extra kansen om Fun Tokens te laten vallen."
 }

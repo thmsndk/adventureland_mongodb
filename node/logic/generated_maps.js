@@ -352,9 +352,11 @@ async function generated_return(player, record) {
 		if (saved.rip_time) player.rip_time = saved.rip_time;
 		else delete player.rip_time;
 		player.s = clone(saved.s);
+		var elapsed = Date.now() - saved.at;
 		for (var key in player.s)
 			if (typeof player.s[key].ms === "number") {
-				player.s[key].ms -= Date.now() - saved.at;
+				player.s[key].ms -= elapsed;
+				if (key === "frozen") decay_frozen(player.s[key], elapsed);
 				if (player.s[key].ms <= 0) delete player.s[key];
 			}
 		for (var key in saved.last)

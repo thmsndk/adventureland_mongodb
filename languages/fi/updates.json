@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Esineen INFO näyttää, mistä sen voi saada kalastamalla tai louhimalla.",
 	"update.30_10_26.release.gathering_results": "Kalastuksen ja louhinnan tulokset sisältävät palkinnon tiedot, kun saat esineen.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ohittaa Caven neutraalit ja liittolaishahmot.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe huomioi path_check-asetuksen, kun käytät get_nearest_monster({path_check:true})-kutsua."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe huomioi path_check-asetuksen, kun käytät get_nearest_monster({path_check:true})-kutsua.",
+	"update.30_10_26.release.support_frozen": "Jäätymisvastus heikentää nyt pelaajille kuulumattomien hirviöiden aiheuttamaa Jäätynyt-tilaa.",
+	"update.30_10_26.release.support_authfail": "Selkeämmät toimintaohjeet Valtuutus epäonnistui -tilaan.",
+	"update.30_10_26.release.support_tutorial_alert": "Opastus ei enää sulje Steamin kirjautumisvaroituksia.",
+	"update.30_10_26.release.support_buy": "buy() odottaa nyt simpukkaostojen valmistumista ja ilmoittaa virheistä.",
+	"update.30_10_26.release.support_upgrade": "Korjattu upgrade()-tulokset ja virheet CODE-ohjeissa.",
+	"update.30_10_26.release.support_compound": "Korjattu compound()-tulokset ja virheet CODE-ohjeissa.",
+	"update.30_10_26.release.support_locksmith": "CODE-ohjeet selittävät nyt lukituskulut ja sinetin poistamisen odotusajan.",
+	"update.30_10_26.release.support_equip_batch": "CODE-ohjeet selittävät nyt equip_batch()-rajat ja osittaiset tulokset.",
+	"update.30_10_26.release.support_bank": "Pankin CODE-ohjeet selittävät nyt lokeroiden sisällön ja kohdepaikan tarkan valinnan.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab saa nyt kaksi lisämahdollisuutta pudottaa Fun Token -esineitä."
 }

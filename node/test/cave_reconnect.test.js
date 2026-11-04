@@ -117,6 +117,22 @@ function login(c, p) {
 	c.players[p.name] = p;
 }
 
+test("returning to a Cave ages both Frozen source timers", async () => {
+	const { c, a, run } = fixture();
+	Object.assign(c, { min: Math.min, max: Math.max });
+	load(c, "node/server_functions.js", ["set_frozen_strength", "decay_frozen"]);
+	a.s.frozen = { ms: 5000, full_ms: 1000, monster_strength: 0.5, speed: -40, frequencym: 0.3 };
+	disconnect(c, a);
+	run.members[0].disconnected.at -= 1500;
+	login(c, a);
+	const result = await c.cave_interaction(a, { action: "enter" });
+	assert.equal(result.resumed, true);
+	assert.ok(a.s.frozen.ms > 0 && a.s.frozen.ms <= 3500);
+	assert.equal(a.s.frozen.full_ms, 0);
+	assert.equal(a.s.frozen.speed, -20);
+	assert.equal(a.s.frozen.frequencym, 0.65);
+});
+
 function wallFixture() {
 	const h = fixture(),
 		{ c, a } = h;

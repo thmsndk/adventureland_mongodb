@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Gegenstands-INFO zeigt, wo Gegenstände beim Angeln oder Bergbau erhältlich sind.",
 	"update.30_10_26.release.gathering_results": "Ergebnisse beim Angeln und Bergbau enthalten die Belohnungsdaten, wenn du einen Gegenstand erhältst.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() überspringt neutrale und verbündete Charaktere in Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe berücksichtigt path_check bei get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe berücksichtigt path_check bei get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Frostresistenz schwächt jetzt Eingefroren durch Monster ab, die keinem Spieler gehören.",
+	"update.30_10_26.release.support_authfail": "Verständlichere Hilfe bei „Autorisierung fehlgeschlagen“.",
+	"update.30_10_26.release.support_tutorial_alert": "Das Tutorial schließt keine Steam-Anmeldewarnungen mehr.",
+	"update.30_10_26.release.support_buy": "buy() wartet jetzt auf den Abschluss von Muschelkäufen und meldet Fehler.",
+	"update.30_10_26.release.support_upgrade": "Ergebnisse und Fehler von upgrade() in der CODE-Dokumentation korrigiert.",
+	"update.30_10_26.release.support_compound": "Ergebnisse und Fehler von compound() in der CODE-Dokumentation korrigiert.",
+	"update.30_10_26.release.support_locksmith": "Die CODE-Dokumentation erklärt jetzt Sperrkosten und die Wartezeit beim Entsiegeln.",
+	"update.30_10_26.release.support_equip_batch": "Die CODE-Dokumentation erklärt jetzt Grenzen und Teilergebnisse von equip_batch().",
+	"update.30_10_26.release.support_bank": "Die CODE-Dokumentation zur Bank erklärt jetzt Fachinhalte und ausdrücklich angegebene Zielplätze.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab hat jetzt zwei zusätzliche Chancen, Fun Tokens fallen zu lassen."
 }

@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "Ipinapakita ng IMP. ng item kung saan ito makukuha sa pangingisda o pagmimina.",
 	"update.30_10_26.release.gathering_results": "Kasama sa resulta ng pangingisda at pagmimina ang detalye ng gantimpala kapag nakatanggap ka ng item.",
 	"update.30_10_26.release.cave_monster_targets": "Nilalaktawan ng get_nearest_monster() ang mga neutral at kakamping karakter sa Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Sinusunod na ng Mainframe ang path_check kapag ginagamit ang get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Sinusunod na ng Mainframe ang path_check kapag ginagamit ang get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Pinapahina na ngayon ng Resistensiya sa Pagyelo ang Nagyelo mula sa mga halimaw na hindi pag-aari ng mga manlalaro.",
+	"update.30_10_26.release.support_authfail": "Mas malinaw na gabay sa pag-ayos ng Bigo ang Awtorisasyon.",
+	"update.30_10_26.release.support_tutorial_alert": "Hindi na isinasara ng tutorial ang mga babala sa pag-sign in sa Steam.",
+	"update.30_10_26.release.support_buy": "Hinihintay na ng buy() na matapos ang pagbili gamit ang Kabibe at iniuulat ang mga pagkabigo.",
+	"update.30_10_26.release.support_upgrade": "Itinama ang mga resulta at error ng upgrade() sa dokumentasyon ng CODE.",
+	"update.30_10_26.release.support_compound": "Itinama ang mga resulta at error ng compound() sa dokumentasyon ng CODE.",
+	"update.30_10_26.release.support_locksmith": "Ipinapaliwanag na ng dokumentasyon ng CODE ang bayad sa pag-lock at oras ng pagtanggal ng seal.",
+	"update.30_10_26.release.support_equip_batch": "Ipinapaliwanag na ng dokumentasyon ng CODE ang mga limitasyon at bahagyang resulta ng equip_batch().",
+	"update.30_10_26.release.support_bank": "Ipinapaliwanag na ng dokumentasyon ng CODE ng bangko ang laman ng mga lalagyan at pagtukoy ng destinasyong puwesto.",
+	"update.30_10_26.release.drop_monsters_crabxx": "May dalawa pang dagdag na pagkakataon ngayon ang Giga Crab na mag-drop ng Fun Tokens."
 }

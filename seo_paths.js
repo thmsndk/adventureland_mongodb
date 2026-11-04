@@ -4,7 +4,7 @@ const PUBLIC_PATHS = ["/", "/docs", "/linux", "/mainframe", "/vscode", "/hub"];
 const DOCS_PATHS = [
 	"/docs/code",
 	"/docs/code/character/events", // Includes loot events for encouragement rewards.
-	"/docs/code/character/reference",
+	"/docs/code/character/reference", // Frozen source timers and resistance-adjusted effects.
 	"/docs/code/data",
 	"/docs/code/functions",
 	"/docs/code/functions/bank_store", // Includes CODE for storing overflow rewards.
@@ -19,6 +19,11 @@ const DOCS_PATHS = [
 	"/docs/code/functions/enter",
 	"/docs/code/functions/get_nearest_monster", // Cave allies and optional path checks.
 	"/docs/code/functions/buy",
+	"/docs/code/functions/buy_with_gold",
+	"/docs/code/functions/buy_with_shells", // Currency choice and completed purchase receipts.
+	"/docs/code/functions/lock_item",
+	"/docs/code/functions/seal_item",
+	"/docs/code/functions/unlock_item", // Fees and the 48-hour unsealing process.
 	"/docs/code/functions/sell",
 	"/docs/code/functions/get_socket",
 	"/docs/code/functions/giveaway",

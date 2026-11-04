@@ -1,5 +1,43 @@
 // English documentation catalog. IDs identify source meaning and usage.
 module.exports = {
+	// Character Objects: inspect Frozen, resistance sampled on a landed hit, and full-strength player sources. Keep character.s.frozen.
+	"docs.conditions.frozen": "character.s.frozen is absent when you are not Frozen. Freeze Resistance is checked when each hit lands. Changing equipment affects later hits, not existing freezes. Freezes from players and their creatures remain at full strength for their duration.",
+	// Character Objects: exact Frozen fields; timers are millisecond snapshots, monster_strength is 0–1, speed is a penalty and frequencym is a multiplier. Preserve field names.
+	"docs.conditions.frozen_fields": "ms and full_ms are snapshots in milliseconds. full_ms tracks the remaining full-strength freeze. monster_strength is the most recent monster freeze's strength, from 0 to 1 (default 1, full strength). speed is the current movement penalty; frequencym is the attack-speed multiplier.",
+	// buy() currency routing checks the cost of ONE item, not the whole requested quantity. Preserve the three buy function names.
+	"docs.buy.currency": "buy() uses Shells for items with a Shell price if you can afford one item, even if you cannot afford the full quantity. The purchase may then fail. Otherwise, it tries gold. Use buy_with_gold() for gold only, or buy_with_shells() to choose Shells. Quantity defaults to 1.",
+	// Gold and Shell purchase results. Keep Promise, cost and num; the bag index starts at 0.
+	"docs.buy.results": "The Promise waits for the purchase result. Gold purchases return the bag slot; Shell purchases return the completed charge. Both reject on failure. cost is the amount spent in the chosen currency; num is a zero-based bag slot.",
+	// A runnable cosmetic-chest example spends Shells. Preserve name, quantity, cost and request_id.
+	"docs.buy.shell_example": "This example buys a cosmetic chest with Shells. The result includes name, quantity, cost and request_id. request_id identifies the purchase.",
+	// upgrade() completed-roll results: failed rolls fulfill; level is the attempted level, num the bag slot. Keep field names and true.
+	"docs.upgrade.results": "An unsuccessful roll still resolves. Check success. failed is also true if the item is lost. In completed rolls, level is the attempted level and num is the bag slot. A grace-only offering resolves with success: true.",
+	// compound() results: a lost roll fulfills WITHOUT a failed field and reports the ORIGINAL item level. Keep field names and boolean values.
+	"docs.compound.results": "An unsuccessful roll resolves with success: false and no failed field. level is the new level on success or the lost item's original level on failure. num is the bag slot. Rejected requests include failed: true and reason.",
+	// Upgrade and compound previews. chance can exceed 1 and then guarantees the roll; grace is summed across checked items. Preserve all field names.
+	"docs.actions.result_fields": "In previews, chance uses 1 for 100%. Values above 1 also guarantee the roll. item is the item being checked, scroll is the scroll name, and grace is the total across all checked items. Rejections include failed and reason; server rejections may also include place and response.",
+	// Shared lock/seal/unlock CODE reference: four paid actions cost 250,000 gold each; unseal checks and completion are free. Keep Locksmith, Desertland and Computer.
+	"docs.locksmith.rules": "Visit the Locksmith in Desertland or carry a Computer. These actions cannot be used inside the bank. Locking, sealing, unlocking a lock and starting an unseal each cost 250,000 gold. Checking or completing an unseal is free.",
+	// Sealing starts NO clock. unlock_item starts 48 hours; a later call finishes. Re-sealing cancels that clock and charges again. Keep unlock_item().
+	"docs.locksmith.seal_timer": "Sealing does not start a countdown. Calling unlock_item() on a sealed item starts a 48-hour wait. Call it again after 48 hours to finish unlocking. Sealing the item again cancels the countdown and charges the sealing fee.",
+	// Shared locksmith receipt fields: starting the timer is not an unlocked item. Keep success, true, false, in_progress and hours.
+	"docs.locksmith.results": "A completed call returns success: true. Starting an unseal confirms the countdown but does not unlock the item. Later checks return success: false, in_progress: true and the remaining hours. Hours can be fractional.",
+	// At most 15 entries. Processing stops at the first per-item failure, retaining earlier changes. Keep slots and Promise.
+	"docs.equip_batch.results": "Send up to 15 entries with non-negative bag indexes. Empty entries are invalid. slots reports processed entries up to the first failure. Earlier equipment changes remain. A resolved Promise does not mean every item was equipped.",
+	// Bank contents in the guide and function refs: pack arrays may be shorter than 42; null/missing means empty. Keep character.bank, gold, items0, items1 and null.
+	"docs.bank.contents": "character.bank is available inside the bank. gold is stored gold. items0, items1 and similar keys are owned packs. Each pack has slots 0–41. Arrays may be shorter; null or missing entries are empty. You can only use packs on your current floor.",
+	// Bank guide and CODE refs: guarded whole-stack store into items0 slot 41, followed by retrieval. Keep items0 and 41.
+	"docs.bank.example": "This example stores a potion stack in slot 41 of items0, then retrieves it. Before storing, it checks that the pack exists and the destination is empty.",
+	// Bank result fields and explicit-slot swap behavior. Preserve pack, inv, str, bank_action and stored.
+	"docs.bank.results": "pack is the bank pack; inv and str are the bag and bank indexes. bank_action describes the result. With an explicit destination, the two slots swap. stored indicates whether a bag item entered the bank. Without a destination, the server chooses a suitable slot.",
+	// Upgrade/compound bag indexes, including existing overflow items. Offering is optional; only_calculate previews without consumption. Keep null and only_calculate.
+	"docs.actions.inventory_arguments": "Item, scroll and offering arguments are zero-based bag slots. Offering slots are optional; omit them or pass null. Set only_calculate to true to preview without consuming items.",
+	// Upgrade/compound output glossary. Preserve stat, true, stat_type, offering, grace_added, need and have.
+	"docs.actions.extra_fields": "stat: true marks a stat-scroll result; stat_type names the chosen attribute. offering names the offering, and grace_added is the grace added by a previewed offering. need and have are scroll counts.",
+	// Purchase and action receipt glossary. Preserve name, q, quantity, response and place.
+	"docs.actions.response_fields": "name is the item key; q or quantity is the quantity bought. response is the server reply; place identifies the action. These fields appear only when included in the result.",
+	// Shared response/place meanings on non-purchase CODE pages. Exact clause reused from the reviewed receipt glossary.
+	"docs.actions.response_metadata": "response is the server reply; place identifies the action.",
 	// Shared gathering result guide. Keep use_skill, found, reward, num, item and Promise unchanged. A hit does not guarantee an item.
 	"docs.gathering.results": "use_skill waits for the gathering attempt to finish. found tells you whether it was a hit. reward, num and item are included only when you receive an item. A hit can still give nothing if your bag is full or the roll gives no item. If the action fails, the Promise rejects with a reason.",
 	// Gathering result fields. Keep num, item, item.q, request_id, mining_success, mining_none, mining_fail, location and moving unchanged. Slots start at 0; item.q is the whole stack.

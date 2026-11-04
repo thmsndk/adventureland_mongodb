@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "La sección INFO de los objetos muestra dónde puedes conseguirlos pescando o minando.",
 	"update.30_10_26.release.gathering_results": "Los resultados de pesca y minería incluyen los detalles de la recompensa cuando recibes un objeto.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() omite los personajes neutrales y aliados de Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe respeta path_check al utilizar get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respeta path_check al utilizar get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "La resistencia a la congelación ahora debilita Congelado aplicado por monstruos que no pertenecen a jugadores.",
+	"update.30_10_26.release.support_authfail": "Instrucciones más claras para recuperarse de un Error de autorización.",
+	"update.30_10_26.release.support_tutorial_alert": "El tutorial ya no cierra las alertas de inicio de sesión de Steam.",
+	"update.30_10_26.release.support_buy": "buy() ahora espera a que terminen las compras con Conchas e informa los fallos.",
+	"update.30_10_26.release.support_upgrade": "Se corrigieron los resultados y errores de upgrade() en la documentación de CODE.",
+	"update.30_10_26.release.support_compound": "Se corrigieron los resultados y errores de compound() en la documentación de CODE.",
+	"update.30_10_26.release.support_locksmith": "La documentación de CODE ahora explica los costos de bloqueo y el tiempo de desellado.",
+	"update.30_10_26.release.support_equip_batch": "La documentación de CODE ahora explica los límites y resultados parciales de equip_batch().",
+	"update.30_10_26.release.support_bank": "La documentación de CODE del banco ahora explica el contenido de los compartimentos y cómo indicar espacios específicos.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ahora tiene dos oportunidades adicionales de soltar Fun Tokens."
 }

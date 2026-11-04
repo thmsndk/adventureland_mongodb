@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "INFO předmětu ukazuje, kde jej lze získat rybolovem nebo těžbou.",
 	"update.30_10_26.release.gathering_results": "Pokud získáš předmět, výsledky rybolovu a těžby obsahují podrobnosti o odměně.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() vynechává neutrální a spojenecké postavy v Cave.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe respektuje path_check při použití get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe respektuje path_check při použití get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "Odolnost vůči zmrazení nyní oslabuje Zmrazení od příšer, které nepatří hráčům.",
+	"update.30_10_26.release.support_authfail": "Srozumitelnější pokyny při Selhání autorizace.",
+	"update.30_10_26.release.support_tutorial_alert": "Výuka už nezavírá upozornění na přihlášení přes Steam.",
+	"update.30_10_26.release.support_buy": "buy() nyní čeká na dokončení nákupů za Mušle a hlásí chyby.",
+	"update.30_10_26.release.support_upgrade": "Opraveny výsledky a chyby upgrade() v dokumentaci CODE.",
+	"update.30_10_26.release.support_compound": "Opraveny výsledky a chyby compound() v dokumentaci CODE.",
+	"update.30_10_26.release.support_locksmith": "Dokumentace CODE nyní vysvětluje ceny zamykání a dobu odstranění pečeti.",
+	"update.30_10_26.release.support_equip_batch": "Dokumentace CODE nyní vysvětluje omezení a částečné výsledky equip_batch().",
+	"update.30_10_26.release.support_bank": "Dokumentace CODE k bance nyní vysvětluje obsah přihrádek a výslovný výběr pozic.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab má nyní dvě další šance na upuštění Fun Token."
 }

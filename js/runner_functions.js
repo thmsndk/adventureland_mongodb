@@ -879,6 +879,8 @@ function heal(target) {
 
 function buy(name, quantity) {
 	//item names can be spotted from show_json(character.items) - they can be bought only if an NPC sells them
+	var item = parent.G.items[name];
+	if (item && item.cash && !item.p2w && item.cash <= parent.character.cash) return buy_with_shells(name, quantity);
 	return parent.buy(name, quantity); // returns a Promise
 }
 

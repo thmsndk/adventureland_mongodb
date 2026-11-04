@@ -118,6 +118,10 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+November 4 support round: 30 Frozen, sign-in help, item and bank CODE, and release phrases are translated and proofread in all 32 languages. CODE identifiers, 0-based indexes, partial equipment results, 250,000-gold Locksmith costs, the 48-hour unsealing timer, resistance sampled at impact, and Arabic direction markers were checked.
+
+November 4: Giga Crab’s two additional ordinary Fun Token chances are described in all 32 languages. The note promises additional chances, not a fixed quantity; the home-server bonus is unchanged.
+
 October 30 support fixes: the release title, ten fix notes and three CODE explanations are translated and proofread in all 32 languages. Existing INFO, Collectable, Usable and Home Server Drops labels are reused. Gathering hits, actual item awards, zero-based slots, whole-stack quantities and Cave targeting rules were checked. Arabic CODE identifiers keep their left-to-right order.
 
 October 30: Cove Mantle's revised bonuses, Bonus Damage label, CODE explanations and release note are translated and proofread in all 32 languages. The 120/120 split, unchanged 24% lifesteal, map restriction and CODE identifiers were checked.

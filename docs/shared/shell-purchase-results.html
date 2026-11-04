@@ -1,0 +1,36 @@
+<hr>
+<p>{{ phrase("docs.buy.shell_example") }}</p>
+<div class="code" id="shell-purchase-example">buy_with_shells("cosmo0",1).then(show_json).catch(show_json);</div>
+<span class="dlabel">{{ phrase("docs.reference.fulfilled") }}</span>
+<div class="code">show_json({
+	"success": true,
+	"place": "buy_with_cash",
+	"response": "shell_purchase_complete",
+	"name": "cosmo0",
+	"quantity": 1,
+	"request_id": "example-purchase",
+	"cost": 289
+});</div>
+<span class="dlabel">{{ phrase("docs.reference.rejected") }}</span>
+<div class="code">show_json({
+	"failed": true,
+	"reason": "not_enough",
+	"place": "buy_with_cash",
+	"response": "shell_purchase_failed",
+	"name": "cosmo0",
+	"quantity": 1,
+	"request_id": "example-purchase"
+});</div>
+<span class="dlabel">reason</span>
+<div class="code">[
+	"invalid",
+	"cant_in_bank",
+	"no_space",
+	"not_enough",
+	"nouser",
+	"purchase_failed",
+	"coms_failure",
+	"timeout",
+	"disconnected",
+	"npc_misclickp"
+]</div>

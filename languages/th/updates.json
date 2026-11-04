@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "ข้อมูล ของไอเทมจะแสดงสถานที่ที่หาไอเทมนั้นได้จากการตกปลาหรือขุดแร่",
 	"update.30_10_26.release.gathering_results": "ผลการตกปลาและขุดแร่จะมีรายละเอียดรางวัลเมื่อคุณได้รับไอเทม",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() จะข้ามตัวละครฝ่ายเป็นกลางและฝ่ายพันธมิตรใน Cave",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe ใช้การตรวจสอบ path_check เมื่อเรียก get_nearest_monster({path_check:true})"
+	"update.30_10_26.release.mainframe_path_check": "Mainframe ใช้การตรวจสอบ path_check เมื่อเรียก get_nearest_monster({path_check:true})",
+	"update.30_10_26.release.support_frozen": "ความต้านทานแช่แข็งลดความรุนแรงของเยือกแข็งจากมอนสเตอร์ที่ไม่ได้เป็นของผู้เล่นแล้ว",
+	"update.30_10_26.release.support_authfail": "คำแนะนำแก้ไขการอนุญาตล้มเหลวชัดเจนขึ้น",
+	"update.30_10_26.release.support_tutorial_alert": "บทสอนไม่ปิดคำเตือนการเข้าสู่ระบบ Steam อีกแล้ว",
+	"update.30_10_26.release.support_buy": "buy() รอให้การซื้อด้วยเปลือกหอยเสร็จและรายงานความล้มเหลวแล้ว",
+	"update.30_10_26.release.support_upgrade": "แก้ไขผลลัพธ์และข้อผิดพลาดของ upgrade() ในเอกสาร CODE",
+	"update.30_10_26.release.support_compound": "แก้ไขผลลัพธ์และข้อผิดพลาดของ compound() ในเอกสาร CODE",
+	"update.30_10_26.release.support_locksmith": "เอกสาร CODE อธิบายค่าล็อกและระยะเวลาถอนผนึกแล้ว",
+	"update.30_10_26.release.support_equip_batch": "เอกสาร CODE อธิบายข้อจำกัดและผลลัพธ์บางส่วนของ equip_batch() แล้ว",
+	"update.30_10_26.release.support_bank": "เอกสาร CODE ของธนาคารอธิบายข้อมูลในชุดเก็บของและการระบุตำแหน่งปลายทางแล้ว",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab มีโอกาสสุ่มดรอป Fun Token เพิ่มอีกสองครั้งแล้ว"
 }

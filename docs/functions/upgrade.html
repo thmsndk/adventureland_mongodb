@@ -1,154 +1,93 @@
-<p>{{ phrase("docs.functions.upgrade.arguments") }}</p>
-	<div>{{ phrase_html("docs.functions.upgrade.integer-inventory-index-of-the-item-0-to") }}</div>
-	<div>{{ phrase_html("docs.functions.upgrade.integer-inventory-index-of-the-scroll-0-to") }}</div>
-	<div>{{ phrase_html("docs.functions.upgrade.integer-optional-inventory-index-of-the-offering-0") }}</div>
-	<div>{{ phrase_html("docs.functions.upgrade.boolean-optional-calculate-the-chance-without-starting-the") }}</div>
+<p><span class="dlabel">upgrade(item_num, scroll_num, offering_num, only_calculate)</span></p>
+<p>{{ phrase("docs.actions.inventory_arguments") }}</p>
 <p>{{ phrase("docs.functions.upgrade.returns") }}</p>
-	<div>{{ phrase_html("docs.functions.upgrade.promise") }}</div>
+<div>{{ phrase_html("docs.functions.upgrade.promise") }}</div>
 <p>{{ phrase("interface.item.scroll_consumed") }}</p>
 <p>{{ phrase("docs.upgrading.grace_only") }}</p>
-
-<!-- <p>Current inventory with indexes: <br/><span class="xlabel" onclick="code_eval($(this).html())">show_json([Array(42).keys()].reduce(function(map,i){ map[i]=character.items[i]; return map; },{}))</span></p> -->
-
+<p>{{ phrase("docs.upgrade.results") }}</p>
+<p>{{ phrase("docs.actions.result_fields") }}</p>
+<p>{{ phrase("docs.actions.extra_fields") }}</p>
+<p>{{ phrase("docs.actions.response_metadata") }}</p>
+<p>{{ phrase_html("docs.functions.lock_item.promise-failures-unless-a-function-specific-note-says") }}</p>
 <p>{{ phrase("docs.functions.upgrade.example-usages") }}</p>
-
-<div class='code'>
-upgrade(0,1); // Item is in the first slot[0], scroll is in the second[1]
-
-upgrade(0,1,2); // A primordial essence in the 3rd slot[2]
-
-async function preview_upgrade() {
-	var preview = await upgrade(0,1,null,true); // Consumes nothing
-	game_log("Chance: "+(preview.chance*100).toFixed(2)+"%");
+<div class="code" id="upgrade-preview-example">async function preview_upgrade() {
+	show_json(await upgrade(0,1,null,true));
 }
-
-if(character.q.upgrade) log("Already upgrading something!");
-
-upgrade(locate_item("coat"),locate_item("scroll0")).then(function(data){
-	if(data.success) game_log("I have a +"+data.level+" coat now!");
-	else game_log("Rip coat, you'll be missed.");
-});
-
-upgrade(locate_item("shoes"),locate_item("scroll0")).then(
-	function(data){
-		game_log("Upgrade call completed");
+preview_upgrade().catch(show_json);</div>
+<span class="dlabel">{{ phrase("docs.reference.fulfilled") }}</span>
+<div class="code" data-contract-sample="upgradePreview">show_json({
+	"calculate": true,
+	"chance": 0.9999999,
+	"item": {
+		"name": "coat",
+		"level": 0
 	},
-	function(data){
-		game_log("Upgrade call failed with reason: "+data.reason);
+	"grace": 0,
+	"scroll": "scroll0",
+	"success": true,
+	"response": "upgrade_chance",
+	"place": "upgrade"
+});</div>
+<div class="code" data-contract-sample="upgradeGracePreview">show_json({
+	"calculate": true,
+	"chance": 1,
+	"grace_added": 0.5,
+	"offering": "offeringp",
+	"item": {
+		"name": "coat",
+		"level": 0
 	},
-);
-</div>
-
-<p>{{ phrase("docs.functions.upgrade.promise-reference") }}</p>
-
-<span class='dlabel'>{{ phrase("docs.reference.fulfilled") }}</span>
-<div class='code'>
-{
-	success: true,
-	calculate: true,
-	chance: 0.95,
-	item: {name: "coat", level: 0},
-	scroll: "scroll0",
-	grace: 0,
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	success: true,
-	level: 7,
-	num: 37,
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	success: false, // Upgrade failed
-	level: 7,
-	num: 37,
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	success: true,
-	stat: true,
-	stat_type: "str",
-	num: 41,
-}
-</div>
-<div style='margin-bottom: 10px'></div>
-
-<span class='dlabel'>{{ phrase("docs.reference.rejected") }}</span>
-<div class='code'>
-{
-	reason: "max_level", // Item reached it's max level
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "scroll", // Incompatible scroll
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "scroll_quantity", // Not enough scrolls
-	need: 100,
-	have: 24,
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "locked", // Item locked
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "no_item", // There's no item on that inventory index
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "no_scroll", // There's no scroll on that inventory index
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "not_upgradeable", // Item not upgradeable
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	// If you send 2+ upgrade calls simultaneously
-	// The consecutive ones will likely fail with this rejection
-	reason: "mismatch", // Item details don't match the upgrade call
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "offering", // Invalid offering
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "bank", // If operation isn't allowed inside
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "exception", // Possible server exception
-}
-</div>
-
+	"grace": 0,
+	"success": true,
+	"response": "upgrade_chance",
+	"place": "upgrade"
+});</div>
+<div class="code" data-contract-sample="upgradeSuccess">show_json({
+	"success": true,
+	"level": 1,
+	"num": 0
+});</div>
+<div class="code" data-contract-sample="upgradeFailure">show_json({
+	"failed": true,
+	"success": false,
+	"level": 1,
+	"num": 0
+});</div>
+<div class="code" data-contract-sample="upgradeStat">show_json({
+	"stat": true,
+	"stat_type": "str",
+	"num": 0,
+	"success": true
+});</div>
+<div class="code" data-contract-sample="upgradeGrace">show_json({
+	"success": true
+});</div>
+<span class="dlabel">{{ phrase("docs.reference.rejected") }}</span>
+<div class="code" data-contract-sample="upgradeNoScroll">show_json({
+	"reason": "no_scroll",
+	"failed": true
+});</div>
+<div class="code" data-contract-sample="upgradeLocked">show_json({
+	"response": "item_locked",
+	"place": "upgrade",
+	"failed": true,
+	"reason": "item_locked"
+});</div>
+<span class="dlabel">reason</span>
+<div class="code">[
+	"max_level",
+	"scroll",
+	"scroll_quantity",
+	"item_locked",
+	"in_progress",
+	"no_item",
+	"no_scroll",
+	"not_upgradeable",
+	"mismatch",
+	"offering",
+	"cant_in_bank",
+	"distance",
+	"exception"
+]</div>
 <p></p>
-<span class='redlabel'>{{ phrase("docs.reference.source_code") }}</span>
+<span class="redlabel">{{ phrase("docs.reference.source_code") }}</span>

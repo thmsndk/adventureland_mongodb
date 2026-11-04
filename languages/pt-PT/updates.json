@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "A secção INFO dos objetos mostra onde podem ser obtidos através da pesca ou da mineração.",
 	"update.30_10_26.release.gathering_results": "Os resultados da pesca e da mineração incluem os detalhes da recompensa quando recebes um objeto.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() ignora as personagens neutras e aliadas de Cave.",
-	"update.30_10_26.release.mainframe_path_check": "O Mainframe respeita path_check ao usar get_nearest_monster({path_check:true})."
+	"update.30_10_26.release.mainframe_path_check": "O Mainframe respeita path_check ao usar get_nearest_monster({path_check:true}).",
+	"update.30_10_26.release.support_frozen": "A Resistência a Congelamento enfraquece agora o Congelamento causado por monstros que não pertencem a jogadores.",
+	"update.30_10_26.release.support_authfail": "Instruções de recuperação mais claras para Falha de Autorização.",
+	"update.30_10_26.release.support_tutorial_alert": "O tutorial já não fecha os alertas de início de sessão do Steam.",
+	"update.30_10_26.release.support_buy": "buy() aguarda agora que as compras com Conchas terminem e comunica as falhas.",
+	"update.30_10_26.release.support_upgrade": "Resultados e erros de upgrade() corrigidos na documentação de CODE.",
+	"update.30_10_26.release.support_compound": "Resultados e erros de compound() corrigidos na documentação de CODE.",
+	"update.30_10_26.release.support_locksmith": "A documentação de CODE explica agora os custos de bloqueio e o tempo de remoção do selo.",
+	"update.30_10_26.release.support_equip_batch": "A documentação de CODE explica agora os limites e os resultados parciais de equip_batch().",
+	"update.30_10_26.release.support_bank": "A documentação de CODE do banco explica agora o conteúdo dos compartimentos e os destinos explícitos.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab tem agora duas oportunidades extra de largar Fun Tokens."
 }

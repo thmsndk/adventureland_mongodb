@@ -8,75 +8,42 @@
 	<div>{{ phrase_html("docs.functions.buy.promise") }}</div>
 </p>
 
+<p>{{ phrase("docs.buy.currency") }}</p>
+<p>{{ phrase_html("docs.guide.shops-and-selling.1-find-the-right-merchant-a-merchant-can") }}</p>
 <p>{{ phrase_html("docs.functions.buy.list-of-available-key-names-show-json-object") }}</p>
-
+<p>{{ phrase("docs.buy.results") }}</p>
+<p>{{ phrase("docs.actions.response_fields") }}</p>
+<p>{{ phrase_html("docs.functions.lock_item.promise-failures-unless-a-function-specific-note-says") }}</p>
 <p>{{ phrase("docs.functions.buy.example-usages") }}</p>
-
-<div class='code'>
-buy("shoes");
-
-buy("hpot0",100);
-
-buy("coat").then(function(data){
-	game_log("Got a new coat at the "+data.num+"th inventory slot!");
-});
-
-buy("shoes").then(
-	function(data){
-		game_log("New shoes!");
-	},
-	function(data){
-		game_log("Can't buy shoes :(");
-	},
-);
-</div>
-
+<div class="code" id="buy-result-example">buy("coat").then(show_json).catch(show_json);</div>
 <p>{{ phrase("docs.functions.buy.wooden_axe") }}</p>
-<div class='code' id='buy-wooden-axe-code'>buy("waxe").then(show_json).catch(show_json);</div>
-
-<p>{{ phrase("docs.functions.buy.promise-reference") }}</p>
-
-<span class='dlabel'>{{ phrase("docs.reference.fulfilled") }}</span>
-<div class='code'>
-{
-	name: "coat",
-	num: 0, // Inventory slot 0
-	q: 1, // Quantity
-	cost: 6000, // Gold spent
-}
-</div>
-<div style='margin-bottom: 10px'></div>
-
-<span class='dlabel'>{{ phrase("docs.reference.rejected") }}</span>
-<div class='code'>
-{
-	reason: "distance", // Too far away from an NPC
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "not_buyable", // Can't buy this from an NPC
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "space", // No inventory space
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "cost", // Don't have enough gold
-}
-</div>
-<div style='margin-bottom: 1px'></div>
-<div class='code'>
-{
-	reason: "bank", // If operation isn't allowed inside
-}
-</div>
-
+<div class="code" id="buy-wooden-axe-code">buy("waxe").then(show_json).catch(show_json);</div>
+<span class="dlabel">{{ phrase("docs.reference.fulfilled") }}</span>
+<div class="code" data-contract-sample="buy">show_json({
+	"cost": 6000,
+	"num": 0,
+	"name": "coat",
+	"q": 1,
+	"success": true,
+	"response": "buy_success",
+	"place": "buy"
+});</div>
+<span class="dlabel">{{ phrase("docs.reference.rejected") }}</span>
+<div class="code" data-contract-sample="buyFailure">show_json({
+	"response": "buy_cost",
+	"place": "buy",
+	"failed": true,
+	"reason": "buy_cost"
+});</div>
+<span class="dlabel">reason</span>
+<div class="code">[
+	"buy_cant_npc",
+	"buy_cant_space",
+	"buy_cost",
+	"cant_in_bank",
+	"distance",
+	"npc_misclickp"
+]</div>
+{% include "docs/shared/shell-purchase-results.html" %}
 <p></p>
-<span class='redlabel'>{{ phrase("docs.reference.source_code") }}</span>
+<span class="redlabel">{{ phrase("docs.reference.source_code") }}</span>

@@ -949,5 +949,15 @@
 	"update.30_10_26.release.gathering_sources": "아이템 정보에 낚시나 채광으로 획득할 수 있는 장소가 표시됩니다.",
 	"update.30_10_26.release.gathering_results": "낚시나 채광으로 아이템을 받으면 결과에 보상 정보가 포함됩니다.",
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster()가 Cave의 중립 및 아군 캐릭터를 제외합니다.",
-	"update.30_10_26.release.mainframe_path_check": "Mainframe이 get_nearest_monster({path_check:true})를 사용할 때 path_check를 반영합니다."
+	"update.30_10_26.release.mainframe_path_check": "Mainframe이 get_nearest_monster({path_check:true})를 사용할 때 path_check를 반영합니다.",
+	"update.30_10_26.release.support_frozen": "빙결 저항이 플레이어 소유가 아닌 몬스터의 빙결 강도도 줄여 줍니다.",
+	"update.30_10_26.release.support_authfail": "인증 실패 시 복구 안내를 더 명확하게 바꿨습니다.",
+	"update.30_10_26.release.support_tutorial_alert": "튜토리얼이 더 이상 Steam 로그인 알림을 닫지 않습니다.",
+	"update.30_10_26.release.support_buy": "buy()가 조개 구매 완료를 기다리고 실패를 알립니다.",
+	"update.30_10_26.release.support_upgrade": "CODE 문서의 upgrade() 결과와 오류를 바로잡았습니다.",
+	"update.30_10_26.release.support_compound": "CODE 문서의 compound() 결과와 오류를 바로잡았습니다.",
+	"update.30_10_26.release.support_locksmith": "CODE 문서에 잠금 비용과 봉인 해제 대기 시간을 설명했습니다.",
+	"update.30_10_26.release.support_equip_batch": "CODE 문서에 equip_batch()의 제한과 부분 처리 결과를 설명했습니다.",
+	"update.30_10_26.release.support_bank": "은행 CODE 문서에 보관함 내용과 대상 칸을 지정하는 방법을 설명했습니다.",
+	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab이 Fun Token을 드롭할 기회가 두 번 추가되었습니다."
 }
