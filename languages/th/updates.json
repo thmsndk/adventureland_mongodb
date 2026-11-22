@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "เอกสาร CODE อธิบายข้อจำกัดและผลลัพธ์บางส่วนของ equip_batch() แล้ว",
 	"update.30_10_26.release.support_bank": "เอกสาร CODE ของธนาคารอธิบายข้อมูลในชุดเก็บของและการระบุตำแหน่งปลายทางแล้ว",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab มีโอกาสสุ่มดรอป Fun Token เพิ่มอีกสองครั้งแล้ว",
-	"update.30_10_26.release.hub_favicon": "ตอนนี้ Hub มีไอคอนแท็บของตัวเองแล้ว"
+	"update.30_10_26.release.hub_favicon": "ตอนนี้ Hub มีไอคอนแท็บของตัวเองแล้ว",
+	"update.30_10_26.release.hub_bank": "ธนาคารใน Hub แสดงช่องเก็บของทั้งหมดพร้อมกัน รวมจำนวนไอเทมแต่ละชนิด และค้นหาไอเทมตามชื่อได้ (ขอบคุณ CaptainAce)"
 }

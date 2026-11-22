@@ -2574,7 +2574,7 @@
 	"docs.guide.tavern-games.tier-iv": "IV+ 服",
 	"docs.guide.tavern-games.leaving-the-table": "<b>离桌。</b> 离开或走远会在这手牌结束后兑现筹码。断线座位最多还会自动缴纳两个牌局的盲注，之后进入暂停状态。座位会保留五分钟；兑现会等当前一手结束。重新连接到同一服务器即可继续。切换服务器同样会等当前一手结束。",
 	"docs.guide.tavern-games.code-play-a-hand": "CODE：玩一局",
-	"docs.articles.hub.viewing_items": "登录后，选择{bank}查看已保存的银行物品和金币。观战角色时，选择{inventory}或{equipment}。点击物品可查看详情。这些界面无法移动或装备物品。",
+	"docs.articles.hub.viewing_items": "登录后，选择{bank}查看已保存的银行物品和金币。{packs}显示所有储物栏，{items}将每种物品只显示一次，并显示你的持有数量；搜索框可以按名称查找物品。观战角色时，选择{inventory}或{equipment}。点击物品可查看详情。这些界面无法移动或装备物品。",
 	"docs.guide.tavern-games.restarts": "<b>重启。</b> 服务器重启会在倒计时期间提前关闭 Tavern 的游戏：尚未结算的轮盘、老虎机和骰子下注会全额退回；扑克桌会作废当前一手并兑现所有筹码；倒计时期间发出的任何请求都会以 <span class='dlabel'>tavern_closing</span> 失败。",
 	"docs.guide.tavern-games.tier-pvp": "PVP 服",
 	"docs.cave.intro": "在 Mainland 藤蔓覆盖的门口附近，坐标约 816,1200，找到 Dorr。让全队靠近、脱离战斗，然后一起选择进入。Dorr 附近和洞穴内部都会显示 CAVE INFO。",

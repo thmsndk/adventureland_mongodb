@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "CODE文件現在說明equip_batch()的限制與部分完成的結果。",
 	"update.30_10_26.release.support_bank": "銀行CODE文件現在說明儲物包內容及如何指定目標格子。",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab現在額外獲得兩次掉落Fun Token的判定機會。",
-	"update.30_10_26.release.hub_favicon": "Hub現在有了專屬的分頁圖示。"
+	"update.30_10_26.release.hub_favicon": "Hub現在有了專屬的分頁圖示。",
+	"update.30_10_26.release.hub_bank": "Hub銀行現在可以一次顯示所有儲物欄，統計相同物品的總數，還能依名稱搜尋（感謝CaptainAce）。"
 }

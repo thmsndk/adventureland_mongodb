@@ -9,6 +9,7 @@ module.exports = [
 		cover: "item:covemantle",
 		changes: [
 			{ improved: "hub_favicon", note: "The Hub now has its own tab icon." },
+			{ improved: "hub_bank", note: "The Hub bank shows all your packs at once, adds up your items and can search them by name (thanks to CaptainAce)." },
 			{ improved: "support_frozen", note: "Freeze Resistance now weakens Frozen from unowned monsters." },
 			{ fixed: "support_authfail", note: "Clearer recovery instructions for Authorization Failure." },
 			{ fixed: "support_tutorial_alert", note: "The tutorial no longer closes Steam sign-in alerts." },

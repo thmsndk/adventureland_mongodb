@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "CODE-dokumentationen förklarar nu begränsningar och delresultat för equip_batch().",
 	"update.30_10_26.release.support_bank": "Bankens CODE-dokumentation förklarar nu bankfackens innehåll och uttryckliga målplatser.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nu två extra chanser att släppa Fun Tokens.",
-	"update.30_10_26.release.hub_favicon": "Hub har nu en egen flikikon."
+	"update.30_10_26.release.hub_favicon": "Hub har nu en egen flikikon.",
+	"update.30_10_26.release.hub_bank": "Banken i Hub visar alla dina fack på en gång, räknar ihop dina föremål och låter dig söka efter dem med namn (tack vare CaptainAce)."
 }

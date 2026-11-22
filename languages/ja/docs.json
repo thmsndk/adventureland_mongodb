@@ -2574,7 +2574,7 @@
 	"docs.guide.tavern-games.tier-iv": "IV+ サーバー",
 	"docs.guide.tavern-games.leaving-the-table": "<b>離席。</b> Leaveするか歩いて離れると、ハンド終了後にキャッシュアウトします。切断した席は最大であと2ハンドまでブラインドを支払い、その後sit outします。席は5分間保持され、キャッシュアウトはハンド終了まで待ちます。同じサーバーへ再接続すれば再開できます。サーバーを切り替えた場合も、ハンド終了まで待ちます。",
 	"docs.guide.tavern-games.code-play-a-hand": "CODE: ハンドをプレイする",
-	"docs.articles.hub.viewing_items": "ログイン後、{bank}を選ぶと、保存済みの銀行のアイテムとゴールドを確認できます。キャラクターを観戦中に{inventory}または{equipment}を選んでください。アイテムをクリックすると詳細を確認できます。これらの画面ではアイテムの移動や装備はできません。",
+	"docs.articles.hub.viewing_items": "ログイン後、{bank}を選ぶと、保存済みの銀行のアイテムとゴールドを確認できます。{packs}ではすべての保管枠を表示し、{items}では各アイテムを1回ずつ、所持数とともに表示します。検索欄ではアイテム名で検索できます。キャラクターを観戦中に{inventory}または{equipment}を選んでください。アイテムをクリックすると詳細を確認できます。これらの画面ではアイテムの移動や装備はできません。",
 	"docs.guide.tavern-games.restarts": "<b>再起動。</b> 再起動時はカウントダウン前にTavernのゲームが終了します。まだ決着していないホイール、スロット、サイコロの賭けは全額返金され、ポーカーテーブルはハンドを無効にして全スタックをキャッシュアウトします。カウントダウン中のリクエストはすべて<span class='dlabel'>tavern_closing</span>で失敗します。",
 	"docs.guide.tavern-games.tier-pvp": "PVP サーバー",
 	"docs.cave.intro": "Mainlandの816,1200付近、蔦に覆われた入口でDorrを探そう。パーティーを近くに集め、戦闘状態を解除して、「一緒に入る」を選ぶ。洞窟情報はDorrの近くと洞窟内に表示される。",

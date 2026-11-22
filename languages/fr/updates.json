@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "La documentation CODE explique désormais les limites et les résultats partiels d'equip_batch().",
 	"update.30_10_26.release.support_bank": "La documentation CODE de la banque explique désormais le contenu des compartiments et le choix explicite des emplacements.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab a désormais deux chances supplémentaires de laisser tomber des Fun Tokens.",
-	"update.30_10_26.release.hub_favicon": "Le Hub a désormais sa propre icône d’onglet."
+	"update.30_10_26.release.hub_favicon": "Le Hub a désormais sa propre icône d’onglet.",
+	"update.30_10_26.release.hub_bank": "La banque du Hub affiche tous vos compartiments à la fois, regroupe les quantités de vos objets et permet de les rechercher par nom (merci à CaptainAce)."
 }

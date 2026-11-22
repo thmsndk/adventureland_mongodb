@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "Dokumentacja CODE wyjaśnia teraz ograniczenia i częściowe wyniki equip_batch().",
 	"update.30_10_26.release.support_bank": "Dokumentacja CODE banku wyjaśnia teraz zawartość schowków i wskazywanie konkretnych miejsc.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ma teraz dwie dodatkowe szanse na upuszczenie Fun Token.",
-	"update.30_10_26.release.hub_favicon": "Hub ma teraz własną ikonę karty przeglądarki."
+	"update.30_10_26.release.hub_favicon": "Hub ma teraz własną ikonę karty przeglądarki.",
+	"update.30_10_26.release.hub_bank": "Bank w Hub pokazuje teraz wszystkie twoje schowki jednocześnie, zlicza przedmioty i umożliwia wyszukiwanie ich po nazwie (dzięki CaptainAce)."
 }

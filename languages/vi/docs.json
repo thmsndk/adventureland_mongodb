@@ -2574,7 +2574,7 @@
 	"docs.guide.tavern-games.tier-iv": "Máy chủ IV+",
 	"docs.guide.tavern-games.leaving-the-table": "<b>Rời bàn.</b> Rời bàn hoặc đi xa để cash out sau ván. Một ghế mất kết nối vẫn post blind tối đa thêm hai ván rồi sit out. Ghế được giữ trong năm phút; cash-out chờ tới khi ván kết thúc. Kết nối lại cùng máy chủ để tiếp tục. Chuyển máy chủ cũng phải chờ ván kết thúc.",
 	"docs.guide.tavern-games.code-play-a-hand": "CODE: Chơi một ván",
-	"docs.articles.hub.viewing_items": "Sau khi đăng nhập, chọn {bank} để xem vật phẩm và vàng đã lưu trong ngân hàng. Khi đang theo dõi một nhân vật, chọn {inventory} hoặc {equipment}. Nhấp vào vật phẩm để xem chi tiết. Các màn hình này không cho phép di chuyển hoặc trang bị vật phẩm.",
+	"docs.articles.hub.viewing_items": "Sau khi đăng nhập, chọn {bank} để xem vật phẩm và vàng đã lưu trong ngân hàng. {packs} hiển thị tất cả các ngăn, {items} chỉ hiển thị mỗi loại vật phẩm một lần kèm tổng số lượng bạn có, và ô tìm kiếm cho phép tìm vật phẩm theo tên. Khi đang theo dõi một nhân vật, chọn {inventory} hoặc {equipment}. Nhấp vào vật phẩm để xem chi tiết. Các màn hình này không cho phép di chuyển hoặc trang bị vật phẩm.",
 	"docs.guide.tavern-games.restarts": "<b>Khởi động lại.</b> Khi khởi động lại, các trò chơi của Tavern đóng trước thời gian đếm ngược: cược vòng quay, slot và xúc xắc chưa ngã ngũ được hoàn lại toàn bộ; bàn poker hủy ván và cash out mọi stack; mọi yêu cầu trong thời gian đếm ngược thất bại với <span class='dlabel'>tavern_closing</span>.",
 	"docs.guide.tavern-games.tier-pvp": "Máy chủ PVP",
 	"docs.cave.intro": "Tìm Dorr ở lối vào phủ dây leo trên Mainland, gần 816,1200. Đưa cả nhóm lại gần, rời trạng thái chiến đấu và chọn Cùng vào. THÔNG TIN HANG xuất hiện gần Dorr và bên trong hang.",

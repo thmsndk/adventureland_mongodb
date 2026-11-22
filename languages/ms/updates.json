@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "Dokumentasi CODE kini menerangkan had dan hasil separa equip_batch().",
 	"update.30_10_26.release.support_bank": "Dokumentasi CODE bank kini menerangkan kandungan ruang simpanan dan penetapan slot tujuan.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab kini mempunyai dua peluang tambahan untuk menggugurkan Fun Token.",
-	"update.30_10_26.release.hub_favicon": "Hub kini mempunyai ikon tabnya sendiri."
+	"update.30_10_26.release.hub_favicon": "Hub kini mempunyai ikon tabnya sendiri.",
+	"update.30_10_26.release.hub_bank": "Bank dalam Hub memaparkan semua ruang anda serentak, menjumlahkan item yang sama dan membolehkan carian mengikut nama (terima kasih kepada CaptainAce)."
 }

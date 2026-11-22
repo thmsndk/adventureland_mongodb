@@ -2574,7 +2574,7 @@
 	"docs.guide.tavern-games.tier-iv": "IV+ 伺服器",
 	"docs.guide.tavern-games.leaving-the-table": "<b>離桌。</b> 離開牌桌或直接走開，都會在該手牌結束後兌現籌碼。斷線座位最多還會自動繳兩手盲注，之後進入暫停狀態。座位會保留五分鐘；兌現仍要等該手牌結束。重新連回同一伺服器即可繼續。切換伺服器同樣會等到該手牌結束。",
 	"docs.guide.tavern-games.code-play-a-hand": "CODE：玩一局",
-	"docs.articles.hub.viewing_items": "登入後，選擇{bank}查看已儲存的銀行物品和金幣。觀戰角色時，選擇{inventory}或{equipment}。點擊物品可查看詳細資訊。這些畫面無法移動或裝備物品。",
+	"docs.articles.hub.viewing_items": "登入後，選擇{bank}查看已儲存的銀行物品和金幣。{packs}會顯示所有儲物欄，{items}會將每種物品只顯示一次，並顯示你的持有數量；搜尋欄可以依名稱尋找物品。觀戰角色時，選擇{inventory}或{equipment}。點擊物品可查看詳細資訊。這些畫面無法移動或裝備物品。",
 	"docs.guide.tavern-games.restarts": "<b>重新啟動。</b> 重新啟動會在倒數結束前關閉 Tavern 的遊戲：尚未結算的轉盤、吃角子老虎機與骰子賭注會全額退回，poker 牌桌會作廢當前牌局並兌現所有籌碼；倒數期間提出的任何請求都會以 <span class='dlabel'>tavern_closing</span> 失敗。",
 	"docs.guide.tavern-games.tier-pvp": "PVP 伺服器",
 	"docs.cave.intro": "在 Mainland 的藤蔓覆蓋入口附近找到 Dorr，座標約 816,1200。讓隊伍靠近、脫離戰鬥，然後一起選擇「進入」。Dorr 附近和洞穴內都會顯示「洞穴資訊」。",

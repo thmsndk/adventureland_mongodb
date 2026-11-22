@@ -1682,18 +1682,22 @@ function render_items_npc(pack, args) {
 					item = G.items[current.name] || G.items.placeholder_m,
 					skin = current.skin || item.skin;
 				if (current.expires) skin = item.skin_a;
-				html += item_container(
-					{
-						skin: skin,
-						def: item,
-						id: "str" + id,
-						draggable: !args.bank,
-						strnum: args.bank ? undefined : last - 1,
-						snum: args.bank ? undefined : last - 1,
-						onclick: args.onclick && args.onclick(last - 1),
-					},
-					current,
-				);
+				// HUB bank SEARCH: matching items get the selection border, the others fade like placeholders
+				if (args.match && !args.match(current)) html += item_container({ shade: skin, s_op: 0.3, draggable: false, onclick: args.onclick && args.onclick(last - 1) });
+				else
+					html += item_container(
+						{
+							skin: skin,
+							def: item,
+							id: "str" + id,
+							draggable: !args.bank,
+							strnum: args.bank ? undefined : last - 1,
+							snum: args.bank ? undefined : last - 1,
+							sbcolor: args.match && "#3E9ACD",
+							onclick: args.onclick && args.onclick(last - 1),
+						},
+						current,
+					);
 				collection.push({ id: id, item: item, name: current.name, actual: current, num: last - 1, npc: true });
 			} else {
 				html += item_container({ size: 40, draggable: !args.bank, strnum: args.bank ? undefined : last - 1 });
@@ -4202,47 +4206,57 @@ function render_all_cosmetics() {
 	show_modal(html, { wrap: false, hideinbackground: true, url: "/docs/guide/all/cosmetics" });
 }
 
-function render_all_items() {
-	var types = [
-		["helmet", phrase.html("interface.gallery.helmet"), []],
-		["chest", phrase.html("interface.gallery.armor"), []],
-		["pants", phrase.html("interface.gallery.pants"), []],
-		["gloves", phrase.html("interface.gallery.gloves"), []],
-		["shoes", phrase.html("interface.gallery.shoes"), []],
-		["cape", phrase.html("interface.gallery.cape"), []],
-		["ring", phrase.html("interface.gallery.ring"), []],
-		["earring", phrase.html("interface.gallery.earring"), []],
-		["amulet", phrase.html("interface.gallery.amulet"), []],
-		["belt", phrase.html("interface.gallery.belt"), []],
-		["orb", phrase.html("interface.gallery.orb"), []],
-		["weapon", phrase.html("interface.gallery.weapon"), []],
-		["shield", phrase.html("interface.gallery.shield"), []],
-		["offhand", phrase.html("interface.gallery.offhand"), []],
-		["elixir", phrase.html("interface.gallery.elixir"), []],
-		["pot", phrase.html("interface.gallery.pot"), []],
-		["scroll", phrase.html("interface.gallery.scroll"), []],
-		["material", phrase.html("interface.recipes.crafting_and_collecting"), []],
-		["exchange", phrase.html("interface.gallery.exchange"), []],
-		["key", phrase.html("interface.gallery.key"), []],
-		["", phrase.html("interface.gallery.other"), []],
+// The item gallery's categories in display order, as [type, heading]; the HUB bank groups saved items the same way
+function item_gallery_types() {
+	return [
+		["helmet", phrase.html("interface.gallery.helmet")],
+		["chest", phrase.html("interface.gallery.armor")],
+		["pants", phrase.html("interface.gallery.pants")],
+		["gloves", phrase.html("interface.gallery.gloves")],
+		["shoes", phrase.html("interface.gallery.shoes")],
+		["cape", phrase.html("interface.gallery.cape")],
+		["ring", phrase.html("interface.gallery.ring")],
+		["earring", phrase.html("interface.gallery.earring")],
+		["amulet", phrase.html("interface.gallery.amulet")],
+		["belt", phrase.html("interface.gallery.belt")],
+		["orb", phrase.html("interface.gallery.orb")],
+		["weapon", phrase.html("interface.gallery.weapon")],
+		["shield", phrase.html("interface.gallery.shield")],
+		["offhand", phrase.html("interface.gallery.offhand")],
+		["elixir", phrase.html("interface.gallery.elixir")],
+		["pot", phrase.html("interface.gallery.pot")],
+		["scroll", phrase.html("interface.gallery.scroll")],
+		["material", phrase.html("interface.recipes.crafting_and_collecting")],
+		["exchange", phrase.html("interface.gallery.exchange")],
+		["key", phrase.html("interface.gallery.key")],
+		["", phrase.html("interface.gallery.other")],
 	];
-	var visited = {},
-		html = "<div style='border: 5px solid gray; background-color: black; padding: 10px; width: 434px'>";
+}
+
+// Index of the first item_gallery_types() category that takes this item definition; the last one takes everything
+function item_gallery_type(types, def) {
+	for (var i = 0; i < types.length; i++) {
+		var type = types[i][0];
+		if (
+			!type ||
+			def.type == type ||
+			(type == "offhand" && in_arr(def.type, ["source", "quiver", "misc_offhand"])) ||
+			(type == "scroll" && in_arr(def.type, ["cscroll", "uscroll", "pscroll", "offering"])) ||
+			(type == "exchange" && def.e) ||
+			(type == "key" && String(def.type || "").indexOf("key") != -1)
+		)
+			return i;
+	}
+}
+
+function render_all_items() {
+	var types = item_gallery_types().map(function (type) {
+		return [type[0], type[1], []];
+	});
+	var html = "<div style='border: 5px solid gray; background-color: black; padding: 10px; width: 434px'>";
 	object_sort(G.items, "gold_value").forEach(function (item) {
 		if (item[1].ignore) return;
-		for (var i = 0; i < types.length; i++) {
-			if (
-				!types[i][0] ||
-				item[1].type == types[i][0] ||
-				(types[i][0] == "offhand" && in_arr(item[1].type, ["source", "quiver", "misc_offhand"])) ||
-				(types[i][0] == "scroll" && in_arr(item[1].type, ["cscroll", "uscroll", "pscroll", "offering"])) ||
-				(types[i][0] == "exchange" && G.items[item[0]].e) ||
-				(types[i][0] == "key" && item[1].type.indexOf("key") != -1)
-			) {
-				types[i][2].push(item);
-				break;
-			}
-		}
+		types[item_gallery_type(types, item[1])][2].push(item);
 	});
 	types.forEach(function (type) {
 		html += "<div class='gamebutton gamebutton-small' style='margin-bottom: 5px'>" + type[1] + "</div>";
@@ -5837,6 +5851,7 @@ function render_item(selector, args) {
 		}
 	}
 	// html+=JSON.stringify(actual);
+	if (args.footer) html += args.footer; // extra lines at the end of the box, such as the packs that hold a HUB bank item
 	if (!args.pure) html += "</div>";
 	if (selector == "html") return html;
 	else if (modal_count) show_modal(html, { wrap: false });

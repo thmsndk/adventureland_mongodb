@@ -61,6 +61,12 @@ module.exports = {
 	"interface.hub.pack": "Pack {number}",
 	// HUB bank viewer. The HTTP view reads saved account data, which may lag behind changes made in game.
 	"interface.hub.saved_bank": "Saved bank contents. Recent changes may not appear yet.",
+	// HUB bank viewer tab, uppercase like BANK. Shows every bank pack (storage container) with its slots, as at the bank tellers.
+	"interface.hub.packs": "PACKS",
+	// HUB bank viewer tab, uppercase like BANK. Shows the saved items by category, with identical items combined into one total.
+	"interface.hub.items": "ITEMS",
+	// HUB bank viewer, shown when SEARCH matches no saved item, or the bank holds no items at all.
+	"interface.hub.no_items": "No items found.",
 	// Generated private adventures reject Cavalry calls; fixed team name.
 	"interface.cavalry.location": "Cavalry cannot enter this place.",
 	// Call refusal for a disconnected/dead character, an in-flight request or unavailable persistence. Keep Cavalry.

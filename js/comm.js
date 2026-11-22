@@ -1,4 +1,6 @@
 var comm_items = { inventory: [], equipment: {}, bank: {} };
+// HUB bank viewer, kept while the page is open: PACKS or ITEMS, the SEARCH text and the ITEMS view's tiles
+var comm_bank = { view: "packs", search: "", groups: [] };
 
 function comm_item_click(collection, index, pack) {
 	var items = collection == "bank" ? comm_items.bank[pack] : comm_items[collection],
@@ -22,13 +24,21 @@ function render_comm_equipment() {
 	show_modal(html + "</div>", { wrap: false, hideinbackground: true });
 }
 
+// Slots per pack row and how many packs fit side by side: a slot is 54px wide and packs keep 6px apart
+function comm_bank_layout() {
+	var columns = Math.max(1, Math.min(7, Math.floor((viewport_width() - 54) / 54))),
+		packs = Math.max(1, Math.min(3, Math.floor((viewport_width() - 60) / (columns * 54 + 6))));
+	return { columns: columns, width: packs * (columns * 54 + 6) + 8 };
+}
+
 function render_comm_bank(button) {
 	if (!user_id) return;
 	return api_call("load_bank", {}, { disable: $(button), timeout: 10000 }).then(
 		function (data) {
 			comm_items.bank = data.packs;
-			var columns = Math.max(1, Math.min(7, Math.floor((viewport_width() - 54) / 54))),
-				html = "<div style='background: black; border: 5px solid gray; padding: 2px; font-size: 24px; width: " + (columns * 54 + 4) + "px'>";
+			comm_bank.groups = comm_bank_groups(data.packs);
+			var width = comm_bank_layout().width,
+				html = "<div class='comm-bank' data-width='" + width + "' style='width: " + width + "px'>";
 			html +=
 				"<div style='padding: 4px'><span class='cbold'>" +
 				phrase.html("interface.hub.bank") +
@@ -38,16 +48,16 @@ function render_comm_bank(button) {
 				to_pretty_num(data.gold) +
 				"</div>";
 			html += "<div class='gray' style='padding: 4px; font-size: 20px; line-height: 22px'>" + phrase.html("interface.hub.saved_bank") + "</div>";
-			html +=
-				"<select class='selectioninput' style='width: 100%; box-sizing: border-box; margin-bottom: 5px' aria-label='" +
-				phrase.html("interface.hub.bank") +
-				"' onchange='render_comm_bank_pack(this.value)'>";
-			Object.keys(data.packs).forEach(function (pack) {
-				html += "<option value='" + pack + "'>" + phrase.html("interface.hub.pack", { number: Number(pack.slice(5)) + 1 }) + "</option>";
+			html += "<div class='comm-bank-controls'><span style='color:#37DBC1'>" + phrase.html("interface.code_docs.search") + "</span>";
+			html += "<input type='text' class='selectioninput comm-bank-search' aria-label='" + phrase.html("interface.code_docs.search") + "' oninput='comm_bank.search=this.value; render_comm_bank_view(\"search\")'>";
+			html += "<span class='comm-bank-tabs'>";
+			["packs", "items"].forEach(function (view) {
+				html += "<div class='gamebutton gamebutton-small comm-bank-tab' data-view='" + view + "' onclick='comm_bank.view=\"" + view + "\"; render_comm_bank_view(\"tab\")'>" + phrase.html("interface.hub." + view) + "</div>";
 			});
-			html += "</select><div class='comm-bank-pack'></div></div>";
+			html += "</span></div><div class='comm-bank-view'></div></div>";
 			show_modal(html, { wrap: false, hideinbackground: true });
-			render_comm_bank_pack(Object.keys(data.packs)[0]);
+			$(".comm-bank-search:last").val(comm_bank.search);
+			render_comm_bank_view();
 		},
 		function (error) {
 			show_modal(phrase.error(error.reason), { hideinbackground: true });
@@ -55,18 +65,122 @@ function render_comm_bank(button) {
 	);
 }
 
-function render_comm_bank_pack(pack) {
-	if (!comm_items.bank[pack]) return;
-	$(".comm-bank-pack:last").html(
-		render_items_npc(pack, {
-			bank: comm_items.bank,
-			columns: Math.max(1, Math.min(7, Math.floor((viewport_width() - 54) / 54))),
-			onclick: function (index) {
-				return "comm_item_click('bank'," + index + ",'" + pack + "')";
-			},
-		}),
-	);
-	position_modals();
+// ITEMS: identical saved items become one tile with their total, in the item gallery's categories and order
+function comm_bank_groups(packs) {
+	var types = item_gallery_types(),
+		order = {},
+		groups = {},
+		list = [];
+	object_sort(G.items, "gold_value").forEach(function (entry, index) {
+		order[entry[0]] = index;
+	});
+	Object.keys(packs).forEach(function (pack) {
+		packs[pack].forEach(function (item) {
+			if (!item || item.name == "placeholder") return;
+			var key = JSON.stringify(
+				Object.keys(item)
+					.sort()
+					.filter(function (field) {
+						return field != "q";
+					})
+					.map(function (field) {
+						return [field, item[field]];
+					}),
+			);
+			if (!groups[key]) list.push((groups[key] = { item: item, count: 0, packs: [], type: item_gallery_type(types, G.items[item.name] || {}), order: order[item.name] || 0 }));
+			groups[key].count += item.q || 1;
+			if (groups[key].packs.indexOf(pack) == -1) groups[key].packs.push(pack);
+		});
+	});
+	return list.sort(function (a, b) {
+		return a.type - b.type || a.order - b.order || (b.item.level || 0) - (a.item.level || 0);
+	});
+}
+
+// SEARCH: every typed word must appear in the item's name, title, +level or ID, so "ring str +3" finds Ring of Strength +3
+function comm_bank_match(item, words) {
+	var def = G.items[item.name] || {},
+		title = item.p && G.titles[item.p] ? phrase.definition("title", item.p, "title", G.titles[item.p].title) : item.p,
+		text = [def.name, title, item.level ? "+" + item.level : "", item.name].join(" ").toLowerCase();
+	return words.every(function (word) {
+		return text.indexOf(word) != -1;
+	});
+}
+
+// Draws the open bank as PACKS (every pack under its bank floor) or ITEMS (totals by category), showing only SEARCH matches.
+// mode "tab" starts the new view at the top. After opening, the window stays where it is unless it would leave the screen,
+// so the SEARCH field and the view buttons do not move while you type or switch views.
+function render_comm_bank_view(mode) {
+	var words = comm_bank.search.toLowerCase().split(/\s+/).filter(Boolean),
+		match = words.length
+			? function (item) {
+					return comm_bank_match(item, words);
+				}
+			: null,
+		types = item_gallery_types(),
+		section = null,
+		html = "";
+	function heading(key, title) {
+		if (key === section) return;
+		if (section !== null) html += "</div>";
+		section = key;
+		html += "<div class='gamebutton gamebutton-small' style='margin-bottom: 5px'>" + title + "</div><div style='margin-bottom: 10px'>";
+	}
+	$(".comm-bank-tab").each(function () {
+		$(this).toggleClass("gamebutton-active", $(this).data("view") == comm_bank.view);
+	});
+	if (comm_bank.view == "items") {
+		comm_bank.groups.forEach(function (group, index) {
+			if (match && !match(group.item)) return;
+			var def = G.items[group.item.name] || G.items.placeholder_m,
+				skin = group.item.skin || def.skin;
+			if (group.item.expires) skin = def.skin_a; // as the pack slots draw it
+			heading(group.type, types[group.type][1]);
+			html += item_container({ skin: skin, def: def, draggable: false, onclick: "comm_bank_group_click(" + index + ")" }, Object.assign({}, group.item, { q: group.count }));
+		});
+	} else {
+		var columns = comm_bank_layout().columns;
+		Object.keys(comm_items.bank).forEach(function (pack) {
+			var items = comm_items.bank[pack],
+				floor = (bank_packs[pack] && bank_packs[pack][0]) || "bank";
+			if (
+				match &&
+				!items.some(function (item) {
+					return item && match(item);
+				})
+			)
+				return;
+			heading(floor, html_escape((G.maps[floor] && G.maps[floor].name) || floor));
+			html += "<div class='comm-bank-pack'><div>" + phrase.html("interface.hub.pack", { number: Number(pack.slice(5)) + 1 }) + " <span class='gray'>" + items.filter(Boolean).length + "/42</span></div>";
+			html += render_items_npc(pack, {
+				bank: comm_items.bank,
+				columns: columns,
+				match: match,
+				onclick: function (index) {
+					return "comm_item_click('bank'," + index + ",'" + pack + "')";
+				},
+			});
+			html += "</div>";
+		});
+	}
+	if (section !== null) html += "</div>";
+	else html = "<div class='gray' style='padding: 4px'>" + phrase.html("interface.hub.no_items") + "</div>";
+	var view = $(".comm-bank-view:last").html(html),
+		bank = view.closest(".comm-bank");
+	if (mode == "tab") view.scrollTop(0);
+	// A desktop scrollbar takes room from the packs, so the window widens by its width
+	if (view[0]) bank.css("width", bank.data("width") + view[0].offsetWidth - view[0].clientWidth);
+	if (!mode || (bank[0] && bank[0].getBoundingClientRect().bottom > $(window).height())) position_modals();
+}
+
+// ITEMS: the saved item's details, then every pack that holds one
+function comm_bank_group_click(index) {
+	var group = comm_bank.groups[index];
+	if (!group) return;
+	var packs = group.packs.map(function (pack) {
+		return phrase.html("interface.hub.pack", { number: Number(pack.slice(5)) + 1 });
+	});
+	show_modal(render_item("html", { item: G.items[group.item.name], actual: group.item, readonly: true, footer: "<div class='gray' style='margin-top: 5px'>" + packs.join(" · ") + "</div>" }), { wrap: false, hideinbackground: true });
 }
 
 function comm_login(button) {

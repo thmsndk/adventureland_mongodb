@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "Tài liệu CODE giờ giải thích giới hạn và kết quả một phần của equip_batch().",
 	"update.30_10_26.release.support_bank": "Tài liệu CODE về ngân hàng giờ giải thích nội dung các ngăn và cách chỉ định ô đích.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab giờ có thêm hai lượt thử rơi Fun Token.",
-	"update.30_10_26.release.hub_favicon": "Hub giờ có biểu tượng tab riêng."
+	"update.30_10_26.release.hub_favicon": "Hub giờ có biểu tượng tab riêng.",
+	"update.30_10_26.release.hub_bank": "Ngân hàng trong Hub hiển thị tất cả các ngăn cùng lúc, cộng tổng số lượng từng vật phẩm và cho phép tìm kiếm theo tên (cảm ơn CaptainAce)."
 }

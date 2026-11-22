@@ -118,6 +118,8 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+November 22: the Hub bank's PACKS and ITEMS tabs, its no-results message, the revised Hub guide paragraph and the release note are translated in ChatGPT Chat at Medium effort and proofread in all 31 target languages. Placeholders, uppercase tab labels, each language's own word for a bank pack and the CaptainAce name were checked.
+
 November 4: the release note about the Hub's tab icon is translated and proofread in all 32 languages. Hub remains the page name in every locale.
 
 November 4 support round: 30 Frozen, sign-in help, item and bank CODE, and release phrases are translated and proofread in all 32 languages. CODE identifiers, 0-based indexes, partial equipment results, 250,000-gold Locksmith costs, the 48-hour unsealing timer, resistance sampled at impact, and Arabic direction markers were checked.

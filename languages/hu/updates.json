@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "A CODE dokumentációja már ismerteti az equip_batch() korlátait és részleges eredményeit.",
 	"update.30_10_26.release.support_bank": "A bank CODE dokumentációja már ismerteti a rekeszek tartalmát és a célhelyek pontos megadását.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab mostantól két további eséllyel dobhat Fun Token zsákmányt.",
-	"update.30_10_26.release.hub_favicon": "A Hub mostantól saját böngészőlap-ikonnal rendelkezik."
+	"update.30_10_26.release.hub_favicon": "A Hub mostantól saját böngészőlap-ikonnal rendelkezik.",
+	"update.30_10_26.release.hub_bank": "A Hub bankja mostantól egyszerre mutatja az összes rekeszedet, összesíti a tárgyak darabszámát, és név alapján is kereshetsz bennük (köszönet CaptainAce-nek)."
 }

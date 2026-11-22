@@ -29,7 +29,8 @@
 }
 #comm-chat button:focus-visible,
 #comm-chat input:focus-visible,
-#comm-chat select:focus-visible {
+#comm-chat select:focus-visible,
+.comm-bank-search:focus-visible {
 	outline: 2px solid white;
 	outline-offset: -2px;
 }
@@ -193,7 +194,8 @@
 	white-space: nowrap;
 	color: #999;
 }
-#comm-chat .selectioninput {
+#comm-chat .selectioninput,
+.comm-bank-search {
 	min-width: 0;
 	width: 0;
 	flex: 1;
@@ -318,4 +320,42 @@
 	height: 90dvh;
 	max-width: none;
 	max-height: none;
+}
+/* HUB BANK: the heading, gold, SEARCH and view buttons stay in place while the packs or items scroll */
+.comm-bank {
+	display: flex;
+	flex-direction: column;
+	max-height: calc(100dvh - 130px);
+	background: black;
+	border: 5px solid gray;
+	padding: 2px;
+	font-size: 24px;
+}
+.comm-bank-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 5px;
+	padding: 4px;
+}
+.comm-bank-tabs {
+	display: flex;
+	gap: 5px;
+}
+.comm-bank-controls .gamebutton-small {
+	margin-bottom: 0;
+}
+.comm-bank-search {
+	flex: 1 1 120px;
+}
+.comm-bank-view {
+	min-height: 0;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	padding: 4px;
+}
+.comm-bank-pack {
+	display: inline-block;
+	vertical-align: top;
+	margin: 0 6px 8px 0;
 }

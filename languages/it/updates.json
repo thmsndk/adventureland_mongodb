@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "La documentazione CODE ora spiega i limiti e i risultati parziali di equip_batch().",
 	"update.30_10_26.release.support_bank": "La documentazione CODE della banca ora spiega i contenuti degli scomparti e la scelta esplicita degli slot.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ha ora due possibilità in più di lasciare Fun Token.",
-	"update.30_10_26.release.hub_favicon": "Hub ora ha una propria icona nella scheda del browser."
+	"update.30_10_26.release.hub_favicon": "Hub ora ha una propria icona nella scheda del browser.",
+	"update.30_10_26.release.hub_bank": "La banca dell'Hub mostra tutti i tuoi scomparti insieme, somma le quantità dei tuoi oggetti e permette di cercarli per nome (grazie a CaptainAce)."
 }

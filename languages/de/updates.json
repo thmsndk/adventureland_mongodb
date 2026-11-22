@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "Die CODE-Dokumentation erklärt jetzt Grenzen und Teilergebnisse von equip_batch().",
 	"update.30_10_26.release.support_bank": "Die CODE-Dokumentation zur Bank erklärt jetzt Fachinhalte und ausdrücklich angegebene Zielplätze.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab hat jetzt zwei zusätzliche Chancen, Fun Tokens fallen zu lassen.",
-	"update.30_10_26.release.hub_favicon": "Der Hub hat jetzt ein eigenes Tab-Symbol."
+	"update.30_10_26.release.hub_favicon": "Der Hub hat jetzt ein eigenes Tab-Symbol.",
+	"update.30_10_26.release.hub_bank": "Die Bank im Hub zeigt alle deine Fächer auf einmal, zählt deine Gegenstände zusammen und kann nach Namen suchen (dank CaptainAce)."
 }

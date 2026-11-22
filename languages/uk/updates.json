@@ -960,5 +960,6 @@
 	"update.30_10_26.release.support_equip_batch": "Документація CODE тепер пояснює обмеження й часткові результати equip_batch().",
 	"update.30_10_26.release.support_bank": "Документація CODE для банку тепер пояснює вміст відділень і явний вибір комірок.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab тепер має ще два шанси на випадіння Fun Token.",
-	"update.30_10_26.release.hub_favicon": "Hub тепер має власну піктограму вкладки."
+	"update.30_10_26.release.hub_favicon": "Hub тепер має власну піктограму вкладки.",
+	"update.30_10_26.release.hub_bank": "Банк Hub тепер показує всі ваші комірки одночасно, підраховує кількість предметів і дає змогу шукати їх за назвою (дякуємо CaptainAce)."
 }
