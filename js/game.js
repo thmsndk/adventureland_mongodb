@@ -613,6 +613,7 @@ function draw_entities() {
 			current.died = new Date();
 			current.interactive = false;
 			if (current.drawn && current.tpd) draw_timeout(fade_away_teleport(1, current), 30, 1);
+			else if (current.drawn && current.dead == "rescued") draw_timeout(reindeer_takeoff(current, 1), 30, 1);
 			else if (current.drawn) draw_timeout(fade_away(1, current), 30, 1);
 			else destroy_sprite(entities[entity], "just");
 			//console.log("current: "+current.id+" current.dead: "+current.dead+" pull_all: "+pull_all);
@@ -631,6 +632,7 @@ function draw_entities() {
 			current.y = round(current.real_y);
 		}
 		update_sprite(current);
+		if (current.mtype && G.monsters[current.mtype] && G.monsters[current.mtype].rescue) reindeer_thaw(current);
 	}
 	clean_house = false;
 }
@@ -2946,6 +2948,8 @@ function init_socket(args) {
 				witch_cipher_effect(data);
 			} else if (data.type == "graveyard") {
 				graveyard_effect(data);
+			} else if (data.type == "reindeer") {
+				reindeer_effect(data);
 			} else if (data.type == "fishing_start") {
 				var sender = get_player(data.name);
 				if (sender) {
@@ -3434,7 +3438,8 @@ function init_socket(args) {
 					if (entity == character) add_log(phrase.html("game.received_gold_huh", { goldsteal: to_pretty_num(-data.goldsteal) }), "#25B77D");
 				}
 			}
-			if (entity && data.projectile && !evade && G.projectiles[data.projectile].hit_animation) {
+			// the frozen Reindeer gets its own golden sparks (reindeer_heal_fx) instead of the heal glow sized for a character
+			if (entity && data.projectile && !evade && G.projectiles[data.projectile].hit_animation && !reindeer_rescue_monster(entity)) {
 				var anim = G.projectiles[data.projectile].hit_animation;
 				if (G.animations[anim]) start_animation(entity, anim);
 			}
@@ -3465,6 +3470,7 @@ function init_socket(args) {
 				var y = 0;
 				if (data.source == "partyheal" || data.source == "selfheal") (start_animation(entity, "party_heal"), (y = 16));
 				d_text("+" + data.heal, entity, { color: colors.heal, y: y });
+				reindeer_heal_fx(entity);
 			}
 		});
 	});

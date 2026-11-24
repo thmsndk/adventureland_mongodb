@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "메인 페이지의 '다음 이벤트' 카드가 이제 아래 카드들과 나란히 맞춰집니다.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "이제 Gargoyle에 그림자가 있습니다.",
 	"update.21_10_26.broadcast.notes_page": "웹사이트의 '업데이트 내역' 페이지를 더 쉽게 읽을 수 있습니다.",
-	"update.30_10_26.release.title": "Cove Mantle 및 오류 수정",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle이 Cave of Darkness에서 주는 효과가 공격력 +240에서 공격력 +120과 추가 피해 +120으로 변경되었습니다. 생명력 흡수는 +24%로 유지됩니다.",
 	"update.30_10_26.release.connection_limit": "열린 연결이 너무 많아도 대기 중인 로그인이 모두 끊어지지는 않습니다.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe이 연결을 계속 시도하는 동안 재연결 중으로 표시됩니다.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "은행 CODE 문서에 보관함 내용과 대상 칸을 지정하는 방법을 설명했습니다.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab이 Fun Token을 드롭할 기회가 두 번 추가되었습니다.",
 	"update.30_10_26.release.hub_favicon": "Hub에 전용 탭 아이콘이 생겼습니다.",
-	"update.30_10_26.release.hub_bank": "Hub 은행에서 모든 보관함을 한 번에 볼 수 있고, 아이템별 보유 수량을 합산해서 보여 주며, 이름으로 검색할 수도 있습니다 (CaptainAce 덕분입니다)."
+	"update.30_10_26.release.hub_bank": "Hub 은행에서 모든 보관함을 한 번에 볼 수 있고, 아이템별 보유 수량을 합산해서 보여 주며, 이름으로 검색할 수도 있습니다 (CaptainAce 덕분입니다).",
+	"update.30_10_26.release.title": "순록 구출, Cove Mantle 및 오류 수정",
+	"update.30_10_26.release.reindeer.title": "순록 구출",
+	"update.30_10_26.release.reindeer": "새로운 연말 축제 이벤트: 순록 구출! Winterland에서 얼어붙은 Santa의 Reindeer를 따뜻하게 해 주세요.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer는 이제 싸우지 않습니다. Santa의 야영지에서 얼어붙은 채 기다리며, 모든 공격으로 체력이 회복됩니다."
 }

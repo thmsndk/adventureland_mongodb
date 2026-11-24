@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Kartu ACARA BERIKUTNYA di halaman utama kini sejajar dengan kartu di bawahnya.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle kini punya bayangan.",
 	"update.21_10_26.broadcast.notes_page": "Halaman Catatan Pembaruan di situs web kini lebih mudah dibaca.",
-	"update.30_10_26.release.title": "Cove Mantle dan perbaikan",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle kini memberi +120 serangan dan +120 bonus kerusakan di Cave of Darkness, bukan lagi +240 serangan. Isap nyawa tetap +24%.",
 	"update.30_10_26.release.connection_limit": "Terlalu banyak koneksi terbuka tidak lagi memutus semua proses masuk yang sedang menunggu.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe menampilkan status menyambungkan kembali selama masih mencoba terhubung.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Dokumentasi CODE bank kini menjelaskan isi ruang penyimpanan dan penentuan slot tujuan.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab kini memiliki dua peluang tambahan untuk menjatuhkan Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub kini memiliki ikon tab sendiri.",
-	"update.30_10_26.release.hub_bank": "Bank di Hub menampilkan semua kompartemen sekaligus, menjumlahkan item yang sama, dan memungkinkan pencarian berdasarkan nama (berkat CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Bank di Hub menampilkan semua kompartemen sekaligus, menjumlahkan item yang sama, dan memungkinkan pencarian berdasarkan nama (berkat CaptainAce).",
+	"update.30_10_26.release.title": "Penyelamatan Reindeer, Cove Mantle, dan perbaikan",
+	"update.30_10_26.release.reindeer.title": "Penyelamatan Reindeer",
+	"update.30_10_26.release.reindeer": "Event baru Musim Hari Raya: Penyelamatan Reindeer! Bantu Santa menghangatkan Reindeer-nya yang membeku di Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer tidak lagi melawan. Ia menunggu dalam keadaan membeku di perkemahan Santa, dan setiap serangan memulihkan kesehatannya."
 }

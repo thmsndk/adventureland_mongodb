@@ -244,13 +244,13 @@ function events_seasons_html() {
 		});
 	});
 	// Seasonal bosses with a published respawn.
-	["mrpumpkin", "mrgreen", "grinch", "snowman", "dragold", "wabbit"].forEach(function (type) {
+	["mrpumpkin", "mrgreen", "grinch", "snowman", "rudolph", "dragold", "wabbit"].forEach(function (type) {
 		var state = S[type];
 		if (!state) return;
 		html += events_row({
 			time: state.live ? "" : schedule_time_text(new Date(state.spawn).getTime()),
 			tag: state.live ? phrase.html("interface.events.live") : phrase.html("interface.events.expected"),
-			icon: sprite(type, { overflow: true }),
+			icon: sprite(type, type == "rudolph" ? { overflow: true, scale: 1 } : { overflow: true }), // the Reindeer's antlers are tall
 			name: html_escape(G.monsters[type].name),
 			meta: state.live ? phrase.html("interface.events.boss_live") : phrase.html("interface.events.respawn", { left: schedule_countdown(new Date(state.spawn).getTime() - now) }),
 			meta_color: state.live ? "#85C76B" : "",

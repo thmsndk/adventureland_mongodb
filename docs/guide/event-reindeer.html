@@ -1,0 +1,71 @@
+<div class="title">{{ phrase("docs.guide.event-reindeer.title") }}</div>
+<div class="guide-views reindeer-views"></div>
+<div class="divider"></div>
+<p>{{ phrase("docs.guide.event-reindeer.intro") }}</p>
+<div class="guide-spawn reindeer-thaw"></div>
+<div style="overflow-x:auto"><div style="position:relative;width:440px;height:260px;margin:10px auto 0"><img src="/images/guide/reindeer-camp.webp?v=57b5721e" width="440" height="260" alt="Winterland" style="image-rendering:pixelated;display:block"><svg width="440" height="260" style="position:absolute;left:0;top:0"><rect x="44.0" y="92.0" width="353.0" height="149.0" fill="none" stroke="#73FFAC" stroke-width="2"/></svg></div></div>
+<div class="divider"></div>
+<div class="title">{{ phrase("docs.guide.event-reindeer.how-title") }}</div>
+<p>{{ phrase("docs.guide.event-reindeer.how") }}</p>
+<div class="divider"></div>
+<div class="title">{{ phrase("interface.monster_info.drops") }}</div>
+<div class="guide-drops reindeer-drops"></div>
+<p>{{ phrase("docs.guide.event-reindeer.rewards") }}</p>
+<div class="divider"></div>
+<div class="title">CODE</div>
+<p>{{ phrase("docs.guide.event-reindeer.code") }}</p>
+<!-- prettier-ignore -->
+<div class="code" id="reindeer-data">// What the example reads: server.status.rudolph
+// While the Reindeer is frozen at Santa's camp:
+{
+	live: true,
+	map: "winterland", x: 1186, y: -1532, // Where it stands; it never moves
+	hp: 1440000, max_hp: 4000000,         // It is rescued the moment hp reaches max_hp
+}
+// After it flies off with Santa's thanks:
+{
+	live: false,
+	spawn: "2026-12-14T15:42:10.000Z",    // When it is back at the camp, frozen again
+}
+// Outside Holiday Season, server.status.rudolph is undefined
+
+// get_nearest_monster({ type: "rudolph" }) while the Reindeer is in sight (null otherwise):
+{
+	id: "1374", type: "monster", mtype: "rudolph",
+	x: 1186, y: -1532,                    // The example walks toward these
+	hp: 1440000, max_hp: 4000000,         // Same health as server.status.rudolph
+	// ...and the usual monster fields
+}</div>
+<!-- prettier-ignore -->
+<div class="code" id="reindeer-code">// Help the frozen Reindeer whenever it is at Santa's camp
+setInterval(function () {
+    var status = server.status.rudolph;
+    if (!status || !status.live || is_moving(character)) return;
+    var reindeer = get_nearest_monster({ type: "rudolph" });
+    if (!reindeer) smart_move({ map: status.map, x: status.x, y: status.y });
+    else if (!is_in_range(reindeer)) move(character.x + (reindeer.x - character.x) / 2, character.y + (reindeer.y - character.y) / 2);
+    else if (can_attack(reindeer)) attack(reindeer); // every attack heals it
+}, 250);</div>
+<p><a href="/docs/code/functions/get_nearest_monster" target="_blank">get_nearest_monster</a> · <a href="/docs/code/functions/smart_move" target="_blank">smart_move</a> · <a href="/docs/code/functions/is_moving" target="_blank">is_moving</a> · <a href="/docs/code/functions/is_in_range" target="_blank">is_in_range</a> · <a href="/docs/code/functions/move" target="_blank">move</a> · <a href="/docs/code/functions/can_attack" target="_blank">can_attack</a> · <a href="/docs/code/functions/attack" target="_blank">attack</a> · <a href="/docs/code/server/status" target="_blank">server.status</a></p>
+<!-- The frozen and half-thawed coats: the color matrix js/reindeer_rescue.js applies at 8% and 50% health -->
+<svg width="0" height="0" style="position:absolute">
+	<filter id="reindeer-frozen" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.3021 0.3988 0.0997 0 0.1196 0.2991 0.5015 0.1196 0 0.2194 0.2991 0.4985 0.2522 0 0.3988 0 0 0 1 0" /></filter>
+	<filter id="reindeer-thawing" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.6224 0.2158 0.0539 0 0.0647 0.1618 0.7303 0.0647 0 0.1187 0.1618 0.2697 0.5954 0 0.2158 0 0 0 1 0" /></filter>
+</svg>
+<style>
+	.title { color: #467956; font-size: 36px; margin-top: 15px; }
+	.divider { margin: 15px -26px 0; height: 5px; background-color: #a2a2a2; }
+	.guide-label { font-size: 22px; line-height: 24px; color: #62727E; margin: 0 4px; }
+</style>
+<script>
+	$(".reindeer-views").html(guide_monster_views("rudolph"));
+	// It arrives frozen, thaws as it is healed and is itself again at full health
+	$(".reindeer-thaw").html(
+		[["reindeer-frozen", 8], ["reindeer-thawing", 50], ["", 100]]
+			.map(function (step, i) {
+				return (i ? "<span class='guide-arrow'></span>" : "") + "<div class='guide-view'><div style='line-height:0" + (step[0] ? ";filter:url(#" + step[0] + ")" : "") + "'>" + guide_monster_tile("rudolph", 1) + "</div><div>" + guide_hp_bar(step[1]) + "</div></div>";
+			})
+			.join(""),
+	);
+	$(".reindeer-drops").html(guide_monster_drops(["rudolph"]));
+</script>

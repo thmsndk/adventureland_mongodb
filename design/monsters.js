@@ -1042,9 +1042,14 @@ var monsters={
 		],
 	},
 	"rudolph":{
-		"name":"Reindeer","speed":24,"hp":12000000,"xp":2000000,"attack":1600,"damage_type":"magical","respawn":60*60,"gold":10000,"range":999999,"frequency":10,"aggro":0,"hit":"explode_c","prefix":"the",
-		"resistance":1200,
-		"armor":1200,
+		"name":"Reindeer","speed":24,"hp":4000000,"xp":4000000,"attack":80,"damage_type":"magical","respawn":60*60,"gold":10000,"range":20,"frequency":1,"aggro":0,"hit":"explode_c","prefix":"the",
+		"resistance":0,
+		"armor":0,
+		"cooperative":true,"passive":true,"stationary":true,
+		// Holiday Season: it appears frozen at Santa's camp with start x max HP. Every player hit heals it, the cold drains
+		// drain x max HP a second (never below floor x max HP), and full health sends it back to Santa's sleigh with the
+		// cooperative rewards of a kill, shared by how much each player healed (node/logic/reindeer_rescue.js).
+		"rescue":{"start":0.08,"drain":0.00025,"floor":0.03,"color":"#E0493E"},
 		"achievements":[
 			[100,"stat","for",2],
 			[1000,"stat","for",2],

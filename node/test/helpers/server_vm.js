@@ -105,6 +105,25 @@ function generatedContext(context) {
 	for (const [name, source] of generatedFunctions) if (!context[name]) vm.runInContext(source, context);
 }
 
+// The frozen Reindeer module (node/logic/reindeer_rescue.js) wired to a test context, the way node/server.js wires it
+function reindeer_rescue(context) {
+	return require("../../logic/reindeer_rescue")({
+		get_game: () => context.G || { monsters: {} },
+		get_npc: (id) => context.npcs && context.npcs[id],
+		broadcast: (...args) => context.broadcast && context.broadcast(...args),
+		broadcast_e: () => context.broadcast_e && context.broadcast_e(),
+		xy_emit: (...args) => context.xy_emit && context.xy_emit(...args),
+		disappearing_text: (...args) => context.disappearing_text && context.disappearing_text(...args),
+		localization,
+		issue_monster_award: (monster) => context.issue_monster_award(monster),
+		remove_monster: (monster, args) => context.remove_monster(monster, args),
+		respawn_at: () => null,
+		get_server: () => context.server || {},
+		get_E: () => context.E || {},
+		now: () => new Date(),
+	});
+}
+
 function load(context, file, names) {
 	localize(context);
 	if (
@@ -120,6 +139,8 @@ function load(context, file, names) {
 		if (!context.is_cavalry) vm.runInContext(read("node/logic/cavalry.js"), context);
 		if (!context.weapon_stat_attack)
 			vm.runInContext(extract(read("node/server_functions.js"), "weapon_stat_attack"), context);
+		// The server always wires the frozen Reindeer; it stays inert unless a monster has a rescue block
+		if (!context.reindeer_rescue) context.reindeer_rescue = reindeer_rescue(context);
 	}
 	vm.runInContext(names.map((name) => extract(read(file), name)).join("\n"), context);
 }
@@ -203,4 +224,4 @@ function transactions(context, documents, beforeCommit) {
 	return { records, stats, versions };
 }
 
-module.exports = { root, read, extract, load, localize, socketHandler, transactions };
+module.exports = { root, read, extract, load, localize, socketHandler, transactions, reindeer_rescue };

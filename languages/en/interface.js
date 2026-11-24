@@ -160,6 +160,8 @@ module.exports = {
 	"interface.emonster_click.spawns_in_minutes": "{monster} spawns in {value} minutes",
 	// js/html.js emonster_click; authored interface text. Parameters: monster.
 	"interface.emonster_click.engage": "Engage {monster}?",
+	// js/html.js emonster_click for a monster players heal instead of fight (the frozen Reindeer at Santa's camp); followed by a Go link that walks there. Parameters: monster (its name, "Reindeer").
+	"interface.emonster_click.rescue": "Help the frozen {monster}?",
 	// js/html.js emonster_click; authored interface text.
 	"interface.emonster_click.go": "Go",
 	// js/html.js anniversary_event_html; authored interface text.
@@ -1925,6 +1927,8 @@ module.exports = {
 	"interface.server.live": "LIVE",
 	// Authored event status or cosmetic section label.
 	"interface.server.beware": "BEWARE",
+	// Short label under the frozen Reindeer's event button (top right) while it needs healing; same style as LIVE and BEWARE.
+	"interface.server.help": "HELP",
 	// Authored event status or cosmetic section label.
 	"interface.cosmetics.attire": "ATTIRE",
 	// Authored event status or cosmetic section label.

@@ -833,6 +833,7 @@ docs = {
 				["event-horseman", "Headless Horseman", "halloween,horseman,boss,jack-o walker,pumpkin", "#E8742A"],
 				["event-graveyard", "Graveyard Rising", "halloween,zombie,ghoul,gargoyle,spooky town,waves", "#9FA3A8"],
 				["event-trickortreat", "Trick or Treat", "halloween,door,knock,treat,stamp,spooked", "#F5A05B"],
+				["event-reindeer", "Reindeer Rescue", "holiday,christmas,reindeer,santa,winterland,heal,frozen", "#E0493E"],
 				["cave-story", "Nell’s first cave", "cave,comic,story,nell,dorr,senna", "#B7A083"],
 				["event-anniversary", "Ten Years & Mira's Cakes", "anniversary,mira,cake,slice,gift,kiss,craft", "#E6AE3F"],
 				["tavern-games", "Tavern Games", "tavern,dice,slots,wheel,fortune,wager,house edge,poker,hold'em,blinds", "#C78A6B"],

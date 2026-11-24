@@ -4754,6 +4754,8 @@ module.exports = {
 	"docs.guide.event-holidayseason.we-also-have-many-new-items-for-the": "We also have many new items for the winter and holiday season, like throwable Snowballs!",
 	// docs/guide/event-holidayseason.html:8; Documentation prose. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Keep names: ["Santa","Bee","Arctic Bee"].
 	"docs.guide.event-holidayseason.you-can-find-santa-with-rudolph-to-the": "You can find Santa with Rudolph to the north of the Arctic Bee's.",
+	// docs/guide/event-holidayseason.html, beside a Reindeer Rescue button that opens its guide. Keep Santa, Winterland and Reindeer unchanged; attacking the frozen Reindeer heals it.
+	"docs.guide.event-holidayseason.reindeer": "Visit Santa's camp in Winterland and help warm up his frozen Reindeer by attacking it.",
 	// docs/guide/event-holidayseason.html:14; Documentation prose. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Keep names: ["Holiday Spirit"].
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "You can get a Holiday Spirit buff by interacting with the New Years Tree",
 	// docs/guide/event-icegolem.html:2; Documentation p prose block. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Keep names: ["Ice Golem"].
@@ -6629,3 +6631,21 @@ module.exports["docs.articles.data-server-status.event-ends"] = "<b>Season ends<
 
 // character reference: the two event fields. Keep character.witchcipher, character.trickortreat and the field names unchanged. character.witchcipher exists on every character only while a round runs.
 module.exports["docs.articles.data-character.witchcipher"] = "<b>character.witchcipher</b> appears on every character during a Witch's Cipher round. It shows the account's mixes used today, mixes_left and parcels earned. If the account brewed on another realm today, mixes_left is 0 and server names that realm. It clears when the round ends. <b>character.trickortreat</b> lists the Trick or Treat doors this character has knocked on today, doors_left and the account's stamps.";
+
+// Reindeer Rescue guide title (docs/guide/event-reindeer.html), the Holiday Season event where players heal Santa's frozen Reindeer. Keep Reindeer unchanged.
+module.exports["docs.guide.event-reindeer.title"] = "Reindeer Rescue";
+
+// Reindeer Rescue guide intro, above the frozen, half-thawed and healed Reindeer and a map of Santa's camp. Keep Holiday Season, Santa, Winterland and Reindeer unchanged. Its frozen coat is icy blue.
+module.exports["docs.guide.event-reindeer.intro"] = "During Holiday Season, Santa's Reindeer is freezing at his camp in Winterland. As it warms up, its icy coat turns brown again. Once fully healed, it leaps into the sky to rejoin Santa's sleigh.";
+
+// Reindeer Rescue guide: section title above how to help it.
+module.exports["docs.guide.event-reindeer.how-title"] = "How to Help";
+
+// Reindeer Rescue guide: how to help. Every attack and skill from any class heals the frozen Reindeer, and Priest heals work too; the cold drains 0.1% of its health every second. Keep Reindeer and Priest unchanged.
+module.exports["docs.guide.event-reindeer.how"] = "Attacking the frozen Reindeer heals it instead of hurting it. Every class can help, and Priest heals work too. The cold keeps draining its health, so bring friends to warm it up together.";
+
+// Reindeer Rescue guide, below its drops: rewards are shared by how much each helper healed; it returns frozen after about an hour. Keep the item names Candy Cane, Hot Chocolate, Rudolph's Red Nose, Ice Skates and Santa and Reindeer unchanged.
+module.exports["docs.guide.event-reindeer.rewards"] = "Everyone who helped is rewarded based on how much they healed, with Candy Cane, Hot Chocolate, Rudolph's Red Nose and, on rare occasions, Ice Skates. The Reindeer returns to Santa's camp frozen again about an hour later.";
+
+// Reindeer Rescue guide CODE section, above the server.status.rudolph data and the example. Keep CODE and server.status.rudolph unchanged.
+module.exports["docs.guide.event-reindeer.code"] = "The following CODE finds the frozen Reindeer and keeps attacking it to restore its health. server.status.rudolph shows whether it is frozen at Santa's camp and where it stands.";

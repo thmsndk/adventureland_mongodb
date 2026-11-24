@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "La carte PROCHAIN ÉVÉNEMENT de la page d'accueil est désormais alignée sur les cartes en dessous.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Le Gargoyle a désormais une ombre.",
 	"update.21_10_26.broadcast.notes_page": "La page Notes de mise à jour du site est plus facile à lire.",
-	"update.30_10_26.release.title": "Cove Mantle et correctifs",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle accorde désormais +120 d'attaque et +120 de dégâts bonus dans Cave of Darkness au lieu de +240 d'attaque. Le vol de vie reste à +24%.",
 	"update.30_10_26.release.connection_limit": "Un trop grand nombre de connexions ouvertes ne déconnecte plus toutes les connexions en attente.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe affiche une reconnexion tant qu’il continue d’essayer de se connecter.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "La documentation CODE de la banque explique désormais le contenu des compartiments et le choix explicite des emplacements.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab a désormais deux chances supplémentaires de laisser tomber des Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Le Hub a désormais sa propre icône d’onglet.",
-	"update.30_10_26.release.hub_bank": "La banque du Hub affiche tous vos compartiments à la fois, regroupe les quantités de vos objets et permet de les rechercher par nom (merci à CaptainAce)."
+	"update.30_10_26.release.hub_bank": "La banque du Hub affiche tous vos compartiments à la fois, regroupe les quantités de vos objets et permet de les rechercher par nom (merci à CaptainAce).",
+	"update.30_10_26.release.title": "Sauvetage du Reindeer, Cove Mantle et correctifs",
+	"update.30_10_26.release.reindeer.title": "Sauvetage du Reindeer",
+	"update.30_10_26.release.reindeer": "Nouvel événement des Fêtes de fin d’année : Sauvetage du Reindeer ! Aidez Santa à réchauffer son Reindeer gelé dans Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Le Reindeer ne se bat plus. Il attend, gelé, au camp de Santa, et chaque attaque le soigne."
 }

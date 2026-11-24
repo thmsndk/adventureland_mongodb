@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "A főoldalon a KÖVETKEZŐ ESEMÉNY kártya most egy vonalban van az alatta lévő kártyákkal.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "A Gargoyle-nak mostantól van árnyéka.",
 	"update.21_10_26.broadcast.notes_page": "A weboldal Frissítési jegyzetek oldala könnyebben olvasható.",
-	"update.30_10_26.release.title": "Cove Mantle és javítások",
 	"update.30_10_26.release.item_covemantle": "A Cove Mantle most +240 támadás helyett +120 támadást és +120 bónuszsebzést ad a Cave of Darkness területén. Az életlopás +24% marad.",
 	"update.30_10_26.release.connection_limit": "A túl sok nyitott kapcsolat többé nem szakítja meg az összes várakozó bejelentkezést.",
 	"update.30_10_26.release.mainframe_retry_status": "A Mainframe újracsatlakozást jelez, amíg tovább próbál kapcsolódni.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "A bank CODE dokumentációja már ismerteti a rekeszek tartalmát és a célhelyek pontos megadását.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab mostantól két további eséllyel dobhat Fun Token zsákmányt.",
 	"update.30_10_26.release.hub_favicon": "A Hub mostantól saját böngészőlap-ikonnal rendelkezik.",
-	"update.30_10_26.release.hub_bank": "A Hub bankja mostantól egyszerre mutatja az összes rekeszedet, összesíti a tárgyak darabszámát, és név alapján is kereshetsz bennük (köszönet CaptainAce-nek)."
+	"update.30_10_26.release.hub_bank": "A Hub bankja mostantól egyszerre mutatja az összes rekeszedet, összesíti a tárgyak darabszámát, és név alapján is kereshetsz bennük (köszönet CaptainAce-nek).",
+	"update.30_10_26.release.title": "Reindeer-mentés, Cove Mantle és javítások",
+	"update.30_10_26.release.reindeer.title": "Reindeer-mentés",
+	"update.30_10_26.release.reindeer": "Új Ünnepi időszak esemény: Reindeer-mentés! Segíts Santa munkájában: melegítsd fel a jégbe fagyott Reindeer-t Winterland területén!",
+	"update.30_10_26.release.monster_rudolph": "A Reindeer már nem harcol. Jégbe fagyva vár Santa táborában, és minden támadás gyógyítja."
 }

@@ -395,3 +395,202 @@ test("a knock, the Witch's cauldron and Graveyard Rising play their sounds and e
 	c.halloween_event_effect({ name: "graveyard", map: "spookytown", x: 0, y: 0 });
 	assert.deepEqual(names(), ["sfx halloween_spooky"]);
 });
+
+// Reindeer Rescue's socket-driven and per-frame effects (js/reindeer_rescue.js) with recording stubs.
+const REINDEER_EFFECTS = [
+	"reindeer_rescue_monster",
+	"reindeer_warmth",
+	"reindeer_thaw",
+	"reindeer_shiver",
+	"reindeer_heal_fx",
+	"reindeer_ring",
+	"reindeer_cracks",
+	"reindeer_effect",
+	"reindeer_takeoff",
+];
+function reindeer_effects_context(extra) {
+	const { read, extract } = require("./helpers/server_vm");
+	const design = require("./helpers/design");
+	const calls = [],
+		timers = [];
+	const record = (name) =>
+		function () {
+			calls.push([name, ...arguments]);
+		};
+	const reindeer = {
+		id: "rudolph1",
+		type: "monster",
+		mtype: "rudolph",
+		hp: 320000,
+		max_hp: 4000000,
+		real_x: 1242,
+		real_y: -1520,
+		real_alpha: 1,
+	};
+	const c = vm.createContext(
+		Object.assign(
+			{
+				no_graphics: false,
+				no_html: false,
+				G: { monsters: design.monsters },
+				reindeer,
+				get_entity: (id) => (id == reindeer.id ? reindeer : null),
+				is_hidden: () => false,
+				round: Math.round,
+				draw_timeout: (f, ms) => timers.push([ms, f]),
+				run_timers() {
+					while (timers.length)
+						timers
+							.splice(0)
+							.sort((a, b) => a[0] - b[0])
+							.forEach(([, f]) => f());
+				},
+				calls,
+			},
+			Object.fromEntries(
+				[
+					"sfx",
+					"assassin_smoke",
+					"start_animation",
+					"confetti_shower",
+					"firecrackers",
+					"update_sprite",
+					"destroy_sprite",
+					"regather_filters",
+				].map((name) => [name, record(name)]),
+			),
+			extra,
+		),
+	);
+	const source = read("js/reindeer_rescue.js");
+	vm.runInContext(
+		source.match(/^var reindeer_\w+ = .*;$/gm).join("\n") +
+			"\n" +
+			REINDEER_EFFECTS.map((name) => extract(source, name)).join("\n"),
+		c,
+	);
+	return c;
+}
+
+test("headless Reindeer Rescue effects return before any sound or graphics", () => {
+	const c = reindeer_effects_context({ no_graphics: true });
+	for (const key of ["PIXI", "textures"])
+		Object.defineProperty(c, key, {
+			get() {
+				throw Error("headless graphics access");
+			},
+		});
+	for (const stage of ["hurt", "warmer", "healed"])
+		c.reindeer_effect({ type: "reindeer", stage, id: "rudolph1", quarter: 2, x: 1242, y: -1520 });
+	c.reindeer_thaw(c.reindeer);
+	c.reindeer_shiver(c.reindeer);
+	c.reindeer_heal_fx(c.reindeer);
+	c.reindeer_ring(1242, -1520, 30, 12, "crackle");
+	c.reindeer_cracks(1242, -1520, 6);
+	c.reindeer_takeoff(c.reindeer, 1)();
+	c.run_timers();
+	assert.deepEqual(c.calls, []);
+	assert.equal(c.reindeer.cfilter_reindeer, undefined);
+	assert.equal(c.reindeer.real_y, -1520);
+});
+
+test("the frozen Reindeer thaws from icy blue, cracks its ice each quarter and leaps into the sky when healed", () => {
+	class ColorMatrixFilter {
+		constructor() {
+			this.matrix = [1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0];
+		}
+	}
+	const c = reindeer_effects_context({
+		Math: Object.assign(Object.create(Math), { random: () => 0 }),
+		PIXI: { filters: { ColorMatrixFilter } },
+	});
+	const json = (value) => JSON.stringify(Array.from(value));
+	const names = (calls) =>
+		calls.map((call) => [call[0], ...call.slice(1).filter((arg) => typeof arg == "string")].join(" "));
+
+	// frozen solid: the frost matrix through the entity's own filter list; it shivers and sheds flakes
+	c.reindeer.hp = c.reindeer.max_hp * 0.05;
+	c.reindeer_thaw(c.reindeer);
+	assert.equal(json(c.reindeer.cfilter_reindeer.matrix), json(vm.runInContext("reindeer_frost_matrix", c)));
+	assert.deepEqual(names(c.calls), ["regather_filters", "assassin_smoke snowflake"]);
+	assert.equal(c.reindeer.shaking, true);
+	c.run_timers();
+	assert.equal(c.reindeer.real_x, 1242, "a shiver ends where it started");
+	assert.equal(c.reindeer.shaking, undefined);
+
+	// half healed: half thawed; fully healed: its own colors
+	c.reindeer.hp = c.reindeer.max_hp / 2;
+	c.reindeer_thaw(c.reindeer);
+	assert.ok(c.reindeer.cfilter_reindeer.matrix[0] > 0.6 && c.reindeer.cfilter_reindeer.matrix[0] < 0.7);
+	c.reindeer.hp = c.reindeer.max_hp;
+	c.reindeer_thaw(c.reindeer);
+	assert.equal(json(c.reindeer.cfilter_reindeer.matrix), json(vm.runInContext("reindeer_identity_matrix", c)));
+
+	c.calls.length = 0;
+	c.reindeer_heal_fx(c.reindeer);
+	assert.deepEqual(names(c.calls), ["assassin_smoke crackle", "assassin_smoke crackle"]);
+
+	// it arrives a moment after its flurry, so the arrival effect uses the event's position
+	c.calls.length = 0;
+	c.reindeer_effect({ type: "reindeer", stage: "hurt", id: "not_here_yet", x: 100, y: 200 });
+	assert.deepEqual(c.calls[0], ["sfx", "whoosh", 100, 200]);
+	c.run_timers();
+	assert.equal(names(c.calls).filter((name) => name == "assassin_smoke snowflake").length, 22);
+	c.calls.length = 0;
+	c.reindeer_effect({ type: "reindeer", stage: "hurt", id: "not_here_yet" });
+	c.run_timers();
+	assert.deepEqual(c.calls, []);
+
+	c.reindeer_effect({ type: "reindeer", stage: "warmer", id: "rudolph1", quarter: 2 });
+	assert.deepEqual(names(c.calls), ["sfx reflect", "firecrackers"]);
+	c.run_timers();
+	assert.equal(names(c.calls).filter((name) => name == "assassin_smoke crackle").length, 10);
+	assert.equal(names(c.calls).filter((name) => name == "assassin_smoke icecrack").length, 3);
+
+	c.calls.length = 0;
+	c.reindeer_effect({ type: "reindeer", stage: "healed", id: "rudolph1", x: 1242, y: -1520 });
+	assert.deepEqual(names(c.calls), ["sfx level_up", "confetti_shower", "firecrackers"]);
+	c.run_timers();
+	assert.equal(names(c.calls).filter((name) => name == "assassin_smoke icecrack").length, 6);
+	assert.equal(names(c.calls).filter((name) => name == "assassin_smoke snowball_hit").length, 12);
+	assert.equal(names(c.calls).filter((name) => name == "firecrackers").length, 3);
+
+	c.calls.length = 0;
+	const x = c.reindeer.real_x,
+		y = c.reindeer.real_y,
+		order = -c.reindeer.real_y + (c.reindeer.y_disp || 0);
+	c.reindeer_takeoff(c.reindeer, 1)();
+	c.run_timers();
+	assert.equal(c.reindeer.cfilter_reindeer, undefined, "the frost is gone as it leaps");
+	assert.ok(c.reindeer.real_y < y - 200, "it rises into the sky");
+	assert.ok(c.reindeer.real_x > x + 80, "in an arc");
+	assert.ok(
+		Math.abs(-c.reindeer.real_y + c.reindeer.y_disp - order) < 1e-9,
+		"it keeps its draw order while it flies over the camp",
+	);
+	assert.equal(c.reindeer.real_alpha, 0);
+	assert.equal(c.calls.at(-1)[0], "destroy_sprite");
+	assert.equal(c.calls.filter((call) => call[0] == "destroy_sprite").length, 1);
+});
+
+test("the Reindeer guide shows the frozen and half-thawed coats with the client's own frost colors", () => {
+	const { read } = require("./helpers/server_vm");
+	const c = reindeer_effects_context();
+	const html = read("docs/guide/event-reindeer.html");
+	const shown = Object.fromEntries(
+		[...html.matchAll(/<filter id="([\w-]+)"[^>]*><feColorMatrix type="matrix" values="([^"]+)"/g)].map((m) => [
+			m[1],
+			m[2],
+		]),
+	);
+	for (const [id, hp] of [
+		["reindeer-frozen", 0.08],
+		["reindeer-thawing", 0.5],
+	]) {
+		const warmth = c.reindeer_warmth({ hp, max_hp: 1 });
+		const matrix = vm
+			.runInContext("reindeer_frost_matrix", c)
+			.map((v, i) => +(v + (vm.runInContext("reindeer_identity_matrix", c)[i] - v) * warmth).toFixed(4));
+		assert.equal(shown[id], matrix.join(" "), id);
+	}
+});

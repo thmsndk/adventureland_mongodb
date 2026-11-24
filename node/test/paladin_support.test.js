@@ -363,6 +363,8 @@ function damageContext() {
 			if (event === "hit") context.hits.push(plain(data));
 		},
 	});
+	// the server always wires the frozen Reindeer; it stays inert for ordinary monsters and players
+	context.reindeer_rescue = require("./helpers/server_vm").reindeer_rescue(context);
 	vm.runInContext(
 		serverSource.slice(
 			serverSource.indexOf("function complete_attack("),

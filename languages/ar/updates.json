@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "أصبحت بطاقة «الفعالية التالية» في الصفحة الرئيسية محاذية للبطاقات أسفلها.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "أصبح لـ Gargoyle ظل الآن.",
 	"update.21_10_26.broadcast.notes_page": "أصبحت صفحة «ملاحظات التحديث» على الموقع أسهل في القراءة.",
-	"update.30_10_26.release.title": "⁦Cove Mantle⁩ وإصلاحات",
 	"update.30_10_26.release.item_covemantle": "يمنح Cove Mantle الآن +120 هجوم و+120 ضرر إضافي داخل Cave of Darkness بدلًا من +240 هجوم. يظل امتصاص الصحة عند +24%.",
 	"update.30_10_26.release.connection_limit": "لم يعد فتح اتصالات كثيرة يقطع جميع الاتصالات التي تنتظر تسجيل الدخول.",
 	"update.30_10_26.release.mainframe_retry_status": "يعرض ⁦Mainframe⁩ حالة إعادة الاتصال ما دام يواصل محاولة الاتصال.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "يوضح توثيق CODE للبنك الآن محتوى وحدات التخزين وكيفية تحديد خانات الوجهة.",
 	"update.30_10_26.release.drop_monsters_crabxx": "أصبح لدى Giga Crab فرصتان إضافيتان لإسقاط Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "أصبح لدى Hub الآن رمز خاص بعلامة التبويب.",
-	"update.30_10_26.release.hub_bank": "يعرض بنك Hub جميع خاناتك دفعة واحدة، ويجمع أعداد العناصر المتطابقة، ويتيح البحث عنها حسب الاسم (شكرًا لـ CaptainAce)."
+	"update.30_10_26.release.hub_bank": "يعرض بنك Hub جميع خاناتك دفعة واحدة، ويجمع أعداد العناصر المتطابقة، ويتيح البحث عنها حسب الاسم (شكرًا لـ CaptainAce).",
+	"update.30_10_26.release.title": "إنقاذ الرنة، ⁦Cove Mantle⁩ وإصلاحات",
+	"update.30_10_26.release.reindeer.title": "إنقاذ الرنة",
+	"update.30_10_26.release.reindeer": "فعالية جديدة في موسم الأعياد: إنقاذ الرنة! ساعدوا Santa على تدفئة Reindeer المتجمّد في Winterland.",
+	"update.30_10_26.release.monster_rudolph": "لم يعد Reindeer يقاتل. بل ينتظر متجمّدًا في معسكر Santa، وكل هجوم يشفيه."
 }

@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Karta DALŠÍ UDÁLOST na hlavní stránce je teď zarovnaná s kartami pod ní.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle teď má stín.",
 	"update.21_10_26.broadcast.notes_page": "Stránka Novinky na webu se teď lépe čte.",
-	"update.30_10_26.release.title": "Cove Mantle a opravy",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle nyní v Cave of Darkness poskytuje +120 k útoku a +120 bonusového poškození místo +240 k útoku. Vysávání života zůstává na +24%.",
 	"update.30_10_26.release.connection_limit": "Příliš mnoho otevřených spojení už neodpojí všechna čekající přihlášení.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe ukazuje opětovné připojování, dokud se dál pokouší připojit.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Dokumentace CODE k bance nyní vysvětluje obsah přihrádek a výslovný výběr pozic.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab má nyní dvě další šance na upuštění Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub má nyní vlastní ikonu karty prohlížeče.",
-	"update.30_10_26.release.hub_bank": "Banka v Hubu nyní zobrazuje všechny tvoje přihrádky najednou, sčítá počty předmětů a umožňuje je vyhledávat podle názvu (díky CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Banka v Hubu nyní zobrazuje všechny tvoje přihrádky najednou, sčítá počty předmětů a umožňuje je vyhledávat podle názvu (díky CaptainAce).",
+	"update.30_10_26.release.title": "Záchrana soba Reindeer, Cove Mantle a opravy",
+	"update.30_10_26.release.reindeer.title": "Záchrana soba Reindeer",
+	"update.30_10_26.release.reindeer": "Nová událost Svátečního období: Záchrana soba Reindeer! Pomozte Santa zahřát jeho zmrzlého Reindeer v oblasti Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer už nebojuje. Čeká zmrzlý v táboře Santa a každý útok ho léčí."
 }

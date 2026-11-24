@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "La tarjeta PRÓXIMO EVENTO de la página principal ahora queda alineada con las tarjetas de abajo.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "El Gargoyle ahora tiene sombra.",
 	"update.21_10_26.broadcast.notes_page": "La página Notas de actualización del sitio web es más fácil de leer.",
-	"update.30_10_26.release.title": "Cove Mantle y correcciones",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle ahora otorga +120 de ataque y +120 de daño adicional en Cave of Darkness en lugar de +240 de ataque. El robo de vida se mantiene en +24%.",
 	"update.30_10_26.release.connection_limit": "Tener demasiadas conexiones abiertas ya no desconecta todos los accesos en espera.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe muestra que se está reconectando mientras sigue intentando conectarse.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "La documentación de CODE del banco ahora explica el contenido de los compartimentos y cómo indicar casillas concretas.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ahora tiene dos oportunidades adicionales de soltar Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Hub ahora tiene su propio icono de pestaña.",
-	"update.30_10_26.release.hub_bank": "El banco del Hub muestra todos tus compartimentos a la vez, muestra la cantidad total de cada objeto y permite buscarlos por nombre (gracias a CaptainAce)."
+	"update.30_10_26.release.hub_bank": "El banco del Hub muestra todos tus compartimentos a la vez, muestra la cantidad total de cada objeto y permite buscarlos por nombre (gracias a CaptainAce).",
+	"update.30_10_26.release.title": "Rescate del reno, Cove Mantle y correcciones",
+	"update.30_10_26.release.reindeer.title": "Rescate del reno",
+	"update.30_10_26.release.reindeer": "¡Nuevo evento de la Temporada navideña: Rescate del reno! Ayuda a Santa a calentar a su Reindeer congelado en Winterland.",
+	"update.30_10_26.release.monster_rudolph": "El Reindeer ya no lucha. Ahora espera congelado en el campamento de Santa y cada ataque lo cura."
 }

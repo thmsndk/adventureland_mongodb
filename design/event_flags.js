@@ -14,6 +14,7 @@ var event_flags = {
 // The Events window shows the last day.
 var event_ends = {
 	halloween: "2026-11-03T00:00:00.000Z", // last day: November 2
+	holidayseason: "2027-01-04T06:00:00.000Z", // ends the morning of January 4 (09:00 at UTC+3)
 };
 
 // Preserve the game modes: Hardcore includes the Egg Hunt; Dungeon disables all seasons.

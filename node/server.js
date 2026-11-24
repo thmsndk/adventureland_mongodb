@@ -200,6 +200,25 @@ const monster_abilities = require("./logic/monster_abilities")({
 	commence_attack,
 	now: () => new Date(),
 });
+// The frozen Reindeer at Santa's camp during Holiday Season (node/logic/reindeer_rescue.js)
+const reindeer_rescue = require("./logic/reindeer_rescue")({
+	get_game: () => G,
+	get_npc: (id) => npcs[id],
+	broadcast,
+	broadcast_e,
+	xy_emit,
+	disappearing_text,
+	localization,
+	issue_monster_award,
+	remove_monster,
+	respawn_at: (monster) => {
+		var respawn = monster_respawns.find((r) => r[0] === monster);
+		return respawn ? respawn[2] + respawn[1] : null;
+	},
+	get_server: () => server,
+	get_E: () => E,
+	now: () => new Date(),
+});
 var D = {};
 var P = {}; // the game
 var S = {}; // server data
@@ -3328,6 +3347,13 @@ function commence_attack(attacker, target, atype) {
 		info.heal = true;
 		info.positive = true;
 	}
+	// Every hit on the frozen Reindeer warms it up instead, with the healing light
+	if (reindeer_rescue.heals(attacker, target)) {
+		info.heal = true;
+		info.positive = true;
+		info.procs = false;
+		def.projectile = "plight";
+	}
 
 	if ((attacker.is_player && target.is_player && !is_in_pvp(target, true) && !info.positive) || target.npc) {
 		attacker.socket.emit("game_response", { response: "attack_failed", id: target.id });
@@ -4038,6 +4064,7 @@ function complete_attack(attacker, target, info) {
 		delete def.guardian_mp;
 
 		var target = target_def[0];
+		if (reindeer_rescue.shielded(target, info)) return;
 		if (target_def[1] != "normal") {
 			def.unintentional = true;
 		}
@@ -4413,6 +4440,7 @@ function complete_attack(attacker, target, info) {
 				if (target.cooperative) add_coop_points(target, attacker, mnet, net > 0 ? net : 0);
 				m = instances[attacker.in].monsters[target.master];
 			}
+			mnet = reindeer_rescue.points(m, net, mnet);
 			if (m && m.is_monster) {
 				add_coop_points(m, attacker, mnet, net > 0 ? net : 0);
 			}
@@ -4452,7 +4480,9 @@ function complete_attack(attacker, target, info) {
 			target.u = true;
 			target.cid++;
 			ccms(target);
-			if (target.hp <= 0) {
+			if (info.heal && reindeer_rescue.active(target)) {
+				reindeer_rescue.healed(target);
+			} else if (target.hp <= 0) {
 				if (atype == "mentalburst") {
 					attacker.mp += net;
 				}
@@ -13541,6 +13571,7 @@ function remove_monster(target, args) {
 		luckm: luckm || 1,
 		points: (target.cooperative && target.points) || undefined,
 	};
+	if (args.reason) removal.reason = args.reason;
 	// silent removals skip the broadcast but still tell clients that hold it, otherwise it stays on their screen forever [26/09/26]
 	remove_entity_emit(target, args.silent ? "disappear" : args.method, removal, { quiet: !!args.silent });
 	delete instances[target.in].monsters[target.id];
@@ -13785,6 +13816,7 @@ function new_monster(instance, map_def, args) {
 	if (Object.keys(monster.s).length) {
 		calculate_monster_stats(monster);
 	}
+	reindeer_rescue.spawned(monster, args);
 	if (map_def.stype == "spawn") {
 		target_player(monster, get_player(map_def.target));
 	}
@@ -14117,7 +14149,7 @@ function defeated_by_a_monster(attacker, player) {
 }
 
 function can_attack(monster, player) {
-	if (is_disabled(monster) || monster_abilities.active(monster)) {
+	if (is_disabled(monster) || monster_abilities.active(monster) || reindeer_rescue.active(monster)) {
 		return false;
 	}
 	if (player == "aggro") {
@@ -14485,6 +14517,7 @@ function update_instance(instance) {
 			calculate_monster_stats(monster);
 		}
 		monster_abilities.tick(monster, events);
+		reindeer_rescue.tick(monster);
 		if (
 			!monster.pet &&
 			!monster.trap &&

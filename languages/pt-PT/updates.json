@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "O cartão PRÓXIMO EVENTO na página principal está agora alinhado com os cartões abaixo.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "O Gargoyle tem agora sombra.",
 	"update.21_10_26.broadcast.notes_page": "A página Notas de Atualização no site é mais fácil de ler.",
-	"update.30_10_26.release.title": "Cove Mantle e correções",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle passa a dar +120 de ataque e +120 de dano adicional em Cave of Darkness, em vez de +240 de ataque. O roubo de vida mantém-se em +24%.",
 	"update.30_10_26.release.connection_limit": "Ter demasiadas ligações abertas já não desliga todos os inícios de sessão em espera.",
 	"update.30_10_26.release.mainframe_retry_status": "O Mainframe mostra que está a restabelecer a ligação enquanto continua a tentar ligar-se.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "A documentação de CODE do banco explica agora o conteúdo dos compartimentos e os destinos explícitos.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab tem agora duas oportunidades extra de largar Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "O Hub tem agora o seu próprio ícone de separador.",
-	"update.30_10_26.release.hub_bank": "O banco do Hub mostra todos os teus compartimentos de uma só vez, soma as quantidades dos teus itens e permite pesquisá-los pelo nome (graças a CaptainAce)."
+	"update.30_10_26.release.hub_bank": "O banco do Hub mostra todos os teus compartimentos de uma só vez, soma as quantidades dos teus itens e permite pesquisá-los pelo nome (graças a CaptainAce).",
+	"update.30_10_26.release.title": "Resgate da Rena, Cove Mantle e correções",
+	"update.30_10_26.release.reindeer.title": "Resgate da Rena",
+	"update.30_10_26.release.reindeer": "Novo evento da Época Festiva: Resgate da Rena! Ajuda Santa a aquecer a sua Reindeer congelada em Winterland.",
+	"update.30_10_26.release.monster_rudolph": "A Reindeer já não luta. Fica à espera, congelada, no acampamento de Santa, e cada ataque cura-a."
 }

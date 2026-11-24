@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Kad ACARA SETERUSNYA di halaman utama kini sejajar dengan kad di bawahnya.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle kini mempunyai bayang-bayang.",
 	"update.21_10_26.broadcast.notes_page": "Halaman Nota Kemas Kini di laman web lebih mudah dibaca.",
-	"update.30_10_26.release.title": "Cove Mantle dan pembaikan",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle kini memberikan +120 serangan dan +120 kerosakan bonus di Cave of Darkness, menggantikan +240 serangan. Sedutan nyawa kekal +24%.",
 	"update.30_10_26.release.connection_limit": "Terlalu banyak sambungan terbuka tidak lagi memutuskan semua log masuk yang sedang menunggu.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe memaparkan status menyambung semula selagi masih cuba bersambung.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Dokumentasi CODE bank kini menerangkan kandungan ruang simpanan dan penetapan slot tujuan.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab kini mempunyai dua peluang tambahan untuk menggugurkan Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub kini mempunyai ikon tabnya sendiri.",
-	"update.30_10_26.release.hub_bank": "Bank dalam Hub memaparkan semua ruang anda serentak, menjumlahkan item yang sama dan membolehkan carian mengikut nama (terima kasih kepada CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Bank dalam Hub memaparkan semua ruang anda serentak, menjumlahkan item yang sama dan membolehkan carian mengikut nama (terima kasih kepada CaptainAce).",
+	"update.30_10_26.release.title": "Penyelamatan Reindeer, Cove Mantle dan pembaikan",
+	"update.30_10_26.release.reindeer.title": "Penyelamatan Reindeer",
+	"update.30_10_26.release.reindeer": "Acara Musim Perayaan baharu: Penyelamatan Reindeer! Bantu Santa menghangatkan Reindeer yang membeku di Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer tidak lagi melawan. Ia menunggu dalam keadaan membeku di kem Santa, dan setiap serangan memulihkannya."
 }

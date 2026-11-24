@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Kortet NÄSTA EVENEMANG på startsidan ligger nu i linje med korten under det.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nu en skugga.",
 	"update.21_10_26.broadcast.notes_page": "Sidan Uppdateringsnyheter på webbplatsen är lättare att läsa.",
-	"update.30_10_26.release.title": "Cove Mantle och rättningar",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle ger nu +120 attack och +120 bonusskada i Cave of Darkness i stället för +240 attack. Livsstöld är fortfarande +24%.",
 	"update.30_10_26.release.connection_limit": "För många öppna anslutningar kopplar inte längre bort alla väntande inloggningar.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe visar återanslutning så länge det fortsätter att försöka ansluta.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Bankens CODE-dokumentation förklarar nu bankfackens innehåll och uttryckliga målplatser.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nu två extra chanser att släppa Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Hub har nu en egen flikikon.",
-	"update.30_10_26.release.hub_bank": "Banken i Hub visar alla dina fack på en gång, räknar ihop dina föremål och låter dig söka efter dem med namn (tack vare CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Banken i Hub visar alla dina fack på en gång, räknar ihop dina föremål och låter dig söka efter dem med namn (tack vare CaptainAce).",
+	"update.30_10_26.release.title": "Räddningen av Reindeer, Cove Mantle och rättningar",
+	"update.30_10_26.release.reindeer.title": "Räddningen av Reindeer",
+	"update.30_10_26.release.reindeer": "Nytt evenemang under Juletid: Räddningen av Reindeer! Hjälp Santa att värma upp sin nedfrusna Reindeer i Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer slåss inte längre. Den väntar nedfrusen i Santas läger, och varje attack läker den."
 }

@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Cardul URMĂTORUL EVENIMENT de pe pagina principală este acum aliniat cu cardurile de dedesubt.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle are acum o umbră.",
 	"update.21_10_26.broadcast.notes_page": "Pagina Noutăți de pe site se citește mai ușor.",
-	"update.30_10_26.release.title": "Cove Mantle și corecturi",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle oferă acum +120 atac și +120 daune bonus în Cave of Darkness în loc de +240 atac. Furtul de viață rămâne la +24%.",
 	"update.30_10_26.release.connection_limit": "Prea multe conexiuni deschise nu mai deconectează toate autentificările aflate în așteptare.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe afișează reconectarea cât timp continuă să încerce să se conecteze.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Documentația CODE pentru bancă explică acum conținutul compartimentelor și alegerea explicită a pozițiilor.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab are acum două șanse suplimentare să lase Fun Tokens ca pradă.",
 	"update.30_10_26.release.hub_favicon": "Hub are acum propria pictogramă de filă.",
-	"update.30_10_26.release.hub_bank": "Banca din Hub afișează toate compartimentele tale deodată, însumează obiectele și permite căutarea lor după nume (mulțumită lui CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Banca din Hub afișează toate compartimentele tale deodată, însumează obiectele și permite căutarea lor după nume (mulțumită lui CaptainAce).",
+	"update.30_10_26.release.title": "Salvarea renului, Cove Mantle și corecturi",
+	"update.30_10_26.release.reindeer.title": "Salvarea renului",
+	"update.30_10_26.release.reindeer": "Eveniment nou de Sărbători de iarnă: Salvarea renului! Ajută-l pe Santa să încălzească Reindeer cel înghețat în Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer nu se mai luptă. Stă înghețat în tabăra lui Santa, iar fiecare atac îl vindecă."
 }

@@ -650,6 +650,8 @@ module.exports = {
 	"directory.guide.encouragement.title": "Encouragement Bonuses",
 	// docs/directory.js; guide navigation heading. Preserve its route key. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Names: ["Mira"].
 	"directory.guide.event-anniversary.title": "Ten Years & Mira's Cakes",
+	// docs/directory.js; guide navigation heading for the Holiday Season event where players heal Santa's frozen Reindeer. Preserve its route key. Keep Reindeer unchanged.
+	"directory.guide.event-reindeer.title": "Reindeer Rescue",
 	// docs/directory.js; guide navigation heading. Preserve its route key. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"directory.guide.events-and-home.title": "Events, Schedules & Home",
 	// docs/directory.js; guide navigation heading. Preserve its route key. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.

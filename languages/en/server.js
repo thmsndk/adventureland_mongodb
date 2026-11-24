@@ -898,3 +898,27 @@ module.exports["server.floating.boo"] = "Boo!";
 
 // Game log on the account's 40th Trick or Treat knock: the reward is a CX Jar holding the Sinister Laugh emote. Keep Sinister Laugh and CX Jar unchanged.
 module.exports["server.trickortreat.laugh"] = "40 stamps! The Witch gives you a CX Jar containing the Sinister Laugh emote!";
+
+// Server message when the frozen Reindeer appears at Santa's camp in Winterland (Reindeer Rescue, Holiday Season). Players heal it by attacking it. Keep Santa, Reindeer and Winterland unchanged.
+module.exports["server.reindeer.hurt"] = "A frozen Reindeer needs your help at Santa's camp in Winterland! Attacks heal it instead of hurting it, so gather together and heal it to full health.";
+
+// Server message when the Reindeer reaches full health, shakes off the ice and flies back to Santa's sleigh. Keep Santa and Reindeer unchanged.
+module.exports["server.reindeer.healed"] = "The Reindeer shakes off the ice and leaps into the sky! Santa's sleigh has its Reindeer back.";
+
+// Santa's speech bubble when the frozen Reindeer appears beside him. Under 90 characters. Keep Reindeer unchanged.
+module.exports["server.reindeer.santa_hurt"] = "My poor Reindeer! Your attacks heal it, not hurt it. Get it back to full health!";
+
+// Santa's speech bubble when the frozen Reindeer is healed to a quarter of its health. Under 60 characters.
+module.exports["server.reindeer.santa_quarter"] = "Look, the ice is starting to melt!";
+
+// Santa's speech bubble when the frozen Reindeer is healed to half of its health. Under 60 characters.
+module.exports["server.reindeer.santa_half"] = "That's better! I can see its brown coat again.";
+
+// Santa's speech bubble when the frozen Reindeer is healed to three quarters of its health. Under 60 characters.
+module.exports["server.reindeer.santa_most"] = "Almost ready to fly! Keep going!";
+
+// Santa's speech bubble when the Reindeer is fully healed and flies back to his sleigh. Under 90 characters. Keep "Ho Ho Ho" as Santa's laugh.
+module.exports["server.reindeer.santa_thanks"] = "Ho Ho Ho! Back to the sleigh you go! Thank you, everyone!";
+
+// Floating word over the frozen Reindeer each time players heal it past another quarter of its health. One or two words.
+module.exports["server.reindeer.warmer"] = "Warmer!";

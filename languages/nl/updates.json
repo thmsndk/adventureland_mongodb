@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "De kaart VOLGEND EVENEMENT op de hoofdpagina sluit nu aan op de kaarten eronder.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "De Gargoyle heeft nu een schaduw.",
 	"update.21_10_26.broadcast.notes_page": "De pagina Updatenotities op de website leest makkelijker.",
-	"update.30_10_26.release.title": "Cove Mantle en verbeteringen",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle geeft in Cave of Darkness nu +120 aanval en +120 bonusschade in plaats van +240 aanval. Levensroof blijft op +24%.",
 	"update.30_10_26.release.connection_limit": "Te veel open verbindingen verbreken niet langer alle wachtende aanmeldingen.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe toont dat het opnieuw verbinding maakt zolang het blijft proberen.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "De CODE-documentatie van de bank legt nu de inhoud van bankvakken en expliciete doelposities uit.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab heeft nu twee extra kansen om Fun Tokens te laten vallen.",
 	"update.30_10_26.release.hub_favicon": "De Hub heeft nu een eigen tabbladpictogram.",
-	"update.30_10_26.release.hub_bank": "De bank in de Hub toont al je vakken tegelijk, telt je voorwerpen bij elkaar op en laat je op naam zoeken (dankzij CaptainAce)."
+	"update.30_10_26.release.hub_bank": "De bank in de Hub toont al je vakken tegelijk, telt je voorwerpen bij elkaar op en laat je op naam zoeken (dankzij CaptainAce).",
+	"update.30_10_26.release.title": "Rendierredding, Cove Mantle en verbeteringen",
+	"update.30_10_26.release.reindeer.title": "Rendierredding",
+	"update.30_10_26.release.reindeer": "Nieuw evenement voor de Feestdagen: Rendierredding! Help Santa zijn bevroren Reindeer opwarmen in Winterland.",
+	"update.30_10_26.release.monster_rudolph": "De Reindeer vecht niet meer. Het wacht bevroren in het kamp van Santa, en elke aanval geneest het."
 }

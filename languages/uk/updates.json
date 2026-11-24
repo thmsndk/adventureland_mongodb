@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Картка «НАСТУПНА ПОДІЯ» на головній сторінці тепер вирівняна з картками під нею.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle тепер має тінь.",
 	"update.21_10_26.broadcast.notes_page": "Сторінку «Примітки до оновлень» на сайті тепер легше читати.",
-	"update.30_10_26.release.title": "Cove Mantle та виправлення",
 	"update.30_10_26.release.item_covemantle": "Тепер Cove Mantle дає +120 до атаки та +120 бонусної шкоди в Cave of Darkness замість +240 до атаки. Викрадення здоров’я залишається на рівні +24%.",
 	"update.30_10_26.release.connection_limit": "Надмірна кількість відкритих з’єднань більше не розриває всі з’єднання, що очікують входу.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe показує повторне підключення, доки продовжує спроби з’єднатися.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Документація CODE для банку тепер пояснює вміст відділень і явний вибір комірок.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab тепер має ще два шанси на випадіння Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub тепер має власну піктограму вкладки.",
-	"update.30_10_26.release.hub_bank": "Банк Hub тепер показує всі ваші комірки одночасно, підраховує кількість предметів і дає змогу шукати їх за назвою (дякуємо CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Банк Hub тепер показує всі ваші комірки одночасно, підраховує кількість предметів і дає змогу шукати їх за назвою (дякуємо CaptainAce).",
+	"update.30_10_26.release.title": "Порятунок Reindeer, Cove Mantle та виправлення",
+	"update.30_10_26.release.reindeer.title": "Порятунок Reindeer",
+	"update.30_10_26.release.reindeer": "Нова подія Святкової пори: Порятунок Reindeer! Допоможіть Santa зігріти свого замерзлого Reindeer у Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer більше не б’ється. Він чекає замерзлим у таборі Santa, і кожна атака його лікує."
 }

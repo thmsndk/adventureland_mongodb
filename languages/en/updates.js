@@ -1,5 +1,11 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Section text in the [30/10/26] update post "Reindeer Rescue, Cove Mantle and Fixes", under sprites of: monster:rudolph. Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.reindeer": "New Holiday Season event: Reindeer Rescue! Help Santa warm up his frozen Reindeer in Winterland.",
+	// Section heading in the [30/10/26] update post "Reindeer Rescue, Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.reindeer.title": "Reindeer Rescue",
+	// Note under monster:rudolph (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.monster_rudolph": "The Reindeer no longer fights. It waits frozen at Santa's camp, and every attack heals it.",
 	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.hub_bank": "The Hub bank shows all your packs at once, adds up your items and can search them by name (thanks to CaptainAce).",
 	// Improvement listed in the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
@@ -44,10 +50,10 @@ module.exports = {
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() skips neutral and allied Cave characters.",
 	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.mainframe_path_check": "Mainframe respects path_check when using get_nearest_monster({path_check:true}).",
+	// Title of the [30/10/26] update post "Reindeer Rescue, Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.title": "Reindeer Rescue, Cove Mantle and Fixes",
 	// Note under item:covemantle (changed) in the change list of the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.item_covemantle": "Cove Mantle now gives +120 attack and +120 bonus damage in Cave of Darkness instead of +240 attack. Lifesteal stays at +24%.",
-	// Title of the [30/10/26] update post "Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
-	"update.30_10_26.release.title": "Cove Mantle and Fixes",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.21_10_26.broadcast.mail_delete": "Deleting mail works again.",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.

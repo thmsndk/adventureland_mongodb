@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "メインページの「次のイベント」カードが、下のカードと揃うようになりました。",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyleに影がつきました。",
 	"update.21_10_26.broadcast.notes_page": "Webサイトの「更新情報」ページが読みやすくなりました。",
-	"update.30_10_26.release.title": "Cove Mantleと不具合修正",
 	"update.30_10_26.release.item_covemantle": "Cove MantleのCave of Darkness内での効果を、攻撃力+240から攻撃力+120と追加ダメージ+120に変更しました。HP吸収は+24%のままです。",
 	"update.30_10_26.release.connection_limit": "接続が多すぎる場合でも、ログイン待ちの接続がすべて切断されることはなくなりました。",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframeは接続を再試行している間、再接続中と表示します。",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "銀行のCODEドキュメントに保管枠の内容と移動先スロットを指定する方法の説明を追加しました。",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crabに、Fun Tokenをドロップする抽選が2回追加されました。",
 	"update.30_10_26.release.hub_favicon": "Hubに専用のタブアイコンが付きました。",
-	"update.30_10_26.release.hub_bank": "Hubの銀行で、すべての保管枠を一度に表示できるようになり、アイテムの所持数をまとめて表示し、名前で検索できるようになりました（CaptainAceに感謝）。"
+	"update.30_10_26.release.hub_bank": "Hubの銀行で、すべての保管枠を一度に表示できるようになり、アイテムの所持数をまとめて表示し、名前で検索できるようになりました（CaptainAceに感謝）。",
+	"update.30_10_26.release.title": "Reindeer救出、Cove Mantleと不具合修正",
+	"update.30_10_26.release.reindeer.title": "Reindeer救出",
+	"update.30_10_26.release.reindeer": "新しい祝祭シーズンイベント「Reindeer救出」！WinterlandでSantaの凍ったReindeerを温めて助けましょう。",
+	"update.30_10_26.release.monster_rudolph": "Reindeerはもう戦いません。Santaのキャンプで凍ったまま待っており、攻撃するたびに回復します。"
 }

@@ -377,7 +377,7 @@ function emonster_click(id) {
 	else if (!S[id].live) add_log(phrase.html("interface.emonster_click.spawns_in_minutes", { monster: G.monsters[id].name, value: parseInt(round(-msince(new Date(S[id].spawn)))) }));
 	else
 		add_log(
-			phrase.html("interface.emonster_click.engage", { monster: G.monsters[id].name }) +
+			phrase.html(G.monsters[id].rescue ? "interface.emonster_click.rescue" : "interface.emonster_click.engage", { monster: G.monsters[id].name }) +
 				" " +
 				"<span class='clickable' onclick='pcs(event); call_code_function_f(\"smart_move\",S." +
 				id +
@@ -831,15 +831,16 @@ function render_server() {
 			content = true;
 		}
 	});
-	["wabbit", "mrpumpkin", "mrgreen", "snowman", "dragold", "grinch", "pinkgoo", "slenderman", "tiger"].forEach(function (type) {
+	["wabbit", "mrpumpkin", "mrgreen", "snowman", "dragold", "grinch", "rudolph", "pinkgoo", "slenderman", "tiger"].forEach(function (type) {
 		if (S[type]) {
 			var scolor = "#ECECEC",
 				lcolor = "#ECECEC",
 				lphrase = phrase("interface.server.live");
 			if (type == "snowman") ((lcolor = colors.xmasgreen), (scolor = colors.xmas));
 			if (type == "grinch") ((scolor = colors.xmasgreen), (lcolor = colors.xmas), (lphrase = phrase("interface.server.beware")));
+			if (type == "rudolph") ((scolor = colors.xmasgreen), (lcolor = colors.xmas), (lphrase = phrase("interface.server.help")));
 			html += " <div class='gamebutton' style='padding: 6px 8px 6px 8px; font-size: 24px; line-height: 18px' onclick='pcs(event); emonster_click(\"" + type + "\")'>";
-			html += sprite(type, { overflow: true });
+			html += sprite(type, type == "rudolph" ? { overflow: true, scale: 1 } : { overflow: true }); // the Reindeer's antlers are tall
 			if (!S[type].live) html += "<div style='color:" + scolor + "; margin-top: 1px'>" + phrase.html("interface.server.m", { value: parseInt(round(-msince(new Date(S[type].spawn)))) }) + "</div>";
 			else if (S[type].target) html += "<div style='color:" + lcolor + "; margin-top: 1px'>" + phrase.html("interface.server.join") + "</div>";
 			else html += "<div style='color:" + lcolor + "; margin-top: 1px'>" + lphrase + "</div>";

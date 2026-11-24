@@ -9,6 +9,11 @@
 	</p>
 
 	<p>
+		<span class='gamebutton' style='float:left; margin-right: 10px; padding: 6px 8px; font-size: 22px; line-height: 18px; text-align: center' onclick='pcs(event); open_guide("event-reindeer", "/docs/guide/event-reindeer")'><span class='holiday-reindeer'></span><span style='display:block; margin-top: 2px'>{{ phrase("docs.guide.event-reindeer.title") }}</span></span> {{ phrase("docs.guide.event-holidayseason.reindeer") }}
+		<span style='display:block; clear:both'></span>
+	</p>
+
+	<p>
 		<div style='padding: 0px; border: 4px solid #2B5B89; display: inline-block; font-size: 0px; vertical-align: text-bottom'><img src="/images/static/newyear_tree.png" style='height: 200px'/></div>
 		<div style='vertical-align: top; display: inline-block; width: 320px'>
 			{{ phrase("docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by") }} <br />
@@ -92,6 +97,7 @@ craft(locate_item("x0"),locate_item("x1"),locate_item("x2"),locate_item("x3"),lo
 		$(".spsnowman").html(sprite("snowman"));
 		$(".spgrinch").html(sprite("grinch",{height: 56}));
 		$(".spsanta").html(sprite("santa"));
+		$(".holiday-reindeer").html(sprite("rudolph", { overflow: true, scale: 1 }));
 		$(".spjayson").html(sprite("splithair"));
 		$(".spfaith").html(sprite("pink"));
 	</script>

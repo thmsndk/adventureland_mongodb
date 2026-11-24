@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Kortet NÆSTE EVENT på forsiden flugter nu med kortene under det.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle har nu en skygge.",
 	"update.21_10_26.broadcast.notes_page": "Siden Opdateringsnoter på hjemmesiden er nemmere at læse.",
-	"update.30_10_26.release.title": "Cove Mantle og rettelser",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle giver nu +120 angreb og +120 bonusskade i Cave of Darkness i stedet for +240 angreb. Livstyveri er stadig +24%.",
 	"update.30_10_26.release.connection_limit": "For mange åbne forbindelser afbryder ikke længere alle ventende loginforsøg.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe viser genoprettelse af forbindelsen, så længe det fortsat forsøger at oprette forbindelse.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Bankens CODE-dokumentation forklarer nu boksindhold og udtrykkelige målpladser.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nu to ekstra chancer for at tabe Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Hub har nu sit eget faneikon.",
-	"update.30_10_26.release.hub_bank": "Banken i Hub viser alle dine rum på én gang, tæller dine genstande sammen og giver mulighed for at søge efter dem på navn (tak til CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Banken i Hub viser alle dine rum på én gang, tæller dine genstande sammen og giver mulighed for at søge efter dem på navn (tak til CaptainAce).",
+	"update.30_10_26.release.title": "Red Reindeer, Cove Mantle og rettelser",
+	"update.30_10_26.release.reindeer.title": "Red Reindeer",
+	"update.30_10_26.release.reindeer": "Ny Juletid-begivenhed: Red Reindeer! Hjælp Santa med at varme sit frosne Reindeer op i Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer kæmper ikke længere. Det venter frossent i lejren hos Santa, og hvert angreb helbreder det."
 }

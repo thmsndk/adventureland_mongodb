@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "O cartão PRÓXIMO EVENTO na página principal agora fica alinhado com os cartões abaixo.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "O Gargoyle agora tem sombra.",
 	"update.21_10_26.broadcast.notes_page": "A página Notas de Atualização no site está mais fácil de ler.",
-	"update.30_10_26.release.title": "Cove Mantle e correções",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle agora concede +120 de ataque e +120 de dano adicional em Cave of Darkness, em vez de +240 de ataque. O roubo de vida continua em +24%.",
 	"update.30_10_26.release.connection_limit": "Conexões abertas em excesso não desconectam mais todos os acessos que aguardam entrada.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe mostra que está reconectando enquanto continua tentando se conectar.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "A documentação de CODE do banco agora explica o conteúdo dos compartimentos e os destinos explícitos.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab agora tem duas chances extras de deixar Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "O Hub agora tem seu próprio ícone de aba.",
-	"update.30_10_26.release.hub_bank": "O banco do Hub mostra todos os seus compartimentos de uma vez, soma as quantidades dos seus itens e permite buscá-los pelo nome (graças a CaptainAce)."
+	"update.30_10_26.release.hub_bank": "O banco do Hub mostra todos os seus compartimentos de uma vez, soma as quantidades dos seus itens e permite buscá-los pelo nome (graças a CaptainAce).",
+	"update.30_10_26.release.title": "Resgate da Rena, Cove Mantle e correções",
+	"update.30_10_26.release.reindeer.title": "Resgate da Rena",
+	"update.30_10_26.release.reindeer": "Novo evento da Temporada de Festas: Resgate da Rena! Ajude Santa a aquecer sua Reindeer congelada em Winterland.",
+	"update.30_10_26.release.monster_rudolph": "A Reindeer não luta mais. Ela fica congelada no acampamento de Santa, e cada ataque a cura."
 }

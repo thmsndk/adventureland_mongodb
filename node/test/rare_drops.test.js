@@ -197,6 +197,7 @@ function harness(attackerA, targetOverrides = {}) {
 		fail_response: (response, place) => events.push({ name: "failure", data: { response, place } }),
 	};
 	vm.createContext(context);
+	context.reindeer_rescue = require("./helpers/server_vm").reindeer_rescue(context);
 	context.is_disabled = (entity) => context.G.is_disabled_check(entity);
 	vm.runInContext(fs.readFileSync(path.join(root, "node/logic/instance_pause.js"), "utf8"), context);
 	vm.runInContext(fs.readFileSync(path.join(root, "node/logic/encouragement.js"), "utf8"), context);

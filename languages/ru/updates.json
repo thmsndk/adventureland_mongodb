@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Карточка «СЛЕДУЮЩЕЕ СОБЫТИЕ» на главной странице теперь выровнена с карточками под ней.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "У Gargoyle теперь есть тень.",
 	"update.21_10_26.broadcast.notes_page": "Страницу «Обновления» на сайте стало легче читать.",
-	"update.30_10_26.release.title": "Cove Mantle и исправления",
 	"update.30_10_26.release.item_covemantle": "Теперь Cove Mantle даёт +120 к атаке и +120 бонусного урона в Cave of Darkness вместо +240 к атаке. Кража жизни остаётся на уровне +24%.",
 	"update.30_10_26.release.connection_limit": "Слишком много открытых соединений больше не отключает все ожидающие входы.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe показывает переподключение, пока продолжает попытки соединиться.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Документация CODE для банка теперь объясняет содержимое отделений и явное указание ячеек.",
 	"update.30_10_26.release.drop_monsters_crabxx": "У Giga Crab теперь есть ещё два шанса на выпадение Fun Token.",
 	"update.30_10_26.release.hub_favicon": "У Hub теперь есть собственный значок вкладки.",
-	"update.30_10_26.release.hub_bank": "Банк Hub теперь показывает все ваши ячейки сразу, подсчитывает количество предметов и позволяет искать их по названию (спасибо CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Банк Hub теперь показывает все ваши ячейки сразу, подсчитывает количество предметов и позволяет искать их по названию (спасибо CaptainAce).",
+	"update.30_10_26.release.title": "Спасение Reindeer, Cove Mantle и исправления",
+	"update.30_10_26.release.reindeer.title": "Спасение Reindeer",
+	"update.30_10_26.release.reindeer": "Новое событие «Праздничного сезона»: «Спасение Reindeer»! Помогите Santa отогреть своего замёрзшего Reindeer в Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer больше не дерётся. Он ждёт замёрзшим в лагере Santa, и каждая атака восстанавливает ему здоровье."
 }

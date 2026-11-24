@@ -187,6 +187,7 @@ var browser_domains = {
 		"server.game_error",
 		"server.game_log",
 		"server.grinch",
+		"server.reindeer",
 		"server.item",
 		"server.kill",
 		"server.merrit",

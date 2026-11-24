@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Karta NASTĘPNE WYDARZENIE na stronie głównej jest teraz wyrównana z kartami pod nią.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle ma teraz cień.",
 	"update.21_10_26.broadcast.notes_page": "Stronę Aktualizacje w serwisie łatwiej teraz czytać.",
-	"update.30_10_26.release.title": "Cove Mantle i poprawki",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle daje teraz +120 do ataku i +120 dodatkowych obrażeń w Cave of Darkness zamiast +240 do ataku. Kradzież życia pozostaje na poziomie +24%.",
 	"update.30_10_26.release.connection_limit": "Zbyt wiele otwartych połączeń nie rozłącza już wszystkich oczekujących logowań.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe pokazuje ponowne łączenie, dopóki nadal próbuje się połączyć.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Dokumentacja CODE banku wyjaśnia teraz zawartość schowków i wskazywanie konkretnych miejsc.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ma teraz dwie dodatkowe szanse na upuszczenie Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub ma teraz własną ikonę karty przeglądarki.",
-	"update.30_10_26.release.hub_bank": "Bank w Hub pokazuje teraz wszystkie twoje schowki jednocześnie, zlicza przedmioty i umożliwia wyszukiwanie ich po nazwie (dzięki CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Bank w Hub pokazuje teraz wszystkie twoje schowki jednocześnie, zlicza przedmioty i umożliwia wyszukiwanie ich po nazwie (dzięki CaptainAce).",
+	"update.30_10_26.release.title": "Ratunek dla renifera, Cove Mantle i poprawki",
+	"update.30_10_26.release.reindeer.title": "Ratunek dla renifera",
+	"update.30_10_26.release.reindeer": "Nowe wydarzenie w Okresie świątecznym: Ratunek dla renifera! Pomóż Santa ogrzać jego zamarzniętego Reindeer w Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer już nie walczy. Czeka zamarznięty w obozie Santa, a każdy atak go leczy."
 }

@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Die Karte NÄCHSTES EVENT auf der Startseite schließt jetzt bündig mit den Karten darunter ab.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Der Gargoyle hat jetzt einen Schatten.",
 	"update.21_10_26.broadcast.notes_page": "Die Seite Update-Notizen auf der Website ist leichter zu lesen.",
-	"update.30_10_26.release.title": "Cove Mantle und Fehlerbehebungen",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle gibt in Cave of Darkness jetzt +120 Angriff und +120 Bonusschaden statt +240 Angriff. Lebensraub bleibt bei +24%.",
 	"update.30_10_26.release.connection_limit": "Zu viele offene Verbindungen trennen nicht mehr alle wartenden Anmeldungen.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe zeigt die erneute Verbindungssuche an, solange es weiter versucht, sich zu verbinden.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Die CODE-Dokumentation zur Bank erklärt jetzt Fachinhalte und ausdrücklich angegebene Zielplätze.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab hat jetzt zwei zusätzliche Chancen, Fun Tokens fallen zu lassen.",
 	"update.30_10_26.release.hub_favicon": "Der Hub hat jetzt ein eigenes Tab-Symbol.",
-	"update.30_10_26.release.hub_bank": "Die Bank im Hub zeigt alle deine Fächer auf einmal, zählt deine Gegenstände zusammen und kann nach Namen suchen (dank CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Die Bank im Hub zeigt alle deine Fächer auf einmal, zählt deine Gegenstände zusammen und kann nach Namen suchen (dank CaptainAce).",
+	"update.30_10_26.release.title": "Rentier-Rettung, Cove Mantle und Fehlerbehebungen",
+	"update.30_10_26.release.reindeer.title": "Rentier-Rettung",
+	"update.30_10_26.release.reindeer": "Neues Event zu den Festtagen: Rentier-Rettung! Hilf Santa, sein eingefrorenes Reindeer in Winterland aufzuwärmen.",
+	"update.30_10_26.release.monster_rudolph": "Das Reindeer kämpft nicht mehr. Es wartet eingefroren in Santas Lager, und jeder Angriff heilt es."
 }

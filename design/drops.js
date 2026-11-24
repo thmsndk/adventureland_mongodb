@@ -473,10 +473,12 @@ var drops = {
 		greenfairy: [[1, "stick"]],
 		redfairy: [[1, "stick"]],
 		bluefairy: [[1, "stick"]],
+		// The healed Reindeer: Santa's thanks, shared by how much each helper healed
 		rudolph: [
-			[1, "coal"],
-			[1, "rednose"],
-			[1, "iceskates"],
+			[3, "candycane", 2],
+			[2, "hotchocolate"],
+			[0.5, "rednose"],
+			[0.01, "iceskates"],
 		],
 		pinkgoo: [
 			[0.3, "cupid"],

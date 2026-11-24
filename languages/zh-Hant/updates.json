@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "主頁上的「下一場活動」卡片現在與下方卡片對齊。",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle 現在有影子了。",
 	"update.21_10_26.broadcast.notes_page": "網站上的「更新說明」頁面更容易閱讀了。",
-	"update.30_10_26.release.title": "Cove Mantle 與修正",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle在Cave of Darkness內的效果，從攻擊力+240調整為攻擊力+120與額外傷害+120。生命竊取仍為+24%。",
 	"update.30_10_26.release.connection_limit": "開啟過多連線時，不會再中斷所有等候登入的連線。",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe持續嘗試連線時，會顯示正在重新連線。",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "銀行CODE文件現在說明儲物包內容及如何指定目標格子。",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab現在額外獲得兩次掉落Fun Token的判定機會。",
 	"update.30_10_26.release.hub_favicon": "Hub現在有了專屬的分頁圖示。",
-	"update.30_10_26.release.hub_bank": "Hub銀行現在可以一次顯示所有儲物欄，統計相同物品的總數，還能依名稱搜尋（感謝CaptainAce）。"
+	"update.30_10_26.release.hub_bank": "Hub銀行現在可以一次顯示所有儲物欄，統計相同物品的總數，還能依名稱搜尋（感謝CaptainAce）。",
+	"update.30_10_26.release.title": "馴鹿救援、Cove Mantle 與修正",
+	"update.30_10_26.release.reindeer.title": "馴鹿救援",
+	"update.30_10_26.release.reindeer": "佳節時節全新活動：馴鹿救援！前往Winterland，幫Santa讓冰凍的Reindeer暖和起來。",
+	"update.30_10_26.release.monster_rudolph": "Reindeer不再會與玩家交戰。牠會冰凍在Santa的營地裡等待，而且每次攻擊都會治療牠。"
 }

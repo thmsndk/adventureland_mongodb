@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "การ์ด กิจกรรมถัดไป ในหน้าหลักเรียงตรงกับการ์ดด้านล่างแล้ว",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle มีเงาแล้ว",
 	"update.21_10_26.broadcast.notes_page": "หน้า บันทึกอัปเดต บนเว็บไซต์อ่านง่ายขึ้นแล้ว",
-	"update.30_10_26.release.title": "Cove Mantle และการแก้ไขข้อผิดพลาด",
 	"update.30_10_26.release.item_covemantle": "ตอนนี้ Cove Mantle ให้พลังโจมตี +120 และความเสียหายเพิ่มเติม +120 ใน Cave of Darkness แทนพลังโจมตี +240 ส่วนดูดพลังชีวิตยังคงอยู่ที่ +24%",
 	"update.30_10_26.release.connection_limit": "การเปิดการเชื่อมต่อมากเกินไปจะไม่ตัดการเชื่อมต่อของการเข้าสู่ระบบที่รออยู่ทั้งหมดอีกต่อไป",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe จะแสดงว่ากำลังเชื่อมต่อใหม่ขณะที่ยังพยายามเชื่อมต่ออยู่",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "เอกสาร CODE ของธนาคารอธิบายข้อมูลในชุดเก็บของและการระบุตำแหน่งปลายทางแล้ว",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab มีโอกาสสุ่มดรอป Fun Token เพิ่มอีกสองครั้งแล้ว",
 	"update.30_10_26.release.hub_favicon": "ตอนนี้ Hub มีไอคอนแท็บของตัวเองแล้ว",
-	"update.30_10_26.release.hub_bank": "ธนาคารใน Hub แสดงช่องเก็บของทั้งหมดพร้อมกัน รวมจำนวนไอเทมแต่ละชนิด และค้นหาไอเทมตามชื่อได้ (ขอบคุณ CaptainAce)"
+	"update.30_10_26.release.hub_bank": "ธนาคารใน Hub แสดงช่องเก็บของทั้งหมดพร้อมกัน รวมจำนวนไอเทมแต่ละชนิด และค้นหาไอเทมตามชื่อได้ (ขอบคุณ CaptainAce)",
+	"update.30_10_26.release.title": "ภารกิจช่วย Reindeer, Cove Mantle และการแก้ไขข้อผิดพลาด",
+	"update.30_10_26.release.reindeer.title": "ภารกิจช่วย Reindeer",
+	"update.30_10_26.release.reindeer": "อีเวนต์ใหม่ช่วงเทศกาล: ภารกิจช่วย Reindeer! ช่วย Santa ทำให้ Reindeer ที่ถูกแช่แข็งใน Winterland อุ่นขึ้น",
+	"update.30_10_26.release.monster_rudolph": "Reindeer จะไม่ต่อสู้แล้ว มันจะรออยู่ที่ค่ายของ Santa ในสภาพถูกแช่แข็ง และทุกการโจมตีจะช่วยฟื้นฟูพลังชีวิตให้มัน"
 }

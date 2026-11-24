@@ -31,6 +31,7 @@ function harness() {
 	vm.runInContext(read("design/dimensions.js"), context);
 	vm.runInContext("var G = { monsters, dimensions, skills: {} };", context);
 	vm.runInContext(read("js/old_common_functions.js"), context);
+	context.reindeer_rescue = require("./helpers/server_vm").reindeer_rescue(context);
 	vm.runInContext(definition(read("node/server.js"), "new_monster"), context);
 	for (const name of ["is_in_range", "can_attack"])
 		vm.runInContext(definition(read("js/runner_functions.js"), name), context);

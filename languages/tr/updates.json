@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Ana sayfadaki SIRADAKİ ETKİNLİK kartı artık altındaki kartlarla hizalı.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle'un artık bir gölgesi var.",
 	"update.21_10_26.broadcast.notes_page": "Sitedeki Güncelleme Notları sayfası artık daha kolay okunuyor.",
-	"update.30_10_26.release.title": "Cove Mantle ve Düzeltmeler",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle artık Cave of Darkness içinde +240 saldırı yerine +120 saldırı ve +120 bonus hasar veriyor. Can çalma +%24 olarak kalıyor.",
 	"update.30_10_26.release.connection_limit": "Çok fazla açık bağlantı artık bekleyen tüm girişlerin bağlantısını kesmiyor.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe bağlantı kurmayı denemeye devam ederken yeniden bağlanıyor durumunu gösterir.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Banka CODE belgeleri artık bölme içeriklerini ve açıkça belirtilen yuvaları açıklıyor.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab artık Fun Token düşürmek için iki ek şansa sahip.",
 	"update.30_10_26.release.hub_favicon": "Hub artık kendine ait bir sekme simgesine sahip.",
-	"update.30_10_26.release.hub_bank": "Hub bankası tüm bölmelerini aynı anda gösterir, eşyalarının toplam adetini gösterir ve ada göre arama yapabilir (CaptainAce sayesinde)."
+	"update.30_10_26.release.hub_bank": "Hub bankası tüm bölmelerini aynı anda gösterir, eşyalarının toplam adetini gösterir ve ada göre arama yapabilir (CaptainAce sayesinde).",
+	"update.30_10_26.release.title": "Reindeer Kurtarma, Cove Mantle ve Düzeltmeler",
+	"update.30_10_26.release.reindeer.title": "Reindeer Kurtarma",
+	"update.30_10_26.release.reindeer": "Yeni Bayram Mevsimi etkinliği: Reindeer Kurtarma! Winterland'de Santa'nın donmuş Reindeer'ini ısıtmasına yardım et.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer artık savaşmıyor. Santa'nın kampında donmuş halde bekliyor ve ona yapılan her saldırı onu iyileştiriyor."
 }

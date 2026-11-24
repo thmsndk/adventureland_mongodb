@@ -938,7 +938,6 @@
 	"update.21_10_26.broadcast.next_event_card": "Thẻ SỰ KIỆN TIẾP THEO ở trang chính giờ thẳng hàng với các thẻ bên dưới.",
 	"update.21_10_26.broadcast.gargoyle_shadow": "Gargoyle giờ đã có bóng.",
 	"update.21_10_26.broadcast.notes_page": "Trang Ghi chú cập nhật trên website giờ dễ đọc hơn.",
-	"update.30_10_26.release.title": "Cove Mantle và các bản sửa lỗi",
 	"update.30_10_26.release.item_covemantle": "Cove Mantle giờ cho +120 tấn công và +120 sát thương cộng thêm trong Cave of Darkness thay vì +240 tấn công. Hút máu vẫn là +24%.",
 	"update.30_10_26.release.connection_limit": "Quá nhiều kết nối đang mở sẽ không còn ngắt toàn bộ lượt đăng nhập đang chờ.",
 	"update.30_10_26.release.mainframe_retry_status": "Mainframe hiển thị trạng thái đang kết nối lại khi vẫn tiếp tục thử kết nối.",
@@ -961,5 +960,9 @@
 	"update.30_10_26.release.support_bank": "Tài liệu CODE về ngân hàng giờ giải thích nội dung các ngăn và cách chỉ định ô đích.",
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab giờ có thêm hai lượt thử rơi Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub giờ có biểu tượng tab riêng.",
-	"update.30_10_26.release.hub_bank": "Ngân hàng trong Hub hiển thị tất cả các ngăn cùng lúc, cộng tổng số lượng từng vật phẩm và cho phép tìm kiếm theo tên (cảm ơn CaptainAce)."
+	"update.30_10_26.release.hub_bank": "Ngân hàng trong Hub hiển thị tất cả các ngăn cùng lúc, cộng tổng số lượng từng vật phẩm và cho phép tìm kiếm theo tên (cảm ơn CaptainAce).",
+	"update.30_10_26.release.title": "Giải cứu Reindeer, Cove Mantle và các bản sửa lỗi",
+	"update.30_10_26.release.reindeer.title": "Giải cứu Reindeer",
+	"update.30_10_26.release.reindeer": "Sự kiện mới trong Mùa lễ hội: Giải cứu Reindeer! Giúp Santa làm ấm Reindeer bị đóng băng của ông tại Winterland.",
+	"update.30_10_26.release.monster_rudolph": "Reindeer không còn chiến đấu nữa. Nó nằm chờ trong tình trạng đóng băng tại trại của Santa, và mọi đòn tấn công đều hồi máu cho nó."
 }

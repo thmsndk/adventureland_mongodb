@@ -4,9 +4,17 @@ module.exports = [
 		phrase: "update.30_10_26.release",
 		deployed: null,
 		date: "[30/10/26]",
-		priority: 0,
-		title: "Cove Mantle and Fixes",
-		cover: "item:covemantle",
+		priority: 1,
+		title: "Reindeer Rescue, Cove Mantle and Fixes",
+		cover: "monster:rudolph",
+		highlights: [
+			{
+				key: "reindeer",
+				title: "Reindeer Rescue",
+				note: "New Holiday Season event: Reindeer Rescue! Help Santa warm up his frozen Reindeer in Winterland.",
+				show: ["monster:rudolph"],
+			},
+		],
 		changes: [
 			{ improved: "hub_favicon", note: "The Hub now has its own tab icon." },
 			{ improved: "hub_bank", note: "The Hub bank shows all your packs at once, adds up your items and can search them by name (thanks to CaptainAce)." },
@@ -31,6 +39,9 @@ module.exports = [
 			{ fixed: "cave_monster_targets", note: "get_nearest_monster() skips neutral and allied Cave characters." },
 			{ fixed: "mainframe_path_check", note: "Mainframe respects path_check when using get_nearest_monster({path_check:true})." },
 			{ changed: "item:covemantle", fields: { "cave.attack": [240, 120], "cave.damage": [null, 120] }, note: "Cove Mantle now gives +120 attack and +120 bonus damage in Cave of Darkness instead of +240 attack. Lifesteal stays at +24%." },
+			{ changed: "monster:rudolph", fields: { hp: [12000000, 4000000], xp: [2000000, 4000000], attack: [1600, 80], range: [999999, 20], frequency: [10, 1], resistance: [1200, 0], armor: [1200, 0], mp: [240000, 80000], cooperative: [null, true], passive: [null, true], stationary: [null, true], "rescue.start": [null, 0.08], "rescue.drain": [null, 0.00025], "rescue.floor": [null, 0.03], "rescue.color": [null, "#E0493E"] }, note: "The Reindeer no longer fights. It waits frozen at Santa's camp, and every attack heals it." },
+			{ new: "article:event-reindeer" },
+			{ changed: "drop:monsters.rudolph", rows: [[[1, "coal"], [1, "rednose"], [1, "iceskates"]], [[3, "candycane", 2], [2, "hotchocolate"], [0.5, "rednose"], [0.01, "iceskates"]]] },
 		],
 	},
 	{
