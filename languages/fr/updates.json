@@ -969,5 +969,5 @@
 	"update.30_10_26.release.gear": "Cinq nouveaux objets sont disponibles pour la saison. Fabrique le Frostfeather Quiver et le Polar Fur Coat chez Leo, ou obtiens l’Ice Golem's Crown auprès de l’Ice Golem et le Starlight Scepter auprès du Grinch. En soignant le Reindeer de Santa au camp de Santa pendant le Sauvetage du Reindeer, tu as une chance d’obtenir le Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Pendant les Fêtes de fin d’année, l’Ice Golem entre en combat chaque nuit à 00 h 00, heure du monde, et Franky à 23 h 00.",
 	"update.30_10_26.release.item_type_line": "Les cartes d’objet affichent désormais le type et le palier des armures, des accessoires et des autres objets, comme c’était déjà le cas pour les armes.",
-	"update.30_10_26.release.drop_candycane": "L'Old Paper Money obtenu sur les monstres et les Coquillages reçus lors des échanges sont désormais 50 fois plus rares."
+	"update.30_10_26.release.drop_candycane": "Échanger des Candy Canes, des gemmes ou d’autres objets ne permet plus d’obtenir des Coquillages. Old Paper Money s’échange toujours contre 800 Coquillages, mais les Froggies en laissent tomber 50 fois moins souvent."
 }

@@ -962,7 +962,6 @@ var drops = {
 		[0.008, "supermittens"],
 		[3.6, "open", "gem0"],
 		[0.00001, "northstar"],
-		[0.0002, "shells", 200], //originally 0.01 - Shells are rarely a drop [24/11/26]
 	],
 	"5bucks": [
 		[0.02, "5bucks", 2],
@@ -1173,7 +1172,6 @@ var drops = {
 		[0.05, "offering"],
 		[1, "scroll1", 10],
 		[0.5, "cscroll1", 4],
-		[0.00002, "shells", 200], //originally 0.001 - Shells are rarely a drop [24/11/26]
 		[0.0001, "scroll3", 1],
 		[0.0001, "cscroll3", 1],
 	],
@@ -1199,7 +1197,6 @@ var drops = {
 		[0.1, "weaponbox"],
 		[0.3, "armorbox"],
 		[0.001, "offering"],
-		[0.00002, "shells", 50], //originally 0.001 - Shells are rarely a drop [24/11/26]
 		[1, "open", "thrash"],
 		[0.012, "gemfragment"],
 	],
@@ -1213,7 +1210,6 @@ var drops = {
 		[5, "cscroll0", 2],
 		[1, "scroll1", 1],
 		[0.5, "cscroll1", 1],
-		[0.000002, "shells", 50], //originally 0.0001 - Shells are rarely a drop [24/11/26]
 		[0.1, "emptyheart"],
 		[1, "cupid"],
 	],
