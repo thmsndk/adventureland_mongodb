@@ -968,5 +968,6 @@
 	"update.30_10_26.release.gear.title": "อุปกรณ์ใหม่ช่วงเทศกาล",
 	"update.30_10_26.release.gear": "มีไอเทมใหม่ 5 ชิ้นสำหรับช่วงเทศกาลนี้ คราฟต์ Frostfeather Quiver และ Polar Fur Coat ได้ที่ Leo หรือรับ Ice Golem's Crown จาก Ice Golem และ Starlight Scepter จาก Grinch การช่วยฟื้นฟูพลังชีวิตให้ Reindeer ของ Santa ที่ค่ายของเขาในภารกิจช่วย Reindeer อาจทำให้คุณได้รับ Sleighbell Charm",
 	"update.30_10_26.release.holiday_icegolem": "ในช่วงเทศกาล Ice Golem จะต่อสู้ทุกคืนเวลา 00:00 ตามเวลาโลก ส่วน Franky จะต่อสู้เวลา 23:00",
-	"update.30_10_26.release.item_type_line": "การ์ดไอเทมจะแสดงประเภทและระดับของเกราะ เครื่องประดับ และไอเทมอื่นๆ แล้ว เช่นเดียวกับการ์ดอาวุธที่แสดงข้อมูลนี้อยู่แล้ว"
+	"update.30_10_26.release.item_type_line": "การ์ดไอเทมจะแสดงประเภทและระดับของเกราะ เครื่องประดับ และไอเทมอื่นๆ แล้ว เช่นเดียวกับการ์ดอาวุธที่แสดงข้อมูลนี้อยู่แล้ว",
+	"update.30_10_26.release.drop_candycane": "Old Paper Money จากมอนสเตอร์และเปลือกหอยที่ได้รับจากการแลกเปลี่ยนจะพบได้น้อยลง 50 เท่าแล้ว"
 }

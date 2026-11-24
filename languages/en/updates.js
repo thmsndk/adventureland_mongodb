@@ -1,5 +1,7 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Note under drop:candycane (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.drop_candycane": "Shells and Old Paper Money are now 50 times rarer from monsters and exchanges.",
 	// Section text in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes", under sprites of: item:frostquiver, item:wintercoat, item:icecrown, item:starlightmace, item:jinglebell. Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.gear": "Five new items are here for the season. Craft Frostfeather Quiver and Polar Fur Coat at Leo, or earn Ice Golem's Crown from the Ice Golem and Starlight Scepter from the Grinch. Healing Santa's Reindeer in Reindeer Rescue at his camp can earn you the Sleighbell Charm.",
 	// Section heading in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.

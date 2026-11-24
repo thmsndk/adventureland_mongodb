@@ -968,5 +968,6 @@
 	"update.30_10_26.release.gear.title": "全新节日装备",
 	"update.30_10_26.release.gear": "本次节日季新增五件物品。你可以在 Leo 处制作 Frostfeather Quiver 和 Polar Fur Coat，也可以从 Ice Golem 身上获得 Ice Golem's Crown，从 Grinch 身上获得 Starlight Scepter。在驯鹿救援活动中，前往 Santa 的营地治疗他的 Reindeer，有机会获得 Sleighbell Charm。",
 	"update.30_10_26.release.holiday_icegolem": "节日季期间，Ice Golem 每晚世界时间 00:00 出战，Franky 则在 23:00 出战。",
-	"update.30_10_26.release.item_type_line": "现在，物品卡片会显示护甲、饰品及其他物品的类型和阶级，武器卡片此前已经支持此功能。"
+	"update.30_10_26.release.item_type_line": "现在，物品卡片会显示护甲、饰品及其他物品的类型和阶级，武器卡片此前已经支持此功能。",
+	"update.30_10_26.release.drop_candycane": "怪物掉落的 Old Paper Money 和通过兑换获得的贝壳现在都变得稀有了 50 倍。"
 }

@@ -28,7 +28,7 @@ var event_rules = {
 	},
 	lunarnewyear: {
 		maps: { main: { key: "jayson_ALMap2_v2.lunarNewYear" } },
-		drops: [[0.00005, "brownenvelope"], [0.000000005, "5bucks"]],
+		drops: [[0.00005, "brownenvelope"], [0.0000000001, "5bucks"]], // Old Paper Money: originally 0.000000005 [24/11/26]
 	},
 	valentines: { drops: [[0.001, "candypop"]] },
 	egghunt: { drops: [[0.000005, "goldenegg"], [0.009, "open", "eastereggs"]] },

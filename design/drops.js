@@ -113,7 +113,7 @@ var drops = {
 		rooster: [[1.0 / 10000, "brownegg"]],
 		goo: [
 			//[0.1/10,"shells",50],
-			[0.1 / 800000, "shells", 50],
+			[0.1 / 40000000, "shells", 50], //originally 0.1/800000 - Shells are rarely a drop [24/11/26]
 			[1.0 / 5000, "slimestaff"],
 			[1.0 / 1000, "gslime"], //1 .0/1000
 			//[1.0/10,"cxjar",1,"wings102"],
@@ -146,7 +146,7 @@ var drops = {
 		],
 		frog: [
 			[16.0 / 100, "seashell"],
-			[1 / 100000.0, "5bucks"],
+			[1 / 5000000.0, "5bucks"], //originally 1/100000 - Shells are rarely a drop [24/11/26]
 			[1 / 400.0, "lotusf"],
 		],
 		squigtoad: [
@@ -962,7 +962,7 @@ var drops = {
 		[0.008, "supermittens"],
 		[3.6, "open", "gem0"],
 		[0.00001, "northstar"],
-		[0.01, "shells", 200],
+		[0.0002, "shells", 200], //originally 0.01 - Shells are rarely a drop [24/11/26]
 	],
 	"5bucks": [
 		[0.02, "5bucks", 2],
@@ -1173,7 +1173,7 @@ var drops = {
 		[0.05, "offering"],
 		[1, "scroll1", 10],
 		[0.5, "cscroll1", 4],
-		[0.001, "shells", 200],
+		[0.00002, "shells", 200], //originally 0.001 - Shells are rarely a drop [24/11/26]
 		[0.0001, "scroll3", 1],
 		[0.0001, "cscroll3", 1],
 	],
@@ -1199,7 +1199,7 @@ var drops = {
 		[0.1, "weaponbox"],
 		[0.3, "armorbox"],
 		[0.001, "offering"],
-		[0.001, "shells", 50],
+		[0.00002, "shells", 50], //originally 0.001 - Shells are rarely a drop [24/11/26]
 		[1, "open", "thrash"],
 		[0.012, "gemfragment"],
 	],
@@ -1213,7 +1213,7 @@ var drops = {
 		[5, "cscroll0", 2],
 		[1, "scroll1", 1],
 		[0.5, "cscroll1", 1],
-		[0.0001, "shells", 50],
+		[0.000002, "shells", 50], //originally 0.0001 - Shells are rarely a drop [24/11/26]
 		[0.1, "emptyheart"],
 		[1, "cupid"],
 	],

@@ -968,5 +968,6 @@
 	"update.30_10_26.release.gear.title": "신규 연말 축제 장비",
 	"update.30_10_26.release.gear": "이번 시즌에 신규 아이템 5개가 추가되었습니다. Leo에게서 Frostfeather Quiver와 Polar Fur Coat를 제작하거나, Ice Golem을 처치해 Ice Golem's Crown을, Grinch를 처치해 Starlight Scepter를 획득할 수 있습니다. Santa의 야영지에서 순록 구출 이벤트를 통해 Santa의 Reindeer를 치료하면 Sleighbell Charm을 획득할 수도 있습니다.",
 	"update.30_10_26.release.holiday_icegolem": "연말 축제 기간에는 매일 밤 월드 시간 00:00에 Ice Golem이 전투를 벌이고, Franky는 23:00에 전투를 벌입니다.",
-	"update.30_10_26.release.item_type_line": "이제 아이템 카드에도 무기 카드와 마찬가지로 방어구, 액세서리 및 기타 아이템의 유형과 티어가 표시됩니다."
+	"update.30_10_26.release.item_type_line": "이제 아이템 카드에도 무기 카드와 마찬가지로 방어구, 액세서리 및 기타 아이템의 유형과 티어가 표시됩니다.",
+	"update.30_10_26.release.drop_candycane": "몬스터가 드롭하는 Old Paper Money와 교환으로 얻는 조개가 이제 50배 더 희귀해졌습니다."
 }

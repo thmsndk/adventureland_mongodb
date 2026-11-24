@@ -968,5 +968,6 @@
 	"update.30_10_26.release.gear.title": "Нове святкове спорядження",
 	"update.30_10_26.release.gear": "До свята додано п’ять нових предметів. Створюйте Frostfeather Quiver і Polar Fur Coat у Leo або здобувайте Ice Golem's Crown з Ice Golem, а Starlight Scepter — з Grinch. За зцілення Reindeer у таборі Santa під час події Порятунок Reindeer можна отримати Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Під час Святкової пори Ice Golem б’ється щоночі о 00:00 за часом світу, а Franky — о 23:00.",
-	"update.30_10_26.release.item_type_line": "Тепер на картках предметів відображаються тип і рівень обладунків, аксесуарів та інших предметів, як це вже було на картках зброї."
+	"update.30_10_26.release.item_type_line": "Тепер на картках предметів відображаються тип і рівень обладунків, аксесуарів та інших предметів, як це вже було на картках зброї.",
+	"update.30_10_26.release.drop_candycane": "Шанс отримати Old Paper Money з монстрів і Мушлі під час обміну тепер у 50 разів нижчий."
 }
