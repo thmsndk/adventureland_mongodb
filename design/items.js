@@ -321,6 +321,46 @@ var items={
 }
 
 var armor={
+	// Holiday Season 2026: crafted at Leo from a Super Sweater (design/recipes.js); tier-derived armor, resistance and stat
+	"wintercoat":{
+		"type": "chest",
+		"tier": 3,
+		"skin": "wintercoat",
+		"cx": {
+			"accent": "#C94B4B"
+		},
+		"name": "Polar Fur Coat",
+		"explanation": "A warm red coat for the coldest Winterland winds.",
+		"scroll": true,
+		"vit": 10,
+		"mp": 200,
+		"speed": -1,
+		"upgrade": {
+			"mp": 20
+		},
+		"set": "holidays",
+		"g": 4800000,
+		"exclusive": true
+	},
+	// Holiday Season 2026: Ice Golem drop; flat Freeze Resistance that never scales
+	"icecrown":{
+		"type": "helmet",
+		"tier": 3,
+		"skin": "icecrown",
+		"cx": {
+			"accent": "#7DD3EC"
+		},
+		"name": "Ice Golem's Crown",
+		"explanation": "A crown of jagged ice that never melts.",
+		"scroll": true,
+		"hp": 200,
+		"fzresistance": 20,
+		"upgrade": {
+			"hp": 30
+		},
+		"g": 4800000,
+		"exclusive": true
+	},
 	"djinncrown":{
 		"type": "helmet",
 		"skin": "djinncrown",
@@ -2374,6 +2414,30 @@ for(var name in armor){
 //for(var i=0;i<42;i++) if(player.items[i] && player.items[i].level) player.items[i].level=8
 
 var accessories={
+	// Holiday Season 2026: drop from the healed Reindeer (Reindeer Rescue)
+	"jinglebell":{
+		"type": "amulet",
+		"skin": "jinglebell",
+		"cx": {
+			"accent": "#E8B93C"
+		},
+		"name": "Sleighbell Charm",
+		"explanation": "Its golden bell rings as you approach.",
+		"vit": 6,
+		"speed": 4,
+		"compound": {
+			"vit": 2.5
+		},
+		"grades": [
+			0,
+			0,
+			6,
+			7
+		],
+		"set": "holidays",
+		"g": 6400000,
+		"exclusive": true
+	},
 	"amuletofm":{
 		"type":"amulet",
 		"skin":"amuletofm",
@@ -3181,6 +3245,30 @@ for(var name in accessories){
 //Ring of Warrior PVP: 20 Res, 10 Armor, 10 Armor. Piercing
 
 var weapons={
+	// Holiday Season 2026: Grinch drop; Priest mace on the tier curve, INT and cheaper casts on top
+	"starlightmace":{
+		"type": "weapon",
+		"wtype": "pmace",
+		"tier": 3,
+		"class": [
+			"priest"
+		],
+		"damage_type": "magical",
+		"skin": "starlightmace",
+		"cx": {
+			"accent": "#F2CE5B"
+		},
+		"name": "Starlight Scepter",
+		"explanation": "The Grinch stole this star from the New Year Tree.",
+		"int": 8,
+		"mp_cost": -15,
+		"upgrade": {
+			"int": 2
+		},
+		"set": "holidays",
+		"g": 8900000,
+		"exclusive": true
+	},
 	"tollkeeperspike":{
 		"name": "Tollkeeper's Pike",
 		"type": "weapon",
@@ -4971,6 +5059,37 @@ for(var name in weapons){
 }
 
 var offhands={
+	// Holiday Season 2026: crafted at Leo from an Agile Quiver +5 (design/recipes.js)
+	"frostquiver":{
+		"type": "quiver",
+		"tier": 3,
+		"skin": "frostquiver",
+		"cx": {
+			"accent": "#6EC8E8"
+		},
+		"name": "Frostfeather Quiver",
+		"explanation": "Pale blue feathers whisper in the winter wind.",
+		"dex": 8,
+		"range": 22,
+		"armor": 14,
+		"resistance": 14,
+		"crit": 1,
+		"upgrade": {
+			"dex": 1.5,
+			"range": 4,
+			"armor": 3.5,
+			"resistance": 3.5,
+			"crit": 0.2
+		},
+		"grades": [
+			0,
+			0,
+			9,
+			10
+		],
+		"g": 3200000,
+		"exclusive": true
+	},
 	"candleward":{
 		"type":"shield",
 		"skin":"candleward",
@@ -8172,7 +8291,7 @@ var sets={
 	},
 	"holidays":{
 		"name":"Holiday Spirit",
-		"items":["xmashat","xmassweater","xmasshoes","xmaspants","mittens","supermittens","santasbelt","ornamentstaff","candycanesword","merry","orbofsc","mearring","xmace","ringhs","sweaterhs","wbookhs","orboftemporal"],
+		"items":["xmashat","xmassweater","xmasshoes","xmaspants","mittens","supermittens","santasbelt","ornamentstaff","candycanesword","merry","orbofsc","mearring","xmace","ringhs","sweaterhs","wbookhs","orboftemporal","wintercoat","starlightmace","jinglebell"],
 		"explanation":"Every month is December with this set!",
 		"1":{
 		},

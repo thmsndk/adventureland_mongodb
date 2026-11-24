@@ -24,6 +24,8 @@ const SLOTS = [
 	// The rest of the year the Witch's Cipher is one of the dailies.
 	{ hours: [6, 18], event: "witchcipher", season: "halloween" },
 	{ hours: [0], event: "horseman", season: "halloween" },
+	// During Holiday Season: Winterland's Ice Golem fights every night at 00:00, so Franky takes every 23:00.
+	{ hours: [0], event: "icegolem", season: "holidayseason" },
 	{
 		hours: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23],
 		minute: 30,

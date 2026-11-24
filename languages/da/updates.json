@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nu to ekstra chancer for at tabe Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Hub har nu sit eget faneikon.",
 	"update.30_10_26.release.hub_bank": "Banken i Hub viser alle dine rum på én gang, tæller dine genstande sammen og giver mulighed for at søge efter dem på navn (tak til CaptainAce).",
-	"update.30_10_26.release.title": "Red Reindeer, Cove Mantle og rettelser",
 	"update.30_10_26.release.reindeer.title": "Red Reindeer",
 	"update.30_10_26.release.reindeer": "Ny Juletid-begivenhed: Red Reindeer! Hjælp Santa med at varme sit frosne Reindeer op i Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer kæmper ikke længere. Det venter frossent i lejren hos Santa, og hvert angreb helbreder det."
+	"update.30_10_26.release.monster_rudolph": "Reindeer kæmper ikke længere. Det venter frossent i lejren hos Santa, og hvert angreb helbreder det.",
+	"update.30_10_26.release.title": "Red Reindeer, nyt udstyr, ændringer til Cove Mantle og rettelser",
+	"update.30_10_26.release.gear.title": "Nyt udstyr til Juletid",
+	"update.30_10_26.release.gear": "Der er kommet fem nye genstande til sæsonen. Fremstil Frostfeather Quiver og Polar Fur Coat hos Leo, eller få Ice Golem's Crown fra Ice Golem og Starlight Scepter fra Grinch. Ved at helbrede Santa's Reindeer i Red Reindeer ved hans lejr har du en chance for at få Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "I Juletid kæmper Ice Golem hver nat kl. 00:00 efter verdens ur, og Franky kæmper kl. 23:00.",
+	"update.30_10_26.release.item_type_line": "Genstandskort viser nu Type og niveau for rustning, tilbehør og andre genstande, ligesom våbenkort allerede gør."
 }

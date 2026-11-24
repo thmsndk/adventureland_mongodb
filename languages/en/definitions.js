@@ -94,6 +94,16 @@ module.exports = {
 	"item.rimeglass.explanation": "Cold to the touch. Warmth won't melt it.",
 	// Item tooltip prose. Preserve the item name when referenced; concise in-world voice.
 	"item.djinncrown.explanation": "A cold crown for a restless mind.",
+	// Item tooltip prose for the Frostfeather Quiver, a Tier 3 quiver crafted at Leo (Holiday Season). Concise in-world voice; keep Winterland, Grinch and New Year Tree unchanged.
+	"item.frostquiver.explanation": "Pale blue feathers whisper in the winter wind.",
+	// Item tooltip prose for the Polar Fur Coat, a Tier 3 chest armor crafted at Leo (Holiday Season). Concise in-world voice; keep Winterland, Grinch and New Year Tree unchanged.
+	"item.wintercoat.explanation": "A warm red coat for the coldest Winterland winds.",
+	// Item tooltip prose for the Ice Golem's Crown, a helmet the Ice Golem drops (Holiday Season). Concise in-world voice; keep Winterland, Grinch and New Year Tree unchanged.
+	"item.icecrown.explanation": "A crown of jagged ice that never melts.",
+	// Item tooltip prose for the Starlight Scepter, a Priest mace the Grinch drops; the star was on top of the New Year Tree (Holiday Season). Concise in-world voice; keep Winterland, Grinch and New Year Tree unchanged.
+	"item.starlightmace.explanation": "The Grinch stole this star from the New Year Tree.",
+	// Item tooltip prose for the Sleighbell Charm, an amulet from healing the Reindeer (Holiday Season). Concise in-world voice; keep Winterland, Grinch and New Year Tree unchanged.
+	"item.jinglebell.explanation": "Its golden bell rings as you approach.",
 	// Item tooltip and guide. Bonuses apply only in Cave of Darkness; preserve the map name and quantities. attack uses weapon/stat scaling; damage is a flat bonus before normal combat modifiers.
 	"item.covemantle.explanation": "The dark feeds its wearer. In Cave of Darkness only: +120 attack, +120 bonus damage and +24% lifesteal.",
 	// Item tooltip prose. Preserve the item name when referenced; concise in-world voice.

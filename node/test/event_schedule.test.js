@@ -249,6 +249,39 @@ test("when Halloween closes, the days ahead give the Witch's Cipher its daily tu
 	);
 });
 
+test("during Holiday Season the Ice Golem fights every night at 00:00 and Franky takes every 23:00, then they alternate again", () => {
+	const HOLIDAY_END = Date.UTC(2027, 0, 4, 6);
+	const holiday = (now) => {
+		const schedule = create_schedule({
+			saved: undefined,
+			offset: 1,
+			pools: POOLS,
+			realm: "EUI",
+			season_open: (season, when) => season === "holidayseason" && when < HOLIDAY_END,
+			now: () => now,
+		});
+		schedule.tick(now);
+		return schedule;
+	};
+	const realm_hour = (o) => new Date(o.at + HOUR).getUTCHours();
+	const T = Date.UTC(2026, 11, 1, 10);
+	const week = holiday(T).publish(T).events;
+	const golem = week.filter((o) => o.event === "icegolem"),
+		franky = week.filter((o) => o.event === "franky");
+	assert.equal(golem.length, 7);
+	assert(golem.every((o) => realm_hour(o) === 0 && o.season === "holidayseason"));
+	assert.equal(franky.length, 7, "Franky every night while the Ice Golem has its own slot");
+	assert(franky.every((o) => realm_hour(o) === 23));
+	// The season ends on the morning of 4 January: the nights after it go back to one boss at 23:00
+	const L = Date.UTC(2027, 0, 2, 10);
+	const after = holiday(L)
+		.publish(L)
+		.events.filter((o) => o.at > HOLIDAY_END && (o.event === "icegolem" || o.event === "franky"));
+	assert(after.length >= 4);
+	assert(after.every((o) => realm_hour(o) === 23));
+	assert(after.some((o) => o.event === "icegolem") && after.some((o) => o.event === "franky"));
+});
+
 test("a new pool member joins the end of the saved queue and a removed one leaves", () => {
 	const schedule = make(undefined, T0);
 	schedule.tick(T0);

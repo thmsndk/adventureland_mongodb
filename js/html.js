@@ -5069,6 +5069,19 @@ function render_prop_lines(prop, item, args) {
 }
 
 var last_selector = "";
+// Kinds of items a character wears or holds, outside weapons and offhands (render_item colors their Type line by class)
+var item_type_wearable = { helmet: 1, chest: 1, pants: 1, gloves: 1, shoes: 1, cape: 1, amulet: 1, ring: 1, earring: 1, belt: 1, orb: 1, tool: 1 };
+
+// The name of an item's kind for its card's Type line (Bow, Chest Armor, Amulet, Material...). Weapons and offhands always
+// have one; other items only when their kind has a name in the catalog, so loose groupings (quest, gem, misc...) get none.
+function item_type_name(item) {
+	if (item.type == "weapon" || offhand_types[item.type])
+		return phrase.definition("weapon_type", item.wtype || item.type, "name", weapon_types[item.wtype] || offhand_types[item.wtype] || (item.wtype || item.type).toTitleCase());
+	var kind = item.type == "uscroll" ? "scroll" : item.wtype || item.type;
+	if (!kind || !phrase.has("weapon_type." + kind + ".name")) return null;
+	return phrase.definition("weapon_type", kind, "name", kind);
+}
+
 function render_item(selector, args) {
 	if (args && args.actual) args.name = args.actual.name;
 	var item = args.item || { skin: "test", name: phrase.html("interface.item.unrecognized"), explanation: phrase.html("interface.item.unrecognized_explanation") },
@@ -5379,37 +5392,28 @@ function render_item(selector, args) {
 					}
 				}
 			}
-			if (item.type == "weapon" || offhand_types[item.type]) {
-				var t = "",
-					color = "#CC3837";
-				if (0 && parseInt(item.tier) < item.tier)
-					t +=
-						"T" +
-						parseInt(item.tier) +
-						"+ " +
-						phrase.definition("weapon_type", item.wtype || item.type, "name", weapon_types[item.wtype] || offhand_types[item.wtype] || (item.wtype || item.type).toTitleCase());
-				else
-					t +=
-						"T" +
-						to_pretty_float(item.tier) +
-						" " +
-						phrase.definition("weapon_type", item.wtype || item.type, "name", weapon_types[item.wtype] || offhand_types[item.wtype] || (item.wtype || item.type).toTitleCase());
-
-				if (
-					!window.character ||
-					G.classes[character.ctype].mainhand[item.wtype || item.type] ||
-					G.classes[character.ctype].doublehand[item.wtype || item.type] ||
-					G.classes[character.ctype].offhand[item.wtype || item.type]
-				)
-					color = "#56A244";
-
+			// Type: the item's kind with its tier when it has one, green or red by whether this character can use it
+			var type_name = item_type_name(item);
+			if (type_name) {
+				var weapon_like = item.type == "weapon" || offhand_types[item.type],
+					t = (item.tier !== undefined ? "T" + to_pretty_float(item.tier) + " " : "") + type_name,
+					tcolor = "white";
+				if (weapon_like)
+					tcolor =
+						!window.character ||
+						G.classes[character.ctype].mainhand[item.wtype || item.type] ||
+						G.classes[character.ctype].doublehand[item.wtype || item.type] ||
+						G.classes[character.ctype].offhand[item.wtype || item.type]
+							? "#56A244"
+							: "#CC3837";
+				else if (item_type_wearable[item.type]) tcolor = !window.character || !item.class || in_arr(character.ctype, item.class) ? "#56A244" : "#CC3837";
 				html +=
-					"<div style='color: gray;' class='clickable' onclick='stpr(event); render_equip_info(\"" +
-					args.name +
-					"\")'>" +
+					"<div style='color: gray;'" +
+					(weapon_like ? " class='clickable' onclick='stpr(event); render_equip_info(\"" + args.name + "\")'" : "") +
+					">" +
 					phrase.html("interface.item.type") +
 					"<span style='color:white'>:</span><span style='color: " +
-					color +
+					tcolor +
 					";'> " +
 					t +
 					"</span></div>";

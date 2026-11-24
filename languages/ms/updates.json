@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab kini mempunyai dua peluang tambahan untuk menggugurkan Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub kini mempunyai ikon tabnya sendiri.",
 	"update.30_10_26.release.hub_bank": "Bank dalam Hub memaparkan semua ruang anda serentak, menjumlahkan item yang sama dan membolehkan carian mengikut nama (terima kasih kepada CaptainAce).",
-	"update.30_10_26.release.title": "Penyelamatan Reindeer, Cove Mantle dan pembaikan",
 	"update.30_10_26.release.reindeer.title": "Penyelamatan Reindeer",
 	"update.30_10_26.release.reindeer": "Acara Musim Perayaan baharu: Penyelamatan Reindeer! Bantu Santa menghangatkan Reindeer yang membeku di Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer tidak lagi melawan. Ia menunggu dalam keadaan membeku di kem Santa, dan setiap serangan memulihkannya."
+	"update.30_10_26.release.monster_rudolph": "Reindeer tidak lagi melawan. Ia menunggu dalam keadaan membeku di kem Santa, dan setiap serangan memulihkannya.",
+	"update.30_10_26.release.title": "Penyelamatan Reindeer, Peralatan Baharu, Perubahan Cove Mantle & Pembaikan",
+	"update.30_10_26.release.gear.title": "Peralatan Baharu untuk Musim Perayaan",
+	"update.30_10_26.release.gear": "Lima item baharu kini tersedia untuk musim ini. Hasilkan Frostfeather Quiver dan Polar Fur Coat di Leo, atau dapatkan Ice Golem's Crown daripada Ice Golem dan Starlight Scepter daripada Grinch. Anda berpeluang mendapat Sleighbell Charm dengan memulihkan Reindeer milik Santa di kemnya semasa Penyelamatan Reindeer.",
+	"update.30_10_26.release.holiday_icegolem": "Semasa Musim Perayaan, Ice Golem bertarung setiap malam pada pukul 00:00 waktu alam semasa, manakala Franky bertarung pada pukul 23:00.",
+	"update.30_10_26.release.item_type_line": "Kad item kini memaparkan jenis dan tahap perisai, aksesori dan item lain, seperti yang telah dipaparkan pada kad senjata."
 }

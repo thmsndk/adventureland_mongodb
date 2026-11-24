@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab现在额外获得两次掉落Fun Token的判定机会。",
 	"update.30_10_26.release.hub_favicon": "Hub现在有了专属的标签页图标。",
 	"update.30_10_26.release.hub_bank": "Hub银行现在可以一次显示所有储物栏，汇总相同物品的数量，还能按名称搜索（感谢CaptainAce）。",
-	"update.30_10_26.release.title": "驯鹿救援、Cove Mantle 与问题修复",
 	"update.30_10_26.release.reindeer.title": "驯鹿救援",
 	"update.30_10_26.release.reindeer": "节日季全新活动：驯鹿救援！帮助 Santa 让 Winterland 中冻僵的 Reindeer 暖和起来。",
-	"update.30_10_26.release.monster_rudolph": "Reindeer 不再与玩家战斗。它会冻僵在 Santa 的营地里等待救援，每次攻击都会为它恢复生命值。"
+	"update.30_10_26.release.monster_rudolph": "Reindeer 不再与玩家战斗。它会冻僵在 Santa 的营地里等待救援，每次攻击都会为它恢复生命值。",
+	"update.30_10_26.release.title": "驯鹿救援、新装备、Cove Mantle 调整与问题修复",
+	"update.30_10_26.release.gear.title": "全新节日装备",
+	"update.30_10_26.release.gear": "本次节日季新增五件物品。你可以在 Leo 处制作 Frostfeather Quiver 和 Polar Fur Coat，也可以从 Ice Golem 身上获得 Ice Golem's Crown，从 Grinch 身上获得 Starlight Scepter。在驯鹿救援活动中，前往 Santa 的营地治疗他的 Reindeer，有机会获得 Sleighbell Charm。",
+	"update.30_10_26.release.holiday_icegolem": "节日季期间，Ice Golem 每晚世界时间 00:00 出战，Franky 则在 23:00 出战。",
+	"update.30_10_26.release.item_type_line": "现在，物品卡片会显示护甲、饰品及其他物品的类型和阶级，武器卡片此前已经支持此功能。"
 }

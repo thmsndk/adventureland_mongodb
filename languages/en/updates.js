@@ -1,5 +1,13 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Section text in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes", under sprites of: item:frostquiver, item:wintercoat, item:icecrown, item:starlightmace, item:jinglebell. Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.gear": "Five new items are here for the season. Craft Frostfeather Quiver and Polar Fur Coat at Leo, or earn Ice Golem's Crown from the Ice Golem and Starlight Scepter from the Grinch. Healing Santa's Reindeer in Reindeer Rescue at his camp can earn you the Sleighbell Charm.",
+	// Section heading in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.gear.title": "New Holiday Gear",
+	// Improvement listed in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.holiday_icegolem": "During Holiday Season, the Ice Golem fights every night at 00:00 realm time, and Franky fights at 23:00.",
+	// Improvement listed in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.item_type_line": "Item cards now show the type and tier of armor, accessories, and other items, just as weapon cards already do.",
 	// Section text in the [30/10/26] update post "Reindeer Rescue, Cove Mantle and Fixes", under sprites of: monster:rudolph. Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.reindeer": "New Holiday Season event: Reindeer Rescue! Help Santa warm up his frozen Reindeer in Winterland.",
 	// Section heading in the [30/10/26] update post "Reindeer Rescue, Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
@@ -50,8 +58,8 @@ module.exports = {
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() skips neutral and allied Cave characters.",
 	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.mainframe_path_check": "Mainframe respects path_check when using get_nearest_monster({path_check:true}).",
-	// Title of the [30/10/26] update post "Reindeer Rescue, Cove Mantle and Fixes". Keep names from the game and CODE identifiers unchanged.
-	"update.30_10_26.release.title": "Reindeer Rescue, Cove Mantle and Fixes",
+	// Title of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.title": "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes",
 	// Note under item:covemantle (changed) in the change list of the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.item_covemantle": "Cove Mantle now gives +120 attack and +120 bonus damage in Cave of Darkness instead of +240 attack. Lifesteal stays at +24%.",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.

@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab má nyní dvě další šance na upuštění Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub má nyní vlastní ikonu karty prohlížeče.",
 	"update.30_10_26.release.hub_bank": "Banka v Hubu nyní zobrazuje všechny tvoje přihrádky najednou, sčítá počty předmětů a umožňuje je vyhledávat podle názvu (díky CaptainAce).",
-	"update.30_10_26.release.title": "Záchrana soba Reindeer, Cove Mantle a opravy",
 	"update.30_10_26.release.reindeer.title": "Záchrana soba Reindeer",
 	"update.30_10_26.release.reindeer": "Nová událost Svátečního období: Záchrana soba Reindeer! Pomozte Santa zahřát jeho zmrzlého Reindeer v oblasti Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer už nebojuje. Čeká zmrzlý v táboře Santa a každý útok ho léčí."
+	"update.30_10_26.release.monster_rudolph": "Reindeer už nebojuje. Čeká zmrzlý v táboře Santa a každý útok ho léčí.",
+	"update.30_10_26.release.title": "Záchrana soba Reindeer, nové vybavení, změny Cove Mantle a opravy",
+	"update.30_10_26.release.gear.title": "Nové sváteční vybavení",
+	"update.30_10_26.release.gear": "Pro tuto sezónu přibývá pět nových předmětů. Frostfeather Quiver a Polar Fur Coat si můžete vyrobit u Leo, Ice Golem's Crown získat od Ice Golem a Starlight Scepter od Grinch. Za léčení Reindeer patřícího Santa v jeho táboře během události Záchrana soba Reindeer můžete získat Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "Během Svátečního období bojuje Ice Golem každou noc v 00:00 času světa a Franky bojuje ve 23:00.",
+	"update.30_10_26.release.item_type_line": "Karty předmětů nyní zobrazují typ a úroveň zbroje, doplňků a dalších předmětů, stejně jako to už dělají karty zbraní."
 }

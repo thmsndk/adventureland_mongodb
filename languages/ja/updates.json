@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crabに、Fun Tokenをドロップする抽選が2回追加されました。",
 	"update.30_10_26.release.hub_favicon": "Hubに専用のタブアイコンが付きました。",
 	"update.30_10_26.release.hub_bank": "Hubの銀行で、すべての保管枠を一度に表示できるようになり、アイテムの所持数をまとめて表示し、名前で検索できるようになりました（CaptainAceに感謝）。",
-	"update.30_10_26.release.title": "Reindeer救出、Cove Mantleと不具合修正",
 	"update.30_10_26.release.reindeer.title": "Reindeer救出",
 	"update.30_10_26.release.reindeer": "新しい祝祭シーズンイベント「Reindeer救出」！WinterlandでSantaの凍ったReindeerを温めて助けましょう。",
-	"update.30_10_26.release.monster_rudolph": "Reindeerはもう戦いません。Santaのキャンプで凍ったまま待っており、攻撃するたびに回復します。"
+	"update.30_10_26.release.monster_rudolph": "Reindeerはもう戦いません。Santaのキャンプで凍ったまま待っており、攻撃するたびに回復します。",
+	"update.30_10_26.release.title": "Reindeer救出、新装備、Cove Mantleの変更と不具合修正",
+	"update.30_10_26.release.gear.title": "新しい祝祭シーズン装備",
+	"update.30_10_26.release.gear": "今シーズン、5つの新アイテムが登場しました。Frostfeather QuiverとPolar Fur CoatはLeoのところで作成できます。Ice GolemからIce Golem's Crownを、GrinchからStarlight Scepterを入手できます。Reindeer救出でSantaのキャンプにいるReindeerを回復すると、Sleighbell Charmを獲得できることがあります。",
+	"update.30_10_26.release.holiday_icegolem": "祝祭シーズン中、Ice Golemは毎晩ワールド時間00:00に、Frankyは23:00に戦います。",
+	"update.30_10_26.release.item_type_line": "アイテムカードに、防具やアクセサリーなどの種類とティアが表示されるようになりました。武器カードではすでに表示されていたものと同じです。"
 }

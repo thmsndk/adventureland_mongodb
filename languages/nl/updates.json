@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab heeft nu twee extra kansen om Fun Tokens te laten vallen.",
 	"update.30_10_26.release.hub_favicon": "De Hub heeft nu een eigen tabbladpictogram.",
 	"update.30_10_26.release.hub_bank": "De bank in de Hub toont al je vakken tegelijk, telt je voorwerpen bij elkaar op en laat je op naam zoeken (dankzij CaptainAce).",
-	"update.30_10_26.release.title": "Rendierredding, Cove Mantle en verbeteringen",
 	"update.30_10_26.release.reindeer.title": "Rendierredding",
 	"update.30_10_26.release.reindeer": "Nieuw evenement voor de Feestdagen: Rendierredding! Help Santa zijn bevroren Reindeer opwarmen in Winterland.",
-	"update.30_10_26.release.monster_rudolph": "De Reindeer vecht niet meer. Het wacht bevroren in het kamp van Santa, en elke aanval geneest het."
+	"update.30_10_26.release.monster_rudolph": "De Reindeer vecht niet meer. Het wacht bevroren in het kamp van Santa, en elke aanval geneest het.",
+	"update.30_10_26.release.title": "Rendierredding, nieuwe uitrusting, wijzigingen aan Cove Mantle en verbeteringen",
+	"update.30_10_26.release.gear.title": "Nieuwe uitrusting voor de Feestdagen",
+	"update.30_10_26.release.gear": "Er zijn vijf nieuwe voorwerpen voor de feestdagen. Maak de Frostfeather Quiver en Polar Fur Coat bij Leo, of verdien Ice Golem's Crown door de Ice Golem te verslaan en Starlight Scepter door de Grinch te verslaan. Door Santa's Reindeer in zijn kamp te genezen tijdens Rendierredding maak je kans op de Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "Tijdens Feestdagen vecht de Ice Golem elke nacht om 00:00 uur volgens de wereldklok, en Franky vecht om 23:00 uur.",
+	"update.30_10_26.release.item_type_line": "Voorwerpenkaarten tonen nu het type en niveau van harnassen, accessoires en andere voorwerpen, net zoals wapenkaarten dat al deden."
 }

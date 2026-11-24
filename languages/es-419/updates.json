@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab ahora tiene dos oportunidades adicionales de soltar Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Hub ahora tiene su propio ícono de pestaña.",
 	"update.30_10_26.release.hub_bank": "El banco del Hub muestra todos tus compartimentos a la vez, muestra la cantidad total de cada objeto y permite buscarlos por nombre (gracias a CaptainAce).",
-	"update.30_10_26.release.title": "Rescate del Reindeer, Cove Mantle y correcciones",
 	"update.30_10_26.release.reindeer.title": "Rescate del Reindeer",
 	"update.30_10_26.release.reindeer": "¡Nuevo evento de Temporada navideña: Rescate del Reindeer! Ayuda a Santa a calentar a su Reindeer congelado en Winterland.",
-	"update.30_10_26.release.monster_rudolph": "El Reindeer ya no pelea. Ahora espera congelado en el campamento de Santa, y cada ataque lo cura."
+	"update.30_10_26.release.monster_rudolph": "El Reindeer ya no pelea. Ahora espera congelado en el campamento de Santa, y cada ataque lo cura.",
+	"update.30_10_26.release.title": "Rescate del Reindeer, nuevo equipo, cambios en Cove Mantle y correcciones",
+	"update.30_10_26.release.gear.title": "Nuevo equipo de Temporada navideña",
+	"update.30_10_26.release.gear": "Llegan cinco objetos nuevos para la temporada. Fabrica Frostfeather Quiver y Polar Fur Coat con Leo, o consigue Ice Golem's Crown del Ice Golem y Starlight Scepter del Grinch. Si curas al Reindeer de Santa en su campamento durante Rescate del Reindeer, puedes obtener Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "Durante la Temporada navideña, el Ice Golem aparece para luchar todas las noches a las 00:00, hora del mundo, y Franky a las 23:00.",
+	"update.30_10_26.release.item_type_line": "Las tarjetas de los objetos ahora muestran el tipo y el nivel de las armaduras, los accesorios y otros objetos, igual que ya lo hacen las tarjetas de armas."
 }

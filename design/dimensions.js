@@ -1167,4 +1167,7 @@ Object.assign(positions, {"stonegaze": ["rawitems", 0, 5], "mummyhex": ["rawitem
 
 // The Witch's Cipher, Witching Season gear, the Horseman's helmet, Sinister Laugh and Spooked! (from cell 19,5).
 Object.assign(positions, {"verdantspore": ["rawitems", 19, 5], "frostscale": ["rawitems", 0, 6], "embercoal": ["rawitems", 1, 6], "gloomfeather": ["rawitems", 2, 6], "witchparcel": ["rawitems", 3, 6], "cipherdraught": ["rawitems", 4, 6], "crookedkey": ["rawitems", 5, 6], "patchbuckler": ["rawitems", 6, 6], "blackcatbell": ["rawitems", 7, 6], "nightmarketsash": ["rawitems", 8, 6], "hexweavegloves": ["rawitems", 9, 6], "candleboots": ["rawitems", 10, 6], "witchlightmantle": ["rawitems", 11, 6], "laughingbook": ["rawitems", 12, 6], "horsemanpumpkin": ["rawitems", 13, 6], "emote_sinisterlaugh": ["rawitems", 14, 6], "condition_spooked": ["rawitems", 15, 6]});
+
+// Holiday Season 2026 gear (from cell 16,6).
+Object.assign(positions, {"frostquiver": ["rawitems", 16, 6], "wintercoat": ["rawitems", 17, 6], "icecrown": ["rawitems", 18, 6], "starlightmace": ["rawitems", 19, 6], "jinglebell": ["rawitems", 0, 7]});
 dimensions["manyeye"] = dimensions["oneeye"].slice();

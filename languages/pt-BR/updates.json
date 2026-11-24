@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab agora tem duas chances extras de deixar Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "O Hub agora tem seu próprio ícone de aba.",
 	"update.30_10_26.release.hub_bank": "O banco do Hub mostra todos os seus compartimentos de uma vez, soma as quantidades dos seus itens e permite buscá-los pelo nome (graças a CaptainAce).",
-	"update.30_10_26.release.title": "Resgate da Rena, Cove Mantle e correções",
 	"update.30_10_26.release.reindeer.title": "Resgate da Rena",
 	"update.30_10_26.release.reindeer": "Novo evento da Temporada de Festas: Resgate da Rena! Ajude Santa a aquecer sua Reindeer congelada em Winterland.",
-	"update.30_10_26.release.monster_rudolph": "A Reindeer não luta mais. Ela fica congelada no acampamento de Santa, e cada ataque a cura."
+	"update.30_10_26.release.monster_rudolph": "A Reindeer não luta mais. Ela fica congelada no acampamento de Santa, e cada ataque a cura.",
+	"update.30_10_26.release.title": "Resgate da Rena, novos equipamentos, mudanças em Cove Mantle e correções",
+	"update.30_10_26.release.gear.title": "Novos equipamentos da Temporada de Festas",
+	"update.30_10_26.release.gear": "Cinco novos itens chegaram para a temporada. Fabrique Frostfeather Quiver e Polar Fur Coat com Leo, ou obtenha Ice Golem's Crown do Ice Golem e Starlight Scepter do Grinch. Ao curar a Reindeer de Santa no acampamento dele durante o Resgate da Rena, você pode ganhar o Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "Durante a Temporada de Festas, o Ice Golem luta todas as noites às 00:00 no horário do mundo, e Franky luta às 23:00.",
+	"update.30_10_26.release.item_type_line": "Os cards de itens agora mostram o tipo e o nível de armaduras, acessórios e outros itens, assim como os cards de armas já mostram."
 }

@@ -4756,6 +4756,14 @@ module.exports = {
 	"docs.guide.event-holidayseason.you-can-find-santa-with-rudolph-to-the": "You can find Santa with Rudolph to the north of the Arctic Bee's.",
 	// docs/guide/event-holidayseason.html, beside a Reindeer Rescue button that opens its guide. Keep Santa, Winterland and Reindeer unchanged; attacking the frozen Reindeer heals it.
 	"docs.guide.event-holidayseason.reindeer": "Visit Santa's camp in Winterland and help warm up his frozen Reindeer by attacking it.",
+	// docs/guide/event-holidayseason.html, beside the Ice Golem: its holiday nights. Keep Ice Golem, Franky and Holiday Season names as the catalog writes them; 00:00 and 23:00 are on the realm clock.
+	"docs.guide.event-holidayseason.icegolem": "During Holiday Season, the Ice Golem fights every night at 00:00 realm time, and Franky fights at 23:00.",
+	// docs/guide/event-holidayseason.html, beside the three new items' icons: where each comes from. Keep item, monster and NPC names; the Charm is a chance reward for healing the Reindeer in Reindeer Rescue.
+	"docs.guide.event-holidayseason.gear": "The Ice Golem drops Ice Golem's Crown, and the Grinch drops Starlight Scepter. Healing Santa's Reindeer in Reindeer Rescue at his camp can earn you the Sleighbell Charm.",
+	// docs/guide/event-holidayseason.html, above Leo's two recipes drawn as item icons. Keep Leo, item names and Winterland; Candy Canes drop only during Holiday Season.
+	"docs.guide.event-holidayseason.recipes": "Leo's recipes are available all year. Frostfeather Quiver uses an Agile Quiver +5, and Polar Fur Coat uses a Super Sweater. Candy Canes are holiday drops. Every other ingredient comes from Winterland monsters.",
+	// docs/guide/event-holidayseason.html CODE section, above the recipe data and the crafting example. Keep auto_craft("wintercoat"), G.craft.wintercoat, Leo and Polar Fur Coat unchanged.
+	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") crafts the Polar Fur Coat at Leo when your character carries the ingredients and gold, and G.craft.wintercoat lists what it needs.",
 	// docs/guide/event-holidayseason.html:14; Documentation prose. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Keep names: ["Holiday Spirit"].
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "You can get a Holiday Spirit buff by interacting with the New Years Tree",
 	// docs/guide/event-icegolem.html:2; Documentation p prose block. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Keep names: ["Ice Golem"].

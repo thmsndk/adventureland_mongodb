@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab har nå to ekstra sjanser til å slippe Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Hub har nå sitt eget faneikon.",
 	"update.30_10_26.release.hub_bank": "Banken i Hub viser alle rommene dine samtidig, teller sammen gjenstandene dine og lar deg søke etter dem på navn (takket være CaptainAce).",
-	"update.30_10_26.release.title": "Redningen av Reindeer, Cove Mantle og rettelser",
 	"update.30_10_26.release.reindeer.title": "Redningen av Reindeer",
 	"update.30_10_26.release.reindeer": "Ny Høytid-begivenhet: Redningen av Reindeer! Hjelp Santa med å varme opp det frosne Reindeer i Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer slåss ikke lenger. Det venter frossent i leiren til Santa, og hvert angrep helbreder det."
+	"update.30_10_26.release.monster_rudolph": "Reindeer slåss ikke lenger. Det venter frossent i leiren til Santa, og hvert angrep helbreder det.",
+	"update.30_10_26.release.title": "Redningen av Reindeer, nytt utstyr, endringer i Cove Mantle og rettelser",
+	"update.30_10_26.release.gear.title": "Nytt utstyr til Høytid",
+	"update.30_10_26.release.gear": "Fem nye gjenstander er her for sesongen. Lag Frostfeather Quiver og Polar Fur Coat hos Leo, eller få Ice Golem's Crown fra Ice Golem og Starlight Scepter fra Grinch. Ved å helbrede Reindeer til Santa i Redningen av Reindeer ved leiren hans kan du få Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "Under Høytid kjemper Ice Golem hver natt kl. 00:00 etter klokken i verdenen, og Franky kjemper kl. 23:00.",
+	"update.30_10_26.release.item_type_line": "Gjenstandskort viser nå type og nivå for rustning, tilbehør og andre gjenstander, slik våpenkort allerede gjør."
 }

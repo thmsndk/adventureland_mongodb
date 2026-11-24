@@ -352,6 +352,27 @@ var craft={
 		],
 		"cost":480000,
 	},
+	// Holiday Season 2026: winter upgrades of two holiday items, at Leo all year (the exact levels keep a +7 or +9 safe)
+	"frostquiver":{
+		"items":[
+			[1,"t2quiver",5],
+			[20,"frostcore"],
+			[100,"essenceoffrost"],
+			[300,"bfur"],
+			[1,"candycane"],
+		],
+		"cost":4000000,
+	},
+	"wintercoat":{
+		"items":[
+			[1,"sweaterhs",0],
+			[200,"leather"],
+			[10,"frostcore"],
+			[1,"btusk"],
+			[1,"candycane"],
+		],
+		"cost":4000000,
+	},
 	"merry":{
 		"items":[
 			[1,"bow"],

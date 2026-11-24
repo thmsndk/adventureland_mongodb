@@ -4,8 +4,8 @@ module.exports = [
 		phrase: "update.30_10_26.release",
 		deployed: null,
 		date: "[30/10/26]",
-		priority: 1,
-		title: "Reindeer Rescue, Cove Mantle and Fixes",
+		priority: 2,
+		title: "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes",
 		cover: "monster:rudolph",
 		highlights: [
 			{
@@ -13,6 +13,12 @@ module.exports = [
 				title: "Reindeer Rescue",
 				note: "New Holiday Season event: Reindeer Rescue! Help Santa warm up his frozen Reindeer in Winterland.",
 				show: ["monster:rudolph"],
+			},
+			{
+				key: "gear",
+				title: "New Holiday Gear",
+				note: "Five new items are here for the season. Craft Frostfeather Quiver and Polar Fur Coat at Leo, or earn Ice Golem's Crown from the Ice Golem and Starlight Scepter from the Grinch. Healing Santa's Reindeer in Reindeer Rescue at his camp can earn you the Sleighbell Charm.",
+				show: ["item:frostquiver", "item:wintercoat", "item:icecrown", "item:starlightmace", "item:jinglebell"],
 			},
 		],
 		changes: [
@@ -42,6 +48,14 @@ module.exports = [
 			{ changed: "monster:rudolph", fields: { hp: [12000000, 4000000], xp: [2000000, 4000000], attack: [1600, 80], range: [999999, 20], frequency: [10, 1], resistance: [1200, 0], armor: [1200, 0], mp: [240000, 80000], cooperative: [null, true], passive: [null, true], stationary: [null, true], "rescue.start": [null, 0.08], "rescue.drain": [null, 0.00025], "rescue.floor": [null, 0.03], "rescue.color": [null, "#E0493E"] }, note: "The Reindeer no longer fights. It waits frozen at Santa's camp, and every attack heals it." },
 			{ new: "article:event-reindeer" },
 			{ changed: "drop:monsters.rudolph", rows: [[[1, "coal"], [1, "rednose"], [1, "iceskates"]], [[3, "candycane", 2], [2, "hotchocolate"], [0.5, "rednose"], [0.01, "iceskates"]]] },
+			{ improved: "holiday_icegolem", note: "During Holiday Season, the Ice Golem fights every night at 00:00 realm time, and Franky fights at 23:00." },
+			{ improved: "item_type_line", note: "Item cards now show the type and tier of armor, accessories, and other items, just as weapon cards already do." },
+			{ new: "item:wintercoat" },
+			{ new: "item:icecrown" },
+			{ new: "item:starlightmace" },
+			{ new: "item:frostquiver" },
+			{ new: "item:jinglebell" },
+			{ changed: "set:holidays", fields: { items: [["xmashat", "xmassweater", "xmasshoes", "xmaspants", "mittens", "supermittens", "santasbelt", "ornamentstaff", "candycanesword", "merry", "orbofsc", "mearring", "xmace", "ringhs", "sweaterhs", "wbookhs", "orboftemporal"], ["xmashat", "xmassweater", "xmasshoes", "xmaspants", "mittens", "supermittens", "santasbelt", "ornamentstaff", "candycanesword", "merry", "orbofsc", "mearring", "xmace", "ringhs", "sweaterhs", "wbookhs", "orboftemporal", "wintercoat", "starlightmace", "jinglebell"]] } },
 		],
 	},
 	{

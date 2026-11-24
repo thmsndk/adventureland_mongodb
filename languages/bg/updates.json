@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab вече има още два шанса да пусне Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub вече има собствена икона на раздела.",
 	"update.30_10_26.release.hub_bank": "Банката в Hub вече показва всичките ти отделения наведнъж, обобщава броя на предметите и позволява търсене по име (благодарение на CaptainAce).",
-	"update.30_10_26.release.title": "Спасяването на Reindeer, Cove Mantle и поправки",
 	"update.30_10_26.release.reindeer.title": "Спасяването на Reindeer",
 	"update.30_10_26.release.reindeer": "Ново събитие за Празничен сезон: Спасяването на Reindeer! Помогни на Santa да стопли замръзналия си Reindeer във Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer вече не се бие. Той чака замръзнал в лагера на Santa и всяка атака го лекува."
+	"update.30_10_26.release.monster_rudolph": "Reindeer вече не се бие. Той чака замръзнал в лагера на Santa и всяка атака го лекува.",
+	"update.30_10_26.release.title": "Спасяването на Reindeer, ново оборудване, промени по Cove Mantle и поправки",
+	"update.30_10_26.release.gear.title": "Ново празнично оборудване",
+	"update.30_10_26.release.gear": "За сезона пристигат пет нови предмета. Изработи Frostfeather Quiver и Polar Fur Coat при Leo или вземи Ice Golem's Crown от Ice Golem и Starlight Scepter от Grinch. Лекуването на Reindeer на Santa в лагера му по време на Спасяването на Reindeer може да ти донесе Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "По време на Празничен сезон Ice Golem се бие всяка нощ в 00:00 часа по часовника на света, а Franky се бие в 23:00.",
+	"update.30_10_26.release.item_type_line": "Картите на предметите вече показват вида и нивото на бронята, аксесоарите и другите предмети, както вече го правят картите на оръжията."
 }

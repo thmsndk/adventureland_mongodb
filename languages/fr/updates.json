@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab a désormais deux chances supplémentaires de laisser tomber des Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "Le Hub a désormais sa propre icône d’onglet.",
 	"update.30_10_26.release.hub_bank": "La banque du Hub affiche tous vos compartiments à la fois, regroupe les quantités de vos objets et permet de les rechercher par nom (merci à CaptainAce).",
-	"update.30_10_26.release.title": "Sauvetage du Reindeer, Cove Mantle et correctifs",
 	"update.30_10_26.release.reindeer.title": "Sauvetage du Reindeer",
 	"update.30_10_26.release.reindeer": "Nouvel événement des Fêtes de fin d’année : Sauvetage du Reindeer ! Aidez Santa à réchauffer son Reindeer gelé dans Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Le Reindeer ne se bat plus. Il attend, gelé, au camp de Santa, et chaque attaque le soigne."
+	"update.30_10_26.release.monster_rudolph": "Le Reindeer ne se bat plus. Il attend, gelé, au camp de Santa, et chaque attaque le soigne.",
+	"update.30_10_26.release.title": "Sauvetage du Reindeer, nouvel équipement, changements de Cove Mantle et correctifs",
+	"update.30_10_26.release.gear.title": "Nouvel équipement des Fêtes",
+	"update.30_10_26.release.gear": "Cinq nouveaux objets sont disponibles pour la saison. Fabrique le Frostfeather Quiver et le Polar Fur Coat chez Leo, ou obtiens l’Ice Golem's Crown auprès de l’Ice Golem et le Starlight Scepter auprès du Grinch. En soignant le Reindeer de Santa au camp de Santa pendant le Sauvetage du Reindeer, tu as une chance d’obtenir le Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "Pendant les Fêtes de fin d’année, l’Ice Golem entre en combat chaque nuit à 00 h 00, heure du monde, et Franky à 23 h 00.",
+	"update.30_10_26.release.item_type_line": "Les cartes d’objet affichent désormais le type et le palier des armures, des accessoires et des autres objets, comme c’était déjà le cas pour les armes."
 }

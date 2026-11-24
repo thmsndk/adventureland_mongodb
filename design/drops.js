@@ -370,6 +370,7 @@ var drops = {
 			[5, "frozenkey"],
 			[10, "essenceoffrost"],
 			[1, "frostcore", 5],
+			[0.06, "icecrown"], // Holiday Season 2026
 		],
 		fireroamer: [
 			[1.0 / 1442, "orbofstr"],
@@ -479,6 +480,7 @@ var drops = {
 			[2, "hotchocolate"],
 			[0.5, "rednose"],
 			[0.01, "iceskates"],
+			[0.03, "jinglebell"], // Holiday Season 2026
 		],
 		pinkgoo: [
 			[0.3, "cupid"],
@@ -542,6 +544,7 @@ var drops = {
 			[1.0 / 10000, "dkey"],
 			[10, "iceskates"],
 			[1, "sweaterhs"],
+			[0.03, "starlightmace"], // Holiday Season 2026: the star he took from the New Year Tree
 		],
 		bigbird: [
 			[0.05, "feather0"],

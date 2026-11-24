@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab тепер має ще два шанси на випадіння Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub тепер має власну піктограму вкладки.",
 	"update.30_10_26.release.hub_bank": "Банк Hub тепер показує всі ваші комірки одночасно, підраховує кількість предметів і дає змогу шукати їх за назвою (дякуємо CaptainAce).",
-	"update.30_10_26.release.title": "Порятунок Reindeer, Cove Mantle та виправлення",
 	"update.30_10_26.release.reindeer.title": "Порятунок Reindeer",
 	"update.30_10_26.release.reindeer": "Нова подія Святкової пори: Порятунок Reindeer! Допоможіть Santa зігріти свого замерзлого Reindeer у Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer більше не б’ється. Він чекає замерзлим у таборі Santa, і кожна атака його лікує."
+	"update.30_10_26.release.monster_rudolph": "Reindeer більше не б’ється. Він чекає замерзлим у таборі Santa, і кожна атака його лікує.",
+	"update.30_10_26.release.title": "Порятунок Reindeer, нове спорядження, зміни Cove Mantle та виправлення",
+	"update.30_10_26.release.gear.title": "Нове святкове спорядження",
+	"update.30_10_26.release.gear": "До свята додано п’ять нових предметів. Створюйте Frostfeather Quiver і Polar Fur Coat у Leo або здобувайте Ice Golem's Crown з Ice Golem, а Starlight Scepter — з Grinch. За зцілення Reindeer у таборі Santa під час події Порятунок Reindeer можна отримати Sleighbell Charm.",
+	"update.30_10_26.release.holiday_icegolem": "Під час Святкової пори Ice Golem б’ється щоночі о 00:00 за часом світу, а Franky — о 23:00.",
+	"update.30_10_26.release.item_type_line": "Тепер на картках предметів відображаються тип і рівень обладунків, аксесуарів та інших предметів, як це вже було на картках зброї."
 }

@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab giờ có thêm hai lượt thử rơi Fun Token.",
 	"update.30_10_26.release.hub_favicon": "Hub giờ có biểu tượng tab riêng.",
 	"update.30_10_26.release.hub_bank": "Ngân hàng trong Hub hiển thị tất cả các ngăn cùng lúc, cộng tổng số lượng từng vật phẩm và cho phép tìm kiếm theo tên (cảm ơn CaptainAce).",
-	"update.30_10_26.release.title": "Giải cứu Reindeer, Cove Mantle và các bản sửa lỗi",
 	"update.30_10_26.release.reindeer.title": "Giải cứu Reindeer",
 	"update.30_10_26.release.reindeer": "Sự kiện mới trong Mùa lễ hội: Giải cứu Reindeer! Giúp Santa làm ấm Reindeer bị đóng băng của ông tại Winterland.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer không còn chiến đấu nữa. Nó nằm chờ trong tình trạng đóng băng tại trại của Santa, và mọi đòn tấn công đều hồi máu cho nó."
+	"update.30_10_26.release.monster_rudolph": "Reindeer không còn chiến đấu nữa. Nó nằm chờ trong tình trạng đóng băng tại trại của Santa, và mọi đòn tấn công đều hồi máu cho nó.",
+	"update.30_10_26.release.title": "Giải cứu Reindeer, trang bị mới, thay đổi của Cove Mantle và các bản sửa lỗi",
+	"update.30_10_26.release.gear.title": "Trang bị mới cho Mùa lễ hội",
+	"update.30_10_26.release.gear": "Có 5 vật phẩm mới cho mùa lễ hội này. Chế tạo Frostfeather Quiver và Polar Fur Coat tại Leo, hoặc nhận Ice Golem's Crown từ Ice Golem và Starlight Scepter từ Grinch. Bạn có cơ hội nhận được Sleighbell Charm khi hồi máu cho Reindeer của Santa tại trại của ông trong sự kiện Giải cứu Reindeer.",
+	"update.30_10_26.release.holiday_icegolem": "Trong Mùa lễ hội, Ice Golem chiến đấu vào mỗi đêm lúc 00:00 theo giờ thế giới, còn Franky chiến đấu lúc 23:00.",
+	"update.30_10_26.release.item_type_line": "Thẻ vật phẩm giờ đây hiển thị loại và bậc của giáp, phụ kiện và các vật phẩm khác, giống như thẻ vũ khí đã hiển thị từ trước."
 }

@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "أصبح لدى Giga Crab فرصتان إضافيتان لإسقاط Fun Tokens.",
 	"update.30_10_26.release.hub_favicon": "أصبح لدى Hub الآن رمز خاص بعلامة التبويب.",
 	"update.30_10_26.release.hub_bank": "يعرض بنك Hub جميع خاناتك دفعة واحدة، ويجمع أعداد العناصر المتطابقة، ويتيح البحث عنها حسب الاسم (شكرًا لـ CaptainAce).",
-	"update.30_10_26.release.title": "إنقاذ الرنة، ⁦Cove Mantle⁩ وإصلاحات",
 	"update.30_10_26.release.reindeer.title": "إنقاذ الرنة",
 	"update.30_10_26.release.reindeer": "فعالية جديدة في موسم الأعياد: إنقاذ الرنة! ساعدوا Santa على تدفئة Reindeer المتجمّد في Winterland.",
-	"update.30_10_26.release.monster_rudolph": "لم يعد Reindeer يقاتل. بل ينتظر متجمّدًا في معسكر Santa، وكل هجوم يشفيه."
+	"update.30_10_26.release.monster_rudolph": "لم يعد Reindeer يقاتل. بل ينتظر متجمّدًا في معسكر Santa، وكل هجوم يشفيه.",
+	"update.30_10_26.release.title": "إنقاذ الرنة، معدات جديدة، تغييرات Cove Mantle وإصلاحات",
+	"update.30_10_26.release.gear.title": "معدات جديدة لموسم الأعياد",
+	"update.30_10_26.release.gear": "وصلت خمسة عناصر جديدة لهذا الموسم. اصنعوا Frostfeather Quiver وPolar Fur Coat لدى Leo، أو احصلوا على Ice Golem's Crown من Ice Golem وStarlight Scepter من Grinch. وقد تحصلون على Sleighbell Charm عند شفاء Reindeer الخاص بـ Santa في فعالية إنقاذ الرنة في معسكر Santa.",
+	"update.30_10_26.release.holiday_icegolem": "خلال موسم الأعياد، يقاتل Ice Golem كل ليلة عند الساعة 00:00 بتوقيت العالم، ويقاتل Franky عند الساعة 23:00.",
+	"update.30_10_26.release.item_type_line": "تعرض بطاقات العناصر الآن النوع والفئة للدروع والإكسسوارات وغيرها من العناصر، تمامًا كما تفعل بطاقات الأسلحة بالفعل."
 }

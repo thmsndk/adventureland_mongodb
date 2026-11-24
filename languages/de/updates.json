@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab hat jetzt zwei zusätzliche Chancen, Fun Tokens fallen zu lassen.",
 	"update.30_10_26.release.hub_favicon": "Der Hub hat jetzt ein eigenes Tab-Symbol.",
 	"update.30_10_26.release.hub_bank": "Die Bank im Hub zeigt alle deine Fächer auf einmal, zählt deine Gegenstände zusammen und kann nach Namen suchen (dank CaptainAce).",
-	"update.30_10_26.release.title": "Rentier-Rettung, Cove Mantle und Fehlerbehebungen",
 	"update.30_10_26.release.reindeer.title": "Rentier-Rettung",
 	"update.30_10_26.release.reindeer": "Neues Event zu den Festtagen: Rentier-Rettung! Hilf Santa, sein eingefrorenes Reindeer in Winterland aufzuwärmen.",
-	"update.30_10_26.release.monster_rudolph": "Das Reindeer kämpft nicht mehr. Es wartet eingefroren in Santas Lager, und jeder Angriff heilt es."
+	"update.30_10_26.release.monster_rudolph": "Das Reindeer kämpft nicht mehr. Es wartet eingefroren in Santas Lager, und jeder Angriff heilt es.",
+	"update.30_10_26.release.title": "Rentier-Rettung, neue Ausrüstung, Änderungen am Cove Mantle & Fehlerbehebungen",
+	"update.30_10_26.release.gear.title": "Neue Ausrüstung für die Festtage",
+	"update.30_10_26.release.gear": "Fünf neue Gegenstände gibt es jetzt zur Saison. Stelle Frostfeather Quiver und Polar Fur Coat bei Leo her oder erhalte Ice Golem's Crown vom Ice Golem und Starlight Scepter vom Grinch. Wenn du Santas Reindeer während Rentier-Rettung in seinem Lager heilst, kannst du den Sleighbell Charm erhalten.",
+	"update.30_10_26.release.holiday_icegolem": "Während der Festtage kämpft der Ice Golem jede Nacht um 00:00 Uhr nach der Weltuhr, und Franky kämpft um 23:00 Uhr.",
+	"update.30_10_26.release.item_type_line": "Auf den Item-Karten werden jetzt Typ und Stufe von Rüstungen, Accessoires und anderen Gegenständen angezeigt, so wie es bei Waffen schon der Fall ist."
 }

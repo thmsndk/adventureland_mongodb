@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab mostantól két további eséllyel dobhat Fun Token zsákmányt.",
 	"update.30_10_26.release.hub_favicon": "A Hub mostantól saját böngészőlap-ikonnal rendelkezik.",
 	"update.30_10_26.release.hub_bank": "A Hub bankja mostantól egyszerre mutatja az összes rekeszedet, összesíti a tárgyak darabszámát, és név alapján is kereshetsz bennük (köszönet CaptainAce-nek).",
-	"update.30_10_26.release.title": "Reindeer-mentés, Cove Mantle és javítások",
 	"update.30_10_26.release.reindeer.title": "Reindeer-mentés",
 	"update.30_10_26.release.reindeer": "Új Ünnepi időszak esemény: Reindeer-mentés! Segíts Santa munkájában: melegítsd fel a jégbe fagyott Reindeer-t Winterland területén!",
-	"update.30_10_26.release.monster_rudolph": "A Reindeer már nem harcol. Jégbe fagyva vár Santa táborában, és minden támadás gyógyítja."
+	"update.30_10_26.release.monster_rudolph": "A Reindeer már nem harcol. Jégbe fagyva vár Santa táborában, és minden támadás gyógyítja.",
+	"update.30_10_26.release.title": "Reindeer-mentés, új felszerelések, Cove Mantle módosításai és javítások",
+	"update.30_10_26.release.gear.title": "Új ünnepi felszerelések",
+	"update.30_10_26.release.gear": "Az ünnepi időszakra öt új tárgy érkezett. A Frostfeather Quiver és a Polar Fur Coat Leo-nál készíthető el, az Ice Golem's Crown az Ice Golem, a Starlight Scepter pedig a Grinch zsákmánya. Ha a táborában meggyógyítod Santa Reindeer-jét a Reindeer-mentés során, megszerezheted a Sleighbell Charmot.",
+	"update.30_10_26.release.holiday_icegolem": "Az Ünnepi időszak alatt az Ice Golem minden éjjel 00:00-kor harcol a világ ideje szerint, Franky pedig 23:00-kor.",
+	"update.30_10_26.release.item_type_line": "A tárgykártyákon mostantól a páncélok, kiegészítők és egyéb tárgyak Típusa és szintje is látható, ahogy a fegyverkártyákon eddig is."
 }

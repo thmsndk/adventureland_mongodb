@@ -179,6 +179,7 @@ test("the Reindeer's rewards are holiday items and every phrase exists", () => {
 		"hotchocolate",
 		"rednose",
 		"iceskates",
+		"jinglebell",
 	]);
 	for (const id of [
 		"hurt",

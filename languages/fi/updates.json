@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab saa nyt kaksi lisämahdollisuutta pudottaa Fun Token -esineitä.",
 	"update.30_10_26.release.hub_favicon": "Hubilla on nyt oma välilehtikuvake.",
 	"update.30_10_26.release.hub_bank": "Hubin pankki näyttää nyt kaikki lokerosi kerralla, laskee esineiden kokonaismäärät ja mahdollistaa niiden etsimisen nimen perusteella (kiitos CaptainAce).",
-	"update.30_10_26.release.title": "Reindeerin pelastus, Cove Mantle ja korjaukset",
 	"update.30_10_26.release.reindeer.title": "Reindeerin pelastus",
 	"update.30_10_26.release.reindeer": "Uusi Juhlakauden tapahtuma: Reindeerin pelastus! Auta Santaa lämmittämään jäätynyt Reindeer Winterlandissa.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer ei enää taistele. Se odottaa jäätyneenä Santan leirissä, ja jokainen hyökkäys parantaa sitä."
+	"update.30_10_26.release.monster_rudolph": "Reindeer ei enää taistele. Se odottaa jäätyneenä Santan leirissä, ja jokainen hyökkäys parantaa sitä.",
+	"update.30_10_26.release.title": "Reindeerin pelastus, uudet varusteet, Cove Mantle -muutokset ja korjaukset",
+	"update.30_10_26.release.gear.title": "Uudet Juhlakauden varusteet",
+	"update.30_10_26.release.gear": "Viisi uutta esinettä on nyt saatavilla tätä kautta varten. Valmista Frostfeather Quiver ja Polar Fur Coat Leolla tai hanki Ice Golem's Crown Ice Golemiltä ja Starlight Scepter Grinchiltä. Santan Reindeerin parantamisesta Reindeerin pelastuksessa Santan leirissä voi saada Sleighbell Charmin.",
+	"update.30_10_26.release.holiday_icegolem": "Juhlakauden aikana Ice Golem taistelee joka yö klo 00.00 maailman aikaa, ja Franky taistelee klo 23.00.",
+	"update.30_10_26.release.item_type_line": "Esinekorteissa näytetään nyt haarniskojen, asusteiden ja muiden esineiden tyyppi ja taso, kuten aselapuissa jo näytetään."
 }

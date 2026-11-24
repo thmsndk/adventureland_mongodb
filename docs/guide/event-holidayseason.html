@@ -14,6 +14,21 @@
 	</p>
 
 	<p>
+		<span class='holiday-icegolem' style='float:left; margin-right: 10px'></span> {{ phrase("docs.guide.event-holidayseason.icegolem") }}
+		<span style='display:block; clear:both'></span>
+	</p>
+
+	<p>
+		<span class='holiday-gear' style='float:left; margin-right: 10px'></span> {{ phrase("docs.guide.event-holidayseason.gear") }}
+		<span style='display:block; clear:both'></span>
+	</p>
+
+	<p>
+		{{ phrase("docs.guide.event-holidayseason.recipes") }}
+		<div class='holiday-recipes' style='margin-top: 6px'></div>
+	</p>
+
+	<p>
 		<div style='padding: 0px; border: 4px solid #2B5B89; display: inline-block; font-size: 0px; vertical-align: text-bottom'><img src="/images/static/newyear_tree.png" style='height: 200px'/></div>
 		<div style='vertical-align: top; display: inline-block; width: 320px'>
 			{{ phrase("docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by") }} <br />
@@ -31,7 +46,7 @@
 
 	<p>
 		{{ phrase("docs.guide.event-holidayseason.the-holiday-spirit-set-includes-many-items-some") }}
-		<div style='margin-top: -16px; text-align: left'><span class='eitemh0'></span> <span class='eitemh1'></span> <span class='eitemh2'></span> <span class='eitemh3'></span> <span class='eitemh4'></span> <span class='eitemh5'></span> <span class='eitemh6'></span> <span class='eitemh7'></span> <span class='eitemh8'></span> <span class='eitemh9'></span> <span class='eitemh10'></span> <span class='eitemh11'></span> <span class='eitemh12'></span> <span class='eitemh13'></span> <span class='eitemh14'></span> <span class='eitemh15'></span></div>
+		<div class='holiday-set' style='margin-top: -16px; text-align: left'></div>
 	</p>
 
 	<p>
@@ -73,6 +88,36 @@ auto_craft("xbox"); // 2 methods to craft the "xbox"
 craft(locate_item("x0"),locate_item("x1"),locate_item("x2"),locate_item("x3"),locate_item("x4"),locate_item("x5"),locate_item("x6"),locate_item("x7"),locate_item("x8"));
 </div>
 
+	<p>{{ phrase("docs.guide.event-holidayseason.code") }}</p>
+<!-- prettier-ignore -->
+<div class='code' id='holiday-craft-data'>// G.craft.wintercoat: what Leo needs for the Polar Fur Coat
+{
+	items: [
+		[1, "sweaterhs", 0], // [quantity, item, level]: one Super Sweater at exactly +0
+		[200, "leather"],
+		[10, "frostcore"],
+		[1, "btusk"],
+		[1, "candycane"],
+	],
+	cost: 4000000,          // Gold, paid when it is crafted
+}
+// auto_craft("wintercoat") resolves with the new coat's inventory slot in num:
+{ success: true, response: "craft", place: "craft", name: "wintercoat", num: 12, cevent: true }
+// Before asking the server, it rejects with { reason: "items" } (something is missing, or the
+// sweater is not +0), { reason: "gold" } or { reason: "recipe" }. The server can refuse with
+// { failed: true, reason: "distance", response: "distance", place: "craft" } (stand next to Leo),
+// or with "inventory_full", "item_locked" and the other reasons on the craft page.</div>
+<!-- prettier-ignore -->
+<div class='code' id='holiday-craft-code'>// Walk to Leo and craft the Polar Fur Coat
+async function craft_polar_fur_coat() {
+	await smart_move(find_npc("craftsman"));
+	const data = await auto_craft("wintercoat");
+	game_log("Crafted " + G.items[data.name].name);
+}
+
+craft_polar_fur_coat().catch((data) => game_log("Not yet: " + data.reason));</div>
+	<p><a href="/docs/code/functions/auto_craft" target="_blank">auto_craft</a> · <a href="/docs/code/functions/craft" target="_blank">craft</a> · <a href="/docs/code/functions/find_npc" target="_blank">find_npc</a> · <a href="/docs/code/functions/smart_move" target="_blank">smart_move</a> · <a href="/docs/code/functions/game_log" target="_blank">game_log</a></p>
+
 <div style='margin-bottom: 24x'></div>
 
 
@@ -83,8 +128,13 @@ craft(locate_item("x0"),locate_item("x1"),locate_item("x2"),locate_item("x3"),lo
 		$(".eitemf").html(item_container({skin:G.items.funtoken.skin},{name:"funtoken",q:0}));
 		for(var i=0;i<9;i++)
 			$(".eitemx"+i).html(item_container({skin:G.items['x'+i].skin},{name:'x'+i,q:0}));
-		for(var i=0;i<16;i++)
-			$(".eitemh"+i).html(item_container({skin:G.items[G.sets.holidays.items[i]].skin},{name:G.sets.holidays.items[i],level:0}));
+		$(".holiday-set").html(G.sets.holidays.items.map(function (name) { return item_container({ skin: G.items[name].skin }, { name: name, level: 0 }); }).join(" "));
+		// Holiday Season 2026: the Ice Golem's nights, the three boss drops and Leo's two recipes (ingredients, then what he makes)
+		$(".holiday-icegolem").html(sprite("icegolem", { overflow: true, scale: 1 }));
+		$(".holiday-gear").html(["icecrown", "starlightmace", "jinglebell"].map(function (name) { return item_container({ skin: G.items[name].skin }, { name: name, level: 0 }); }).join(" "));
+		$(".holiday-recipes").html(["frostquiver", "wintercoat"].map(function (name) {
+			return "<div style='margin: 6px 0'>" + G.craft[name].items.map(function (i) { return item_container({ skin: G.items[i[1]].skin }, { name: i[1], q: i[0] > 1 ? i[0] : 0, level: i[2] || 0 }); }).join(" ") + " <span class='guide-arrow' style='display: inline-block; vertical-align: middle'></span> " + item_container({ skin: G.items[name].skin }, { name: name, level: 0 }) + "</div>";
+		}).join(""));
 		$(".eitemhx").html(item_container({skin:G.items.xmassweater.skin},{name:'xmassweater',level:0}));
 		$(".eitemm1").html(item_container({skin:G.items.snowball.skin},{}));
 		$(".eitemm2").html(item_container({skin:G.items.gcape.skin},{}));

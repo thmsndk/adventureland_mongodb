@@ -961,8 +961,12 @@
 	"update.30_10_26.release.drop_monsters_crabxx": "Giga Crab artık Fun Token düşürmek için iki ek şansa sahip.",
 	"update.30_10_26.release.hub_favicon": "Hub artık kendine ait bir sekme simgesine sahip.",
 	"update.30_10_26.release.hub_bank": "Hub bankası tüm bölmelerini aynı anda gösterir, eşyalarının toplam adetini gösterir ve ada göre arama yapabilir (CaptainAce sayesinde).",
-	"update.30_10_26.release.title": "Reindeer Kurtarma, Cove Mantle ve Düzeltmeler",
 	"update.30_10_26.release.reindeer.title": "Reindeer Kurtarma",
 	"update.30_10_26.release.reindeer": "Yeni Bayram Mevsimi etkinliği: Reindeer Kurtarma! Winterland'de Santa'nın donmuş Reindeer'ini ısıtmasına yardım et.",
-	"update.30_10_26.release.monster_rudolph": "Reindeer artık savaşmıyor. Santa'nın kampında donmuş halde bekliyor ve ona yapılan her saldırı onu iyileştiriyor."
+	"update.30_10_26.release.monster_rudolph": "Reindeer artık savaşmıyor. Santa'nın kampında donmuş halde bekliyor ve ona yapılan her saldırı onu iyileştiriyor.",
+	"update.30_10_26.release.title": "Reindeer Kurtarma, Yeni Bayram Ekipmanları, Cove Mantle Değişiklikleri ve Düzeltmeler",
+	"update.30_10_26.release.gear.title": "Yeni Bayram Ekipmanları",
+	"update.30_10_26.release.gear": "Bu sezon için beş yeni eşya geldi. Leo'da Frostfeather Quiver ve Polar Fur Coat üretebilir, Ice Golem'dan Ice Golem's Crown ve Grinch'ten Starlight Scepter elde edebilirsin. Santa'nın kampında Reindeer Kurtarma etkinliğinde Santa'nın Reindeer'ini iyileştirerek Sleighbell Charm kazanma şansın var.",
+	"update.30_10_26.release.holiday_icegolem": "Bayram Mevsimi boyunca Ice Golem her gece diyar saatiyle 00:00'da savaşır, Franky ise 23:00'te savaşır.",
+	"update.30_10_26.release.item_type_line": "Eşya kartlarında artık zırh, aksesuar ve diğer eşyaların türü ve kademesi gösteriliyor. Silah kartlarında bu bilgiler zaten gösteriliyordu."
 }
