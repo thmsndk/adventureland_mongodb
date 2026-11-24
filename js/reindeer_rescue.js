@@ -1,7 +1,7 @@
 // Reindeer Rescue (Holiday Season): the frozen Reindeer at Santa's camp. A frost filter turns it icy blue
 // and thaws with its health, it shivers while it is cold, every heal sends up golden sparks, each quarter
-// cracks the ice with a ring of sparkles, and a full heal shatters the ice and sends it leaping into the sky
-// over confetti and fireworks. The server side is node/logic/reindeer_rescue.js.
+// cracks the ice with a ring of sparkles, and a full heal shatters the ice over confetti and fireworks and
+// sends it galloping into the sky with a trail of sparkles. The server side is node/logic/reindeer_rescue.js.
 
 // Color matrix for the frozen coat: pale icy blue and brighter, with the dark outline kept readable
 var reindeer_frost_matrix = [0.3, 0.4, 0.1, 0, 0.12, 0.3, 0.5, 0.12, 0, 0.22, 0.3, 0.5, 0.25, 0, 0.4, 0, 0, 0, 1, 0];
@@ -108,8 +108,35 @@ function reindeer_effect(data) {
 	}
 }
 
-// The healed Reindeer hops twice, then leaps up and away in an arc with a trail of sparkles
-// (draw_entities runs this instead of the fade for a removal with reason "rescued")
+// One sparkle of the flight trail: it stays where the hooves left it, twinkles through its frames, drifts down
+// like stardust and fades. sort_y keeps it drawn over the camp while the Reindeer is high in the sky.
+function reindeer_trail(x, y, type, sort_y) {
+	if (no_graphics) return;
+	var sprite = new_sprite(type, "animation"),
+		a_map = current_map;
+	if (use_layers) sprite.parentGroup = player_layer;
+	else sprite.displayGroup = player_layer;
+	sprite.x = round(x);
+	sprite.y = round(y);
+	sprite.real_x = x;
+	sprite.real_y = sort_y;
+	sprite.anchor.set(0.5, 0.5);
+	map.addChild(sprite);
+	function twinkle(step) {
+		return function () {
+			if (step >= 28 || a_map != current_map) return destroy_sprite(sprite);
+			set_texture(sprite, Math.floor(step / 2));
+			if (step % 2 == 0) sprite.y += 1;
+			if (step > 16) sprite.alpha = Math.max(0, (28 - step) / 12);
+			draw_timeout(twinkle(step + 1), 45);
+		};
+	}
+	draw_timeout(twinkle(1), 45);
+}
+
+// The healed Reindeer hops twice, turns to the right and gallops up into the sky,
+// leaving a trail of golden glints and snowflakes (draw_entities runs this instead of the fade
+// for a removal with reason "rescued")
 function reindeer_takeoff(entity, step) {
 	return function () {
 		if (no_graphics) return;
@@ -127,10 +154,18 @@ function reindeer_takeoff(entity, step) {
 			lift([0, -2, -2, -1, 1, 2, 2, 0, 0, 0, 0, 0][step % 12]);
 			if (step == 13) sfx("whoosh", entity.real_x, entity.real_y);
 		} else {
-			var t = step - 24;
-			lift(-(0.8 + t * 0.06));
-			entity.real_x += 0.6 + t * 0.02;
-			if (t % 2 == 0) assassin_smoke(entity.real_x + (Math.random() * 14 - 7), entity.real_y + 4, t % 6 ? "crackle" : "snowflake");
+			// facing right and galloping (update_sprite plays the quick walk cycle while entity_motion is set)
+			entity.direction = 2;
+			entity.entity_motion = true;
+			var t = step - 24,
+				dx = 1.2 + t * 0.01,
+				dy = -(0.3 + t * 0.07);
+			lift(dy);
+			entity.real_x += dx;
+			var ground = entity.real_y - entity.y_disp;
+			// two glints a step, spread along the stretch it just covered, so the trail stays unbroken at speed
+			for (var k = 0; k < 2; k++) reindeer_trail(entity.real_x - 12 - dx * k * 0.5 + Math.random() * 6, entity.real_y - 4 - dy * k * 0.5 - Math.random() * 6, "crackle", ground - 1);
+			if (t % 2 == 0) reindeer_trail(entity.real_x - 18 + Math.random() * 8, entity.real_y - 10 - Math.random() * 10, "snowflake", ground - 1);
 			if (step > 85) entity.real_alpha = Math.max(0, (110 - step) / 25);
 		}
 		entity.x = round(entity.real_x);

@@ -21,7 +21,8 @@ var event_rules = {
 			winter_inn: [{ id: "mistletoe", position: [94, -181, 2] }],
 			winterland: [{ id: "santa", position: [1242, -1631] }, { id: "ornaments", position: [-137, -193, 1] }],
 		},
-		spawns: { winterland: [{ type: "rudolph", boundary: [1065, -1598, 1418, -1449], count: 1 }] },
+		// the frozen Reindeer always stands in the open ground in front of Santa's tent (Reindeer Rescue)
+		spawns: { winterland: [{ type: "rudolph", boundary: [1175, -1562, 1175, -1562], count: 1 }] },
 		quests: { mistletoe: "mistletoe", candycane: "candycane", ornament: "ornament" },
 		drops: [[0.0006, "ornament"], [0.0018, "mistletoe"], [0.0005, "candycane"], [0.0001, "open", "xN"], [0.00000001, "orbofsc"]],
 	},

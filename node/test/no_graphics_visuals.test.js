@@ -406,6 +406,7 @@ const REINDEER_EFFECTS = [
 	"reindeer_ring",
 	"reindeer_cracks",
 	"reindeer_effect",
+	"reindeer_trail",
 	"reindeer_takeoff",
 ];
 function reindeer_effects_context(extra) {
@@ -436,6 +437,16 @@ function reindeer_effects_context(extra) {
 				reindeer,
 				get_entity: (id) => (id == reindeer.id ? reindeer : null),
 				is_hidden: () => false,
+				use_layers: false,
+				player_layer: {},
+				current_map: "winterland",
+				// trail sparkles: plain objects standing in for PIXI sprites
+				new_sprite(skin, stype) {
+					const sprite = { skin, stype, alpha: 1, anchor: { set() {} } };
+					calls.push(["new_sprite", skin, stype, sprite]);
+					return sprite;
+				},
+				map: { addChild: (sprite) => calls.push(["addChild", sprite]) },
 				round: Math.round,
 				draw_timeout: (f, ms) => timers.push([ms, f]),
 				run_timers() {
@@ -457,6 +468,7 @@ function reindeer_effects_context(extra) {
 					"update_sprite",
 					"destroy_sprite",
 					"regather_filters",
+					"set_texture",
 				].map((name) => [name, record(name)]),
 			),
 			extra,
@@ -487,6 +499,7 @@ test("headless Reindeer Rescue effects return before any sound or graphics", () 
 	c.reindeer_heal_fx(c.reindeer);
 	c.reindeer_ring(1242, -1520, 30, 12, "crackle");
 	c.reindeer_cracks(1242, -1520, 6);
+	c.reindeer_trail(1242, -1600, "crackle", -1521);
 	c.reindeer_takeoff(c.reindeer, 1)();
 	c.run_timers();
 	assert.deepEqual(c.calls, []);
@@ -560,7 +573,10 @@ test("the frozen Reindeer thaws from icy blue, cracks its ice each quarter and l
 		y = c.reindeer.real_y,
 		order = -c.reindeer.real_y + (c.reindeer.y_disp || 0);
 	c.reindeer_takeoff(c.reindeer, 1)();
+	// two hops facing the camp, then it turns right and gallops
 	c.run_timers();
+	assert.equal(c.reindeer.direction, 2, "it faces where it flies");
+	assert.equal(c.reindeer.entity_motion, true, "its legs run through the walk cycle");
 	assert.equal(c.reindeer.cfilter_reindeer, undefined, "the frost is gone as it leaps");
 	assert.ok(c.reindeer.real_y < y - 200, "it rises into the sky");
 	assert.ok(c.reindeer.real_x > x + 80, "in an arc");
@@ -569,8 +585,22 @@ test("the frozen Reindeer thaws from icy blue, cracks its ice each quarter and l
 		"it keeps its draw order while it flies over the camp",
 	);
 	assert.equal(c.reindeer.real_alpha, 0);
-	assert.equal(c.calls.at(-1)[0], "destroy_sprite");
-	assert.equal(c.calls.filter((call) => call[0] == "destroy_sprite").length, 1);
+	assert.equal(c.calls.filter((call) => call[0] == "destroy_sprite" && call[1] === c.reindeer).length, 1);
+	// the trail: two golden glints every step and a snowflake every other, each left in the sky, drawn over the camp, then removed
+	const trail = c.calls.filter((call) => call[0] == "new_sprite").map((call) => call[3]);
+	assert.equal(trail.filter((sprite) => sprite.skin == "crackle").length, 172);
+	assert.equal(trail.filter((sprite) => sprite.skin == "snowflake").length, 43);
+	assert.ok(
+		trail.every((sprite) => Math.abs(sprite.real_y - (y - 1)) < 1e-6),
+		"trail sparkles sort with the Reindeer's ground spot",
+	);
+	assert.ok(
+		trail.every((sprite) => sprite.alpha <= 0.1 + 1e-9),
+		"each sparkle has faded by the time it is removed",
+	);
+	for (const sprite of trail)
+		assert.equal(c.calls.filter((call) => call[0] == "destroy_sprite" && call[1] === sprite).length, 1);
+	assert.ok(Math.min(...trail.map((sprite) => sprite.y)) < y - 150, "the trail follows it up into the sky");
 });
 
 test("the Reindeer guide shows the frozen and half-thawed coats with the client's own frost colors", () => {
