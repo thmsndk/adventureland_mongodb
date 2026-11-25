@@ -155,6 +155,7 @@ var events={
 		"duration":60*60*24*30,
 		//"join":true,
 		"type":"seasonal",
+		"extra_shells":25, // while the season runs, every Shells purchase gives 25% more (api.js current_extra_shells)
 	},
 	"lunarnewyear":{
 		"name":"Lunar New Year",

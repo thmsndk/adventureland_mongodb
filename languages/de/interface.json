@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "Läuft gerade",
 	"interface.events.season_ends": "Endet am {date} · {left}",
 	"interface.events.ends": "ENDET",
+	"interface.events.extra_shells": "{percent}% mehr Muscheln",
+	"interface.events.extra_shells_meta": "Bei jedem Muschelkauf",
 	"interface.events.graveyard_live": "Welle {wave} von {waves}",
 	"interface.events.every_hours": "Alle {hours} Stunden · nächste {left}",
 	"interface.events.live": "LIVE",

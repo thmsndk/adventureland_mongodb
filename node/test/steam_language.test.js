@@ -21,6 +21,8 @@ test("Steam checkout translates descriptions using supported provider language c
 			STEAM_SHELL_USD_AMOUNTS: [1, 10, 25, 100, 500],
 			STEAM_PURCHASE_COLLECTION: "steam_purchase",
 			extra_shells: 0,
+			get_event_flags: () => ({}),
+			events: {},
 			get_domain: async () => ({ tauri: true, language }),
 			verify_tauri_steam_ticket: async () => "76561198000000000",
 			is_admin: () => false,
@@ -38,7 +40,12 @@ test("Steam checkout translates descriptions using supported provider language c
 			},
 			db: { collection: () => ({ updateOne: async () => ({ matchedCount: 1 }) }) },
 		});
-		load(context, "api.js", ["steam_checkout_language", "purchased_shells_for_usd", "steam_payment_start_api"]);
+		load(context, "api.js", [
+			"steam_checkout_language",
+			"current_extra_shells",
+			"purchased_shells_for_usd",
+			"steam_payment_start_api",
+		]);
 		const result = await context.steam_payment_start_api({
 			user: { platform: "steam", pid: "76561198000000000" },
 			usd: 10,

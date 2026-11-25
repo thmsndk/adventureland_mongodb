@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "Sedang berlangsung",
 	"interface.events.season_ends": "Berakhir {date} · {left}",
 	"interface.events.ends": "BERAKHIR",
+	"interface.events.extra_shells": "Ekstra {percent}% Kerang",
+	"interface.events.extra_shells_meta": "Setiap pembelian Kerang",
 	"interface.events.graveyard_live": "Gelombang {wave} dari {waves}",
 	"interface.events.every_hours": "Setiap {hours} jam · berikutnya {left}",
 	"interface.events.live": "LIVE",

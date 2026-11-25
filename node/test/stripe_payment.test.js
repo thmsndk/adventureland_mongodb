@@ -26,6 +26,9 @@ function setup({ beforeCommit, createCharge, failInsert = false } = {}) {
 		crypto,
 		Dev: true,
 		extra_shells: 0,
+		// no season is running, so the base bonus applies (node/test/season_shells_bonus.test.js covers seasons)
+		get_event_flags: () => ({}),
+		events: {},
 		STRIPE_PURCHASE_COLLECTION: "stripe_purchase",
 		add_event: async (user, type, tags, args) => events.push({ user: user._id, type, args }),
 		update_characters: async (user, reason, name, shells) => updates.push({ user: user._id, cash: user.cash, shells }),
@@ -175,6 +178,7 @@ function setup({ beforeCommit, createCharge, failInsert = false } = {}) {
 		},
 	};
 	load(context, "api.js", [
+		"current_extra_shells",
 		"purchased_shells_for_usd",
 		"grant_stripe_shell_purchase",
 		"process_stripe_purchase",

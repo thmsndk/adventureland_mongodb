@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "В этом сезоне появилось пять новых предметов. Создавайте Frostfeather Quiver и Polar Fur Coat у Leo или получайте Ice Golem's Crown с Ice Golem, а Starlight Scepter — с Grinch. За помощь Santa в лечении его Reindeer в лагере во время события «Спасение Reindeer» есть шанс получить Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Во время Праздничного сезона Ice Golem сражается каждую ночь в 00:00 по времени мира, а Franky — в 23:00.",
 	"update.30_10_26.release.item_type_line": "Теперь на карточках брони, аксессуаров и других предметов отображаются тип и уровень, как это уже было на карточках оружия.",
-	"update.30_10_26.release.drop_candycane": "Обмен Candy Canes, самоцветов и других предметов больше не приносит Ракушки. Old Paper Money по-прежнему можно обменять на 800 Ракушек, но Froggie теперь роняют его в 50 раз реже."
+	"update.30_10_26.release.drop_candycane": "Обмен Candy Canes, самоцветов и других предметов больше не приносит Ракушки. Old Paper Money по-прежнему можно обменять на 800 Ракушек, но Froggie теперь роняют его в 50 раз реже.",
+	"update.30_10_26.release.event_holidayseason": "Во время Праздничного сезона за каждую покупку Ракушек начисляется на 25% больше Ракушек.",
+	"update.30_10_26.release.table_multipliers": "Бонус 25% к покупке Ракушек на Хэллоуин закончился."
 }

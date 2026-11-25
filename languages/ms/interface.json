@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "Sedang berlangsung",
 	"interface.events.season_ends": "Tamat pada {date} · {left}",
 	"interface.events.ends": "TAMAT",
+	"interface.events.extra_shells": "Tambahan {percent}% Cangkerang",
+	"interface.events.extra_shells_meta": "Dengan setiap pembelian Cangkerang",
 	"interface.events.graveyard_live": "Gelombang {wave} daripada {waves}",
 	"interface.events.every_hours": "Setiap {hours} jam · seterusnya {left}",
 	"interface.events.live": "LANGSUNG",

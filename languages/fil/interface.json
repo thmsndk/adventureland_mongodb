@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "Kasalukuyang ginaganap",
 	"interface.events.season_ends": "Matatapos sa {date} · {left}",
 	"interface.events.ends": "MATATAPOS",
+	"interface.events.extra_shells": "{percent}% dagdag na Kabibe",
+	"interface.events.extra_shells_meta": "Sa bawat pagbili ng Kabibe",
 	"interface.events.graveyard_live": "Alon {wave} sa {waves}",
 	"interface.events.every_hours": "Bawat {hours} oras · susunod {left}",
 	"interface.events.live": "LIVE",

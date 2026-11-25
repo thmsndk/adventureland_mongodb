@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "Pro tuto sezónu přibývá pět nových předmětů. Frostfeather Quiver a Polar Fur Coat si můžete vyrobit u Leo, Ice Golem's Crown získat od Ice Golem a Starlight Scepter od Grinch. Za léčení Reindeer patřícího Santa v jeho táboře během události Záchrana soba Reindeer můžete získat Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Během Svátečního období bojuje Ice Golem každou noc v 00:00 času světa a Franky bojuje ve 23:00.",
 	"update.30_10_26.release.item_type_line": "Karty předmětů nyní zobrazují typ a úroveň zbroje, doplňků a dalších předmětů, stejně jako to už dělají karty zbraní.",
-	"update.30_10_26.release.drop_candycane": "Výměnou Candy Canes, drahokamů a dalších předmětů už nezískáš Mušle. Old Paper Money lze stále vyměnit za 800 Mušlí, ale Froggies ho nyní pouštějí 50krát méně často."
+	"update.30_10_26.release.drop_candycane": "Výměnou Candy Canes, drahokamů a dalších předmětů už nezískáš Mušle. Old Paper Money lze stále vyměnit za 800 Mušlí, ale Froggies ho nyní pouštějí 50krát méně často.",
+	"update.30_10_26.release.event_holidayseason": "Během Svátečního období získáte za každý nákup Mušlí o 25 % více Mušlí.",
+	"update.30_10_26.release.table_multipliers": "25% bonus Mušlí na Halloween skončil."
 }

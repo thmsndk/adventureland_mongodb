@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "جارٍ الآن",
 	"interface.events.season_ends": "ينتهي في {date} · {left}",
 	"interface.events.ends": "ينتهي",
+	"interface.events.extra_shells": "{percent}% أصداف إضافية",
+	"interface.events.extra_shells_meta": "مع كل عملية شراء للأصداف",
 	"interface.events.graveyard_live": "الموجة {wave} من {waves}",
 	"interface.events.every_hours": "كل {hours} ساعات · التالي {left}",
 	"interface.events.live": "جارٍ",

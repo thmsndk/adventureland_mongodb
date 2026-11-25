@@ -1023,6 +1023,8 @@
 	"interface.events.season_running": "În desfășurare",
 	"interface.events.season_ends": "Se încheie pe {date} · {left}",
 	"interface.events.ends": "SE ÎNCHEIE",
+	"interface.events.extra_shells": "{percent}% mai multe Scoici",
+	"interface.events.extra_shells_meta": "La fiecare achiziție de Scoici",
 	"interface.events.graveyard_live": "Valul {wave} din {waves}",
 	"interface.events.every_hours": "La fiecare {hours} ore · următorul {left}",
 	"interface.events.live": "ÎN DESFĂȘURARE",

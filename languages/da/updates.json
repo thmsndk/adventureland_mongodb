@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "Der er kommet fem nye genstande til sæsonen. Fremstil Frostfeather Quiver og Polar Fur Coat hos Leo, eller få Ice Golem's Crown fra Ice Golem og Starlight Scepter fra Grinch. Ved at helbrede Santa's Reindeer i Red Reindeer ved hans lejr har du en chance for at få Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "I Juletid kæmper Ice Golem hver nat kl. 00:00 efter verdens ur, og Franky kæmper kl. 23:00.",
 	"update.30_10_26.release.item_type_line": "Genstandskort viser nu Type og niveau for rustning, tilbehør og andre genstande, ligesom våbenkort allerede gør.",
-	"update.30_10_26.release.drop_candycane": "Bytte af Candy Canes, ædelstene og andre genstande giver ikke længere Skaller. Old Paper Money kan stadig byttes til 800 Skaller, men Froggies taber det 50 gange sjældnere."
+	"update.30_10_26.release.drop_candycane": "Bytte af Candy Canes, ædelstene og andre genstande giver ikke længere Skaller. Old Paper Money kan stadig byttes til 800 Skaller, men Froggies taber det 50 gange sjældnere.",
+	"update.30_10_26.release.event_holidayseason": "I Juletid giver hvert køb af Skaller 25 % ekstra Skaller.",
+	"update.30_10_26.release.table_multipliers": "Halloweens bonus på 25 % ekstra Skaller er slut."
 }

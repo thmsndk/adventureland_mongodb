@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "I gang nu",
 	"interface.events.season_ends": "Slutter {date} · {left}",
 	"interface.events.ends": "SLUTTER",
+	"interface.events.extra_shells": "{percent}% ekstra Skaller",
+	"interface.events.extra_shells_meta": "Ved hvert køb af Skaller",
 	"interface.events.graveyard_live": "Bølge {wave} af {waves}",
 	"interface.events.every_hours": "Hver {hours}. time · næste {left}",
 	"interface.events.live": "LIVE",

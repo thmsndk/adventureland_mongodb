@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "今シーズン、5つの新アイテムが登場しました。Frostfeather QuiverとPolar Fur CoatはLeoのところで作成できます。Ice GolemからIce Golem's Crownを、GrinchからStarlight Scepterを入手できます。Reindeer救出でSantaのキャンプにいるReindeerを回復すると、Sleighbell Charmを獲得できることがあります。",
 	"update.30_10_26.release.holiday_icegolem": "祝祭シーズン中、Ice Golemは毎晩ワールド時間00:00に、Frankyは23:00に戦います。",
 	"update.30_10_26.release.item_type_line": "アイテムカードに、防具やアクセサリーなどの種類とティアが表示されるようになりました。武器カードではすでに表示されていたものと同じです。",
-	"update.30_10_26.release.drop_candycane": "Candy Caneや宝石などの交換報酬に、シェルが含まれなくなりました。Old Paper Moneyは引き続き800シェルと交換できますが、Froggieからのドロップ率は50分の1になりました。"
+	"update.30_10_26.release.drop_candycane": "Candy Caneや宝石などの交換報酬に、シェルが含まれなくなりました。Old Paper Moneyは引き続き800シェルと交換できますが、Froggieからのドロップ率は50分の1になりました。",
+	"update.30_10_26.release.event_holidayseason": "祝祭シーズン中は、シェルを購入するたびにシェルが25%増量されます。",
+	"update.30_10_26.release.table_multipliers": "ハロウィンのシェル25%ボーナスは終了しました。"
 }

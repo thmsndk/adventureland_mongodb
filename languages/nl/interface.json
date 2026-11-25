@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "Nu actief",
 	"interface.events.season_ends": "Eindigt op {date} · {left}",
 	"interface.events.ends": "EINDIGT",
+	"interface.events.extra_shells": "{percent}% extra Schelpen",
+	"interface.events.extra_shells_meta": "Bij elke aankoop van Schelpen",
 	"interface.events.graveyard_live": "Golf {wave} van {waves}",
 	"interface.events.every_hours": "Elke {hours} uur · volgende {left}",
 	"interface.events.live": "LIVE",

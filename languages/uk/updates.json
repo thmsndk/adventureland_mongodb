@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "До свята додано п’ять нових предметів. Створюйте Frostfeather Quiver і Polar Fur Coat у Leo або здобувайте Ice Golem's Crown з Ice Golem, а Starlight Scepter — з Grinch. За зцілення Reindeer у таборі Santa під час події Порятунок Reindeer можна отримати Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Під час Святкової пори Ice Golem б’ється щоночі о 00:00 за часом світу, а Franky — о 23:00.",
 	"update.30_10_26.release.item_type_line": "Тепер на картках предметів відображаються тип і рівень обладунків, аксесуарів та інших предметів, як це вже було на картках зброї.",
-	"update.30_10_26.release.drop_candycane": "Обмін Candy Canes, самоцвітів та інших предметів більше не дає мушель. Old Paper Money, як і раніше, можна обміняти на 800 мушель, але Froggie тепер скидають його у 50 разів рідше."
+	"update.30_10_26.release.drop_candycane": "Обмін Candy Canes, самоцвітів та інших предметів більше не дає мушель. Old Paper Money, як і раніше, можна обміняти на 800 мушель, але Froggie тепер скидають його у 50 разів рідше.",
+	"update.30_10_26.release.event_holidayseason": "Під час Святкової пори за кожну покупку мушель ви отримуєте на 25% більше мушель.",
+	"update.30_10_26.release.table_multipliers": "Бонус 25% до мушель на Гелловін завершився."
 }

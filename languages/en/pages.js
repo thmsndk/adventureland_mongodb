@@ -1147,7 +1147,7 @@ module.exports = {
 	"pages.contents.shells_info.where-to-find": "Where to Find",
 	// htmls/contents/shells_info.html:9; Page div prose block. Keep Adventure Land, CODE symbols, product names, and item/NPC/map/character names unchanged. Fixed HTML: preserve all tags, attributes, URLs and handlers exactly. Translate visible prose only.
 	"pages.contents.shells_info.you-can-get-shells-by-farming-green-goo":
-		'<span style="color: #F4F4F4">&gt;</span> You can get shells by farming green Goo\'s, from exchangeable items as rare rewards and through various other hidden and non-hidden ways in-game.',
+		'<span style="color: #F4F4F4">&gt;</span> Shells are mainly purchased through the Shells page or Steam. You can also earn some from achievements, or very rarely from green Goo and by exchanging Old Paper Money dropped by Froggies for 800 Shells.',
 	// htmls/contents/terms.html:11; Page p prose block. Keep Adventure Land, CODE symbols, product names, and item/NPC/map/character names unchanged.
 	"pages.contents.terms.breaking-the-rules-usually-result-in-temporary-bans":
 		"Breaking the rules usually result in temporary bans, don't be afraid to try new things, as long as you mean well, there won't be any consequences",

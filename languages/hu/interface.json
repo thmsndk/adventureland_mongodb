@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "Most zajlik",
 	"interface.events.season_ends": "Vége: {date} · {left}",
 	"interface.events.ends": "VÉGE",
+	"interface.events.extra_shells": "{percent}%-kal több Kagyló",
+	"interface.events.extra_shells_meta": "Minden Kagyló-vásárláskor",
 	"interface.events.graveyard_live": "{wave}/{waves}. hullám",
 	"interface.events.every_hours": "{hours} óránként · következő {left}",
 	"interface.events.live": "ÉLŐ",

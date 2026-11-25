@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "本季新增五件物品。你可以在 Leo 處製作 Frostfeather Quiver 和 Polar Fur Coat，或從 Ice Golem 身上取得 Ice Golem's Crown、從 Grinch 身上取得 Starlight Scepter。在馴鹿救援活動中，於 Santa 的營地治療 Santa 的 Reindeer，有機會獲得 Sleighbell Charm。",
 	"update.30_10_26.release.holiday_icegolem": "佳節時節期間，Ice Golem 每晚都會在世界時間 00:00 登場，Franky 則會在 23:00 登場。",
 	"update.30_10_26.release.item_type_line": "現在，物品卡片也會顯示護甲、配件及其他物品的類型與階級，就像武器卡片原本就會顯示的一樣。",
-	"update.30_10_26.release.drop_candycane": "兌換 Candy Canes、寶石和其他物品的獎勵中不再包含貝殼。Old Paper Money 仍可兌換 800 個貝殼，但 Froggies 掉落它的頻率降低了 50 倍。"
+	"update.30_10_26.release.drop_candycane": "兌換 Candy Canes、寶石和其他物品的獎勵中不再包含貝殼。Old Paper Money 仍可兌換 800 個貝殼，但 Froggies 掉落它的頻率降低了 50 倍。",
+	"update.30_10_26.release.event_holidayseason": "佳節時節期間，每次購買貝殼都可額外獲得 25% 貝殼。",
+	"update.30_10_26.release.table_multipliers": "萬聖節的貝殼 25% 加成已結束。"
 }

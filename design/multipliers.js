@@ -1,4 +1,5 @@
-var extra_shells = 25;
+// Shells purchase bonus in percent outside seasons; a running season's own "extra_shells" (design/events.js) replaces it
+var extra_shells = 0;
 var multipliers = {
 	extra_shells: extra_shells,
 	shells_to_gold: 32000,

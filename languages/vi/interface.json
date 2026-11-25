@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "Đang diễn ra",
 	"interface.events.season_ends": "Kết thúc vào {date} · {left}",
 	"interface.events.ends": "KẾT THÚC",
+	"interface.events.extra_shells": "Thêm {percent}% Vỏ sò",
+	"interface.events.extra_shells_meta": "Với mỗi lần mua Vỏ sò",
 	"interface.events.graveyard_live": "Đợt {wave}/{waves}",
 	"interface.events.every_hours": "Mỗi {hours} giờ · lần tới {left}",
 	"interface.events.live": "ĐANG DIỄN RA",

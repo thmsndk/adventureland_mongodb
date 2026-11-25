@@ -118,6 +118,12 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+November 25: the Holiday Season Shells bonus (two Events window lines and two release notes) and the rewritten Where to Find line of the SHELLS info are translated in ChatGPT Chat at Medium effort and proofread in all 31 target languages. {percent} and the 25% figures, each language's names for Holiday Season and Halloween, percent-sign order (Turkish writes it first) and the English names Goo, Froggies, Old Paper Money and Steam were checked.
+
+November 24: the Shells release note (exchanges no longer give Shells; Froggies drop Old Paper Money 50 times less often) is translated in ChatGPT Chat at Medium effort and proofread in all 31 target languages. A Finnish typo and a Greek phrase that could read as exchanges giving Candy Canes were corrected.
+
+November 24: the five Holiday Season item descriptions, the Holiday Season guide's Ice Golem, gear, recipe and crafting CODE lines, the release title, the gear and Ice Golem notes and the item Type line note are translated in ChatGPT Chat and proofread in all 31 target languages. Item names stay in English; each language's names for Holiday Season and Reindeer Rescue and its realm-time wording were checked.
+
 November 22: the Hub bank's PACKS and ITEMS tabs, its no-results message, the revised Hub guide paragraph and the release note are translated in ChatGPT Chat at Medium effort and proofread in all 31 target languages. Placeholders, uppercase tab labels, each language's own word for a bank pack and the CaptainAce name were checked.
 
 November 4: the release note about the Hub's tab icon is translated and proofread in all 32 languages. Hub remains the page name in every locale.

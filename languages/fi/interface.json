@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "Käynnissä nyt",
 	"interface.events.season_ends": "Päättyy {date} · {left}",
 	"interface.events.ends": "PÄÄTTYY",
+	"interface.events.extra_shells": "{percent}% enemmän Simpukoita",
+	"interface.events.extra_shells_meta": "Jokaisesta Simpukoiden ostosta",
 	"interface.events.graveyard_live": "Aalto {wave}/{waves}",
 	"interface.events.every_hours": "{hours} tunnin välein · seuraava {left}",
 	"interface.events.live": "KÄYNNISSÄ",

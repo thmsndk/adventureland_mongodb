@@ -2067,6 +2067,10 @@ module.exports = {
 	"interface.events.season_ends": "Ends {date} · {left}",
 	// Small uppercase tag under the season's end date in the Events window.
 	"interface.events.ends": "ENDS",
+	// Events window row under a running season that gives a Shells bonus, next to the Shells icon. {percent} is a whole number like 25. Shells is the game's premium currency.
+	"interface.events.extra_shells": "{percent}% extra Shells",
+	// Events window: the line under "{percent}% extra Shells". Every Shells purchase (bought with real money) while the season runs gives that many more Shells.
+	"interface.events.extra_shells_meta": "With every Shells purchase",
 	// Events window: Graveyard Rising is running; which wave of Zombies and Ghouls is up. Numbers only.
 	"interface.events.graveyard_live": "Wave {wave} of {waves}",
 	// Events window: a repeating event (Graveyard Rising) and the countdown to its next start, like Every 2 hours · next in 34m.

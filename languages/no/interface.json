@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "Pågår nå",
 	"interface.events.season_ends": "Slutter {date} · {left}",
 	"interface.events.ends": "SLUTTER",
+	"interface.events.extra_shells": "{percent}% ekstra Skjell",
+	"interface.events.extra_shells_meta": "Ved hvert kjøp av Skjell",
 	"interface.events.graveyard_live": "Bølge {wave} av {waves}",
 	"interface.events.every_hours": "Hver {hours}. time · neste {left}",
 	"interface.events.live": "PÅGÅR",

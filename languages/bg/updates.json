@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "За сезона пристигат пет нови предмета. Изработи Frostfeather Quiver и Polar Fur Coat при Leo или вземи Ice Golem's Crown от Ice Golem и Starlight Scepter от Grinch. Лекуването на Reindeer на Santa в лагера му по време на Спасяването на Reindeer може да ти донесе Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "По време на Празничен сезон Ice Golem се бие всяка нощ в 00:00 часа по часовника на света, а Franky се бие в 23:00.",
 	"update.30_10_26.release.item_type_line": "Картите на предметите вече показват вида и нивото на бронята, аксесоарите и другите предмети, както вече го правят картите на оръжията.",
-	"update.30_10_26.release.drop_candycane": "Обменът на Candy Canes, скъпоценни камъни и други предмети вече не дава Раковини. Old Paper Money все още може да се обменя за 800 Раковини, но Froggies го пускат 50 пъти по-рядко."
+	"update.30_10_26.release.drop_candycane": "Обменът на Candy Canes, скъпоценни камъни и други предмети вече не дава Раковини. Old Paper Money все още може да се обменя за 800 Раковини, но Froggies го пускат 50 пъти по-рядко.",
+	"update.30_10_26.release.event_holidayseason": "По време на Празничен сезон всяка покупка на Раковини носи 25% повече Раковини.",
+	"update.30_10_26.release.table_multipliers": "Бонусът от 25% Раковини за Хелоуин приключи."
 }

@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "Fünf neue Gegenstände gibt es jetzt zur Saison. Stelle Frostfeather Quiver und Polar Fur Coat bei Leo her oder erhalte Ice Golem's Crown vom Ice Golem und Starlight Scepter vom Grinch. Wenn du Santas Reindeer während Rentier-Rettung in seinem Lager heilst, kannst du den Sleighbell Charm erhalten.",
 	"update.30_10_26.release.holiday_icegolem": "Während der Festtage kämpft der Ice Golem jede Nacht um 00:00 Uhr nach der Weltuhr, und Franky kämpft um 23:00 Uhr.",
 	"update.30_10_26.release.item_type_line": "Auf den Item-Karten werden jetzt Typ und Stufe von Rüstungen, Accessoires und anderen Gegenständen angezeigt, so wie es bei Waffen schon der Fall ist.",
-	"update.30_10_26.release.drop_candycane": "Beim Eintausch von Candy Canes, Edelsteinen und anderen Gegenständen gibt es keine Muscheln mehr. Old Paper Money kann weiterhin gegen 800 Muscheln eingetauscht werden, wird von Froggies aber 50-mal seltener fallen gelassen."
+	"update.30_10_26.release.drop_candycane": "Beim Eintausch von Candy Canes, Edelsteinen und anderen Gegenständen gibt es keine Muscheln mehr. Old Paper Money kann weiterhin gegen 800 Muscheln eingetauscht werden, wird von Froggies aber 50-mal seltener fallen gelassen.",
+	"update.30_10_26.release.event_holidayseason": "Während der Festtage gibt es bei jedem Muschelkauf 25 % mehr Muscheln.",
+	"update.30_10_26.release.table_multipliers": "Der Muschelbonus von 25 % zu Halloween ist vorbei."
 }

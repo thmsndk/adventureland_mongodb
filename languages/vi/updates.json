@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "Có 5 vật phẩm mới cho mùa lễ hội này. Chế tạo Frostfeather Quiver và Polar Fur Coat tại Leo, hoặc nhận Ice Golem's Crown từ Ice Golem và Starlight Scepter từ Grinch. Bạn có cơ hội nhận được Sleighbell Charm khi hồi máu cho Reindeer của Santa tại trại của ông trong sự kiện Giải cứu Reindeer.",
 	"update.30_10_26.release.holiday_icegolem": "Trong Mùa lễ hội, Ice Golem chiến đấu vào mỗi đêm lúc 00:00 theo giờ thế giới, còn Franky chiến đấu lúc 23:00.",
 	"update.30_10_26.release.item_type_line": "Thẻ vật phẩm giờ đây hiển thị loại và bậc của giáp, phụ kiện và các vật phẩm khác, giống như thẻ vũ khí đã hiển thị từ trước.",
-	"update.30_10_26.release.drop_candycane": "Đổi Candy Cane, đá quý và các vật phẩm khác sẽ không còn nhận được Vỏ sò. Old Paper Money vẫn đổi được 800 Vỏ sò, nhưng Froggie giờ rơi vật phẩm này ít hơn 50 lần."
+	"update.30_10_26.release.drop_candycane": "Đổi Candy Cane, đá quý và các vật phẩm khác sẽ không còn nhận được Vỏ sò. Old Paper Money vẫn đổi được 800 Vỏ sò, nhưng Froggie giờ rơi vật phẩm này ít hơn 50 lần.",
+	"update.30_10_26.release.event_holidayseason": "Trong Mùa lễ hội, mỗi lần mua Vỏ sò đều được thêm 25% Vỏ sò.",
+	"update.30_10_26.release.table_multipliers": "Ưu đãi thêm 25% Vỏ sò dịp Halloween đã kết thúc."
 }

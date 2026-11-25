@@ -1784,6 +1784,15 @@ function steam_checkout_language(language) {
 	return { "zh-Hans": "zh-CN", "zh-Hant": "zh-TW", "pt-PT": "pt", ar: "en", fil: "en" }[language] || language;
 }
 
+// The Shells purchase bonus in percent right now: a running season's own bonus ("extra_shells" in design/events.js),
+// otherwise the base one (design/multipliers.js). Read at purchase time, so a season's bonus stops at its end time.
+function current_extra_shells(now) {
+	var flags = get_event_flags(undefined, now),
+		seasonal = [];
+	for (var name in flags) if (flags[name] && events[name] && events[name].extra_shells !== undefined) seasonal.push(events[name].extra_shells);
+	return Math.max(0, parseInt(seasonal.length ? Math.max.apply(null, seasonal) : extra_shells) || 0);
+}
+
 function purchased_shells_for_usd(usd, event_bonus) {
 	var shells = usd === 1 ? 75 : usd * 80;
 	if (usd >= 500) shells = Math.floor(shells * 1.24);
@@ -1987,7 +1996,7 @@ async function steam_payment_start_api(args) {
 	var ticket_steam_id = await verify_tauri_steam_ticket(args.ticket);
 	if (!ticket_steam_id || ticket_steam_id !== saved_steam_id) return { failed: true, reason: "steam_auth_failed" };
 
-	var event_bonus = Math.max(0, parseInt(extra_shells) || 0);
+	var event_bonus = current_extra_shells();
 	var shells = purchased_shells_for_usd(usd, event_bonus);
 	var sandbox = args.sandbox === true && is_admin(args.user);
 	var purchase;
@@ -2274,7 +2283,7 @@ async function stripe_payment_api(args) {
 				owner: get_id(args.user),
 				usd: usd,
 				amount: usd * 100,
-				shells: purchased_shells_for_usd(usd, extra_shells),
+				shells: purchased_shells_for_usd(usd, current_extra_shells()),
 				source: token,
 				livemode: !Dev,
 				state: "pending",

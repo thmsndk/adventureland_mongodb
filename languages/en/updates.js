@@ -1,5 +1,9 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Note under event:holidayseason (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.event_holidayseason": "During Holiday Season, every Shells purchase gives 25% extra Shells.",
+	// Note under table:multipliers (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.table_multipliers": "Halloween's 25% Shells bonus has ended.",
 	// Note under drop:candycane (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.drop_candycane": "Candy Canes, gems and other exchanges no longer give Shells. Old Paper Money still exchanges for 800 Shells, but Froggies drop it 50 times less often.",
 	// Section text in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes", under sprites of: item:frostquiver, item:wintercoat, item:icecrown, item:starlightmace, item:jinglebell. Keep names from the game and CODE identifiers unchanged.

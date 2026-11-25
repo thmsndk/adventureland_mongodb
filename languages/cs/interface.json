@@ -1027,6 +1027,8 @@
 	"interface.events.season_running": "Právě probíhá",
 	"interface.events.season_ends": "Končí {date} · {left}",
 	"interface.events.ends": "KONČÍ",
+	"interface.events.extra_shells": "O {percent}% více Mušlí",
+	"interface.events.extra_shells_meta": "Při každém nákupu Mušlí",
 	"interface.events.graveyard_live": "Vlna {wave} z {waves}",
 	"interface.events.every_hours": "Každých {hours} hodin · další {left}",
 	"interface.events.live": "PROBÍHÁ",

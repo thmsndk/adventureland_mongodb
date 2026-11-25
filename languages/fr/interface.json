@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "En cours",
 	"interface.events.season_ends": "Se termine le {date} · {left}",
 	"interface.events.ends": "FIN",
+	"interface.events.extra_shells": "{percent} % de Coquillages en plus",
+	"interface.events.extra_shells_meta": "À chaque achat de Coquillages",
 	"interface.events.graveyard_live": "Vague {wave} sur {waves}",
 	"interface.events.every_hours": "Toutes les {hours} heures · prochain {left}",
 	"interface.events.live": "EN COURS",

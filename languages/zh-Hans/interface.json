@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "正在进行",
 	"interface.events.season_ends": "结束时间：{date} · {left}",
 	"interface.events.ends": "结束",
+	"interface.events.extra_shells": "额外获得 {percent}% 贝壳",
+	"interface.events.extra_shells_meta": "每次购买贝壳时",
 	"interface.events.graveyard_live": "第{wave}/{waves}波",
 	"interface.events.every_hours": "每{hours}小时 · 下次{left}",
 	"interface.events.live": "进行中",

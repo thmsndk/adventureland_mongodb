@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "Cinque nuovi oggetti sono arrivati per questa stagione. Crea Frostfeather Quiver e Polar Fur Coat da Leo, oppure ottieni Ice Golem's Crown dall'Ice Golem e Starlight Scepter dal Grinch. Curando la Reindeer di Santa al suo accampamento durante Salvataggio della renna, potresti ottenere Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Durante il Periodo delle feste, l'Ice Golem combatte ogni notte alle 00:00, ora del reame, e Franky combatte alle 23:00.",
 	"update.30_10_26.release.item_type_line": "Le schede degli oggetti ora mostrano il Tipo e il livello di armature, accessori e altri oggetti, proprio come già avviene per le armi.",
-	"update.30_10_26.release.drop_candycane": "Gli scambi di Candy Canes, gemme e altri oggetti non danno più Conchiglie. Old Paper Money si può ancora scambiare per 800 Conchiglie, ma i Froggies lo lasciano cadere 50 volte meno spesso."
+	"update.30_10_26.release.drop_candycane": "Gli scambi di Candy Canes, gemme e altri oggetti non danno più Conchiglie. Old Paper Money si può ancora scambiare per 800 Conchiglie, ma i Froggies lo lasciano cadere 50 volte meno spesso.",
+	"update.30_10_26.release.event_holidayseason": "Durante il Periodo delle feste, ogni acquisto di Conchiglie dà il 25% di Conchiglie in più.",
+	"update.30_10_26.release.table_multipliers": "Il bonus del 25% di Conchiglie di Halloween è terminato."
 }

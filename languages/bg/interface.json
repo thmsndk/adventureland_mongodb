@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "В момента е активен",
 	"interface.events.season_ends": "Приключва на {date} · {left}",
 	"interface.events.ends": "ПРИКЛЮЧВА",
+	"interface.events.extra_shells": "С {percent}% повече Раковини",
+	"interface.events.extra_shells_meta": "С всяка покупка на Раковини",
 	"interface.events.graveyard_live": "Вълна {wave} от {waves}",
 	"interface.events.every_hours": "На всеки {hours} часа · следващо начало {left}",
 	"interface.events.live": "НА ЖИВО",

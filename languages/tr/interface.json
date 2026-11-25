@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "Şu anda devam ediyor",
 	"interface.events.season_ends": "Bitiş: {date} · {left}",
 	"interface.events.ends": "BİTİŞ",
+	"interface.events.extra_shells": "%{percent} fazladan Deniz Kabukları",
+	"interface.events.extra_shells_meta": "Her Deniz Kabukları satın alımında",
 	"interface.events.graveyard_live": "Dalga {wave}/{waves}",
 	"interface.events.every_hours": "Her {hours} saatte bir · sıradaki {left}",
 	"interface.events.live": "AKTİF",

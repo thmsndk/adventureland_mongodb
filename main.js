@@ -495,7 +495,7 @@ app.get("/shells", async (req, res, next) => {
 	var servers = await get_browser_servers(req);
 	var server = select_server(req, user, servers);
 	domain.stripe_enabled = true;
-	res.status(200).send(nunjucks.render("htmls/payments.html", { domain: domain, user: user, server: server, extra_shells: extra_shells }));
+	res.status(200).send(nunjucks.render("htmls/payments.html", { domain: domain, user: user, server: server, extra_shells: current_extra_shells() }));
 });
 
 app.get("/steam-purchase", async (req, res, next) => {

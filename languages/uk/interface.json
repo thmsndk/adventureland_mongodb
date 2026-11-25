@@ -1031,6 +1031,8 @@
 	"interface.events.season_running": "Триває зараз",
 	"interface.events.season_ends": "Завершується {date} · {left}",
 	"interface.events.ends": "ЗАВЕРШЕННЯ",
+	"interface.events.extra_shells": "На {percent}% більше Мушель",
+	"interface.events.extra_shells_meta": "З кожною покупкою мушель",
 	"interface.events.graveyard_live": "Хвиля {wave} із {waves}",
 	"interface.events.every_hours": "Кожні {hours} год · наступна {left}",
 	"interface.events.live": "ТРИВАЄ",

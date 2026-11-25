@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "กำลังดำเนินอยู่",
 	"interface.events.season_ends": "สิ้นสุด {date} · {left}",
 	"interface.events.ends": "สิ้นสุด",
+	"interface.events.extra_shells": "เปลือกหอยเพิ่ม {percent}%",
+	"interface.events.extra_shells_meta": "ทุกครั้งที่ซื้อเปลือกหอย",
 	"interface.events.graveyard_live": "ระลอก {wave} จาก {waves}",
 	"interface.events.every_hours": "ทุก {hours} ชั่วโมง · ครั้งถัดไป{left}",
 	"interface.events.live": "กำลังเล่น",

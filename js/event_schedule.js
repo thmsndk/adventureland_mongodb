@@ -228,6 +228,15 @@ function events_seasons_html() {
 			meta_color: color,
 			buttons: events_button(phrase.html("interface.item.info"), "pcs(event); open_guide(\"event-" + season + "\",\"/docs/guide/event-" + season + "\")"),
 		});
+		// The season's Shells purchase bonus (extra_shells in design/events.js), with the usual Shells info
+		if (def.extra_shells)
+			html += events_row({
+				icon: item_container({ skin: "shells", draggable: false }),
+				name: phrase.html("interface.events.extra_shells", { percent: def.extra_shells }),
+				meta: phrase.html("interface.events.extra_shells_meta"),
+				meta_color: color,
+				buttons: events_button(phrase.html("interface.item.info"), "pcs(event); show_modal($(\"#shellsinfo\").html(),{url:\"/docs/ref/shells\"})"),
+			});
 	});
 	// Graveyard Rising: one line with its next start and cadence.
 	((S && S.schedule && S.schedule.repeats) || []).forEach(function (repeat) {

@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "Llegan cinco objetos nuevos para la temporada. Fabrica Frostfeather Quiver y Polar Fur Coat con Leo, o consigue Ice Golem's Crown del Ice Golem y Starlight Scepter del Grinch. Si curas al Reindeer de Santa en su campamento durante Rescate del Reindeer, puedes obtener Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Durante la Temporada navideña, el Ice Golem aparece para luchar todas las noches a las 00:00, hora del mundo, y Franky a las 23:00.",
 	"update.30_10_26.release.item_type_line": "Las tarjetas de los objetos ahora muestran el tipo y el nivel de las armaduras, los accesorios y otros objetos, igual que ya lo hacen las tarjetas de armas.",
-	"update.30_10_26.release.drop_candycane": "Intercambiar Candy Canes, gemas y otros objetos ya no da Conchas. Old Paper Money todavía se puede intercambiar por 800 Conchas, pero los Froggies lo sueltan 50 veces menos a menudo."
+	"update.30_10_26.release.drop_candycane": "Intercambiar Candy Canes, gemas y otros objetos ya no da Conchas. Old Paper Money todavía se puede intercambiar por 800 Conchas, pero los Froggies lo sueltan 50 veces menos a menudo.",
+	"update.30_10_26.release.event_holidayseason": "Durante la Temporada navideña, cada compra de Conchas te da un 25% más de Conchas.",
+	"update.30_10_26.release.table_multipliers": "La bonificación del 25% de Conchas de Halloween terminó."
 }

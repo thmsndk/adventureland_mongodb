@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "A decorrer",
 	"interface.events.season_ends": "Termina em {date} · {left}",
 	"interface.events.ends": "TERMINA",
+	"interface.events.extra_shells": "{percent}% mais Conchas",
+	"interface.events.extra_shells_meta": "Em cada compra de Conchas",
 	"interface.events.graveyard_live": "Vaga {wave} de {waves}",
 	"interface.events.every_hours": "A cada {hours} horas · próxima {left}",
 	"interface.events.live": "EM CURSO",

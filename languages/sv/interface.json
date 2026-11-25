@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "Pågår nu",
 	"interface.events.season_ends": "Slutar {date} · {left}",
 	"interface.events.ends": "SLUTAR",
+	"interface.events.extra_shells": "{percent}% extra Snäckor",
+	"interface.events.extra_shells_meta": "Vid varje köp av Snäckor",
 	"interface.events.graveyard_live": "Våg {wave} av {waves}",
 	"interface.events.every_hours": "Var {hours}:e timme · nästa {left}",
 	"interface.events.live": "PÅGÅR",

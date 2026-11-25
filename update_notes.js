@@ -62,6 +62,8 @@ module.exports = [
 			{ changed: "drop:gem0", rows: [[[0.001, "shells", 200]], []] },
 			{ changed: "drop:gem1", rows: [[[0.001, "shells", 50]], []] },
 			{ changed: "drop:candypop", rows: [[[0.0001, "shells", 50]], []] },
+			{ changed: "event:holidayseason", fields: { extra_shells: [null, 25] }, note: "During Holiday Season, every Shells purchase gives 25% extra Shells." },
+			{ changed: "table:multipliers", fields: { extra_shells: [25, 0] }, note: "Halloween's 25% Shells bonus has ended." },
 		],
 	},
 	{

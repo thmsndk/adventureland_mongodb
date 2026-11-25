@@ -1019,6 +1019,8 @@
 	"interface.events.season_running": "Σε εξέλιξη",
 	"interface.events.season_ends": "Λήγει στις {date} · {left}",
 	"interface.events.ends": "ΛΗΓΕΙ",
+	"interface.events.extra_shells": "{percent}% επιπλέον Κοχύλια",
+	"interface.events.extra_shells_meta": "Με κάθε αγορά Κοχυλιών",
 	"interface.events.graveyard_live": "Κύμα {wave} από {waves}",
 	"interface.events.every_hours": "Κάθε {hours} ώρες · επόμενο {left}",
 	"interface.events.live": "ΣΕ ΕΞΕΛΙΞΗ",

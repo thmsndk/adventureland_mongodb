@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "진행 중",
 	"interface.events.season_ends": "종료: {date} · {left}",
 	"interface.events.ends": "종료",
+	"interface.events.extra_shells": "조개 {percent}% 추가",
+	"interface.events.extra_shells_meta": "조개 구매 시마다",
 	"interface.events.graveyard_live": "{waves}회 중 {wave}회째",
 	"interface.events.every_hours": "{hours}시간마다 · 다음 시작 {left}",
 	"interface.events.live": "진행 중",

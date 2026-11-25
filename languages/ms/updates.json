@@ -969,5 +969,7 @@
 	"update.30_10_26.release.gear": "Lima item baharu kini tersedia untuk musim ini. Hasilkan Frostfeather Quiver dan Polar Fur Coat di Leo, atau dapatkan Ice Golem's Crown daripada Ice Golem dan Starlight Scepter daripada Grinch. Anda berpeluang mendapat Sleighbell Charm dengan memulihkan Reindeer milik Santa di kemnya semasa Penyelamatan Reindeer.",
 	"update.30_10_26.release.holiday_icegolem": "Semasa Musim Perayaan, Ice Golem bertarung setiap malam pada pukul 00:00 waktu alam semasa, manakala Franky bertarung pada pukul 23:00.",
 	"update.30_10_26.release.item_type_line": "Kad item kini memaparkan jenis dan tahap perisai, aksesori dan item lain, seperti yang telah dipaparkan pada kad senjata.",
-	"update.30_10_26.release.drop_candycane": "Pertukaran Candy Canes, permata dan item lain tidak lagi memberikan Cangkerang. Old Paper Money masih boleh ditukar dengan 800 Cangkerang, tetapi Froggie menjatuhkannya 50 kali lebih jarang."
+	"update.30_10_26.release.drop_candycane": "Pertukaran Candy Canes, permata dan item lain tidak lagi memberikan Cangkerang. Old Paper Money masih boleh ditukar dengan 800 Cangkerang, tetapi Froggie menjatuhkannya 50 kali lebih jarang.",
+	"update.30_10_26.release.event_holidayseason": "Semasa Musim Perayaan, setiap pembelian Cangkerang memberikan 25% lebih banyak Cangkerang.",
+	"update.30_10_26.release.table_multipliers": "Bonus 25% Cangkerang sempena Halloween telah tamat."
 }

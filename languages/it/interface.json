@@ -1023,6 +1023,8 @@
 	"interface.events.season_running": "In corso",
 	"interface.events.season_ends": "Termina il {date} · {left}",
 	"interface.events.ends": "TERMINA",
+	"interface.events.extra_shells": "{percent}% di Conchiglie in più",
+	"interface.events.extra_shells_meta": "Con ogni acquisto di Conchiglie",
 	"interface.events.graveyard_live": "Ondata {wave} di {waves}",
 	"interface.events.every_hours": "Ogni {hours} ore · prossimo {left}",
 	"interface.events.live": "IN CORSO",

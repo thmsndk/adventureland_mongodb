@@ -1018,6 +1018,8 @@
 	"interface.events.season_running": "開催中",
 	"interface.events.season_ends": "終了日時：{date} · {left}",
 	"interface.events.ends": "終了",
+	"interface.events.extra_shells": "シェル{percent}%増量",
+	"interface.events.extra_shells_meta": "シェル購入ごとに",
 	"interface.events.graveyard_live": "ウェーブ {wave}/{waves}",
 	"interface.events.every_hours": "{hours}時間ごと · 次回まで{left}",
 	"interface.events.live": "開催中",
