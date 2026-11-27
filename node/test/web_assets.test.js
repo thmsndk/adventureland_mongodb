@@ -277,6 +277,8 @@ test("the real data assembler retains public definitions, aliases, ignored maps 
 		hidden: { key: "hidden", ignore: true },
 		missing: { key: "missing" },
 	};
+	context.season_data = { event_flags: context.active_event_flags };
+	vm.runInContext(extract(read("main.js"), "end_seasons"), context);
 	vm.runInContext(extract(read("main.js"), "get_browser_data"), context);
 	const data = await context.get_browser_data();
 	assert.equal(data.items, design.items);

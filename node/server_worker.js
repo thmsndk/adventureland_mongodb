@@ -72,6 +72,8 @@ parentPort.on("message", function (data) {
 		if (data.type == "map_data") {
 			if (data.definition) G.maps[data.map] = data.definition;
 			if (data.geometry) G.geometry[data.map] = data.geometry;
+			// a season that ended put the map's ordinary geometry back (node/logic/season_end.js)
+			if (data.geometry && !data.definition && G.maps[data.map]) G.maps[data.map].data = data.geometry;
 			smap_data[data.map] = data.smap_data;
 			amap_data[data.map] = data.amap_data;
 		}

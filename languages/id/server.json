@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "Menukar {item} dengan {player} untuk {received}",
 	"server.mail.friend_token_welcome": "Karena terhubung dengan {name} di Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween berakhir! Candy, Pumpkin Stems dan semua resep Halloween tetap bisa digunakan. Xyn masih menukarkan Candy, dan Sandi Witch terus berlangsung sebagai acara harian bergilir.",
+	"server.server_message.season_ended.holidayseason": "Musim Hari Raya berakhir! Xyn kini menukarkan Candy Canes, Mistletoe dan Ornaments, dan Leo masih membuat item dari semua resep Musim Hari Raya.",
 	"server.witchcipher.started": "Sandi Witch dimulai! Kumpulkan bahan dari monster di empat wilayah dan racik di Witch di Spooky Forest.",
 	"server.witchcipher.gathering_over": "Bahan tidak lagi dijatuhkan! Tersisa 8 menit untuk meracik di Witch.",
 	"server.witchcipher.cracked": "{player} berhasil memecahkan resep Witch! Witch melupakannya, dan resep baru telah dimulai.",

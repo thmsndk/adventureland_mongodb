@@ -412,6 +412,7 @@
 	"server.game_log.traded_for": "{item} geruild met {player} voor {received}",
 	"server.mail.friend_token_welcome": "Voor je verbinding met {name} in Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween is voorbij! Candy, Pumpkin Stems en alle Halloween-recepten blijven bruikbaar. Xyn wisselt nog steeds Candy in en het Heksenraadsel blijft terugkomen als een van de afwisselende dagelijkse evenementen.",
+	"server.server_message.season_ended.holidayseason": "De feestdagen zijn voorbij! Xyn wisselt nu Candy Canes, Mistletoe en Ornaments in, en Leo maakt nog steeds voorwerpen volgens alle feestdagrecepten.",
 	"server.witchcipher.started": "Het Heksenraadsel is begonnen! Verzamel ingrediënten van monsters in vier gebieden en brouw bij de Witch in Spooky Forest.",
 	"server.witchcipher.gathering_over": "Er vallen geen ingrediënten meer! Nog 8 minuten om bij de Witch te brouwen.",
 	"server.witchcipher.cracked": "{player} heeft het recept van de Witch ontdekt! De Witch is het vergeten en er is een nieuw recept begonnen.",

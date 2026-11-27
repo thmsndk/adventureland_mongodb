@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "Csere: {item}, partner: {player}, kapott: {received}",
 	"server.mail.friend_token_welcome": "Azért, hogy összekapcsolódtál vele: {name} az Adventure Landben!",
 	"server.server_message.season_ended.halloween": "Véget ért a Halloween! A Candy, Pumpkin Stems és az összes Halloween-recept továbbra is használható. Xyn továbbra is beváltja a Candy tárgyakat, és a Witch titkos receptje a váltakozó napi események részeként folytatódik.",
+	"server.server_message.season_ended.holidayseason": "Véget ért az ünnepi időszak! Xyn mostantól beváltja a Candy Canes, Mistletoe és Ornaments tárgyakat, Leo pedig továbbra is elkészíti az összes ünnepi recept szerinti tárgyat.",
 	"server.witchcipher.started": "Elkezdődött a Witch titkos receptje! Gyűjts hozzávalókat a négy régió szörnyeitől, és főzz a Witchnél Spooky Forest területén.",
 	"server.witchcipher.gathering_over": "A hozzávalók már nem esnek! Még 8 percig főzhetsz a Witchnél.",
 	"server.witchcipher.cracked": "{player} megfejtette a Witch receptjét! A Witch elfelejtette, és elkezdődött egy új recept.",

@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "แลก {item} กับ {player} ได้ {received}",
 	"server.mail.friend_token_welcome": "สำหรับการเชื่อมกับ {name} ใน Adventure Land!",
 	"server.server_message.season_ended.halloween": "ฮาโลวีนจบแล้ว! Candy, Pumpkin Stems และสูตรฮาโลวีนทั้งหมดยังใช้ได้ Xyn ยังรับแลก Candy และปริศนาของ Witch ยังคงจัดเป็นหนึ่งในกิจกรรมประจำวันที่หมุนเวียนกัน",
+	"server.server_message.season_ended.holidayseason": "ช่วงเทศกาลจบแล้ว! ตอนนี้ Xyn รับแลก Candy Canes, Mistletoe และ Ornaments ส่วน Leo ยังรับสร้างไอเทมตามสูตรเทศกาลทั้งหมด",
 	"server.witchcipher.started": "ปริศนาของ Witch เริ่มแล้ว! รวบรวมวัตถุดิบจากมอนสเตอร์ในสี่ภูมิภาคและปรุงที่ Witch ใน Spooky Forest",
 	"server.witchcipher.gathering_over": "วัตถุดิบหยุดดรอปแล้ว! เหลือเวลาอีก 8 นาทีสำหรับปรุงยากับ Witch",
 	"server.witchcipher.cracked": "{player} ไขสูตรของ Witch สำเร็จแล้ว! Witch ลืมสูตรนั้นไปแล้ว และเริ่มสูตรใหม่แล้ว",

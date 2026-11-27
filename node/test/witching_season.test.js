@@ -816,7 +816,11 @@ test("Halloween ends at its end time on a running server", () => {
 		event_ends: rules.event_ends,
 		G: { event_flags: data.event_flags, monsters: data.monsters },
 		D: { drops: data.drops },
-		season_controls: { restore: data.event_restore, end: rules.end_event_flag },
+		season_controls: { restore: data.event_restore, end: rules.end_event_flag, rules: rules.event_rules },
+		instances: {},
+		monster_respawns: [],
+		E: { halloween: true },
+		setTimeout() {},
 		broadcast: (name, packet) => sent.push([name, packet]),
 		broadcast_e() {},
 		server_log() {},
@@ -824,12 +828,13 @@ test("Halloween ends at its end time on a running server", () => {
 		halloween_season_end: () => c.ended++,
 	});
 	localize(c);
-	vm.runInContext(extract(read("node/server_functions.js"), "season_end_logic"), c);
+	vm.runInContext(read("node/logic/season_end.js"), c);
 	c.season_end_logic(now - 1);
 	assert.equal(c.events.halloween, true);
 	c.season_end_logic(now);
 	assert.equal(c.events.halloween, false);
 	assert.equal(c.ended, 1, "the Horseman, the Graveyard and the seasonal bosses leave");
+	assert.equal(c.E.halloween, undefined, "open pages stop listing Halloween");
 	assert.equal(c.G.event_flags.halloween, false);
 	assert.equal(data.monsters.jr.respawn, design.monsters.jr.respawn);
 	assert.equal(data.drops.maps.global.length, 0, "candy stops dropping");

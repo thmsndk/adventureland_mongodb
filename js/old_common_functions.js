@@ -191,10 +191,17 @@ function process_game_data()
 				T[matrix[i][j]]=current.type||"full";
 			}
 	}
-	for(var name in G.maps)
-	{
+	for(var name in G.maps) process_game_map(name);
+	for(var id in G.items)
+		G.items[id].id=id;
+}
+
+// One map's collision lines, shops, NPC references, exchange and quest NPCs; also redone on a running server when a
+// season ends and the map gets its ordinary geometry and NPCs back
+function process_game_map(name)
+{
 		var map=G.maps[name];
-		if(map.ignore) continue;
+		if(map.ignore) return;
 		// var M=map.data={x_lines:(G.geometry[name].x_lines||[]).slice(),y_lines:(G.geometry[name].y_lines||[]).slice()},LD=5;
 		var M=map.data=G.geometry[name];
 		// Composed scenery uses the same collision lines as the map's native tiles.
@@ -253,9 +260,6 @@ function process_game_data()
 			if(data.quest) G.quests[data.quest]=coords;
 
 		});
-	}
-	for(var id in G.items)
-		G.items[id].id=id;
 }
 
 function test_logic()

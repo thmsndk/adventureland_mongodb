@@ -415,6 +415,7 @@
 	"server.game_log.traded_for": "قايضت {item} مع {player} مقابل {received}",
 	"server.mail.friend_token_welcome": "مكافأة على ربط حسابك بحساب {name} في Adventure Land!",
 	"server.server_message.season_ended.halloween": "انتهى الهالوين! لا يزال بإمكانك استخدام Candy وPumpkin Stems وجميع وصفات الهالوين. لا يزال Xyn يستبدل Candy، وتستمر شفرة الساحرة ضمن الفعاليات اليومية المتناوبة.",
+	"server.server_message.season_ended.holidayseason": "انتهى موسم الأعياد! يستبدل Xyn الآن Candy Canes وMistletoe وOrnaments، ولا يزال Leo يصنع العناصر وفق جميع وصفات موسم الأعياد.",
 	"server.witchcipher.started": "بدأت شفرة الساحرة! اجمع المكونات من الوحوش في أربع مناطق وحضّر المزائج عند Witch في Spooky Forest.",
 	"server.witchcipher.gathering_over": "توقفت المكونات عن السقوط! بقيت 8 دقائق لتحضير الجرعات عند Witch.",
 	"server.witchcipher.cracked": "كشف {player} وصفة Witch! نسيتها Witch وبدأت وصفة جديدة.",

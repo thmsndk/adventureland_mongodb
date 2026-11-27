@@ -118,6 +118,8 @@ Tauri reads the selected Steam game language once off the UI thread, with a 750 
 
 ## Catalog status
 
+November 27: the Holiday Season end message (Xyn exchanges Candy Canes, Mistletoe and Ornaments again; Leo still crafts every Holiday recipe) and the release line that the season has started and runs until January 4, 06:00 UTC are translated in ChatGPT Chat at Medium effort and proofread in all 31 target languages. Each catalog's own Holiday Season name is used (lowercased mid-sentence in Spanish, French and Italian, as their end messages do), 06:00 UTC is kept, and Xyn, Leo, Candy Canes, Mistletoe and Ornaments stay in English as in the Halloween end message.
+
 November 25: the Holiday Season Shells bonus (two Events window lines and two release notes) and the rewritten Where to Find line of the SHELLS info are translated in ChatGPT Chat at Medium effort and proofread in all 31 target languages. {percent} and the 25% figures, each language's names for Holiday Season and Halloween, percent-sign order (Turkish writes it first) and the English names Goo, Froggies, Old Paper Money and Steam were checked.
 
 November 24: the Shells release note (exchanges no longer give Shells; Froggies drop Old Paper Money 50 times less often) is translated in ChatGPT Chat at Medium effort and proofread in all 31 target languages. A Finnish typo and a Greek phrase that could read as exchanges giving Candy Canes were corrected.

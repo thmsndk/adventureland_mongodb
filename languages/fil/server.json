@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "Ipinagpalit ang {item} kay {player} para sa {received}",
 	"server.mail.friend_token_welcome": "Para sa pag-uugnay kay {name} sa Adventure Land!",
 	"server.server_message.season_ended.halloween": "Tapos na ang Halloween! Magagamit pa rin ang Candy, Pumpkin Stems at lahat ng recipe ng Halloween. Ipinagpapalit pa rin ni Xyn ang Candy, at nagpapatuloy ang Bugtong ng Witch bilang isa sa mga salit-salit na pang-araw-araw na kaganapan.",
+	"server.server_message.season_ended.holidayseason": "Tapos na ang Kapaskuhan! Tumatanggap na si Xyn ng Candy Canes, Mistletoe at Ornaments para sa palitan, at gumagawa pa rin si Leo ng mga item mula sa lahat ng recipe ng Kapaskuhan.",
 	"server.witchcipher.started": "Nagsimula na ang Bugtong ng Witch! Mangolekta ng mga sangkap mula sa mga halimaw sa apat na rehiyon at magtimpla sa Witch sa Spooky Forest.",
 	"server.witchcipher.gathering_over": "Hindi na nagda-drop ang mga sangkap! May 8 minuto pa para magtimpla sa Witch.",
 	"server.witchcipher.cracked": "Nalutas ni {player} ang recipe ng Witch! Nakalimutan ito ng Witch at nagsimula na ang bagong recipe.",

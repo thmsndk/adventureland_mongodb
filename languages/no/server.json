@@ -411,6 +411,7 @@
 	"server.game_log.traded_for": "Byttet {item} med {player} mot {received}",
 	"server.mail.friend_token_welcome": "For koblingen med {name} i Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween er over! Candy, Pumpkin Stems og alle Halloween-oppskriftene kan fortsatt brukes. Xyn veksler fortsatt inn Candy, og Witchs gåte fortsetter som et av de vekslende daglige arrangementene.",
+	"server.server_message.season_ended.holidayseason": "Høytiden er over! Xyn veksler nå inn Candy Canes, Mistletoe og Ornaments, og Leo lager fortsatt gjenstander etter alle høytidsoppskriftene.",
 	"server.witchcipher.started": "Witchs gåte har startet! Samle ingredienser fra monstre i fire regioner og brygg hos Witch i Spooky Forest.",
 	"server.witchcipher.gathering_over": "Ingrediensene slutter å falle! 8 minutter igjen til å brygge hos Witch.",
 	"server.witchcipher.cracked": "{player} løste oppskriften til Witch! Witch glemte den, og en ny oppskrift har begynt.",

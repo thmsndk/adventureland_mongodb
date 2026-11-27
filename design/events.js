@@ -45,17 +45,24 @@ function apply_event_flags(data, flags, gameplay) {
 		if (typeof flags[name] !== "boolean" || !event_rules[name]) throw new Error("Invalid event flag: " + name);
 		if (!flags[name]) continue;
 		var rule = event_rules[name];
+		// Keep what the season replaces, so it can end on a running server (end_event_flag).
+		var restore = (data.event_restore = data.event_restore || {})[name] = data.event_restore[name] || { maps: {}, quests: {}, monsters: {} };
 		for (var map in data.maps && rule.maps || {}) {
 			if (selected_maps[map]) throw new Error("Conflicting event maps: " + selected_maps[map] + " and " + name + " select " + map);
 			selected_maps[map] = name;
+			restore.maps[map] = {};
+			for (var field in rule.maps[map]) restore.maps[map][field] = data.maps[map][field];
 			Object.assign(data.maps[map], rule.maps[map]);
 		}
-		for (var map in data.maps && rule.npcs || {}) data.maps[map].npcs = (data.maps[map].npcs || []).concat(JSON.parse(JSON.stringify(rule.npcs[map])));
-		for (var map in data.maps && rule.spawns || {}) data.maps[map].monsters = (data.maps[map].monsters || []).concat(JSON.parse(JSON.stringify(rule.spawns[map])));
-		for (var item in data.items && rule.quests || {}) data.items[item].quest = rule.quests[item];
+		// The season's NPCs and spawns carry its name, so they leave with it.
+		var own = function (list) { return JSON.parse(JSON.stringify(list)).map(function (entry) { entry.season = name; return entry; }); };
+		for (var map in data.maps && rule.npcs || {}) data.maps[map].npcs = (data.maps[map].npcs || []).concat(own(rule.npcs[map]));
+		for (var map in data.maps && rule.spawns || {}) data.maps[map].monsters = (data.maps[map].monsters || []).concat(own(rule.spawns[map]));
+		for (var item in data.items && rule.quests || {}) {
+			restore.quests[item] = data.items[item].quest || null;
+			data.items[item].quest = rule.quests[item];
+		}
 		for (var monster in data.monsters && rule.monsters || {}) {
-			// Keep the ordinary values so a season can end on a running server.
-			var restore = (data.event_restore = data.event_restore || {})[name] = data.event_restore[name] || { monsters: {} };
 			restore.monsters[monster] = {};
 			for (var field in rule.monsters[monster]) restore.monsters[monster][field] = data.monsters[monster][field];
 			Object.assign(data.monsters[monster], rule.monsters[monster]);
@@ -78,8 +85,8 @@ function apply_event_flags(data, flags, gameplay) {
 	return data;
 }
 
-// Ends a season on a running server: its drops stop and monster changes return to normal.
-// Seasons that change maps, NPCs or spawns still need a restart for those parts.
+// Ends a season on a running server: its drops stop, and its monster changes, maps, NPCs, spawns and exchanges go
+// back to the ordinary definitions. The game server and the web server then load the ordinary geometry.
 function end_event_flag(data, name, restore) {
 	var rule = event_rules[name];
 	if (!rule) throw new Error("Invalid event flag: " + name);
@@ -89,9 +96,17 @@ function end_event_flag(data, name, restore) {
 		data.drops.maps.global = data.drops.maps.global.filter(function (row) {
 			return !rows.some(function (entry) { return entry[0] === row[0] && entry[1] === row[1]; });
 		});
-	var original = (restore && restore[name] && restore[name].monsters) || {};
-	for (var monster in data.monsters && original) Object.assign(data.monsters[monster], original[monster]);
-	return !!(rule.maps || rule.npcs || rule.spawns || rule.quests);
+	var saved = (restore && restore[name]) || {};
+	for (var monster in data.monsters && saved.monsters || {}) Object.assign(data.monsters[monster], saved.monsters[monster]);
+	for (var map in data.maps && saved.maps || {}) Object.assign(data.maps[map], saved.maps[map]);
+	var others = function (entry) { return entry.season !== name; };
+	for (var map in data.maps && rule.npcs || {}) data.maps[map].npcs = (data.maps[map].npcs || []).filter(others);
+	for (var map in data.maps && rule.spawns || {}) data.maps[map].monsters = (data.maps[map].monsters || []).filter(others);
+	for (var item in data.items && saved.quests || {}) {
+		if (saved.quests[item]) data.items[item].quest = saved.quests[item];
+		else delete data.items[item].quest;
+	}
+	return data;
 }
 
 var events={

@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "Đã đổi {item} với {player} lấy {received}",
 	"server.mail.friend_token_welcome": "Vì đã liên kết với {name} trong Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween đã kết thúc! Candy, Pumpkin Stems và tất cả công thức Halloween vẫn dùng được. Xyn vẫn đổi Candy, và Mật Mã Phù Thủy tiếp tục luân phiên với các sự kiện hằng ngày.",
+	"server.server_message.season_ended.holidayseason": "Mùa lễ hội đã kết thúc! Xyn giờ nhận đổi Candy Canes, Mistletoe và Ornaments, còn Leo vẫn chế tạo vật phẩm theo tất cả công thức mùa lễ hội.",
 	"server.witchcipher.started": "Mật Mã Phù Thủy đã bắt đầu! Hãy thu thập nguyên liệu từ quái vật ở bốn khu vực và pha chế tại Witch ở Spooky Forest.",
 	"server.witchcipher.gathering_over": "Nguyên liệu đã ngừng rơi! Còn 8 phút để pha chế tại Witch.",
 	"server.witchcipher.cracked": "{player} đã giải mã công thức của Witch! Witch đã quên công thức đó và một công thức mới đã bắt đầu.",

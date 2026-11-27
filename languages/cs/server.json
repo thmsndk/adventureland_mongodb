@@ -415,6 +415,7 @@
 	"server.game_log.traded_for": "{item} vyměněno s hráčem {player} za {received}",
 	"server.mail.friend_token_welcome": "Za propojení s {name} v Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween skončil! Candy, Pumpkin Stems a všechny halloweenské recepty lze dál používat. Xyn stále směňuje Candy a Šifra čarodějnice pokračuje jako jedna ze střídajících se denních událostí.",
+	"server.server_message.season_ended.holidayseason": "Sváteční období skončilo! Xyn nyní směňuje Candy Canes, Mistletoe a Ornaments a Leo stále vyrábí předměty podle všech svátečních receptů.",
 	"server.witchcipher.started": "Šifra čarodějnice začala! Sbírejte přísady z monster ve čtyřech oblastech a vařte u Witch ve Spooky Forest.",
 	"server.witchcipher.gathering_over": "Přísady už nepadají! Na vaření u Witch zbývá 8 minut.",
 	"server.witchcipher.cracked": "{player} rozluštil(a) recept Witch! Witch ho zapomněla a začal nový recept.",

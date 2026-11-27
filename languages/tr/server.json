@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "{item}, {player} adlı oyuncuyla {received} karşılığında takas edildi",
 	"server.mail.friend_token_welcome": "Adventure Land'de {name} ile bağlandığın için!",
 	"server.server_message.season_ended.halloween": "Cadılar Bayramı bitti! Candy, Pumpkin Stems ve tüm Cadılar Bayramı tarifleri kullanılmaya devam edilebilir. Xyn hâlâ Candy takas ediyor ve Cadının Şifresi dönüşümlü günlük etkinliklerden biri olarak devam ediyor.",
+	"server.server_message.season_ended.holidayseason": "Bayram Mevsimi bitti! Xyn artık Candy Canes, Mistletoe ve Ornaments takas ediyor, Leo ise tüm Bayram Mevsimi tariflerini üretmeye devam ediyor.",
 	"server.witchcipher.started": "Cadının Şifresi başladı! Dört bölgedeki canavarlardan malzeme topla ve Spooky Forest'taki Witch'in yanında karışım hazırla.",
 	"server.witchcipher.gathering_over": "Malzemeler artık düşmüyor! Witch'in yanında karışım hazırlamak için 8 dakika kaldı.",
 	"server.witchcipher.cracked": "{player}, Witch'in tarifinin şifresini çözdü! Witch tarifi unuttu ve yeni bir tarif başladı.",

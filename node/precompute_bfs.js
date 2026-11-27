@@ -68,7 +68,10 @@ async function run() {
 
 	// Load geometry from MongoDB
 	var active_event_flags = get_event_flags(gameplay);
-	apply_event_flags({ maps: maps, items: items, monsters: monsters, drops: drops }, active_event_flags);
+	var season_data = apply_event_flags(
+		{ maps: maps, items: items, monsters: monsters, drops: drops },
+		active_event_flags,
+	);
 	var geometry = {};
 	var rpc = {};
 	for (var id in maps) {
@@ -137,6 +140,57 @@ async function run() {
 	}
 	console.log("Done: " + mssince(start) + "ms");
 
+	// A season that ends while this release runs puts its maps back on running game servers (node/logic/season_end.js);
+	// their ordinary grids are precomputed here too, keyed by the map's geometry key.
+	var alternates = {},
+		empty_alternates = [];
+	for (var season in event_ends) {
+		if (!active_event_flags[season] || !event_rules[season] || !event_rules[season].maps) continue;
+		var saved = ((season_data.event_restore || {})[season] || {}).maps || {};
+		for (var mname in saved) {
+			var key = saved[mname].key,
+				record = key && (await get("MP_" + key));
+			if (!G.maps[mname] || !record) {
+				console.error(
+					"Not written: the ordinary map " + key + " for " + mname + " is missing from " + keys.mongodb_name,
+				);
+				await client.close();
+				process.exit(1);
+			}
+			var season_map = {
+				key: G.maps[mname].key,
+				geometry: G.geometry[mname],
+				smap: smap_data[mname],
+				amap: amap_data[mname],
+			};
+			G.maps[mname].key = key;
+			G.geometry[mname] = record.info.data;
+			process_game_map(mname);
+			delete smap_data[mname];
+			delete amap_data[mname];
+			var cstart = new Date();
+			server_bfs(mname);
+			console.log("Precomputed: " + mname + " (" + key + ", after " + season + ") in " + mssince(cstart) + "ms");
+			if (!Object.keys(smap_data[mname] || {}).length) empty_alternates.push(mname + " (" + key + ")");
+			alternates[mname] = alternates[mname] || {};
+			alternates[mname][key] = { smap_data: smap_data[mname], amap_data: amap_data[mname] };
+			G.maps[mname].key = season_map.key;
+			G.geometry[mname] = season_map.geometry;
+			process_game_map(mname);
+			smap_data[mname] = season_map.smap;
+			amap_data[mname] = season_map.amap;
+		}
+	}
+	if (empty_alternates.length) {
+		console.error(
+			"Not written: " +
+				empty_alternates.join(", ") +
+				" would have no movement grid after its season. Close the gap in its walls, then run this again.",
+		);
+		await client.close();
+		process.exit(1);
+	}
+
 	// A map that had a grid must keep one. An empty grid means the flood fill escaped through a gap in the map's walls,
 	// and game servers would lose that map's movement checks.
 	var previous = null;
@@ -179,6 +233,7 @@ async function run() {
 	}
 	result.amap_data = amap_data;
 	result.smap_data = smap_data;
+	result.alternates = alternates;
 	result.collision = {};
 	for (var name in G.maps) {
 		if (G.maps[name].collision_key) result.collision[name] = G.maps[name].collision_key;

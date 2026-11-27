@@ -1847,6 +1847,23 @@ function create_npc(npc, map_def, instance) {
 	return entity;
 }
 
+// Takes a live NPC off a running map (a seasonal NPC whose time is over); everyone there is told it left
+function remove_live_npc(instance, id) {
+	var def = G.npcs[id],
+		key = def && NPC_prefix + def.name,
+		npc = key && instance.players[key];
+	if (!npc) return false;
+	instance_emit(instance, "disappear", { id: npc.id, reason: "left" });
+	// everyone in the instance was just told, forget it in seen too [26/09/26]
+	for (var pid in instance.players) if (instance.players[pid].seen) delete instance.players[pid].seen[npc.id];
+	for (var oid in instance.observers) if (instance.observers[oid].seen) delete instance.observers[oid].seen[npc.id];
+	if (instance.pmap[npc.last_hash]) delete instance.pmap[npc.last_hash][npc.id];
+	delete instance.players[key];
+	if (npcs[id] === npc) delete npcs[id];
+	instance.npcs--;
+	return true;
+}
+
 function create_instance(name, map_name, args) {
 	if (!map_name) {
 		map_name = name;
@@ -2385,14 +2402,7 @@ function anniversary_tick() {
 			npc.u = true;
 			npc.cid++;
 		} else if (!active && npc) {
-			instance_emit(instance, "disappear", { id: npc.id, reason: "left" });
-			// everyone in the instance was just told, forget it in seen too [26/09/26]
-			for (var pid in instance.players) if (instance.players[pid].seen) delete instance.players[pid].seen[npc.id];
-			for (var oid in instance.observers) if (instance.observers[oid].seen) delete instance.observers[oid].seen[npc.id];
-			if (instance.pmap[npc.last_hash]) delete instance.pmap[npc.last_hash][npc.id];
-			delete instance.players[key];
-			delete npcs.anniversary_baker;
-			instance.npcs--;
+			remove_live_npc(instance, "anniversary_baker");
 		}
 	}
 	const before = E.anniversary,
@@ -2425,27 +2435,6 @@ function anniversary_tick() {
 				),
 			);
 		}
-		broadcast_e();
-	}
-}
-
-// A season with an end time in design/event_flags.js ends here, without a restart.
-function season_end_logic(now) {
-	if (!season_controls) return;
-	for (var name in event_ends) {
-		if (!events[name] || (now || Date.now()) < Date.parse(event_ends[name])) continue;
-		var restart = season_controls.end(
-			{ event_flags: G.event_flags, drops: D.drops, monsters: G.monsters },
-			name,
-			season_controls.restore,
-		);
-		events[name] = false;
-		if (name == "halloween") halloween_season_end();
-		if (restart) server_log("Season " + name + " ended; a restart removes its maps and NPCs", 1);
-		broadcast(
-			"server_message",
-			localization.message("server.server_message.season_ended." + name, {}, { color: "#E6AE3F" }),
-		);
 		broadcast_e();
 	}
 }
@@ -4857,6 +4846,13 @@ function server_bfs(map) {
 	) {
 		smap_data[map] = precomputed_bfs.smap_data[map];
 		amap_data[map] = precomputed_bfs.amap_data[map];
+		return;
+	}
+	// A season ending on a running server puts its maps back; their ordinary grids come with the release
+	var alternate = precomputed_bfs && precomputed_bfs.alternates?.[map]?.[G.maps[map].key];
+	if (alternate && (!G.maps[map].collision_key || precomputed_bfs.collision?.[map] === G.maps[map].collision_key)) {
+		smap_data[map] = alternate.smap_data;
+		amap_data[map] = alternate.amap_data;
 		return;
 	}
 	if (G.maps[map].no_bounds) {

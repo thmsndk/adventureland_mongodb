@@ -411,6 +411,7 @@
 	"server.game_log.traded_for": "Bytte {item} med {player} mot {received}",
 	"server.mail.friend_token_welcome": "För att du kopplade ihop dig med {name} i Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween är över! Candy, Pumpkin Stems och alla Halloween-recept kan fortfarande användas. Xyn byter fortfarande in Candy, och Witchs chiffer fortsätter som ett roterande dagligt evenemang.",
+	"server.server_message.season_ended.holidayseason": "Juletiden är över! Xyn byter nu in Candy Canes, Mistletoe och Ornaments, och Leo tillverkar fortfarande föremål enligt alla julrecept.",
 	"server.witchcipher.started": "Witchs chiffer har börjat! Samla ingredienser från monster i fyra regioner och brygg hos Witch i Spooky Forest.",
 	"server.witchcipher.gathering_over": "Ingredienser släpps inte längre! Du har 8 minuter kvar att brygga hos Witch.",
 	"server.witchcipher.cracked": "{player} knäckte Witchs recept! Witch glömde det och ett nytt recept har börjat.",

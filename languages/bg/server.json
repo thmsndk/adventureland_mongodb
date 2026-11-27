@@ -412,6 +412,7 @@
 	"server.game_log.traded_for": "Размени {item} с {player} срещу {received}",
 	"server.mail.friend_token_welcome": "За свързването с {name} в Adventure Land!",
 	"server.server_message.season_ended.halloween": "Хелоуин приключи! Candy, Pumpkin Stems и всички рецепти за Хелоуин остават използваеми. Xyn продължава да обменя Candy, а Шифърът на вещицата продължава като едно от редуващите се дневни събития.",
+	"server.server_message.season_ended.holidayseason": "Празничният сезон приключи! Xyn вече обменя Candy Canes, Mistletoe и Ornaments, а Leo продължава да изработва предмети по всички рецепти за празничния сезон.",
 	"server.witchcipher.started": "Шифърът на вещицата започна! Събирай съставки от чудовища в четири региона и приготвяй смеси при Witch в Spooky Forest.",
 	"server.witchcipher.gathering_over": "Съставките спряха да падат! Остават 8 минути за приготвяне на отвари при Witch.",
 	"server.witchcipher.cracked": "{player} разгада рецептата на Witch! Witch я забрави и започна нова рецепта.",

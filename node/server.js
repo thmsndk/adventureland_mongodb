@@ -130,6 +130,7 @@ eval("" + fs.readFileSync(path.resolve(__dirname, "logic/instance_pause.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "logic/cave_of_many_dreams.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "logic/witch_cipher.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "logic/halloween_events.js")));
+eval("" + fs.readFileSync(path.resolve(__dirname, "logic/season_end.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "logic/tavern.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "logic/tavern_wheel.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "logic/tavern_slots.js")));
@@ -231,7 +232,7 @@ var E = {
 		night: false,
 	},
 }; // server event data
-var season_controls = null; // ends a season with a set end time on the running server, see design/events.js
+var season_controls = null; // ends a season at its end time on the running server, see node/logic/season_end.js
 var TX = [];
 var TXX = {}; // all inter account transactions [07/02/22]
 var B = {
@@ -357,9 +358,6 @@ var dailies = ["crabxx", "goobrawl", "abtesting", "witchcipher"];
 shuffle(dailies);
 var nightlies = ["icegolem", "franky"];
 shuffle(nightlies);
-if (events.holidayseason) {
-	events.snowman = 60;
-}
 if (events.valentines) {
 	events.pinkgoo = 60;
 }
@@ -524,7 +522,7 @@ async function init_game() {
 		var active_event_flags = get_event_flags(gameplay);
 		var season_data = { maps: maps, items: items, monsters: monsters, drops: drops };
 		apply_event_flags(season_data, active_event_flags);
-		season_controls = { restore: season_data.event_restore || {}, end: end_event_flag };
+		season_controls = { restore: season_data.event_restore || {}, end: end_event_flag, rules: event_rules };
 		var geometry = {};
 		var rpc = {};
 		for (var id in maps) {
@@ -717,7 +715,7 @@ async function reload_server(to_broadcast, change) {
 			throw new Error("Event flags changed: restart the game server to replace seasonal maps and NPCs together.");
 		var season_data = { maps: maps, items: items, monsters: monsters, drops: drops };
 		apply_event_flags(season_data, active_event_flags);
-		season_controls = { restore: season_data.event_restore || {}, end: end_event_flag };
+		season_controls = { restore: season_data.event_restore || {}, end: end_event_flag, rules: event_rules };
 		var geometry = {};
 		var rpc = {};
 		for (var id in maps) {

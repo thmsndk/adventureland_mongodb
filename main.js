@@ -77,7 +77,7 @@ eval("" + fs.readFileSync(path.resolve(__dirname, "design/tokens.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "design/cosmetics.js")));
 eval("" + fs.readFileSync(path.resolve(__dirname, "design/precomputed_images.js")));
 var active_event_flags = get_event_flags();
-apply_event_flags({ maps: maps, items: items, monsters: monsters, drops: drops }, active_event_flags);
+var season_data = apply_event_flags({ maps: maps, items: items, monsters: monsters, drops: drops }, active_event_flags);
 
 // docs
 eval("" + fs.readFileSync(path.resolve(__dirname, "docs/directory.js")));
@@ -444,6 +444,7 @@ app.all("/code.js", async (req, res, next) => {
 
 // Called at startup and in the background, never for a cached data.js request.
 async function get_browser_data() {
+	end_seasons();
 	var geometry = {},
 		ids = Object.keys(maps).filter((id) => !maps[id].ignore);
 	var records = await Promise.all(ids.map((id) => get("MP_" + maps[id].key)));
@@ -486,6 +487,14 @@ async function get_browser_data() {
 		docs: docs,
 		drops: drops,
 	};
+}
+
+// A season that reaches its end time (design/event_flags.js) leaves the served game data too: pages loaded from then
+// on get the ordinary maps, NPCs and exchanges. Game servers end it on their own (node/logic/season_end.js).
+function end_seasons(now) {
+	var flags = get_event_flags(undefined, now);
+	for (var name in flags) if (active_event_flags[name] && !flags[name]) end_event_flag(season_data, name, season_data.event_restore);
+	active_event_flags = Object.assign({}, season_data.event_flags);
 }
 
 // Shells / Payment page

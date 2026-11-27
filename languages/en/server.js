@@ -857,6 +857,9 @@ module.exports["server.game_error.poker_hand_active"] = "Your poker hand is stil
 // Server message to everyone when Halloween ends after its last day, November 2 (design/event_flags.js). Candy, Pumpkin Stems and every Halloween recipe stay usable, Xyn still exchanges candy, and the Witch's Cipher goes on as one of the rotating daily events. Keep Halloween, Xyn, the Witch and Witch's Cipher unchanged.
 module.exports["server.server_message.season_ended.halloween"] = "Halloween is over! Candy, Pumpkin Stems and all Halloween recipes remain usable. Xyn still exchanges Candy, and the Witch's Cipher continues as a rotating daily event.";
 
+// Server message to everyone when the Holiday Season ends on the morning of January 4 (design/event_flags.js). Santa, Faith and Jayson leave, so Xyn, the usual exchange NPC in town, takes Candy Canes, Mistletoe and Ornaments again, and Leo still crafts every Holiday recipe. Keep Xyn, Leo, Candy Canes, Mistletoe and Ornaments unchanged; "Holiday recipes" are the recipes of the Holiday Season.
+module.exports["server.server_message.season_ended.holidayseason"] = "The Holiday Season is over! Xyn now exchanges Candy Canes, Mistletoe and Ornaments, and Leo still crafts all Holiday recipes.";
+
 // Server message to everyone when a Witch's Cipher round starts at the Witch in Spooky Forest. Ingredients drop from monsters in four regions for 20 minutes; anyone can brew, nobody joins. Keep the Witch, Witch's Cipher and Spooky Forest unchanged.
 module.exports["server.witchcipher.started"] = "The Witch's Cipher has begun! Gather ingredients from monsters across four regions and brew at the Witch in Spooky Forest.";
 

@@ -415,6 +415,7 @@
 	"server.game_log.traded_for": "Ai schimbat {item} cu {player} pe {received}",
 	"server.mail.friend_token_welcome": "Pentru conectarea cu {name} în Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween s-a încheiat! Candy, Pumpkin Stems și toate rețetele de Halloween pot fi folosite în continuare. Xyn încă schimbă Candy, iar Cifrul vrăjitoarei continuă ca unul dintre evenimentele zilnice care alternează.",
+	"server.server_message.season_ended.holidayseason": "Sărbătorile de iarnă s-au încheiat! Xyn schimbă acum Candy Canes, Mistletoe și Ornaments, iar Leo continuă să fabrice obiecte după toate rețetele de sărbători.",
 	"server.witchcipher.started": "Cifrul vrăjitoarei a început! Adună ingrediente de la monștri din patru regiuni și prepară amestecuri la Witch în Spooky Forest.",
 	"server.witchcipher.gathering_over": "Ingredientele nu mai cad! Mai ai 8 minute să prepari amestecuri la Witch.",
 	"server.witchcipher.cracked": "{player} a descifrat rețeta lui Witch! Witch a uitat-o și a început o rețetă nouă.",

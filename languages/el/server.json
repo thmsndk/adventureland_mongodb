@@ -412,6 +412,7 @@
 	"server.game_log.traded_for": "Αντάλλαξες {item} με {player} για {received}",
 	"server.mail.friend_token_welcome": "Για τη σύνδεσή σου με τον/την {name} στο Adventure Land!",
 	"server.server_message.season_ended.halloween": "Το Halloween τελείωσε! Τα Candy, Pumpkin Stems και όλες οι συνταγές του Halloween παραμένουν διαθέσιμα για χρήση. Ο Xyn συνεχίζει να ανταλλάσσει Candy και ο Γρίφος της Witch συνεχίζεται ως μία από τις καθημερινές εκδηλώσεις που εναλλάσσονται.",
+	"server.server_message.season_ended.holidayseason": "Η γιορτινή περίοδος τελείωσε! Ο Xyn ανταλλάσσει τώρα Candy Canes, Mistletoe και Ornaments, και ο Leo συνεχίζει να κατασκευάζει αντικείμενα με όλες τις συνταγές της γιορτινής περιόδου.",
 	"server.witchcipher.started": "Ο Γρίφος της Witch ξεκίνησε! Μάζεψε υλικά από τέρατα σε τέσσερις περιοχές και φτιάξε μείγματα στη Witch στο Spooky Forest.",
 	"server.witchcipher.gathering_over": "Τα υλικά σταμάτησαν να πέφτουν! Απομένουν 8 λεπτά για παρασκευή στο καζάνι της Witch.",
 	"server.witchcipher.cracked": "Ο {player} έλυσε τη συνταγή της Witch! Η Witch την ξέχασε και ξεκίνησε μια νέα συνταγή.",

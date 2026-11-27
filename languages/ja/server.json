@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "{player}と{item}を{received}に交換しました",
 	"server.mail.friend_token_welcome": "Adventure Landで{name}とつながった記念に！",
 	"server.server_message.season_ended.halloween": "ハロウィン終了！Candy、Pumpkin Stems、すべてのハロウィンレシピは引き続き使えます。XynではCandyの交換も続き、魔女の暗号は日替わりイベントの一つとして開催されます。",
+	"server.server_message.season_ended.holidayseason": "祝祭シーズン終了！XynではCandy Canes、Mistletoe、Ornamentsを交換できるようになり、Leoでは引き続きすべての祝祭シーズンのレシピでアイテムを作れます。",
 	"server.witchcipher.started": "魔女の暗号が始まりました！4つの地域のモンスターから素材を集め、Spooky ForestのWitchのところで調合しましょう。",
 	"server.witchcipher.gathering_over": "素材のドロップが終了しました！Witchでの調合は残り8分です。",
 	"server.witchcipher.cracked": "{player}がWitchのレシピを解明しました！Witchはそのレシピを忘れ、新しいレシピが始まりました。",

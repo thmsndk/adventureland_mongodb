@@ -412,6 +412,7 @@
 	"server.game_log.traded_for": "Intercambiaste {item} con {player} por {received}",
 	"server.mail.friend_token_welcome": "¡Por conectarte con {name} en Adventure Land!",
 	"server.server_message.season_ended.halloween": "¡Halloween terminó! Candy, Pumpkin Stems y todas las recetas de Halloween siguen siendo utilizables. Xyn todavía intercambia Candy y El código de la bruja continúa como uno de los eventos diarios rotativos.",
+	"server.server_message.season_ended.holidayseason": "¡La temporada navideña terminó! Xyn ahora intercambia Candy Canes, Mistletoe y Ornaments, y Leo sigue fabricando objetos con todas las recetas de la temporada navideña.",
 	"server.witchcipher.started": "¡Comenzó El código de la bruja! Reúne ingredientes de monstruos en cuatro regiones y prepara mezclas con la Witch en Spooky Forest.",
 	"server.witchcipher.gathering_over": "¡Los ingredientes dejaron de aparecer! Quedan 8 minutos para preparar mezclas con la Witch.",
 	"server.witchcipher.cracked": "¡{player} descifró la receta de la Witch! La Witch la olvidó y comenzó una nueva receta.",

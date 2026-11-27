@@ -409,6 +409,7 @@
 	"server.game_log.traded_for": "{player}님과 교환: {item} 주고 {received} 받음",
 	"server.mail.friend_token_welcome": "Adventure Land에서 {name}님과 연결한 보상입니다!",
 	"server.server_message.season_ended.halloween": "핼러윈이 끝났습니다! Candy, Pumpkin Stems와 모든 핼러윈 제조법은 계속 사용할 수 있습니다. Xyn은 여전히 Candy를 교환해 주며, Witch의 암호는 돌아가며 진행되는 일일 이벤트로 계속 이어집니다.",
+	"server.server_message.season_ended.holidayseason": "연말 축제가 끝났습니다! 이제 Xyn이 Candy Canes, Mistletoe, Ornaments를 교환해 주며, Leo는 여전히 모든 연말 축제 제조법으로 아이템을 만들어 줍니다.",
 	"server.witchcipher.started": "Witch의 암호가 시작됐습니다! 네 지역의 몬스터에게서 재료를 모아 Spooky Forest의 Witch에게서 조합하세요.",
 	"server.witchcipher.gathering_over": "재료 드롭이 끝났습니다! Witch에게서 조합할 수 있는 시간이 8분 남았습니다.",
 	"server.witchcipher.cracked": "{player}님이 Witch의 제조법을 알아냈습니다! Witch가 그 제조법을 잊어버리고 새로운 제조법이 시작되었습니다.",

@@ -415,6 +415,7 @@
 	"server.game_log.traded_for": "Wymieniono {item} z graczem {player} na {received}",
 	"server.mail.friend_token_welcome": "Za połączenie z {name} w Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween dobiegło końca! Candy, Pumpkin Stems i wszystkie receptury Halloween nadal działają. Xyn wciąż wymienia Candy, a Szyfr Witch pozostaje w rotacji codziennych wydarzeń.",
+	"server.server_message.season_ended.holidayseason": "Okres świąteczny dobiegł końca! Xyn wymienia teraz Candy Canes, Mistletoe i Ornaments, a Leo wciąż wytwarza przedmioty według wszystkich receptur świątecznych.",
 	"server.witchcipher.started": "Szyfr Witch się rozpoczął! Zbieraj składniki z potworów w czterech regionach i warz mikstury u Witch w Spooky Forest.",
 	"server.witchcipher.gathering_over": "Składniki przestały wypadać! Pozostało 8 minut na warzenie u Witch.",
 	"server.witchcipher.cracked": "{player} rozszyfrował(a) recepturę Witch! Witch ją zapomniała i rozpoczęła się nowa receptura.",

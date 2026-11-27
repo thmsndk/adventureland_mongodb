@@ -415,6 +415,7 @@
 	"server.game_log.traded_for": "Обмін з {player}: {item} на {received}",
 	"server.mail.friend_token_welcome": "За зв'язок із {name} в Adventure Land!",
 	"server.server_message.season_ended.halloween": "Гелловін завершився! Candy, Pumpkin Stems і всі рецепти Гелловіну залишаються доступними. Xyn досі обмінює Candy, а «Шифр відьми» продовжується як одна зі щоденних подій, що чергуються.",
+	"server.server_message.season_ended.holidayseason": "Святкова пора завершилася! Тепер Xyn обмінює Candy Canes, Mistletoe та Ornaments, а Leo й надалі виготовляє предмети за всіма рецептами святкової пори.",
 	"server.witchcipher.started": "Шифр відьми почався! Збирайте інгредієнти з монстрів у чотирьох регіонах і варіть суміші біля Witch у Spooky Forest.",
 	"server.witchcipher.gathering_over": "Інгредієнти більше не випадають! Залишилося 8 хвилин на варіння в Witch.",
 	"server.witchcipher.cracked": "{player} розгадав рецепт Witch! Witch забула його, і з'явився новий рецепт.",

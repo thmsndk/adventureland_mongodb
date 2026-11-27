@@ -411,6 +411,7 @@
 	"server.game_log.traded_for": "{item} mit {player} gegen {received} getauscht",
 	"server.mail.friend_token_welcome": "Für die Verbindung mit {name} in Adventure Land!",
 	"server.server_message.season_ended.halloween": "Halloween ist vorbei! Candy, Pumpkin Stems und alle Halloween-Rezepte bleiben nutzbar. Xyn tauscht weiterhin Candy ein, und das Hexenrätsel findet weiterhin im Wechsel mit anderen täglichen Ereignissen statt.",
+	"server.server_message.season_ended.holidayseason": "Die Festtage sind vorbei! Xyn tauscht jetzt Candy Canes, Mistletoe und Ornaments ein, und Leo stellt weiterhin Gegenstände nach allen Festtagsrezepten her.",
 	"server.witchcipher.started": "Das Hexenrätsel hat begonnen! Sammle Zutaten von Monstern in vier Regionen und braue bei der Witch in Spooky Forest.",
 	"server.witchcipher.gathering_over": "Monster lassen keine Zutaten mehr fallen! Noch 8 Minuten zum Brauen bei der Witch.",
 	"server.witchcipher.cracked": "{player} hat das Rezept der Witch geknackt! Die Witch hat es vergessen und ein neues Rezept hat begonnen.",

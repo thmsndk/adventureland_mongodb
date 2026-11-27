@@ -41,6 +41,7 @@ function context(flags = {}, gameplay = "normal") {
 async function browser(flags) {
 	const h = context(flags);
 	vm.runInContext(main.slice(main.indexOf("// /design"), main.indexOf("// docs")), h.c);
+	vm.runInContext(extract(main, "end_seasons"), h.c);
 	vm.runInContext(extract(main, "get_browser_data"), h.c);
 	h.c.G = await h.c.get_browser_data();
 	vm.runInContext(read("js/old_common_functions.js"), h.c);
@@ -80,14 +81,9 @@ test("Christmas selects geometry, NPCs and quests before loading data, then rest
 
 test("each seasonal switch keeps its own drops, maps and respawns", async () => {
 	const defaults = (await browser()).c.G.event_flags;
-	assert.deepEqual(plain(defaults), {
-		anniversary: false,
-		holidayseason: false,
-		lunarnewyear: false,
-		valentines: false,
-		egghunt: false,
-		halloween: true,
-	});
+	const file = vm.createContext({});
+	vm.runInContext(read("design/event_flags.js"), file);
+	assert.deepEqual(plain(defaults), plain(file.event_flags), "the switch file's flags, whichever season it has on");
 	const off = Object.fromEntries(Object.keys(defaults).map((name) => [name, false]));
 	for (const [name, reward] of Object.entries({
 		anniversary: "anniversarygift",
@@ -252,7 +248,7 @@ test("status packets carry boolean flags and navigation rejects a different map 
 });
 
 test("hardcore preserves its Egg Hunt and seasonal respawn and drop overrides", async () => {
-	const { c } = await browser({ anniversary: true });
+	const { c } = await browser({ anniversary: true, holidayseason: false });
 	c.gameplay = "hardcore";
 	c.G.event_flags = c.get_event_flags("hardcore");
 	c.events = {};
