@@ -26,7 +26,12 @@ for (const name of [
 	"events",
 ])
 	vm.runInContext(fs.readFileSync(path.join(root, "design", name + ".js"), "utf8"), design, { filename: name });
-design.apply_event_flags(design, { ...design.get_event_flags(), anniversary: true, halloween: false, holidayseason: false });
+design.apply_event_flags(design, {
+	...design.get_event_flags(),
+	anniversary: true,
+	halloween: false,
+	holidayseason: false,
+});
 
 test("seasonal tick follows the manual switch and keeps Mira available on PvP", () => {
 	const emitted = [],
