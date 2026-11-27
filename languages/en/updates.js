@@ -1,5 +1,7 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Improvement listed in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.holidayseason": "The Holiday Season has started! It runs until January 4, 06:00 UTC.",
 	// Note under event:holidayseason (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.event_holidayseason": "During Holiday Season, every Shells purchase gives 25% extra Shells.",
 	// Note under table:multipliers (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.

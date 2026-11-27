@@ -2,7 +2,7 @@
 // Definitions, map geometry and navigation must be rebuilt with the same flags.
 var event_flags = {
 	anniversary: false,
-	holidayseason: false,
+	holidayseason: true,
 	lunarnewyear: false,
 	valentines: false,
 	egghunt: false,
