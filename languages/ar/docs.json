@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "وصفات Leo متاحة طوال العام. يتطلب صنع Frostfeather Quiver استخدام Agile Quiver +5، ويتطلب Polar Fur Coat استخدام Super Sweater. يمكن الحصول على Candy Cane من الوحوش خلال موسم الأعياد فقط. أما جميع المكونات الأخرى فتحصل عليها من وحوش Winterland.",
 	"docs.guide.event-holidayseason.code": "تقوم auto_craft(\"wintercoat\") بصنع Polar Fur Coat لدى Leo عندما تحمل شخصيتك المكونات والذهب، وتعرض G.craft.wintercoat قائمة متطلباته.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "يمكنك الحصول على تعزيز «روح العيد» بالتفاعل مع New Year Tree",
+	"docs.guide.event-holidayseason.after": "بعد موسم الأعياد، يستبدل Xyn عناصر Candy Canes وMistletoe وOrnaments، ويواصل Leo صنع العناصر وفق جميع وصفات موسم الأعياد.",
 	"docs.guide.event-icegolem.ice-golem-event": "فعالية Ice Golem",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> يقذف Ice Golem كرات الصقيع نحو كل من يجرؤ على الاشتباك معه. هزيمته صعبة، لكنها ليست مستحيلة!",
 	"docs.guide.event-icegolem.join-the-event": "انضم إلى الفعالية!",

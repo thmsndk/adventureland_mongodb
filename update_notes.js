@@ -2,7 +2,7 @@
 module.exports = [
 	{
 		phrase: "update.30_10_26.release",
-		deployed: null,
+		deployed: "[29/11/26]",
 		date: "[30/10/26]",
 		priority: 2,
 		title: "Reindeer Rescue, New Paladin Skills, New Gear & Fixes",

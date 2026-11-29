@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Leoのレシピは一年中利用できます。Frostfeather Quiverの作成にはAgile Quiver +5を、Polar Fur Coatの作成にはSuper Sweaterを使います。Candy Caneは祝祭シーズン中にドロップします。それ以外の素材はすべてWinterlandのモンスターから入手できます。",
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\")を実行すると、キャラクターが素材とゴールドを所持している場合、LeoのところでPolar Fur Coatを作成できます。必要なものはG.craft.wintercoatで確認できます。",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "New Years Treeを調べると「祝祭気分」のバフを受けられます",
+	"docs.guide.event-holidayseason.after": "祝祭シーズン終了後も、XynではCandy Canes、Mistletoe、Ornamentsを交換でき、Leoでは引き続きすべての祝祭シーズンのレシピでアイテムを作れます。",
 	"docs.guide.event-icegolem.ice-golem-event": "Ice Golemイベント",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golemは挑む者すべてに氷の球を投げつけます。倒すのは大変ですが、不可能ではありません！",
 	"docs.guide.event-icegolem.join-the-event": "イベントに参加！",

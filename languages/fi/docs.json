@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Leon reseptit ovat saatavilla ympäri vuoden. Frostfeather Quiver valmistetaan Agile Quiver +5:stä ja Polar Fur Coat Super Sweateristä. Candy Caneja saa pudotuksina vain Juhlakauden aikana. Kaikki muut ainekset saa Winterlandin hirviöiltä.",
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") valmistaa Polar Fur Coatin Leolla, kun hahmollasi on tarvittavat ainekset ja kultaa, ja G.craft.wintercoat näyttää, mitä siihen tarvitaan.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "Voit saada Juhlamieli-vahvistuksen asioimalla New Years Tree -puun luona",
+	"docs.guide.event-holidayseason.after": "Juhlakauden jälkeen Xyn vaihtaa edelleen Candy Canes-, Mistletoe- ja Ornaments-esineitä, ja Leo valmistaa yhä esineitä kaikilla juhlakauden resepteillä.",
 	"docs.guide.event-icegolem.ice-golem-event": "Ice Golem -tapahtuma",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem viskoo pakkaspalloja kaikkiin, jotka uskaltavat haastaa sen. Vaikea kaataa, muttei mahdoton!",
 	"docs.guide.event-icegolem.join-the-event": "Liity tapahtumaan!",

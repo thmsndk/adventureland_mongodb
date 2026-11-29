@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "สูตรของ Leo มีให้ใช้ตลอดทั้งปี Frostfeather Quiver ใช้ Agile Quiver +5 ส่วน Polar Fur Coat ใช้ Super Sweater ส่วน Candy Cane ดรอปได้เฉพาะในช่วงเทศกาลเท่านั้น วัตถุดิบอื่นๆ ทั้งหมดดรอปจากมอนสเตอร์ใน Winterland",
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") จะคราฟต์ Polar Fur Coat ที่ Leo เมื่อคุณมีวัตถุดิบและทองติดตัว ส่วน G.craft.wintercoat จะแสดงรายการวัตถุดิบที่ต้องใช้",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "รับบัฟบรรยากาศเทศกาลได้โดยโต้ตอบกับ New Years Tree",
+	"docs.guide.event-holidayseason.after": "หลังช่วงเทศกาลสิ้นสุดลง Xyn ยังคงรับแลก Candy Canes, Mistletoe และ Ornaments ส่วน Leo ก็ยังรับสร้างไอเทมตามสูตรเทศกาลทั้งหมด",
 	"docs.guide.event-icegolem.ice-golem-event": "กิจกรรม Ice Golem",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem ขว้างลูกบอลน้ำแข็งใส่ทุกคนที่กล้าเข้าต่อสู้ ปราบยาก แต่ก็ไม่เกินฝีมือ!",
 	"docs.guide.event-icegolem.join-the-event": "เข้าร่วมกิจกรรม!",

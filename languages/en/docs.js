@@ -4772,6 +4772,8 @@ module.exports = {
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") crafts the Polar Fur Coat at Leo when your character carries the ingredients and gold, and G.craft.wintercoat lists what it needs.",
 	// docs/guide/event-holidayseason.html:14; Documentation prose. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Keep names: ["Holiday Spirit"].
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "You can get a Holiday Spirit buff by interacting with the New Years Tree",
+	// Holiday Season guide: after the season ends (January 4, 06:00 UTC); the end date itself is shown above this line. Santa, Faith and Jayson leave, so Xyn, the usual exchange NPC in town, takes the three items again. Keep Xyn, Leo, Candy Canes, Mistletoe and Ornaments unchanged; "Holiday recipes" are the recipes of the Holiday Season.
+	"docs.guide.event-holidayseason.after": "After the Holiday Season, Xyn exchanges Candy Canes, Mistletoe and Ornaments, and Leo still crafts all Holiday recipes.",
 	// docs/guide/event-icegolem.html:2; Documentation p prose block. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Keep names: ["Ice Golem"].
 	"docs.guide.event-icegolem.ice-golem-event": "Ice Golem Event",
 	// docs/guide/event-icegolem.html:5; Documentation p prose block. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Fixed HTML: preserve every tag, attribute, handler and URL exactly; translate visible prose only. Keep names: ["Ice Golem"].

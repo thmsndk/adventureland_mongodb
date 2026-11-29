@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Resipi Leo tersedia sepanjang tahun. Frostfeather Quiver menggunakan Agile Quiver +5, manakala Polar Fur Coat menggunakan Super Sweater. Candy Cane hanya dijatuhkan semasa Musim Perayaan. Semua bahan lain diperoleh daripada raksasa di Winterland.",
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") menghasilkan Polar Fur Coat di Leo apabila watak anda membawa bahan-bahan dan emas yang diperlukan, manakala G.craft.wintercoat menyenaraikan bahan yang diperlukan.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "Anda boleh mendapatkan penguat Semangat Perayaan dengan berinteraksi dengan New Years Tree",
+	"docs.guide.event-holidayseason.after": "Selepas Musim Perayaan, Xyn masih menukar Candy Canes, Mistletoe dan Ornaments, dan Leo terus menghasilkan item mengikut semua resipi Musim Perayaan.",
 	"docs.guide.event-icegolem.ice-golem-event": "Acara Ice Golem",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem melontar bebola fros kepada sesiapa yang berani melawannya. Sukar ditewaskan, tetapi bukan mustahil!",
 	"docs.guide.event-icegolem.join-the-event": "Sertai Acara!",

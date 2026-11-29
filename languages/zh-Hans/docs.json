@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Leo 的配方全年开放。制作 Frostfeather Quiver 需要一把 Agile Quiver +5，制作 Polar Fur Coat 需要一件 Super Sweater。Candy Cane 是节日限定掉落物。其他所有材料都来自 Winterland 的怪物。",
 	"docs.guide.event-holidayseason.code": "当你的角色携带所需材料和金币时，auto_craft(\"wintercoat\") 会在 Leo 处制作 Polar Fur Coat，而 G.craft.wintercoat 会列出所需材料。",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "与New Year Tree互动可以获得节日气氛增益",
+	"docs.guide.event-holidayseason.after": "节日季结束后，仍可在 Xyn 处兑换 Candy Canes、Mistletoe 和 Ornaments，Leo 也仍可制作所有节日季配方中的物品。",
 	"docs.guide.event-icegolem.ice-golem-event": "Ice Golem活动",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem会向所有敢于挑战它的人投掷冰霜球。虽然难打，但并非无法击败！",
 	"docs.guide.event-icegolem.join-the-event": "加入活动！",

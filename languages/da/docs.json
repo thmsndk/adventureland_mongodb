@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Leos opskrifter er tilgængelige hele året. Frostfeather Quiver kræver en Agile Quiver +5, og Polar Fur Coat kræver en Super Sweater. Candy Cane kan fås som drop i Juletid. Alle andre ingredienser fås fra monstre i Winterland.",
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") fremstiller Polar Fur Coat hos Leo, når din figur har ingredienserne og guldet med, og G.craft.wintercoat viser, hvad den kræver.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "Du kan få forstærkningen Julestemning ved at interagere med New Years Tree",
+	"docs.guide.event-holidayseason.after": "Efter juletiden bytter Xyn Candy Canes, Mistletoe og Ornaments, og Leo fremstiller stadig genstande efter alle juleopskrifter.",
 	"docs.guide.event-icegolem.ice-golem-event": "Ice Golem-event",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem slynger frostkugler mod alle, der tør angribe ham. Svær at fælde, men ikke umulig!",
 	"docs.guide.event-icegolem.join-the-event": "Deltag i eventet!",

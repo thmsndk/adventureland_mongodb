@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Leo'nun tarifleri yıl boyunca kullanılabilir. Frostfeather Quiver için Agile Quiver +5, Polar Fur Coat için Super Sweater gerekir. Candy Cane'ler yalnızca Bayram Mevsimi sırasında düşer. Diğer tüm malzemeler Winterland canavarlarından düşer.",
 	"docs.guide.event-holidayseason.code": "Karakterin gerekli malzemeleri ve altını taşıyorsa auto_craft(\"wintercoat\") Leo'da Polar Fur Coat üretir. G.craft.wintercoat gereken malzemeleri listeler.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "Yılbaşı Ağacı ile etkileşerek Bayram Ruhu güçlendirmesi alabilirsin.",
+	"docs.guide.event-holidayseason.after": "Bayram Mevsimi'nden sonra Xyn, Candy Canes, Mistletoe ve Ornaments takas eder. Leo ise tüm Bayram Mevsimi tariflerini üretmeye devam eder.",
 	"docs.guide.event-icegolem.ice-golem-event": "Ice Golem Etkinliği",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem kendisiyle savaşmaya cesaret eden herkese buz topları fırlatır. Devirmek zor ama imkânsız değil!",
 	"docs.guide.event-icegolem.join-the-event": "Etkinliğe Katıl!",

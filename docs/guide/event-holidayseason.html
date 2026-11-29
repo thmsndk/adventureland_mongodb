@@ -1,5 +1,7 @@
 <div style='width: 600px'>
 	<p style='font-size: 32px; color: #216D25; text-decoration: underline dotted #B30B1A'>{{ phrase("docs.guide.event-holidayseason.holiday-season-on-adventure-land") }}</p>
+	<p class='holidayseason-ends' style='font-size: 26px; color: #B30B1A'></p>
+	<p>{{ phrase("docs.guide.event-holidayseason.after") }}</p>
 
 	<p>
 		<div style='float:left; margin-right: 10px'><span class='eitem1'></span> <span class='eitem2'></span> <span class='eitem3'></span></div> {{ phrase("docs.guide.event-holidayseason.all-new-years-drops-are-global-you-can") }} <br />
@@ -122,6 +124,9 @@ craft_polar_fur_coat().catch((data) => game_log("Not yet: " + data.reason));</di
 
 
 	<script>
+		// The season's end time from the realm (design/event_flags.js), as in the Halloween guide
+		if (window.S && S.event_ends && S.event_ends.holidayseason)
+			$(".holidayseason-ends").text(phrase("interface.events.selection_season_ends", { name: phrase.definition("event", "holidayseason", "name", G.events.holidayseason.name), date: new Intl.DateTimeFormat(phrase.language || "en", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: "UTC", timeZoneName: "short" }).format(S.event_ends.holidayseason) }));
 		$(".eitem1").html(item_container({skin:G.items.candycane.skin},{name:"candycane",q:0}));
 		$(".eitem2").html(item_container({skin:G.items.ornament.skin},{name:"ornament",q:0}));
 		$(".eitem3").html(item_container({skin:G.items.mistletoe.skin},{name:"mistletoe",q:0}));

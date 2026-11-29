@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Leovy recepty jsou dostupné po celý rok. K výrobě Frostfeather Quiver potřebujete Agile Quiver +5 a k výrobě Polar Fur Coat Super Sweater. Candy Cane získáte jako drop pouze během Svátečního období. Všechny ostatní suroviny získáte z příšer ve Winterland.",
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") vyrobí u Leo Polar Fur Coat, pokud má vaše postava u sebe potřebné suroviny a zlato. G.craft.wintercoat uvádí, co je potřeba.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "Interakcí s New Years Tree můžeš získat posílení Sváteční duch",
+	"docs.guide.event-holidayseason.after": "Po skončení svátečního období Xyn směňuje Candy Canes, Mistletoe a Ornaments a Leo stále vyrábí předměty podle všech svátečních receptů.",
 	"docs.guide.event-icegolem.ice-golem-event": "Událost Ice Golem",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem vrhá mrazivé koule po každém, kdo se odváží s ním bojovat. Porazit ho je těžké, ale ne nemožné!",
 	"docs.guide.event-icegolem.join-the-event": "Připoj se k události!",

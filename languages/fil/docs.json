@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Magagamit ang mga recipe ni Leo buong taon. Kailangan ng Agile Quiver +5 para gawin ang Frostfeather Quiver, at ng Super Sweater para gawin ang Polar Fur Coat. Makukuha lang bilang drop tuwing Kapaskuhan ang Candy Cane. Mula sa mga halimaw sa Winterland nagmumula ang lahat ng iba pang sangkap.",
 	"docs.guide.event-holidayseason.code": "Ginagawa ng auto_craft(\"wintercoat\") ang Polar Fur Coat kay Leo kapag dala ng karakter mo ang mga sangkap at ginto, at inililista ng G.craft.wintercoat ang mga kailangan dito.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "Makukuha mo ang pampalakas na Diwa ng Kapaskuhan sa pakikipag-ugnayan sa New Year Tree",
+	"docs.guide.event-holidayseason.after": "Pagkatapos ng Kapaskuhan, ipinagpapalit ni Xyn ang Candy Canes, Mistletoe at Ornaments, at patuloy pa ring gumagawa si Leo ng mga item mula sa lahat ng recipe ng Kapaskuhan.",
 	"docs.guide.event-icegolem.ice-golem-event": "Kaganapan ng Ice Golem",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Naghahagis si Ice Golem ng mga bolang yelo sa lahat ng nangangahas lumaban sa kanya. Mahirap siyang talunin, pero posible!",
 	"docs.guide.event-icegolem.join-the-event": "Sumali sa Kaganapan!",

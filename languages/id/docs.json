@@ -1796,6 +1796,7 @@
 	"docs.guide.event-holidayseason.recipes": "Resep Leo tersedia sepanjang tahun. Frostfeather Quiver membutuhkan Agile Quiver +5, sedangkan Polar Fur Coat membutuhkan Super Sweater. Candy Cane hanya dijatuhkan selama Musim Hari Raya. Semua bahan lainnya berasal dari monster Winterland.",
 	"docs.guide.event-holidayseason.code": "auto_craft(\"wintercoat\") membuat Polar Fur Coat di Leo saat karaktermu membawa bahan-bahan dan emas yang diperlukan, sedangkan G.craft.wintercoat menampilkan daftar kebutuhannya.",
 	"docs.guide.event-holidayseason.you-can-get-a-holiday-spirit-buff-by": "Kamu bisa mendapat efek Semangat Hari Raya dengan berinteraksi dengan New Year Tree",
+	"docs.guide.event-holidayseason.after": "Setelah Musim Hari Raya, Xyn masih menukarkan Candy Canes, Mistletoe, dan Ornaments, dan Leo tetap membuat item dari semua resep Musim Hari Raya.",
 	"docs.guide.event-icegolem.ice-golem-event": "Acara Ice Golem",
 	"docs.guide.event-icegolem.ice-golem-hurls-frostballs-to-everyone-who-dares": "<span class='spicegolem'></span> Ice Golem melemparkan bola es kepada siapa pun yang berani melawannya. Sulit ditumbangkan, tetapi bukan mustahil!",
 	"docs.guide.event-icegolem.join-the-event": "Ikuti Acara!",
