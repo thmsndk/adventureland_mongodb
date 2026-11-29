@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "Juletiden er begyndt! Den varer frem til den 4. januar kl. 06:00 UTC.",
+	"update.30_10_26.release.paladin_skills.title": "Nye paladinevner",
+	"update.30_10_26.release.paladin_skills": "Paladiner kan nu overtage monstre fra deres venner. Grib ind låses op på niveau 60: Op til 3 monstre, der angriber en ven, vender sig mod dig, og din ven tager mindre skade i 3 sekunder. Befal og Tiltræk følger med to nye genstande, der fremstilles hos Leo: Verdict Hammer og Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Rettet en fejl, hvor figurer kunne sidde fast online efter et mislykket login, så de ikke kunne oprette forbindelse igen.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "Steam-klienterne indeholder nu spillets billeder for at reducere downloads og husker dit sprog.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Hub åbner med serverchatten, holder private samtaler samlet og lader dig chatte som enhver af dine figurer, også når de er offline.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Red Reindeer",
 	"update.30_10_26.release.reindeer": "Ny Juletid-begivenhed: Red Reindeer! Hjælp Santa med at varme sit frosne Reindeer op i Winterland.",
 	"update.30_10_26.release.monster_rudolph": "Reindeer kæmper ikke længere. Det venter frossent i lejren hos Santa, og hvert angreb helbreder det.",
-	"update.30_10_26.release.title": "Red Reindeer, nyt udstyr, ændringer til Cove Mantle og rettelser",
+	"update.30_10_26.release.title": "Red Reindeer, nye paladinevner, nyt udstyr og rettelser",
 	"update.30_10_26.release.gear.title": "Nyt udstyr til Juletid",
 	"update.30_10_26.release.gear": "Der er kommet fem nye genstande til sæsonen. Fremstil Frostfeather Quiver og Polar Fur Coat hos Leo, eller få Ice Golem's Crown fra Ice Golem og Starlight Scepter fra Grinch. Ved at helbrede Santa's Reindeer i Red Reindeer ved hans lejr har du en chance for at få Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "I Juletid kæmper Ice Golem hver nat kl. 00:00 efter verdens ur, og Franky kæmper kl. 23:00.",

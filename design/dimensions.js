@@ -1170,4 +1170,7 @@ Object.assign(positions, {"verdantspore": ["rawitems", 19, 5], "frostscale": ["r
 
 // Holiday Season 2026 gear (from cell 16,6).
 Object.assign(positions, {"frostquiver": ["rawitems", 16, 6], "wintercoat": ["rawitems", 17, 6], "icecrown": ["rawitems", 18, 6], "starlightmace": ["rawitems", 19, 6], "jinglebell": ["rawitems", 0, 7]});
+
+// Paladin Pulls: Verdict Hammer, Lodestar Aegis, the Intervene skill (and Warded) and the Compelled condition (from cell 1,7).
+Object.assign(positions, {"verdicthammer": ["rawitems", 1, 7], "lodestaraegis": ["rawitems", 2, 7], "skill_intervene": ["rawitems", 3, 7], "condition_compelled": ["rawitems", 4, 7]});
 dimensions["manyeye"] = dimensions["oneeye"].slice();

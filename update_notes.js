@@ -5,7 +5,7 @@ module.exports = [
 		deployed: null,
 		date: "[30/10/26]",
 		priority: 2,
-		title: "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes",
+		title: "Reindeer Rescue, New Paladin Skills, New Gear & Fixes",
 		cover: "monster:rudolph",
 		highlights: [
 			{
@@ -13,6 +13,12 @@ module.exports = [
 				title: "Reindeer Rescue",
 				note: "New Holiday Season event: Reindeer Rescue! Help Santa warm up his frozen Reindeer in Winterland.",
 				show: ["monster:rudolph"],
+			},
+			{
+				key: "paladin_skills",
+				title: "New Paladin Skills",
+				note: "Paladins can now take monsters off their friends. Intervene comes at level 60: up to 3 monsters attacking a friend turn on you, and your friend takes less damage for 3 seconds. Command and Pull come with two new items crafted at Leo, Verdict Hammer and Lodestar Aegis.",
+				show: ["skill:intervene", "skill:command", "skill:pull", "item:verdicthammer", "item:lodestaraegis"],
 			},
 			{
 				key: "gear",
@@ -34,6 +40,13 @@ module.exports = [
 			{ improved: "support_equip_batch", note: "CODE docs now explain equip_batch() limits and partial results." },
 			{ improved: "support_bank", note: "Bank CODE docs now explain pack contents and explicit slots." },
 			{ changed: "drop:monsters.crabxx", rows: [[], [[250, "funtoken"], [250, "funtoken"]]], note: "Giga Crab now has two extra chances to drop Fun Tokens." },
+			{ new: "item:verdicthammer" },
+			{ new: "item:lodestaraegis" },
+			{ new: "skill:intervene" },
+			{ new: "skill:command" },
+			{ new: "skill:pull" },
+			{ new: "condition:warded" },
+			{ new: "condition:compelled" },
 			{ fixed: "connection_limit", note: "Too many open connections no longer disconnect all waiting logins." },
 			{ fixed: "mainframe_retry_status", note: "Mainframe shows reconnecting while it keeps trying to connect." },
 			{ fixed: "cosmetic_sources", note: "Cosmetic jar INFO shows only sources for that cosmetic." },

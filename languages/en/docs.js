@@ -160,6 +160,12 @@ module.exports = {
 	"docs.functions.buy.wooden_axe": "Gabriel sells Wooden Axe for 4,900 gold. Open his shop on Mainland, or use CODE while nearby:",
 	// Giveaway reference and market guide: all items accept 5 to 600 minutes regardless of value; the host character must be online for the timer to advance.
 	"docs.functions.giveaway.duration": "Choose 5–600 minutes for any item. Its gold value does not limit the duration. The timer runs while your character is online.",
+	// docs/functions/use_skill.html; Documentation p prose block above a CODE sample. Intervene, Command, Pull and Warded are skill and condition names: use this language's names for them (skill.*.name, condition.warded.name). Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Fixed HTML: preserve every tag, attribute, handler and URL exactly; translate visible prose only. Locked inline code: ["ids","target"].
+	"docs.functions.use_skill.paladin-pulls":
+		"<b>Intervene, Command and Pull (Paladin):</b> the result lists the monsters you took in <span class='dlabel'>ids</span>. Intervene also returns <span class='dlabel'>target</span>, the friend who is now Warded.",
+	// docs/functions/use_skill.html; Documentation p prose block under the CODE sample. Use this language's skill and condition names (Intervene, Command, Pull, Warded, Compelled) and stat names (Attack, Speed). Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Fixed HTML: preserve every tag, attribute, handler and URL exactly; translate visible prose only. Locked inline code: ["no_target","non_friendly_target","invalid_target","too_far","skill_cant_slot","skill_cant_safe","no_level","no_mp","cooldown"].
+	"docs.functions.use_skill.paladin-pulls-rules":
+		"Intervene and Pull take only monsters attacking a friendly player: someone in your party, one of your own characters, or a player fighting the same boss with you. Command also takes an idle monster or one already on you. Intervene takes up to 3 monsters attacking that friend, highest Attack first, and makes the friend Warded for 3 seconds. Command and Pull make each monster Compelled: +40 Speed for 2 seconds. Refusal reasons: <span class='dlabel'>no_target</span>, <span class='dlabel'>non_friendly_target</span>, <span class='dlabel'>invalid_target</span>, <span class='dlabel'>too_far</span>, <span class='dlabel'>skill_cant_slot</span> (the item is not equipped), <span class='dlabel'>skill_cant_safe</span> (Command and Pull in a safe zone), <span class='dlabel'>no_level</span>, <span class='dlabel'>no_mp</span> and <span class='dlabel'>cooldown</span>.",
 	// use_skill reference and Using Skills guide: numeric HP/MP regeneration output. Preserve the output CODE field and its span markup.
 	"docs.functions.use_skill.regeneration_output": "Read each regeneration ability's recovery amount from its <span class=\"dlabel\">output</span> field.",
 	// Party practice/tutorial: fictional Mira invites Finn; native PARTY and Accept controls. One attempt suffices, and existing COM credit remains valid.
@@ -5569,6 +5575,16 @@ module.exports = {
 	"docs.guide.stats.lifesteal-steals-of-net-damage-dealt-as-hp": '<span style="color: #3A3B3B">Lifesteal:</span> Steals % of net damage dealt as HP.',
 	// docs/guide/stats.html:21; Documentation div prose block. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Fixed HTML: preserve every tag, attribute, handler and URL exactly; translate visible prose only.
 	"docs.guide.stats.manasteal-steals-of-net-damage-dealt-as-mp": '<span style="color: #3A3B3B">Manasteal:</span> Steals % of net damage dealt as MP, if exists.',
+	// docs/guide/stats.html; line above a CODE sample. use_skill is a CODE function name. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged.
+	"docs.guide.stats.pulls_code": "In CODE, use_skill returns the IDs of the monsters you took:",
+	// docs/guide/stats.html; under the skill list. Courage is the stat label (stat.courage.name); being afraid is the game's fear effect. Lodestar Aegis is an item name. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged.
+	"docs.guide.stats.pulls_courage": "Monsters beyond your Courage make you afraid: you hit softer and move slower. Lodestar Aegis adds Courage.",
+	// docs/guide/stats.html; line above a list of six skills (Taunt, Agitate, Absorb Sins, Intervene, Command, Pull) drawn with their icons, classes and descriptions. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged.
+	"docs.guide.stats.pulls_intro": "These skills make monsters attack you instead of a friend:",
+	// docs/guide/stats.html; beside Leo's portrait and his two recipes drawn as item icons. Leo, Verdict Hammer and Lodestar Aegis are fixed names. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged.
+	"docs.guide.stats.pulls_recipes": "Leo crafts Verdict Hammer and Lodestar Aegis. Only a Paladin can equip them, but anyone can craft and trade them.",
+	// docs/guide/stats.html; section heading above the skills that make monsters attack you instead of a friend. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged.
+	"docs.guide.stats.pulls_title": "Taking Monsters off a Friend",
 	// docs/guide/stats.html:16; Documentation div prose block. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Fixed HTML: preserve every tag, attribute, handler and URL exactly; translate visible prose only.
 	"docs.guide.stats.r-piercing-pierce-through-resistance": '<span style="color: #3A3B3B">R.Piercing:</span> Pierce through resistance.',
 	// docs/guide/stats.html:11; Documentation div prose block. Keep Adventure Land, CODE symbols, and item/NPC/map/monster names unchanged. Fixed HTML: preserve every tag, attribute, handler and URL exactly; translate visible prose only.

@@ -313,6 +313,10 @@ module.exports = {
 	"condition.charmed.explanation": "Mellow like a warm kitty.",
 	// design/conditions.js; charmed name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.charmed.name": "Charmed",
+	// design/conditions.js; compelled explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Shown on a monster that a Paladin's Command or Pull turned on them; it runs toward the Paladin for 2 seconds.
+	"condition.compelled.explanation": "Rushing toward a Paladin. Speed increased by 40.",
+	// design/conditions.js; compelled name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. A short condition label on a monster: it was ordered to face a Paladin and is rushing in.
+	"condition.compelled.name": "Compelled",
 	// design/conditions.js; cursed explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.cursed.explanation": "Reduces damage output by 20% and movement speed by 20. Increases damage taken by 20%.",
 	// design/conditions.js; cursed name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
@@ -582,6 +586,10 @@ module.exports = {
 	"condition.warcry.explanation": "Boosts attack speed, movement speed, armor, and resistance.",
 	// design/conditions.js; warcry name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.warcry.name": "War Cry",
+	// design/conditions.js; warded explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Shown on the friendly player a Paladin stepped in for with Intervene; it lasts 3 seconds.
+	"condition.warded.explanation": "Under a Paladin's protection. Armor and Resistance increased by 200.",
+	// design/conditions.js; warded name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. A short condition label: protected by a Paladin.
+	"condition.warded.name": "Warded",
 	// design/conditions.js; weakness explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.weakness.explanation": "Reduces speed, dexterity, and strength.",
 	// design/conditions.js; weakness name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
@@ -1145,6 +1153,8 @@ module.exports = {
 	"item.lifestealscroll.explanation": "Adds Lifesteal to an armor with a Stat attribute.",
 	// design/items.js; lmace explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"item.lmace.explanation": "Majestic",
+	// design/items.js; lodestaraegis explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. One-line flavor under the stats of Lodestar Aegis, a Paladin shield with a star; its skill Pull makes monsters rush to the Paladin.
+	"item.lodestaraegis.explanation": "Even monsters seem to follow its star.",
 	// design/items.js; lostearring explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"item.lostearring.explanation": "Looks valuable",
 	// design/items.js; luckbooster explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
@@ -1439,6 +1449,8 @@ module.exports = {
 	"item.venomband.explanation": "The green stone sweats whenever danger is close.",
 	// design/items.js; verdantcore explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"item.verdantcore.explanation": "It smells of rain, soil, and something newly alive.",
+	// design/items.js; verdicthammer explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. One-line flavor under the stats of Verdict Hammer, a Paladin hammer; its skill Command orders a monster to turn on the Paladin.
+	"item.verdicthammer.explanation": "Its call to order never falls on deaf ears.",
 	// design/items.js; vitscroll explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Stat is the armor's selectable attribute, shown as interface.item.stat in its tooltip. Use that localized label, not a generic word for all item stats.
 	"item.vitscroll.explanation": "Adds Vitality to an armor with a Stat attribute.",
 	// design/items.js; voidthread explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
@@ -2461,6 +2473,10 @@ module.exports = {
 	"skill.cleave.explanation": "Swing your axe in a flurry to damage all enemies nearby!",
 	// design/skills.js; cleave name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"skill.cleave.name": "Cleave",
+	// design/skills.js; command explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Paladin skill from Verdict Hammer. "Compelled" is the condition name (condition.compelled.name); use the same word.
+	"skill.command.explanation": "An idle monster or one attacking a friendly player turns on you. It becomes Compelled and rushes toward you for 2 seconds.",
+	// design/skills.js; command name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Paladin skill name: an order that makes one monster face the Paladin.
+	"skill.command.name": "Command",
 	// design/skills.js; curse explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"skill.curse.explanation": "Cursed opponents receive 20% more damage, deal 20% less damage and they slow down by 20.",
 	// design/skills.js; curse name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
@@ -2569,6 +2585,10 @@ module.exports = {
 	"skill.interact.explanation": "Interact with the nearest game entity, a door, doorway, or NPC.",
 	// design/skills.js; interact name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"skill.interact.name": "Interact",
+	// design/skills.js; intervene explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Paladin skill: step in for a friend. "Warded" is the condition name (condition.warded.name); use the same word.
+	"skill.intervene.explanation": "Up to 3 monsters attacking a friendly player turn on you. The friendly player becomes Warded for 3 seconds.",
+	// design/skills.js; intervene name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Paladin skill name: stepping in to protect a friend.
+	"skill.intervene.name": "Intervene",
 	// design/skills.js; invis explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"skill.invis.explanation": "Disappear into the shadows. Deal 1.25X damage when you sneak up on an enemy. Cooldown starts when you re-appear.",
 	// design/skills.js; invis name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
@@ -2717,6 +2737,10 @@ module.exports = {
 	"skill.power.explanation": "Unleash the power",
 	// design/skills.js; power name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"skill.power.name": "Power",
+	// design/skills.js; pull explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Paladin skill from Lodestar Aegis. Monsters run to the Paladin on their own; nothing drags them. "Compelled" is the condition name (condition.compelled.name).
+	"skill.pull.explanation": "All nearby monsters attacking friendly players turn on you. They become Compelled and rush toward you for 2 seconds.",
+	// design/skills.js; pull name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Paladin skill name: drawing monsters away from friends onto yourself, as tanks say "pull". Not a physical yank.
+	"skill.pull.name": "Pull",
 	// design/skills.js; pure_eval explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged. Names: ["CODE"].
 	"skill.pure_eval.explanation":
 		"[Advanced] Maps a code snippet to be run directly inside the game, rather than using CODE. (Not to be confused with the text command, /eval, which evals inside the Code iframe)",

@@ -3706,6 +3706,35 @@ function skill_offhand_matches(player, skill) {
 	return !!(offhand && G.items[offhand.name] && G.items[offhand.name].type === skill.offhand_type);
 }
 
+// Intervene, Command and Pull: the player a monster is attacking. Cave creatures hunt their prey instead of a target name.
+function paladin_victim(monster) {
+	if (monster.zone_actor) {
+		var prey = monster.zone_actor.prey;
+		return prey && prey.is_player ? prey : null;
+	}
+	return monster.target ? get_player(monster.target) : null;
+}
+
+// A Paladin may take a monster that is idle, already on them, or attacking a friendly player, never another party's
+// fight (the rule Taunt and Agitate follow). In the cave, only a creature that would hunt the Paladin.
+function paladin_can_take(player, monster) {
+	if (!monster || monster.dead || monster.pet || monster.trap || monster.peaceful || monster.s.charmed) return false;
+	var victim = paladin_victim(monster);
+	if (victim && !is_same(player, victim, 1)) return false;
+	if (monster.zone_actor) return cave_hostile(monster, player);
+	return !monster.target || !!victim;
+}
+
+// Turns the monster on the Paladin. Command and Pull also make it Compelled: +40 Speed while it rushes in.
+function paladin_take(player, monster, skill) {
+	if (monster.zone_actor || monster.target != player.name) {
+		if (monster.target) stop_pursuit(monster, { redirect: true, cause: skill + " redirect" });
+		target_player(monster, player);
+	}
+	if (G.skills[skill].condition == "compelled") add_condition(monster, "compelled");
+	calculate_monster_stats(monster);
+}
+
 function paladin_damage_mp(player, hp_loss, skill_name) {
 	if (!player || player.type != "paladin" || player.rip || player.hp <= 0 || !Number.isFinite(hp_loss) || hp_loss <= 0)
 		return 0;
@@ -10739,6 +10768,57 @@ function init_socket_io(socket_server, server_index) {
 				xy_emit(player, "ui", { type: "absorb", name: player.name, from: data.id, ids: ids });
 				player.to_resend = "u+cid";
 				add_pdps(player, target, 1000);
+			} else if (data.name == "intervene") {
+				// Up to 3 monsters attacking a friendly player turn on the Paladin, the highest Attack first, and the friend is Warded.
+				if (target.name == player.name) return fail_response("no_target", data.name);
+				if (target.npc || target.rip || !is_same(player, target, 1))
+					return fail_response("non_friendly_target", data.name, { id: target.id });
+				var attackers = [];
+				for (var id in instances[player.in].monsters) {
+					var monster = instances[player.in].monsters[id];
+					var victim = paladin_victim(monster);
+					if (victim && victim.name == target.name && paladin_can_take(player, monster)) attackers.push(monster);
+				}
+				attackers.sort(function (a, b) {
+					return (b.attack || 0) - (a.attack || 0);
+				});
+				var ids = [];
+				attackers.slice(0, gSkill.targets).forEach(function (monster) {
+					paladin_take(player, monster, data.name);
+					ids.push(monster.id);
+				});
+				consume_mp(player, gSkill.mp, target);
+				add_condition(target, gSkill.condition, { duration: gSkill.duration, from: player });
+				resend(target, "u+cid");
+				xy_emit(player, "ui", { type: "intervene", name: player.name, to: target.name, ids: ids });
+				player.to_resend = "u+cid";
+				add_pdps(player, target, 1000);
+				resolve = { response: "data", place: data.name, success: true, target: target.name, ids: ids };
+			} else if (data.name == "command") {
+				// One monster that is idle, already on the Paladin, or attacking a friendly player turns and rushes in.
+				if (!paladin_can_take(player, target)) return fail_response("invalid_target", data.name, { id: target.id });
+				paladin_take(player, target, data.name);
+				consume_mp(player, gSkill.mp, target);
+				xy_emit(player, "ui", { type: "command", name: player.name, ids: [target.id] });
+				player.to_resend = "u+cid";
+				add_pdps(player, target, 1000);
+				resolve = { response: "data", place: data.name, success: true, ids: [target.id] };
+			} else if (data.name == "pull") {
+				// Every monster nearby that is attacking a friendly player turns and rushes in; idle ones stay where they are.
+				var ids = [];
+				for (var id in instances[player.in].monsters) {
+					var monster = instances[player.in].monsters[id];
+					var victim = paladin_victim(monster);
+					if (!victim || victim.name == player.name || distance(player, monster) >= gSkill.range) continue;
+					if (!paladin_can_take(player, monster)) continue;
+					paladin_take(player, monster, data.name);
+					ids.push(monster.id);
+				}
+				consume_mp(player, gSkill.mp);
+				xy_emit(player, "ui", { type: "pull", name: player.name, ids: ids });
+				player.to_resend = "u+cid";
+				add_pdps(player, null, 1000);
+				resolve = { response: "data", place: data.name, success: true, ids: ids };
 			} else if (data.name == "stomp") {
 				var ids = [];
 				var reftarget = null;

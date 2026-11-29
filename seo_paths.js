@@ -54,7 +54,7 @@ const DOCS_PATHS = [
 	"/docs/code/functions/say",
 	"/docs/code/functions/smart_move",
 	"/docs/code/functions/upload_code",
-	"/docs/code/functions/use_skill", // Gathering result, miss and failure examples.
+	"/docs/code/functions/use_skill", // Gathering result, miss and failure examples; Paladin Intervene, Command and Pull results.
 	"/docs/code/game/events",
 	"/docs/code/links",
 	"/docs/code/monster/reference", // Includes single-map and multi-map spawn boundaries.
@@ -62,6 +62,7 @@ const DOCS_PATHS = [
 	"/docs/code/server/status",
 	"/docs/guide",
 	"/docs/guide/banking", // Includes overflow recovery and bank-key packs.
+	"/docs/guide/stats", // Includes the skills that take monsters off a friend and Leo's two Paladin recipes.
 	"/docs/guide/items", // Includes PvP item markings and self-inflicted damage.
 	"/docs/guide/crafting",
 	"/docs/guide/services/crafting",

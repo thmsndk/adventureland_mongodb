@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "ช่วงเทศกาลเริ่มแล้ว! จะมีไปจนถึงวันที่ 4 มกราคม เวลา 06:00 UTC",
+	"update.30_10_26.release.paladin_skills.title": "ทักษะใหม่ของอัศวินศักดิ์สิทธิ์",
+	"update.30_10_26.release.paladin_skills": "ตอนนี้อัศวินศักดิ์สิทธิ์สามารถดึงมอนสเตอร์ออกจากพวกพ้องได้แล้ว ทักษะเข้าปกป้องปลดล็อกเมื่อเลเวล 60: มอนสเตอร์ที่โจมตีพวกพ้องสูงสุด 3 ตัวจะหันมาโจมตีคุณแทน และพวกพ้องจะได้รับความเสียหายน้อยลงเป็นเวลา 3 วินาที ทักษะบัญชาและเรียกศัตรูมาพร้อมกับไอเทมใหม่สองชิ้นที่คราฟต์ได้ที่ Leo ได้แก่ Verdict Hammer และ Lodestar Aegis",
 	"update.13_09_26.login_recovery": "แก้ไขปัญหาที่เมื่อล็อกอินไม่สำเร็จ ตัวละครอาจค้างอยู่ในสถานะออนไลน์และเชื่อมต่อใหม่ไม่ได้",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "ไคลเอนต์ Steam มีภาพของเกมมาให้แล้วเพื่อลดการดาวน์โหลด และจะจดจำภาษาที่คุณเลือก",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Hub เปิดมาที่แชตเซิร์ฟเวอร์ รวมบทสนทนาส่วนตัวไว้ด้วยกัน และให้คุณแชตในชื่อตัวละครใดก็ได้ของคุณ แม้ตัวละครจะออฟไลน์อยู่",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "ภารกิจช่วย Reindeer",
 	"update.30_10_26.release.reindeer": "อีเวนต์ใหม่ช่วงเทศกาล: ภารกิจช่วย Reindeer! ช่วย Santa ทำให้ Reindeer ที่ถูกแช่แข็งใน Winterland อุ่นขึ้น",
 	"update.30_10_26.release.monster_rudolph": "Reindeer จะไม่ต่อสู้แล้ว มันจะรออยู่ที่ค่ายของ Santa ในสภาพถูกแช่แข็ง และทุกการโจมตีจะช่วยฟื้นฟูพลังชีวิตให้มัน",
-	"update.30_10_26.release.title": "ภารกิจช่วย Reindeer, อุปกรณ์ใหม่, การเปลี่ยนแปลงของ Cove Mantle และการแก้ไขข้อผิดพลาด",
+	"update.30_10_26.release.title": "ภารกิจช่วย Reindeer, ทักษะใหม่ของอัศวินศักดิ์สิทธิ์, อุปกรณ์ใหม่ และการแก้ไขข้อผิดพลาด",
 	"update.30_10_26.release.gear.title": "อุปกรณ์ใหม่ช่วงเทศกาล",
 	"update.30_10_26.release.gear": "มีไอเทมใหม่ 5 ชิ้นสำหรับช่วงเทศกาลนี้ คราฟต์ Frostfeather Quiver และ Polar Fur Coat ได้ที่ Leo หรือรับ Ice Golem's Crown จาก Ice Golem และ Starlight Scepter จาก Grinch การช่วยฟื้นฟูพลังชีวิตให้ Reindeer ของ Santa ที่ค่ายของเขาในภารกิจช่วย Reindeer อาจทำให้คุณได้รับ Sleighbell Charm",
 	"update.30_10_26.release.holiday_icegolem": "ในช่วงเทศกาล Ice Golem จะต่อสู้ทุกคืนเวลา 00:00 ตามเวลาโลก ส่วน Franky จะต่อสู้เวลา 23:00",

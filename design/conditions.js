@@ -208,6 +208,27 @@ var conditions = {
 		buff: true,
 		explanation: "Increases Fortitude and every type of Courage.",
 	},
+	// Intervene: on the friendly player a Paladin stepped in for.
+	warded: {
+		skin: "skill_intervene",
+		name: "Warded",
+		armor: 200,
+		resistance: 200,
+		duration: 3000,
+		ui: true,
+		buff: true,
+		explanation: "Under a Paladin's protection. Armor and Resistance increased by 200.",
+	},
+	// Command and Pull: on a monster that turned on a Paladin. Neither a buff nor a debuff, like Crumbling, so Status
+	// Resistance cannot shorten it and Purify neither removes it nor deals extra damage for it.
+	compelled: {
+		skin: "condition_compelled",
+		name: "Compelled",
+		speed: 40,
+		duration: 2000,
+		ui: true,
+		explanation: "Rushing toward a Paladin. Speed increased by 40.",
+	},
 	paladin_aura_bulwark: {
 		skin: "paladin_aura_bulwark",
 		name: "Aura of the Bulwark",

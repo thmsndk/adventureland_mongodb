@@ -1,5 +1,9 @@
 // Release highlights. Dates, item/character names and CODE identifiers stay unchanged.
 module.exports = {
+	// Section text in the [30/10/26] update post "Reindeer Rescue, New Paladin Skills, New Gear & Fixes", under sprites of: skill:intervene, skill:command, skill:pull, item:verdicthammer, item:lodestaraegis. Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.paladin_skills": "Paladins can now take monsters off their friends. Intervene comes at level 60: up to 3 monsters attacking a friend turn on you, and your friend takes less damage for 3 seconds. Command and Pull come with two new items crafted at Leo, Verdict Hammer and Lodestar Aegis.",
+	// Section heading in the [30/10/26] update post "Reindeer Rescue, New Paladin Skills, New Gear & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.paladin_skills.title": "New Paladin Skills",
 	// Improvement listed in the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.holidayseason": "The Holiday Season has started! It runs until January 4, 06:00 UTC.",
 	// Note under event:holidayseason (changed) in the change list of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
@@ -66,8 +70,8 @@ module.exports = {
 	"update.30_10_26.release.cave_monster_targets": "get_nearest_monster() skips neutral and allied Cave characters.",
 	// Fixed bug listed in the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.mainframe_path_check": "Mainframe respects path_check when using get_nearest_monster({path_check:true}).",
-	// Title of the [30/10/26] update post "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes". Keep names from the game and CODE identifiers unchanged.
-	"update.30_10_26.release.title": "Reindeer Rescue, New Gear, Cove Mantle Changes & Fixes",
+	// Title of the [30/10/26] update post "Reindeer Rescue, New Paladin Skills, New Gear & Fixes". Keep names from the game and CODE identifiers unchanged.
+	"update.30_10_26.release.title": "Reindeer Rescue, New Paladin Skills, New Gear & Fixes",
 	// Note under item:covemantle (changed) in the change list of the [30/10/26] update post "Cove Mantle". Keep names from the game and CODE identifiers unchanged.
 	"update.30_10_26.release.item_covemantle": "Cove Mantle now gives +120 attack and +120 bonus damage in Cave of Darkness instead of +240 attack. Lifesteal stays at +24%.",
 	// Fixed bug listed in the [21/10/26] update post "Neris and Fixes". Keep names from the game and CODE identifiers unchanged.

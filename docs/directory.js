@@ -781,7 +781,7 @@ docs = {
 		["lore", "The Voice in the Goo", "story,comic,wizard,nell", "#97D058"],
 		["first-goals", "First Goals", "beginner,farming,gear,stats,hunt", "#97D058"],
 		["merchant", "Playing a Merchant", "merchant,xp,leveling,donations,gathering,deliveries,supplies,stand", "#E0C05E"],
-		["stats", "Attributes, Classes, Skills", "", "#33C9CC"],
+		["stats", "Attributes, Classes, Skills", "courage,taunt,agitate,absorb,intervene,command,pull,paladin", "#33C9CC"],
 		["items", "Items, Upgrades, Crafting", "items", "#58ABFF"],
 		[
 			"progression",

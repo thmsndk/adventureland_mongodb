@@ -25,6 +25,20 @@ example();</div>
 select_aura();</div>
 <p>{{ phrase_html("docs.functions.use_skill.switching-costs-no-mp-and-has-a-500ms") }}</p>
 
+<p>{{ phrase_html("docs.functions.use_skill.paladin-pulls") }}</p>
+<!-- prettier-ignore -->
+<div class="code" id="paladin-pulls-data">use_skill("intervene", "Healer").then(show_json, show_json);
+// {"response":"data","place":"intervene","success":true,"target":"Healer","ids":["1204","1207"]}
+use_skill("command", get_nearest_monster({ target: "Healer" })).then(show_json, show_json);
+// {"response":"data","place":"command","success":true,"ids":["1204"]}
+use_skill("pull").then(show_json, show_json);
+// {"response":"data","place":"pull","success":true,"ids":["1204","1207","1211"]}
+// ids: monster IDs that turned on you (Intervene: highest Attack first, at most 3); an empty list is still a success
+// target: Intervene only, the friend who is now Warded
+// A refusal rejects the Promise, costs no MP and starts no cooldown:
+// {"id":"1204","response":"invalid_target","place":"command","failed":true,"reason":"invalid_target"}</div>
+<p>{{ phrase_html("docs.functions.use_skill.paladin-pulls-rules") }}</p>
+
 <p>{{ phrase_html("docs.functions.use_skill.regeneration_output") }}</p>
 <div class="code" id="regeneration-output">show_json({
 	hp: G.skills.regen_hp.output,

@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "Juletiden har börjat! Den pågår till den 4 januari kl. 06:00 UTC.",
+	"update.30_10_26.release.paladin_skills.title": "Nya paladinfärdigheter",
+	"update.30_10_26.release.paladin_skills": "Paladiner kan nu avleda monster från sina vänner. Ingrip blir tillgänglig på nivå 60: upp till 3 monster som angriper en vän börjar angripa dig istället, och din vän tar mindre skada i 3 sekunder. Befall och Locka hör till två nya föremål som tillverkas hos Leo, Verdict Hammer och Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Åtgärdat ett fel där figurer kunde fastna online efter en misslyckad inloggning, vilket hindrade återanslutning.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "Steam-klienterna innehåller nu spelets bilder för att minska nedladdningarna och kommer ihåg ditt språk.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Hub öppnas med serverchatten, samlar privata samtal och låter dig chatta som vilken som helst av dina karaktärer, även när de är offline.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Räddningen av Reindeer",
 	"update.30_10_26.release.reindeer": "Nytt evenemang under Juletid: Räddningen av Reindeer! Hjälp Santa att värma upp sin nedfrusna Reindeer i Winterland.",
 	"update.30_10_26.release.monster_rudolph": "Reindeer slåss inte längre. Den väntar nedfrusen i Santas läger, och varje attack läker den.",
-	"update.30_10_26.release.title": "Räddningen av Reindeer, ny utrustning, ändringar av Cove Mantle och rättningar",
+	"update.30_10_26.release.title": "Räddningen av Reindeer, nya paladinfärdigheter, ny utrustning och rättningar",
 	"update.30_10_26.release.gear.title": "Ny utrustning för Juletid",
 	"update.30_10_26.release.gear": "Fem nya föremål finns här för säsongen. Tillverka Frostfeather Quiver och Polar Fur Coat hos Leo, eller få Ice Golem's Crown från Ice Golem och Starlight Scepter från Grinch. Om du läker Santas Reindeer i Räddningen av Reindeer vid hans läger kan du få Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Under Juletid slåss Ice Golem varje natt kl. 00:00 enligt världsklockan, och Franky slåss kl. 23:00.",

@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "De feestdagen zijn begonnen! Ze duren tot 4 januari om 06:00 UTC.",
+	"update.30_10_26.release.paladin_skills.title": "Nieuwe paladijnenvaardigheden",
+	"update.30_10_26.release.paladin_skills": "Paladijnen kunnen nu monsters bij hun vrienden weghalen. Vanaf niveau 60 krijg je Ingrijpen: maximaal 3 monsters die een vriend aanvallen, richten zich op jou, en je vriend krijgt 3 seconden lang minder schade. Bevelen en Aantrekken horen bij twee nieuwe voorwerpen die je bij Leo kunt maken: Verdict Hammer en Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Een fout verholpen waardoor personages na een mislukte inlogpoging online konden blijven hangen en niet opnieuw konden verbinden.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "De Steam-clients bevatten nu de spelafbeeldingen om downloads te verminderen en onthouden je taal.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Hub opent met de serverchat, houdt privégesprekken bij elkaar en laat je chatten als elk van je personages, ook als ze offline zijn.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Rendierredding",
 	"update.30_10_26.release.reindeer": "Nieuw evenement voor de Feestdagen: Rendierredding! Help Santa zijn bevroren Reindeer opwarmen in Winterland.",
 	"update.30_10_26.release.monster_rudolph": "De Reindeer vecht niet meer. Het wacht bevroren in het kamp van Santa, en elke aanval geneest het.",
-	"update.30_10_26.release.title": "Rendierredding, nieuwe uitrusting, wijzigingen aan Cove Mantle en verbeteringen",
+	"update.30_10_26.release.title": "Rendierredding, nieuwe paladijnenvaardigheden, nieuwe uitrusting en verbeteringen",
 	"update.30_10_26.release.gear.title": "Nieuwe uitrusting voor de Feestdagen",
 	"update.30_10_26.release.gear": "Er zijn vijf nieuwe voorwerpen voor de feestdagen. Maak de Frostfeather Quiver en Polar Fur Coat bij Leo, of verdien Ice Golem's Crown door de Ice Golem te verslaan en Starlight Scepter door de Grinch te verslaan. Door Santa's Reindeer in zijn kamp te genezen tijdens Rendierredding maak je kans op de Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Tijdens Feestdagen vecht de Ice Golem elke nacht om 00:00 uur volgens de wereldklok, en Franky vecht om 23:00 uur.",

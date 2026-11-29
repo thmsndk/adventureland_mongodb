@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "Nagsimula na ang Kapaskuhan! Tatagal ito hanggang Enero 4, 06:00 UTC.",
+	"update.30_10_26.release.paladin_skills.title": "Mga Bagong Kasanayan ng Paladin",
+	"update.30_10_26.release.paladin_skills": "Maaari nang agawin ng mga Paladin ang mga halimaw na umaatake sa kanilang mga kakampi. Makukuha ang Sumaklolo sa antas 60: hanggang 3 halimaw na umaatake sa isang kakampi ang lilipat sa iyo, at mababawasan ang pinsalang matatanggap ng iyong kakampi sa loob ng 3 segundo. Makukuha ang Utusan at Akitin mula sa dalawang bagong kagamitan na ginagawa kay Leo, ang Verdict Hammer at Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Naayos ang problemang puwedeng mag-iwan sa mga karakter na naka-online matapos mabigong mag-login, kaya hindi sila makakonekta muli.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "Kasama na sa mga Steam client ang mga larawan ng laro para mabawasan ang pag-download, at naaalala na rin nila ang pinili mong wika.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Bumubukas ang Hub sa usapan sa server, pinagsasama-sama ang mga pribadong usapan, at hinahayaan kang makipag-usap bilang alinman sa iyong mga karakter, kahit offline sila.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Pagsagip sa Reindeer",
 	"update.30_10_26.release.reindeer": "Bagong event sa Kapaskuhan: Pagsagip sa Reindeer! Tulungan si Santa na painitin ang nagyeyelong Reindeer niya sa Winterland.",
 	"update.30_10_26.release.monster_rudolph": "Hindi na lumalaban ang Reindeer. Naghihintay ito sa kampo ni Santa habang nagyeyelo, at bawat atake ay nagpapagaling dito.",
-	"update.30_10_26.release.title": "Pagsagip sa Reindeer, Bagong Kagamitan, Mga Pagbabago sa Cove Mantle at mga Pag-aayos",
+	"update.30_10_26.release.title": "Pagsagip sa Reindeer, Mga Bagong Kasanayan ng Paladin, Bagong Kagamitan at mga Pag-aayos",
 	"update.30_10_26.release.gear.title": "Bagong Kagamitan sa Kapaskuhan",
 	"update.30_10_26.release.gear": "Narito na ang limang bagong item para sa Kapaskuhan. Gawin ang Frostfeather Quiver at Polar Fur Coat kay Leo, o makuha ang Ice Golem's Crown mula sa Ice Golem at ang Starlight Scepter mula sa Grinch. May tsansang makuha ang Sleighbell Charm kapag pinagaling mo ang Reindeer ni Santa sa kampo niya sa Pagsagip sa Reindeer.",
 	"update.30_10_26.release.holiday_icegolem": "Sa Kapaskuhan, lumalaban ang Ice Golem gabi-gabi sa 00:00 ayon sa oras ng Mundo, at lumalaban si Franky sa 23:00.",

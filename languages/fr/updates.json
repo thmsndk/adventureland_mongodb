@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "Les fêtes de fin d’année ont commencé ! Elles dureront jusqu’au 4 janvier à 06:00 UTC.",
+	"update.30_10_26.release.paladin_skills.title": "Nouvelles compétences du paladin",
+	"update.30_10_26.release.paladin_skills": "Les paladins peuvent désormais détourner les monstres de leurs alliés. Intervention se débloque au niveau 60 : jusqu’à 3 monstres qui attaquent un allié se retournent contre toi, et ton allié subit moins de dégâts pendant 3 secondes. Commandement et Attraction sont conférés par deux nouveaux objets à fabriquer chez Leo : Verdict Hammer et Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Correction d’un problème qui pouvait laisser les personnages bloqués en ligne après un échec de connexion et empêcher de se reconnecter.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "Les clients Steam incluent désormais les images du jeu pour réduire les téléchargements et mémorisent votre langue.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Le Hub s’ouvre sur le chat du serveur, regroupe les discussions privées et te permet de discuter sous le nom de n’importe lequel de tes personnages, même hors ligne.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Sauvetage du Reindeer",
 	"update.30_10_26.release.reindeer": "Nouvel événement des Fêtes de fin d’année : Sauvetage du Reindeer ! Aidez Santa à réchauffer son Reindeer gelé dans Winterland.",
 	"update.30_10_26.release.monster_rudolph": "Le Reindeer ne se bat plus. Il attend, gelé, au camp de Santa, et chaque attaque le soigne.",
-	"update.30_10_26.release.title": "Sauvetage du Reindeer, nouvel équipement, changements de Cove Mantle et correctifs",
+	"update.30_10_26.release.title": "Sauvetage du Reindeer, nouvelles compétences du paladin, nouvel équipement et correctifs",
 	"update.30_10_26.release.gear.title": "Nouvel équipement des Fêtes",
 	"update.30_10_26.release.gear": "Cinq nouveaux objets sont disponibles pour la saison. Fabrique le Frostfeather Quiver et le Polar Fur Coat chez Leo, ou obtiens l’Ice Golem's Crown auprès de l’Ice Golem et le Starlight Scepter auprès du Grinch. En soignant le Reindeer de Santa au camp de Santa pendant le Sauvetage du Reindeer, tu as une chance d’obtenir le Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "Pendant les Fêtes de fin d’année, l’Ice Golem entre en combat chaque nuit à 00 h 00, heure du monde, et Franky à 23 h 00.",

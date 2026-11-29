@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "Празничният сезон започна! Ще продължи до 4 януари в 06:00 UTC.",
+	"update.30_10_26.release.paladin_skills.title": "Нови умения за паладина",
+	"update.30_10_26.release.paladin_skills": "Паладините вече могат да отвличат чудовища от съюзниците си. Намеса се отключва на ниво 60: до 3 чудовища, които атакуват съюзник, се насочват към теб, а съюзникът ти понася по-малко щети за 3 секунди. Заповед и Привличане са умения на два нови предмета, които се изработват при Leo: Verdict Hammer и Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Поправен е проблем, при който след неуспешно влизане героите можеха да останат онлайн и да не позволяват повторно свързване.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "Клиентите за Steam вече включват изображенията на играта, за да намалят изтеглянията, и запомнят избрания език.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Hub се отваря с чата на сървъра, събира личните разговори на едно място и ти позволява да пишеш от името на всеки свой герой, дори когато е извън игра.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Спасяването на Reindeer",
 	"update.30_10_26.release.reindeer": "Ново събитие за Празничен сезон: Спасяването на Reindeer! Помогни на Santa да стопли замръзналия си Reindeer във Winterland.",
 	"update.30_10_26.release.monster_rudolph": "Reindeer вече не се бие. Той чака замръзнал в лагера на Santa и всяка атака го лекува.",
-	"update.30_10_26.release.title": "Спасяването на Reindeer, ново оборудване, промени по Cove Mantle и поправки",
+	"update.30_10_26.release.title": "Спасяването на Reindeer, нови умения за паладина, ново оборудване и поправки",
 	"update.30_10_26.release.gear.title": "Ново празнично оборудване",
 	"update.30_10_26.release.gear": "За сезона пристигат пет нови предмета. Изработи Frostfeather Quiver и Polar Fur Coat при Leo или вземи Ice Golem's Crown от Ice Golem и Starlight Scepter от Grinch. Лекуването на Reindeer на Santa в лагера му по време на Спасяването на Reindeer може да ти донесе Sleighbell Charm.",
 	"update.30_10_26.release.holiday_icegolem": "По време на Празничен сезон Ice Golem се бие всяка нощ в 00:00 часа по часовника на света, а Franky се бие в 23:00.",

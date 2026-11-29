@@ -834,6 +834,23 @@ var craft={
 		],
 		"cost":240000,
 	},
+	// Paladin Pulls: the two Paladin items that grant Command and Pull
+	"verdicthammer":{
+		"items":[
+			[1,"hammer",0],
+			[40,"sstinger"],
+			[1,"goldingot"],
+		],
+		"cost":1200000,
+	},
+	"lodestaraegis":{
+		"items":[
+			[1,"shield",6],
+			[2,"platinumnugget"],
+			[20,"ijx"],
+		],
+		"cost":2000000,
+	},
 	"turtleshard":{
 		"items":[
 			[1,"wshield",6],

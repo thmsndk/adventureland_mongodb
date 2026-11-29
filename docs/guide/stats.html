@@ -32,7 +32,73 @@
 
 <div>{{ phrase_html("docs.guide.stats.class-skills-guide") }}</div>
 
+<div class="divider"></div>
+<div class="title mt15">{{ phrase("docs.guide.stats.pulls_title") }}</div> <div class="mb5"></div>
+
+<div>{{ phrase("docs.guide.stats.pulls_intro") }}</div>
+<div class="stats-pulls"></div>
+<div class="mt5">{{ phrase("docs.guide.stats.pulls_courage") }}</div>
+<div style="display: flex; align-items: flex-start; gap: 16px; margin-top: 10px">
+	<div style="flex: none; text-align: center"><span class="tutorial-npc" data-npc="craftsman"></span><br /><span class="tutorial-travel" data-type="npc" data-target="craftsman"></span></div>
+	<div>{{ phrase("docs.guide.stats.pulls_recipes") }}<div class="stats-pull-recipes"></div></div>
+</div>
+<div class="title mt15">CODE</div>
+<p>{{ phrase("docs.guide.stats.pulls_code") }}</p>
+<!-- prettier-ignore -->
+<div class="code">use_skill("intervene", "Healer").then(show_json, show_json);
+// {"response":"data","place":"intervene","success":true,"target":"Healer","ids":["1204","1207"]}
+// ids: the monsters that turned on you, highest Attack first: at most 3, empty when none was on the friend
+// target: the friend you warded
+// A refusal rejects the Promise and costs no MP:
+// {"id":"Stranger","response":"non_friendly_target","place":"intervene","failed":true,"reason":"non_friendly_target"}</div>
+<!-- prettier-ignore -->
+<div class="code" id="paladin-intervene-code">// Step in for your healer: Intervene takes up to 3 monsters attacking them.
+async function protect(name) {
+	var friend = get_player(name);
+	if (!friend || friend.rip || !is_in_range(friend, "intervene") || is_on_cooldown("intervene")) return;
+	if (!get_nearest_monster({ target: name })) return;
+	try {
+		var result = await use_skill("intervene", friend);
+		game_log("Took " + result.ids.length + " off " + result.target);
+	} catch (error) {
+		game_log("Intervene failed: " + error.reason);
+	}
+}
+setInterval(function () {
+	protect("Healer");
+}, 250);</div>
+<p><a href="/docs/code/functions/use_skill">use_skill(name, target)</a></p>
+
+<script>
+	// Who can take monsters off a friend: each skill's icon, class, level, item and line, from the game's definitions;
+	// then Leo's two recipes (ingredients, then what he makes).
+	if (!window.no_graphics && !window.no_html) {
+		render_tutorial_items();
+		render_tutorial_travel();
+		$(".stats-pulls").html([["taunt", "warrior"], ["agitate", "warrior"], ["absorb", "priest"], ["intervene", "paladin"], ["command", "paladin", "verdicthammer"], ["pull", "paladin", "lodestaraegis"]].map(function (row) {
+			var skill = G.skills[row[0]];
+			return "<div class='stats-pull'>" + item_container({ skin: skill.skin }) + "<div class='stats-pull-text'><b>" + html_escape(phrase.definition("skill", row[0], "name", skill.name)) + "</b> <span class='gray'>" + html_escape(phrase.definition("class", row[1], "name", row[1])) + " · " + html_escape(phrase.definition("stat", "level", "name", "Level")) + " " + (skill.level || 1) + "</span><br />" + html_escape(phrase.definition("skill", row[0], "explanation", skill.explanation)) + "</div>" + (row[2] ? item_container({ skin: G.items[row[2]].skin }, { name: row[2] }) : "") + "</div>";
+		}).join(""));
+		$(".stats-pull-recipes").html(["verdicthammer", "lodestaraegis"].map(function (name) {
+			return "<div style='margin: 6px 0'>" + G.craft[name].items.map(function (i) { return item_container({ skin: G.items[i[1]].skin }, { name: i[1], q: i[0] > 1 ? i[0] : 0, level: i[2] || 0 }); }).join(" ") + " <span class='guide-arrow' style='display: inline-block; vertical-align: middle'></span> " + item_container({ skin: G.items[name].skin }, { name: name, level: 0 }) + "</div>";
+		}).join(""));
+	}
+</script>
+
 <style>
+	.stats-pull{
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		margin: 6px 0;
+	}
+	.stats-pull > *{
+		flex: none;
+	}
+	.stats-pull > .stats-pull-text{
+		flex: 1;
+		text-align: start;
+	}
 	.title{
 		color: #406944;
 		font-size: 36px;

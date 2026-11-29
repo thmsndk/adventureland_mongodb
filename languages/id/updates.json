@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "Musim Hari Raya telah dimulai! Berlangsung hingga 4 Januari pukul 06:00 UTC.",
+	"update.30_10_26.release.paladin_skills.title": "Kemampuan Baru Paladin",
+	"update.30_10_26.release.paladin_skills": "Paladin kini bisa mengalihkan monster dari kawan mereka. Intervensi tersedia pada level 60: hingga 3 monster yang menyerang kawan beralih menyerangmu, dan kawanmu menerima lebih sedikit kerusakan selama 3 detik. Perintah dan Pancing hadir bersama dua perlengkapan baru yang bisa dibuat di Leo, Verdict Hammer dan Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Memperbaiki masalah yang bisa membuat karakter tetap berstatus online setelah gagal masuk sehingga tidak bisa terhubung kembali.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "Klien Steam kini menyertakan gambar game untuk mengurangi unduhan dan mengingat bahasa pilihanmu.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Hub terbuka dengan obrolan server, mengumpulkan percakapan pribadi di satu tempat, dan memungkinkanmu mengobrol sebagai karakter mana pun milikmu, meski sedang offline.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Penyelamatan Reindeer",
 	"update.30_10_26.release.reindeer": "Event baru Musim Hari Raya: Penyelamatan Reindeer! Bantu Santa menghangatkan Reindeer-nya yang membeku di Winterland.",
 	"update.30_10_26.release.monster_rudolph": "Reindeer tidak lagi melawan. Ia menunggu dalam keadaan membeku di perkemahan Santa, dan setiap serangan memulihkan kesehatannya.",
-	"update.30_10_26.release.title": "Penyelamatan Reindeer, Perlengkapan Baru, Perubahan Cove Mantle, dan Perbaikan",
+	"update.30_10_26.release.title": "Penyelamatan Reindeer, Kemampuan Baru Paladin, Perlengkapan Baru, dan Perbaikan",
 	"update.30_10_26.release.gear.title": "Perlengkapan Baru Musim Hari Raya",
 	"update.30_10_26.release.gear": "Lima item baru hadir untuk musim ini. Buat Frostfeather Quiver dan Polar Fur Coat di Leo, atau dapatkan Ice Golem's Crown dari Ice Golem dan Starlight Scepter dari Grinch. Kamu bisa mendapatkan Sleighbell Charm sebagai hadiah acak dengan menyembuhkan Reindeer milik Santa di perkemahannya dalam Penyelamatan Reindeer.",
 	"update.30_10_26.release.holiday_icegolem": "Selama Musim Hari Raya, Ice Golem bertarung setiap malam pukul 00.00 waktu dunia, dan Franky bertarung pukul 23.00.",

@@ -2872,7 +2872,14 @@ function init_socket(args) {
 						text = phrase("combat.agitate_growl");
 						break;
 					case "absorb redirect":
+					case "intervene redirect":
 						text = phrase("combat.absorb_growl");
+						break;
+					case "command redirect":
+						text = phrase("combat.taunt_growl");
+						break;
+					case "pull redirect":
+						text = phrase("combat.agitate_growl");
 						break;
 					case "bored":
 						// if last attack is too long ago.
@@ -2993,6 +3000,20 @@ function init_socket(args) {
 					start_emblem(entity, "rr1", { frames: 20 });
 				});
 				if (attacker) start_emblem(attacker, "rr1", { frames: 10 });
+			} else if (data.type == "command" || data.type == "pull" || data.type == "intervene") {
+				// Paladin: a gold line and a ring for each monster taken (2 s while Compelled), a ring on the Paladin after Pull
+				// and a blue ring on the Warded friend for its 3 s. Emblem frames last 60 ms.
+				if (no_graphics) return;
+				var paladin = get_entity(data.name);
+				(data.ids || []).forEach(function (id) {
+					var entity = entities[id];
+					if (!entity) return;
+					if (paladin) d_line(paladin, entity, { color: "#E58619" });
+					start_emblem(entity, "b1", { frames: data.type == "intervene" ? 20 : 33 });
+				});
+				if (paladin && data.type == "pull") start_emblem(paladin, "b2", { frames: 10 });
+				var friend = data.type == "intervene" && get_player(data.to);
+				if (friend) start_emblem(friend, "c1", { frames: 50 });
 			} else if (data.type == "stomp") {
 				var attacker = get_entity(data.name);
 				data.ids.forEach(function (id) {

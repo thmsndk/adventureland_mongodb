@@ -1,5 +1,7 @@
 {
 	"update.30_10_26.release.holidayseason": "Mùa lễ hội đã bắt đầu! Sẽ kéo dài đến 06:00 UTC ngày 4 tháng 1.",
+	"update.30_10_26.release.paladin_skills.title": "Kỹ năng mới của thánh kỵ sĩ",
+	"update.30_10_26.release.paladin_skills": "Thánh kỵ sĩ giờ đây có thể thu hút quái vật khỏi đồng minh. Kỹ năng Can thiệp mở khóa ở cấp 60: tối đa 3 quái vật đang tấn công một đồng minh chuyển sang tấn công bạn, đồng thời đồng minh đó chịu ít sát thương hơn trong 3 giây. Hai kỹ năng Ra lệnh và Thu hút đi kèm với hai vật phẩm mới được chế tạo tại Leo: Verdict Hammer và Lodestar Aegis.",
 	"update.13_09_26.login_recovery": "Đã sửa lỗi khiến nhân vật có thể bị kẹt ở trạng thái trực tuyến sau khi đăng nhập thất bại và không thể kết nối lại.",
 	"update.09_09_26.steam_clients_include_game_images_and_remember_your_language": "Ứng dụng Steam của trò chơi nay tích hợp sẵn hình ảnh để giảm tải xuống và ghi nhớ ngôn ngữ bạn chọn.",
 	"update.08_09_26.communicator_now_opens_with_server_chat_keeps_private_conversations": "Hub mở vào trò chuyện máy chủ, giữ các cuộc trò chuyện riêng cùng một nơi và cho phép bạn trò chuyện bằng bất kỳ nhân vật nào của mình, ngay cả khi họ ngoại tuyến.",
@@ -965,7 +967,7 @@
 	"update.30_10_26.release.reindeer.title": "Giải cứu Reindeer",
 	"update.30_10_26.release.reindeer": "Sự kiện mới trong Mùa lễ hội: Giải cứu Reindeer! Giúp Santa làm ấm Reindeer bị đóng băng của ông tại Winterland.",
 	"update.30_10_26.release.monster_rudolph": "Reindeer không còn chiến đấu nữa. Nó nằm chờ trong tình trạng đóng băng tại trại của Santa, và mọi đòn tấn công đều hồi máu cho nó.",
-	"update.30_10_26.release.title": "Giải cứu Reindeer, trang bị mới, thay đổi của Cove Mantle và các bản sửa lỗi",
+	"update.30_10_26.release.title": "Giải cứu Reindeer, kỹ năng mới của thánh kỵ sĩ, trang bị mới và các bản sửa lỗi",
 	"update.30_10_26.release.gear.title": "Trang bị mới cho Mùa lễ hội",
 	"update.30_10_26.release.gear": "Có 5 vật phẩm mới cho mùa lễ hội này. Chế tạo Frostfeather Quiver và Polar Fur Coat tại Leo, hoặc nhận Ice Golem's Crown từ Ice Golem và Starlight Scepter từ Grinch. Bạn có cơ hội nhận được Sleighbell Charm khi hồi máu cho Reindeer của Santa tại trại của ông trong sự kiện Giải cứu Reindeer.",
 	"update.30_10_26.release.holiday_icegolem": "Trong Mùa lễ hội, Ice Golem chiến đấu vào mỗi đêm lúc 00:00 theo giờ thế giới, còn Franky chiến đấu lúc 23:00.",
