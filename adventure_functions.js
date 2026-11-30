@@ -687,6 +687,11 @@ async function get_domain(req, user) {
 	domain.discord_url = "https://discord.gg/44yUVeU";
 	domain.mail_from = option_string(options.mail_from, "hello@adventure.land");
 	domain.support_email = option_string(options.support_email, "hello@adventure.land");
+	domain.google_site_verification = option_string(
+		options.google_site_verification,
+		"828I6vVcDPWUBQyONrSKy8Y5cMaibNSMxZSfiKzOQrk",
+	);
+	domain.steam_app_id = option_string(options.steam_app_id, 777150);
 
 	if (Dev) {
 		var url = req ? req.protocol + "://" + req.get("host") : options.base_url;
