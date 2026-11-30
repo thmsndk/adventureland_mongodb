@@ -465,6 +465,11 @@ function get_user_id(req) {
 
 // ==================== DOMAIN / CONFIG ====================
 
+/** Unset/null → defaultValue; explicit "" stays "" (disable / clear for private configs). */
+function option_string(value, defaultValue) {
+	if (value === undefined || value === null) return defaultValue;
+	return value;
+}
 ip_to_subdomain =
 	options.ip_to_subdomain ||
 	{
