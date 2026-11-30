@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Ciuman Hari Jadi",
 	"condition.anniversary_visit.explanation": "Temukan pemain pilihan dan kirim Kucium Kamu untuk mendapatkan sepotong kue dan Anniversary Gift. Habis setelah satu kunjungan.",
 	"condition.anniversary_visit.name": "Kunjungan Hari Jadi",
-	"condition.authfail.explanation": "Mulai ulang Adventure Land melalui Steam atau Mac App Store, lalu masuk kembali. Jika memakai Steam, mulai ulang Steam terlebih dahulu. Jika masalah berlanjut, kirim email ke hello@adventure.land.",
+	"condition.authfail.explanation": "Mulai ulang Adventure Land melalui Steam atau Mac App Store, lalu masuk kembali. Jika memakai Steam, mulai ulang Steam terlebih dahulu. Jika masalah berlanjut, kirim email ke {support_email}.",
 	"condition.authfail.name": "Otorisasi Gagal",
 	"condition.beacon_of_resolve.explanation": "Meningkatkan Ketabahan dan semua jenis Keberanian.",
 	"condition.beacon_of_resolve.name": "Suar Tekad",

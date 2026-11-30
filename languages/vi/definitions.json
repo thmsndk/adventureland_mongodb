@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Nụ hôn kỷ niệm",
 	"condition.anniversary_visit.explanation": "Tìm người chơi được giới thiệu và gửi Hôn bạn nào để nhận một lát bánh và Anniversary Gift. Dùng hết sau một lần ghé thăm.",
 	"condition.anniversary_visit.name": "Chuyến thăm kỷ niệm",
-	"condition.authfail.explanation": "Khởi động lại Adventure Land qua Steam hoặc Mac App Store rồi đăng nhập lại. Nếu dùng Steam, hãy khởi động lại Steam trước. Nếu vấn đề vẫn tiếp diễn, hãy gửi email đến hello@adventure.land.",
+	"condition.authfail.explanation": "Khởi động lại Adventure Land qua Steam hoặc Mac App Store rồi đăng nhập lại. Nếu dùng Steam, hãy khởi động lại Steam trước. Nếu vấn đề vẫn tiếp diễn, hãy gửi email đến {support_email}.",
 	"condition.authfail.name": "Xác thực thất bại",
 	"condition.beacon_of_resolve.explanation": "Tăng Kiên cường và mọi loại Dũng khí.",
 	"condition.beacon_of_resolve.name": "Ngọn đèn quyết tâm",

@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Jubileumskyss",
 	"condition.anniversary_visit.explanation": "Finn den utvalgte spilleren og send Jeg kysser deg for å få et kakestykke og en Anniversary Gift. Brukes opp etter ett besøk.",
 	"condition.anniversary_visit.name": "Jubileumsbesøk",
-	"condition.authfail.explanation": "Start Adventure Land på nytt via Steam eller Mac App Store, og logg inn igjen. Bruker du Steam, må du starte Steam på nytt først. Fortsetter problemet, skriv til hello@adventure.land.",
+	"condition.authfail.explanation": "Start Adventure Land på nytt via Steam eller Mac App Store, og logg inn igjen. Bruker du Steam, må du starte Steam på nytt først. Fortsetter problemet, skriv til {support_email}.",
 	"condition.authfail.name": "Autorisasjon mislyktes",
 	"condition.beacon_of_resolve.explanation": "Øker standhaftighet og alle typer mot.",
 	"condition.beacon_of_resolve.name": "Viljens fyrlys",

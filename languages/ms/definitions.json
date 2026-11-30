@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Ciuman Ulang Tahun",
 	"condition.anniversary_visit.explanation": "Cari pemain yang ditampilkan dan hantarkan Aku Menciummu untuk mendapat sepotong kek dan Anniversary Gift. Habis digunakan selepas satu kunjungan.",
 	"condition.anniversary_visit.name": "Kunjungan Ulang Tahun",
-	"condition.authfail.explanation": "Mulakan semula Adventure Land melalui Steam atau Mac App Store, kemudian log masuk semula. Jika menggunakan Steam, mulakan semula Steam dahulu. Jika masalah berterusan, e-mel hello@adventure.land.",
+	"condition.authfail.explanation": "Mulakan semula Adventure Land melalui Steam atau Mac App Store, kemudian log masuk semula. Jika menggunakan Steam, mulakan semula Steam dahulu. Jika masalah berterusan, e-mel {support_email}.",
 	"condition.authfail.name": "Pengesahan Akses Gagal",
 	"condition.beacon_of_resolve.explanation": "Meningkatkan Ketabahan dan semua jenis Keberanian.",
 	"condition.beacon_of_resolve.name": "Suar Keazaman",

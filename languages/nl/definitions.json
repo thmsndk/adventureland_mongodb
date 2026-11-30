@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Jubileumkus",
 	"condition.anniversary_visit.explanation": "Vind de uitgelichte speler en gebruik Ik kus je voor een stuk taart en een Anniversary Gift. Na één bezoek verbruikt.",
 	"condition.anniversary_visit.name": "Jubileumbezoek",
-	"condition.authfail.explanation": "Start Adventure Land opnieuw via Steam of de Mac App Store en meld je opnieuw aan. Gebruik je Steam, start dan eerst Steam opnieuw. Blijft het probleem bestaan, mail dan naar hello@adventure.land.",
+	"condition.authfail.explanation": "Start Adventure Land opnieuw via Steam of de Mac App Store en meld je opnieuw aan. Gebruik je Steam, start dan eerst Steam opnieuw. Blijft het probleem bestaan, mail dan naar {support_email}.",
 	"condition.authfail.name": "Autorisatie mislukt",
 	"condition.beacon_of_resolve.explanation": "Verhoogt Standvastigheid en elk type Moed.",
 	"condition.beacon_of_resolve.name": "Baken van vastberadenheid",

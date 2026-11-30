@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Vuosipäivän suudelma",
 	"condition.anniversary_visit.explanation": "Etsi juhlapelaaja ja lähetä Suukko sinulle -ele, niin saat kakkupalan ja Anniversary Gift -lahjan. Kuluu yhden vierailun jälkeen.",
 	"condition.anniversary_visit.name": "Vuosipäivän vierailu",
-	"condition.authfail.explanation": "Käynnistä Adventure Land uudelleen Steamin tai Mac App Storen kautta ja kirjaudu uudelleen. Jos käytät Steamia, käynnistä Steam ensin uudelleen. Jos ongelma jatkuu, kirjoita osoitteeseen hello@adventure.land.",
+	"condition.authfail.explanation": "Käynnistä Adventure Land uudelleen Steamin tai Mac App Storen kautta ja kirjaudu uudelleen. Jos käytät Steamia, käynnistä Steam ensin uudelleen. Jos ongelma jatkuu, kirjoita osoitteeseen {support_email}.",
 	"condition.authfail.name": "Valtuutus epäonnistui",
 	"condition.beacon_of_resolve.explanation": "Lisää sisua ja kaikkia rohkeuden lajeja.",
 	"condition.beacon_of_resolve.name": "Päättäväisyyden majakka",

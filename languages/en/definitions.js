@@ -286,7 +286,7 @@ module.exports = {
 	"condition.anniversary_visit.name": "Anniversary Visit",
 	// design/conditions.js; authfail explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.authfail.explanation":
-		"Restart Adventure Land through Steam or the Mac App Store, then sign in again. If you use Steam, restart Steam first. If the problem continues, email hello@adventure.land.",
+		"Restart Adventure Land through Steam or the Mac App Store, then sign in again. If you use Steam, restart Steam first. If the problem continues, email {support_email}.",
 	// design/conditions.js; authfail name, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.
 	"condition.authfail.name": "Authorization Failure",
 	// design/conditions.js; beacon_of_resolve explanation, displayed by its existing tooltip, dialogue or announcement renderer. Keep item/NPC/map/monster names, Adventure Land and CODE symbols unchanged.

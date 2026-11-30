@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Baiser d’anniversaire",
 	"condition.anniversary_visit.explanation": "Trouve le joueur à l’honneur et envoie Je t’embrasse pour recevoir une part de gâteau et un Anniversary Gift. Consommé après une visite.",
 	"condition.anniversary_visit.name": "Visite d’anniversaire",
-	"condition.authfail.explanation": "Relancez Adventure Land depuis Steam ou le Mac App Store, puis reconnectez-vous. Si vous utilisez Steam, redémarrez d'abord Steam. Si le problème persiste, écrivez à hello@adventure.land.",
+	"condition.authfail.explanation": "Relancez Adventure Land depuis Steam ou le Mac App Store, puis reconnectez-vous. Si vous utilisez Steam, redémarrez d'abord Steam. Si le problème persiste, écrivez à {support_email}.",
 	"condition.authfail.name": "Échec d’autorisation",
 	"condition.beacon_of_resolve.explanation": "Augmente la robustesse et tous les types de courage.",
 	"condition.beacon_of_resolve.name": "Flambeau de détermination",

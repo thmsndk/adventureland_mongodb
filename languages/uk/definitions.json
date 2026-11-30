@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Ювілейний поцілунок",
 	"condition.anniversary_visit.explanation": "Знайди обраного гравця й надішли «Цілую тебе», щоб отримати шматок торта та Anniversary Gift. Витрачається після одного візиту.",
 	"condition.anniversary_visit.name": "Ювілейний візит",
-	"condition.authfail.explanation": "Перезапустіть Adventure Land через Steam або Mac App Store і ввійдіть знову. Якщо користуєтеся Steam, спочатку перезапустіть Steam. Якщо проблема залишиться, напишіть на hello@adventure.land.",
+	"condition.authfail.explanation": "Перезапустіть Adventure Land через Steam або Mac App Store і ввійдіть знову. Якщо користуєтеся Steam, спочатку перезапустіть Steam. Якщо проблема залишиться, напишіть на {support_email}.",
 	"condition.authfail.name": "Помилка авторизації",
 	"condition.beacon_of_resolve.explanation": "Підвищує стійкість і всі види відваги.",
 	"condition.beacon_of_resolve.name": "Маяк рішучості",

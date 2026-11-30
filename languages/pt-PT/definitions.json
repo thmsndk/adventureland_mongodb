@@ -97,7 +97,7 @@
 	"condition.anniversary_kiss.name": "Beijo de Aniversário",
 	"condition.anniversary_visit.explanation": "Encontra o jogador em destaque e usa Um Beijo para Ti para receberes uma fatia de bolo e um Anniversary Gift. Consumida após uma visita.",
 	"condition.anniversary_visit.name": "Visita de Aniversário",
-	"condition.authfail.explanation": "Reinicia Adventure Land através do Steam ou da Mac App Store e volta a iniciar sessão. Se usares o Steam, reinicia primeiro o Steam. Se o problema continuar, escreve para hello@adventure.land.",
+	"condition.authfail.explanation": "Reinicia Adventure Land através do Steam ou da Mac App Store e volta a iniciar sessão. Se usares o Steam, reinicia primeiro o Steam. Se o problema continuar, escreve para {support_email}.",
 	"condition.authfail.name": "Falha de Autorização",
 	"condition.beacon_of_resolve.explanation": "Aumenta a Fortitude e todos os tipos de Coragem.",
 	"condition.beacon_of_resolve.name": "Farol da Determinação",
